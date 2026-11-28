@@ -207,6 +207,91 @@
       text-align: center; color: var(--muted); font-size: 0.8rem; margin-bottom: 0.85rem;
     }
 
+
+
+    .lb-top {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-bottom: 0.85rem;
+    }
+    @media (max-width: 560px) { .lb-top { grid-template-columns: 1fr; } }
+    .lb-highlight {
+      background: linear-gradient(145deg, #14110a, #0c0c0c);
+      border: 1px solid #2a2418; border-radius: 14px;
+      padding: 1rem 1.1rem;
+    }
+    .lb-highlight .ttl { font-size: 0.75rem; color: var(--gold-dim); text-transform: uppercase; letter-spacing: 0.04em; }
+    .lb-highlight .big { font-size: 1.4rem; font-weight: 800; color: var(--gold2); margin: 0.35rem 0 0.2rem; }
+    .lb-highlight .sub { font-size: 0.82rem; color: var(--muted); }
+    .lb-pill {
+      display: inline-block; padding: 0.18rem 0.6rem; border-radius: 999px;
+      background: #2a1f08; color: var(--gold2); font-size: 0.8rem; font-weight: 700;
+      border: 1px solid var(--gold-dim); margin-right: 0.35rem;
+    }
+    .lb-consensus {
+      background: linear-gradient(145deg, #14110a, #0c0c0c);
+      border: 1px solid #2a2418; border-radius: 14px;
+      padding: 1rem 1.1rem; margin-bottom: 0.9rem;
+    }
+    .lb-consensus .ttl { color: var(--gold); font-weight: 700; font-size: 0.9rem; margin-bottom: 0.55rem; }
+    .lb-stats-row {
+      display: flex; flex-wrap: wrap; gap: 1.25rem 1.75rem; margin-bottom: 0.35rem;
+    }
+    .lb-stats-row .n { font-size: 1.35rem; font-weight: 800; color: #fff; }
+    .lb-stats-row .l { font-size: 0.7rem; color: var(--muted); text-transform: uppercase; }
+    .lb-table-wrap {
+      overflow-x: auto; border: 1px solid #2a2418; border-radius: 14px;
+      background: #0c0c0c;
+    }
+    .lb-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    .lb-table th {
+      text-align: left; padding: 0.7rem 0.8rem; color: var(--gold-dim);
+      font-size: 0.72rem; text-transform: uppercase; border-bottom: 1px solid #222;
+      white-space: nowrap;
+    }
+    .lb-table td { padding: 0.75rem 0.8rem; border-bottom: 1px solid #1a1a1a; vertical-align: middle; }
+    .lb-table tr:last-child td { border-bottom: none; }
+    .lb-table tr.bot-row { cursor: pointer; transition: background 0.15s; }
+    .lb-table tr.bot-row:hover { background: rgba(212,175,55,0.08); }
+    .lb-table tr.best { background: rgba(212,175,55,0.1); border-left: 3px solid var(--gold); }
+    .pos { color: #4ade80; font-weight: 700; }
+    .neg { color: #f87171; font-weight: 700; }
+    .bot-chip {
+      display: inline-block; padding: 0.22rem 0.6rem; border-radius: 999px;
+      background: #1a1608; border: 1px solid var(--gold-dim); color: var(--gold2);
+      font-weight: 700; font-size: 0.82rem;
+    }
+    .badge-mini {
+      display: inline-block; margin-left: 0.3rem; padding: 0.12rem 0.4rem;
+      border-radius: 6px; font-size: 0.62rem; font-weight: 800;
+      background: var(--gold); color: #111; letter-spacing: 0.02em;
+    }
+    .style-chip {
+      display: inline-block; padding: 0.2rem 0.55rem; border-radius: 8px;
+      background: #151515; border: 1px solid #333; color: #bbb; font-size: 0.75rem;
+      max-width: 220px;
+    }
+    .tip-result {
+      border: 1px solid #222; border-radius: 12px; padding: 0.75rem 0.9rem;
+      margin-bottom: 0.5rem; background: #0c0c0c;
+    }
+    .tip-result.won {
+      border-color: rgba(74,222,128,0.45);
+      background: linear-gradient(90deg, rgba(74,222,128,0.08), #0c0c0c 55%);
+    }
+    .tip-result.lost {
+      border-color: rgba(248,113,113,0.3);
+      background: linear-gradient(90deg, rgba(248,113,113,0.06), #0c0c0c 55%);
+    }
+    .tip-result .match-name { font-weight: 700; font-size: 0.98rem; color: #f0f0f0; }
+    .tip-result .pick-line { color: var(--gold2); font-weight: 700; font-size: 0.95rem; }
+    .tip-result .meta { font-size: 0.8rem; color: var(--muted); }
+    .res-badge {
+      display: inline-block; padding: 0.15rem 0.5rem; border-radius: 6px;
+      font-size: 0.75rem; font-weight: 800;
+    }
+    .res-badge.w { background: rgba(74,222,128,0.2); color: #4ade80; }
+    .res-badge.l { background: rgba(248,113,113,0.15); color: #f87171; }
+
+
     /* Leaderboard */
     .lb-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
     .lb-table th, .lb-table td {
@@ -486,7 +571,35 @@ function renderLeagues(data, tab) {
   return html;
 }
 
+function botStyle(name) {
+  const map = {
+    "FormFox": "Form first · home/away last-5",
+    "HomeStrong": "Home advantage bias",
+    "AwayHunter": "Away value · travel form",
+    "ValueSeeker": "Bigger prices · underdogs",
+    "GoalsGuru": "Goals / BTTS lean",
+    "DevilAdvocate": "Contrarian · fade favourites",
+  };
+  return map[name] || "Mixed 1X2 tips";
+}
+
 function collectBotTips(botName) {
+  const hist = ((leaderboardData || {}).history || {})[botName] || [];
+  if (hist.length) {
+    return hist.map(t => ({
+      date: t.date,
+      league: t.league,
+      match: t.match,
+      pick: t.pick,
+      conf: t.conf,
+      odds: t.odds,
+      won: t.won,
+      ft: t.ft,
+      outcome: t.outcome,
+      pnl: t.pnl,
+      settled: true,
+    }));
+  }
   const out = [];
   const data = todayData;
   if (!data) return out;
@@ -495,14 +608,14 @@ function collectBotTips(botName) {
       (m.tips || []).forEach(t => {
         if (t.bot === botName) {
           out.push({
+            date: data.date || "",
             league: lg.name,
             match: m.name,
-            kickoff: m.kickoff,
             pick: t.pick_label || t.pick,
             conf: t.conf,
+            odds: t.odds,
+            settled: false,
             reason: t.reason || "",
-            tippable: m.tippable !== false && (m.consensus || {}).pick,
-            consensus: (m.consensus || {}).pick_label || "",
           });
         }
       });
@@ -512,24 +625,66 @@ function collectBotTips(botName) {
 }
 
 function renderBotWeek(botName) {
+  const st = ((leaderboardData || {}).bots || {})[botName] || {};
   const tips = collectBotTips(botName);
-  let html = '<div class="league open" style="margin-bottom:0.75rem">';
-  html += '<div class="league-head" onclick="render()"><span>← Back to leaderboard</span><span class="count">' + botName + " · today</span></div>";
-  html += '<div class="league-body" style="display:block">';
-  if (!tips.length) {
-    html += '<p class="empty">No tips for ' + botName + ' in today’s file.</p>';
-  } else {
-    tips.forEach(t => {
-      html += '<div class="stat-card" style="margin-bottom:0.45rem">';
-      html += '<div class="row"><span>' + (t.kickoff || "") + " · " + t.league + "</span><span>" + (t.conf || "") + "%</span></div>";
-      html += '<div class="row"><span>' + t.match + '</span><span style="color:var(--gold2)">' + t.pick + '</span></div>';
-      if (t.consensus) html += '<div class="row"><span>Consensus</span><span>' + t.consensus + "</span></div>";
-      if (t.reason) html += '<div class="stat-note">' + t.reason + "</div>";
-      html += "</div>";
+  let html = '<div style="margin-bottom:0.75rem">';
+  html += '<div onclick="render()" style="cursor:pointer;color:var(--gold);font-size:0.9rem;margin-bottom:0.85rem">← Back to summary</div>';
+
+  html += '<div style="margin-bottom:0.85rem">';
+  html += '<span class="bot-chip" style="font-size:0.95rem">' + botName + '</span>';
+  html += '<div class="meta" style="margin-top:0.4rem">' + botStyle(botName) + '</div>';
+  html += '<div class="meta">Tips ' + (st.tips || 0) +
+    ' · Win ' + (st.win_pct != null ? st.win_pct : "—") + '% · ROI ' +
+    (st.roi != null ? ((st.roi >= 0 ? "+" : "") + st.roi) : "—") + '%</div>';
+  html += '</div>';
+
+  const settled = tips.filter(t => t.settled);
+  const openTips = tips.filter(t => !t.settled);
+
+  // Sort settled: winners by pnl desc first section, then all chronological optional
+  // Show all settled like horse "best results" but full list newest first
+  if (settled.length) {
+    html += '<div class="section-title">Settled tips</div>';
+    settled.forEach(t => {
+      const won = !!t.won;
+      const cls = won ? "won" : "lost";
+      const pnl = t.pnl != null ? ((t.pnl >= 0 ? "+" : "") + t.pnl.toFixed(2)) : (won ? "+" : "-1.00");
+      const odds = t.odds != null ? Number(t.odds).toFixed(2) : "—";
+      html += '<div class="tip-result ' + cls + '">';
+      html += '<div style="display:flex;justify-content:space-between;gap:0.75rem;flex-wrap:wrap;align-items:flex-start">';
+      html += '<div style="flex:1;min-width:180px">';
+      html += '<div class="match-name">' + (t.match || "") + '</div>';
+      html += '<div class="meta">' + (t.date || "") + (t.league ? " · " + t.league : "") + '</div>';
+      html += '<div class="pick-line" style="margin-top:0.35rem">' + (t.pick || "") +
+        ' <span class="meta">@ ' + odds + '</span></div>';
+      if (t.ft) html += '<div class="meta" style="margin-top:0.25rem">FT ' + t.ft +
+        (t.outcome ? " · result: " + t.outcome : "") + '</div>';
+      html += '</div>';
+      html += '<div style="text-align:right">';
+      html += '<div class="res-badge ' + (won ? "w" : "l") + '">' + (won ? "WON" : "LOST") + '</div>';
+      html += '<div class="' + (won ? "pos" : "neg") + '" style="margin-top:0.35rem;font-size:1.05rem">' +
+        odds + ' · ' + pnl + '</div>';
+      html += '</div></div></div>';
     });
   }
-  html += "</div></div>";
-  html += '<p class="stat-note">Weekly view uses today’s tips file. Settled history builds as evenings run.</p>';
+
+  if (openTips.length) {
+    html += '<div class="section-title">Today’s open tips</div>';
+    openTips.forEach(t => {
+      html += '<div class="tip-result">';
+      html += '<div class="match-name">' + (t.match || "") + '</div>';
+      html += '<div class="meta">' + (t.league || "") + (t.conf != null ? " · " + t.conf + "%" : "") + '</div>';
+      html += '<div class="pick-line" style="margin-top:0.3rem">' + (t.pick || "") +
+        (t.odds != null ? " @ " + t.odds : "") + '</div>';
+      if (t.reason) html += '<div class="meta" style="margin-top:0.35rem">' + t.reason + '</div>';
+      html += '</div>';
+    });
+  }
+
+  if (!tips.length) {
+    html += '<p class="empty">No tips recorded for ' + botName + ' yet.</p>';
+  }
+  html += '</div>';
   return html;
 }
 
@@ -545,27 +700,79 @@ function renderLeaderboard(lb) {
   if (!lb || !lb.bots || !Object.keys(lb.bots).length) {
     return '<p class="empty">Leaderboard fills after evening results settle.</p>';
   }
-  const rows = Object.entries(lb.bots).map(([name, s]) => {
-    const tips = s.tips || 0;
-    const wins = s.wins || 0;
-    const stake = s.stake || tips || 1;
-    const profit = s.profit != null ? s.profit : 0;
-    const roi = s.roi != null ? s.roi : (stake ? (100 * profit / stake) : 0);
-    return { name, tips, wins, profit, roi, stake };
+  const rows = Object.entries(lb.bots).map(([name, s]) => ({
+    name,
+    tips: s.tips || 0,
+    wins: s.wins || 0,
+    win_pct: s.win_pct != null ? s.win_pct : 0,
+    roi: s.roi != null ? s.roi : 0,
+    pnl: s.pnl != null ? s.pnl : 0,
+    avg_odds: s.avg_odds != null ? s.avg_odds : 0,
+    style: botStyle(name),
+  }));
+  rows.sort((a, b) => b.roi - a.roi || b.pnl - a.pnl);
+  const bestRoi = lb.best_roi || (rows[0] && rows[0].name);
+  const bestSr = lb.best_strike || (rows.slice().sort((a,b) => b.win_pct - a.win_pct)[0] || {}).name;
+  const bestRoiRow = rows.find(r => r.name === bestRoi) || rows[0];
+  const bestSrRow = rows.find(r => r.name === bestSr) || rows[0];
+
+  let html = '<div class="section-title" style="margin-top:0">Bot Leaderboard</div>';
+
+  // Top cards like horse
+  if (bestRoiRow) {
+    html += '<div class="lb-top">';
+    html += '<div class="lb-highlight"><div class="ttl">🏆 Best ROI</div>';
+    html += '<div class="big"><span class="lb-pill">' + bestRoiRow.name + '</span><span class="pos">' +
+      (bestRoiRow.roi >= 0 ? "+" : "") + bestRoiRow.roi + '%</span></div>';
+    html += '<div class="sub">' + bestRoiRow.tips + ' tips · Win ' + bestRoiRow.win_pct + '%</div></div>';
+    html += '<div class="lb-highlight"><div class="ttl">🎯 Best strike rate</div>';
+    html += '<div class="big"><span class="lb-pill">' + (bestSrRow ? bestSrRow.name : "") + '</span>' +
+      (bestSrRow ? bestSrRow.win_pct : "—") + '%</div>';
+    html += '<div class="sub">' + (bestSrRow ? bestSrRow.tips : 0) + ' tips · ROI ' +
+      (bestSrRow && bestSrRow.roi >= 0 ? "+" : "") + (bestSrRow ? bestSrRow.roi : "—") + '%</div></div>';
+    html += '</div>';
+  }
+
+  const cons = lb.consensus || {};
+  if (cons.tips) {
+    html += '<div class="lb-consensus">';
+    html += '<div class="ttl">Consensus track record</div>';
+    html += '<div class="lb-stats-row">';
+    html += '<div><div class="n">' + cons.tips + '</div><div class="l">Settled</div></div>';
+    html += '<div><div class="n">' + (cons.win_pct != null ? cons.win_pct + "%" : "—") + '</div><div class="l">Win%</div></div>';
+    html += '<div><div class="n ' + ((cons.roi||0) >= 0 ? "pos" : "neg") + '">' +
+      (cons.roi != null ? ((cons.roi>=0?"+":"")+cons.roi+"%") : "—") + '</div><div class="l">ROI</div></div>';
+    html += '<div><div class="n ' + ((cons.pnl||0) >= 0 ? "pos" : "neg") + '">' +
+      (cons.pnl != null ? ((cons.pnl>=0?"+":"")+cons.pnl) : "—") + '</div><div class="l">P&L</div></div>';
+    html += '</div>';
+    html += '<div class="sub">Games where bots agreed · £1 stakes</div></div>';
+  }
+
+  html += '<p class="sub" style="margin:0.2rem 0 0.75rem;color:var(--muted)">Showing: All time · Updated ' +
+    (lb.updated_at || "").replace("T", " ").slice(0, 19) +
+    (lb.last_settled ? " · Last settled " + lb.last_settled : "") +
+    " · Win tips £1 · Click a bot for their tips</p>";
+
+  html += '<div class="lb-table-wrap"><table class="lb-table"><thead><tr>';
+  html += '<th>Bot</th><th>Tips</th><th>Win %</th><th>ROI</th><th>P&L</th><th>Avg odds</th><th>Style</th>';
+  html += '</tr></thead><tbody>';
+  rows.forEach((r) => {
+    const isBest = r.name === bestRoi || r.name === bestSr;
+    html += '<tr class="bot-row' + (isBest ? " best" : "") + '" onclick="showBotTips(\'' + r.name + '\')">';
+    html += '<td><span class="bot-chip">' + r.name + '</span>';
+    if (r.name === bestRoi) html += '<span class="badge-mini">BEST ROI</span>';
+    if (r.name === bestSr) html += '<span class="badge-mini">BEST WIN%</span>';
+    html += '</td>';
+    html += '<td>' + r.tips + '</td>';
+    html += '<td>' + r.win_pct + '% <span style="color:var(--muted);font-size:0.75rem">(' + r.wins + ')</span></td>';
+    html += '<td class="' + (r.roi >= 0 ? "pos" : "neg") + '">' + (r.roi >= 0 ? "+" : "") + r.roi + '%</td>';
+    html += '<td class="' + (r.pnl >= 0 ? "pos" : "neg") + '">' + (r.pnl >= 0 ? "+" : "") + r.pnl + '</td>';
+    html += '<td>' + r.avg_odds + '</td>';
+    html += '<td><span class="style-chip">' + r.style + '</span></td>';
+    html += '</tr>';
   });
-  rows.sort((a, b) => b.roi - a.roi || b.profit - a.profit);
-  let html = '<div class="league open"><div class="league-head"><span>Bot leaderboard</span><span class="count">' +
-    (lb.last_settled ? ("Last settled " + lb.last_settled) : "Fresh") + ' · tap bot for today’s tips</span></div>';
-  html += '<div class="league-body" style="display:block">';
-  html += '<div class="stat-card" style="grid-column:1/-1">';
-  rows.forEach((r, i) => {
-    const badge = i === 0 ? " 🥇" : (i === 1 ? " 🥈" : (i === 2 ? " 🥉" : ""));
-    html += '<div class="row" style="cursor:pointer" onclick="showBotTips(\'' + r.name + '\')">';
-    html += "<span style=\"color:var(--gold)\">" + (i + 1) + ". " + r.name + badge + "</span>";
-    html += "<span>" + r.wins + "/" + r.tips + " · ROI " + (Math.round(r.roi * 10) / 10) + "% · P/L " +
-      (r.profit >= 0 ? "+" : "") + (Math.round(r.profit * 100) / 100) + "</span></div>";
-  });
-  html += "</div></div></div>";
+  html += '</tbody></table></div>';
+  html += '<p class="stat-note" style="margin-top:0.75rem">Win % = settled tips won · ROI = profit / stake at £1 · Style = how that bot tends to tip</p>';
   return html;
 }
 
