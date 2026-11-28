@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "generated_at": "2026-11-28T17:55:11.311404+00:00",
+  "generated_at": "2026-11-28T18:37:34.408846+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -96,7 +96,7 @@
             "id": "362",
             "record": "3-5-3",
             "form": "LDDLD",
-            "score": "1",
+            "score": "2",
             "winner": false
           },
           "odds": {
@@ -1497,7 +1497,7 @@
             "id": "310",
             "record": "10-5-4",
             "form": "WLWLD",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
@@ -1656,7 +1656,7 @@
             "id": "266",
             "record": "3-4-7",
             "form": "LDWDL",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "away": {
@@ -1762,7 +1762,7 @@
             "id": "3751",
             "record": "2-5-6",
             "form": "DLLWW",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
@@ -1771,7 +1771,7 @@
             "id": "1068",
             "record": "10-1-2",
             "form": "WWLLW",
-            "score": "2",
+            "score": "3",
             "winner": false
           },
           "odds": {
@@ -1873,7 +1873,7 @@
             "id": "239",
             "record": "4-2-6",
             "form": "DDLLW",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
@@ -1925,7 +1925,7 @@
             "home": null,
             "draw": 450.0,
             "away": null,
-            "raw": "INT -360"
+            "raw": "INT -370"
           },
           "name": "Internazionale vs Genoa"
         }
@@ -2077,7 +2077,7 @@
             "id": "134",
             "record": "4-1-5",
             "form": "LDWLW",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
@@ -2086,7 +2086,7 @@
             "id": "125",
             "record": "4-3-3",
             "form": "WDWWL",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
@@ -2113,14 +2113,14 @@
           "priority": 23,
           "kickoff": "16:15",
           "kickoff_iso": "2026-11-28T16:15Z",
-          "status": "in",
+          "status": "post",
           "venue": "Stade Raymond Kopa",
           "home": {
             "name": "Angers",
             "short": "ANG",
             "id": "7868",
-            "record": "2-2-7",
-            "form": "LLLDL",
+            "record": "2-2-8",
+            "form": "LLLLD",
             "score": "2",
             "winner": false
           },
@@ -2128,17 +2128,12 @@
             "name": "Lens",
             "short": "RCL",
             "id": "175",
-            "record": "4-2-5",
-            "form": "DDLLL",
-            "score": "4",
-            "winner": false
+            "record": "5-2-5",
+            "form": "WLDLL",
+            "score": "5",
+            "winner": true
           },
-          "odds": {
-            "home": null,
-            "draw": 300.0,
-            "away": null,
-            "raw": "RCL -145"
-          },
+          "odds": null,
           "name": "Angers vs Lens"
         },
         {
@@ -2207,9 +2202,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 255.0,
+            "draw": 250.0,
             "away": null,
-            "raw": "LILL -105"
+            "raw": "LILL +100"
           },
           "name": "Le Mans vs Lille"
         },
@@ -2279,9 +2274,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 650.0,
+            "draw": 600.0,
             "away": null,
-            "raw": "PSG -525"
+            "raw": "PSG -500"
           },
           "name": "Paris Saint-Germain vs Lorient"
         }
@@ -2340,7 +2335,7 @@
             "id": "148",
             "record": "9-2-2",
             "form": "LWWLW",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "away": {
@@ -2474,7 +2469,7 @@
           "priority": 25,
           "kickoff": "18:00",
           "kickoff_iso": "2026-11-28T18:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Est\u00e1dio do Fontelo",
           "home": {
             "name": "Acad\u00e9mico de Viseu",
