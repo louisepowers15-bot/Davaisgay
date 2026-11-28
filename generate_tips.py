@@ -46,19 +46,15 @@ LEAGUE_CATEGORY = {
     "Conference League": "uefa",
 }
 
-BOT_NAMES = [
-    "FormFox",       # pure form / season quality
-    "HomeStrong",    # home advantage specialist
-    "AwayHunter",    # away form / travel specialist
-    "GoalsGuru",     # goals intensity specialist (still tips 1X2 + goals builder lean)
-]
+BOT_NAMES_1X2 = ["FormFox", "HomeStrong", "AwayHunter", "TrendSpotter"]
+BOT_GOALS = "GoalsGuru"
+BOT_NAMES = BOT_NAMES_1X2 + [BOT_GOALS]
 
-# Each bot leans differently — must sum meaningfully different picks
 WEIGHTS = {
-    "FormFox":    {"home_form": 0.32, "away_form": 0.32, "home_adv": 0.08, "value": 0.08, "goals": 0.10, "upset": 0.10},
-    "HomeStrong": {"home_form": 0.20, "away_form": 0.10, "home_adv": 0.42, "value": 0.08, "goals": 0.10, "upset": 0.10},
-    "AwayHunter": {"home_form": 0.10, "away_form": 0.36, "home_adv": 0.05, "value": 0.18, "goals": 0.16, "upset": 0.15},
-    "GoalsGuru":  {"home_form": 0.16, "away_form": 0.16, "home_adv": 0.08, "value": 0.12, "goals": 0.40, "upset": 0.08},
+    "FormFox":      {"home_form": 0.32, "away_form": 0.32, "home_adv": 0.08, "value": 0.08, "goals": 0.10, "upset": 0.10},
+    "HomeStrong":   {"home_form": 0.20, "away_form": 0.10, "home_adv": 0.42, "value": 0.08, "goals": 0.10, "upset": 0.10},
+    "AwayHunter":   {"home_form": 0.10, "away_form": 0.36, "home_adv": 0.05, "value": 0.18, "goals": 0.16, "upset": 0.15},
+    "TrendSpotter": {"home_form": 0.22, "away_form": 0.22, "home_adv": 0.10, "value": 0.26, "goals": 0.10, "upset": 0.10},
 }
 
 
@@ -317,6 +313,48 @@ def score_match_sides(match: dict, hist_matches: list | None = None) -> dict:
 
 
 
+
+def goals_tip(match: dict, factors: dict, rng: random.Random) -> dict:
+    """5th bot GoalsGuru: total goals / BTTS only — not part of 1X2 consensus."""
+    home_rate = float(factors.get("home_goals_pg") or 0) or 1.2
+    away_rate = float(factors.get("away_goals_pg") or 0) or 1.1
+    hf, af = factors.get("home_form") or {}, factors.get("away_form") or {}
+    if not factors.get("home_goals_pg") and isinstance(hf, dict):
+        home_rate = 1.0 + 0.35 * float(hf.get("win_pct") or 0.4)
+    if not factors.get("away_goals_pg") and isinstance(af, dict):
+        away_rate = 0.95 + 0.35 * float(af.get("win_pct") or 0.35)
+    exp = home_rate + away_rate + rng.uniform(-0.12, 0.12)
+    both = home_rate >= 1.0 and away_rate >= 0.9
+    btts = "Yes" if both else "No"
+    if exp >= 2.85:
+        market, selection = "Total goals", "Over 2.5"
+        conf = int(min(82, 55 + (exp - 2.5) * 18))
+    elif exp <= 2.05:
+        market, selection = "Total goals", "Under 2.5"
+        conf = int(min(80, 55 + (2.3 - exp) * 20))
+    else:
+        market, selection = ("BTTS", "Yes") if both else ("Total goals", "Over 1.5")
+        conf = 58 if both else 56
+    conf = max(50, min(84, conf + rng.randint(-2, 2)))
+    return {
+        "bot": BOT_GOALS,
+        "pick": selection.lower().replace(" ", "_"),
+        "pick_label": f"{market}: {selection}",
+        "market": market,
+        "selection": selection,
+        "btts": btts,
+        "exp_goals": round(exp, 2),
+        "conf": conf,
+        "odds": None,
+        "probs": {},
+        "reason": (
+            f"GoalsGuru projects ~{exp:.1f} goals (home ~{home_rate:.1f} / away ~{away_rate:.1f} pg). "
+            f"Tip: {market} — {selection}. BTTS lean: {btts}."
+        ),
+        "kind": "goals",
+    }
+
+
 def bot_pick(bot: str, match: dict, factors: dict, dec_odds: dict, rng: random.Random) -> dict:
     w = WEIGHTS[bot]
     imp = implied_probs(dec_odds)
@@ -381,20 +419,15 @@ def bot_pick(bot: str, match: dict, factors: dict, dec_odds: dict, rng: random.R
         if af >= hf:
             a *= 1.06
             d *= 0.94
-    elif bot == "GoalsGuru":
-        # Prefer decisive 1X2 when both sides score a lot; draws when both dry
-        gh = factors.get("goals_home_rate")  # optional
-        ga = factors.get("goals_away_rate")
-        # fallback from form gap: open games -> fade pure draws
-        if abs(gap) <= 0.07:
-            # tight + goals unknown → still allow draw
-            d *= 1.05
-        else:
-            d *= 0.88  # goal-fests rarely 0-0 / 1-1 only
-            if gap > 0:
-                h *= 1.07
-            else:
-                a *= 1.07
+    elif bot == "TrendSpotter":
+        tot = h + d + a
+        ph, pd, pa = h / tot, d / tot, a / tot
+        h += max(0, ph - imp["home"]) * 0.28
+        a += max(0, pa - imp["away"]) * 0.28
+        d += max(0, pd - imp["draw"]) * 0.22
+        if abs(gap) >= 0.10:
+            d *= 0.94
+
 
     if abs(gap) >= 0.20:
         d *= 0.78
@@ -439,7 +472,7 @@ def reason_for(bot: str, match: dict, factors: dict, pick: str, conf: int, dec_o
         "FormFox": f"FormFox (form/season) leans {outcome_label(pick, match)} in {home} vs {away}.",
         "HomeStrong": f"HomeStrong (home specialist) backs {outcome_label(pick, match)}.",
         "AwayHunter": f"AwayHunter (away specialist) lands on {outcome_label(pick, match)}.",
-        "GoalsGuru": f"GoalsGuru (goals lean) 1X2 call: {outcome_label(pick, match)}.",
+        "TrendSpotter": f"TrendSpotter (momentum/value) selects {outcome_label(pick, match)}.",
     }
     sentences.append(openers.get(bot, f"Selection: {outcome_label(pick, match)}."))
 
@@ -675,21 +708,25 @@ def build_tips(d: date, fixtures: dict) -> dict:
             factors = score_match_sides(match, hist_matches)
             rng = random.Random(f"{d}|{match.get('id')}|{match.get('name')}")
             tips = []
-            for bot in BOT_NAMES:
+            tips_1x2 = []
+            for bot in BOT_NAMES_1X2:
                 res = bot_pick(bot, match, factors, dec, rng)
-                tips.append({
+                tips_1x2.append({
                     "bot": bot,
-                    "pick": res["pick"],  # home|draw|away
+                    "pick": res["pick"],
                     "pick_label": outcome_label(res["pick"], match),
                     "conf": res["conf"],
                     "odds": dec.get(res["pick"]),
                     "probs": {k: round(v, 3) for k, v in res["probs"].items()},
                     "reason": reason_for(bot, match, factors, res["pick"], res["conf"], dec),
+                    "kind": "1x2",
                 })
-            counts = Counter(t["pick"] for t in tips)
+            goals = goals_tip(match, factors, rng)
+            tips = tips_1x2 + [goals]
+            counts = Counter(t["pick"] for t in tips_1x2)
             top_pick, n = counts.most_common(1)[0]
-            avg_conf = sum(t["conf"] for t in tips if t["pick"] == top_pick) / max(1, n)
-            strength = "strong" if n >= 5 else ("solid" if n >= 4 else ("lean" if n >= 3 else "split"))
+            avg_conf = sum(t["conf"] for t in tips_1x2 if t["pick"] == top_pick) / max(1, n)
+            strength = "strong" if n >= 4 else ("solid" if n >= 4 else ("lean" if n >= 3 else "split"))
             # Skip forced tips: too tight / low agreement (same idea as horse "split")
             tippable = (n >= 3 and avg_conf >= 54 and strength != "split")
             consensus = {
@@ -752,16 +789,60 @@ def build_tips(d: date, fixtures: dict) -> dict:
                 "tipped_count": sum(1 for m in matches_out if m.get("tippable")),
             })
     hot.sort(key=lambda x: (-x["bot_count"], -x["avg_conf"]))
+    hot_sorted = hot[:15]
+
+    # Singles of the day: top tipped matches by confidence (and bot agreement)
+    singles = []
+    for h in hot_sorted:
+        odds = h.get("odds") or 0
+        singles.append({
+            **h,
+            "stake_label": "£1 win",
+            "kind": "single",
+        })
+    singles = singles[:10]
+
+    # Doubles: pair strong tips from different matches (prefer different leagues)
+    doubles = []
+    for i in range(len(hot_sorted)):
+        for j in range(i + 1, len(hot_sorted)):
+            a, b = hot_sorted[i], hot_sorted[j]
+            if a.get("match") == b.get("match"):
+                continue
+            oa, ob = float(a.get("odds") or 0), float(b.get("odds") or 0)
+            if oa <= 1 or ob <= 1:
+                continue
+            combined = round(oa * ob, 2)
+            avg_conf = round((float(a.get("avg_conf") or 0) + float(b.get("avg_conf") or 0)) / 2, 1)
+            doubles.append({
+                "kind": "double",
+                "legs": [
+                    {"match": a["match"], "league": a.get("league"), "kickoff": a.get("kickoff"),
+                     "pick_label": a.get("pick_label"), "odds": a.get("odds"), "avg_conf": a.get("avg_conf")},
+                    {"match": b["match"], "league": b.get("league"), "kickoff": b.get("kickoff"),
+                     "pick_label": b.get("pick_label"), "odds": b.get("odds"), "avg_conf": b.get("avg_conf")},
+                ],
+                "combined_odds": combined,
+                "avg_conf": avg_conf,
+                "bot_agree": min(int(a.get("bot_count") or 0), int(b.get("bot_count") or 0)),
+            })
+    # Prefer higher combined confidence, then sensible combined odds
+    doubles.sort(key=lambda x: (-x["avg_conf"], -x["bot_agree"], x["combined_odds"]))
+    # de-dupe overlapping first legs-ish: take top 8 unique pair sets
+    doubles = doubles[:8]
+
     return {
         "date": d.isoformat(),
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "frozen": True,
         "leagues": leagues_out,
-        "hot_picks": hot[:15],
+        "hot_picks": hot_sorted,
+        "singles": singles,
+        "doubles": doubles,
         "meta": {
             "bots": BOT_NAMES,
             "freeze_policy": "first_write_wins",
-            "note": "4 bots: FormFox (form), HomeStrong (home), AwayHunter (away), GoalsGuru (goals). Not betting advice.",
+            "note": "4×1X2 (FormFox, HomeStrong, AwayHunter, TrendSpotter) + GoalsGuru goals-only. Not betting advice.",
         },
     }
 

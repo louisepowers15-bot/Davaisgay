@@ -196,6 +196,21 @@
     }
     .bot-tip.open .reason { display: block; }
 
+    .pick-card {
+      border: 1px solid #2a2418; border-radius: 12px; padding: 0.85rem 1rem;
+      margin-bottom: 0.55rem; background: #0c0c0c;
+    }
+    .pick-card.hot {
+      border-color: var(--gold-dim);
+      background: linear-gradient(90deg, rgba(212,175,55,0.1), #0c0c0c 50%);
+    }
+    .pick-card .title { font-weight: 700; font-size: 1rem; }
+    .pick-card .pick { color: var(--gold2); font-weight: 800; font-size: 1.05rem; margin-top: 0.25rem; }
+    .pick-card .meta { color: var(--muted); font-size: 0.82rem; margin-top: 0.2rem; }
+    .pick-card .odds-pill {
+      display: inline-block; margin-top: 0.35rem; padding: 0.2rem 0.55rem;
+      border-radius: 8px; border: 1px solid var(--gold-dim); color: var(--gold2); font-weight: 700;
+    }
     .section-title {
       color: var(--gold2); font-size: 1.05rem; font-weight: 700;
       margin: 0.5rem 0 0.85rem; letter-spacing: 0.03em;
@@ -341,7 +356,9 @@
       <button class="main-tab" data-tab="europe">🇪🇺 Europe</button>
       <button class="main-tab" data-tab="cups">🏆 Cups</button>
       <button class="main-tab" data-tab="uefa">⭐ UEFA</button>
-      <button class="main-tab" data-tab="international">🌍 International</button>
+      <button class="main-tab" data-tab="hot">🔥 Hot Pick</button>
+      <button class="main-tab" data-tab="singles">1️⃣ Singles</button>
+      <button class="main-tab" data-tab="doubles">2️⃣ Doubles</button>
       <button class="main-tab" data-tab="tomorrow">🌅 Tomorrow</button>
       <button class="main-tab" data-tab="leaderboard">🏅 Leaderboard</button>
     </div>
@@ -595,12 +612,13 @@ function renderLeagues(data, tab) {
 
 function botStyle(name) {
   const map = {
-    "FormFox": "Form & season quality first",
-    "HomeStrong": "Home advantage specialist",
-    "AwayHunter": "Away form / travel specialist",
-    "GoalsGuru": "Goals intensity · BTTS / O-U lean",
+    "FormFox": "Form & season quality · 1X2",
+    "HomeStrong": "Home advantage · 1X2",
+    "AwayHunter": "Away form / travel · 1X2",
+    "TrendSpotter": "Momentum + mild value · 1X2",
+    "GoalsGuru": "Total goals / BTTS only (not 1X2)",
   };
-  return map[name] || "1X2 tipster";
+  return map[name] || "Tipster";
 }
 
 function collectBotTips(botName) {
@@ -796,12 +814,90 @@ function renderLeaderboard(lb) {
   return html;
 }
 
+
+function renderHotPicks(data) {
+  const list = (data && data.hot_picks) || [];
+  if (!list.length) return '<p class="empty">No hot picks today — bots were split or confidence was low.</p>';
+  let html = '<div class="section-title">🔥 Hot picks of the day</div>';
+  html += '<p class="hint">Highest bot agreement + confidence · not advice</p>';
+  list.forEach((h, i) => {
+    html += '<div class="pick-card' + (i === 0 ? ' hot' : '') + '">';
+    if (i === 0) html += '<div class="meta" style="color:var(--gold)">Top hot pick</div>';
+    html += '<div class="title">' + (h.kickoff || "") + " · " + (h.league || "") + '</div>';
+    html += '<div class="title" style="margin-top:0.15rem">' + (h.match || "") + '</div>';
+    html += '<div class="pick">' + (h.pick_label || "") + '</div>';
+    html += '<div class="meta">' + (h.bot_count || 0) + ' bots · ' + (h.avg_conf || "") + '% conf' +
+      (h.strength ? " · " + h.strength : "") +
+      (h.scoreline ? " · scoreline " + h.scoreline : "") + '</div>';
+    if (h.odds != null) html += '<div class="odds-pill">@ ' + h.odds + '</div>';
+    html += '</div>';
+  });
+  return html;
+}
+
+function renderSingles(data) {
+  const list = (data && data.singles) || (data && data.hot_picks) || [];
+  if (!list.length) return '<p class="empty">No singles selected for today.</p>';
+  let html = '<div class="section-title">1️⃣ Singles of the day</div>';
+  html += '<p class="hint">Top consensus tips as £1 singles · not advice</p>';
+  list.forEach((h, i) => {
+    html += '<div class="pick-card">';
+    html += '<div class="meta">Single ' + (i + 1) + (h.stake_label ? " · " + h.stake_label : "") + '</div>';
+    html += '<div class="title">' + (h.kickoff || "") + " · " + (h.league || "") + '</div>';
+    html += '<div class="title" style="margin-top:0.15rem">' + (h.match || "") + '</div>';
+    html += '<div class="pick">' + (h.pick_label || "") + '</div>';
+    html += '<div class="meta">' + (h.bot_count || 0) + ' bots · ' + (h.avg_conf || "") + '%</div>';
+    if (h.odds != null) html += '<div class="odds-pill">@ ' + h.odds + '</div>';
+    html += '</div>';
+  });
+  return html;
+}
+
+function renderDoubles(data) {
+  const list = (data && data.doubles) || [];
+  if (!list.length) return '<p class="empty">No doubles built for today — need at least two strong consensus tips.</p>';
+  let html = '<div class="section-title">2️⃣ Doubles of the day</div>';
+  html += '<p class="hint">Two consensus legs combined · not advice</p>';
+  list.forEach((d, i) => {
+    html += '<div class="pick-card">';
+    html += '<div class="meta">Double ' + (i + 1) + ' · avg conf ' + (d.avg_conf || "") + '%</div>';
+    (d.legs || []).forEach((leg, li) => {
+      html += '<div style="margin-top:0.45rem;padding-top:0.35rem;' + (li ? 'border-top:1px solid #222' : '') + '">';
+      html += '<div class="title">' + (leg.kickoff || "") + " · " + (leg.league || "") + '</div>';
+      html += '<div class="title">' + (leg.match || "") + '</div>';
+      html += '<div class="pick">' + (leg.pick_label || "") +
+        (leg.odds != null ? ' <span class="meta">@ ' + leg.odds + '</span>' : '') + '</div>';
+      html += '</div>';
+    });
+    if (d.combined_odds != null) {
+      html += '<div class="odds-pill" style="margin-top:0.55rem">Combined @ ' + d.combined_odds + '</div>';
+    }
+    html += '</div>';
+  });
+  return html;
+}
+
 function render() {
   const el = document.getElementById("content");
   const hint = document.getElementById("hint");
   if (currentTab === "leaderboard") {
     hint.style.display = "none";
     el.innerHTML = renderLeaderboard(leaderboardData);
+    return;
+  }
+  if (currentTab === "hot") {
+    hint.style.display = "none";
+    el.innerHTML = renderHotPicks(todayData);
+    return;
+  }
+  if (currentTab === "singles") {
+    hint.style.display = "none";
+    el.innerHTML = renderSingles(todayData);
+    return;
+  }
+  if (currentTab === "doubles") {
+    hint.style.display = "none";
+    el.innerHTML = renderDoubles(todayData);
     return;
   }
   hint.style.display = "";

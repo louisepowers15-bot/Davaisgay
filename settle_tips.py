@@ -21,7 +21,7 @@ except ImportError:
     history_store = None
 
 ROOT = Path(__file__).resolve().parent
-BOTS = ["FormFox", "HomeStrong", "AwayHunter", "GoalsGuru"]
+BOTS = ["FormFox", "HomeStrong", "AwayHunter", "TrendSpotter", "GoalsGuru"]
 
 
 def parse_date(arg: str) -> date:
@@ -111,6 +111,8 @@ def settle_day(d: date) -> dict | None:
                 except (TypeError, ValueError):
                     odds = 2.5
                 odds = max(1.01, odds)
+                if pick not in ("home", "draw", "away"):
+                    continue
                 win = pick == outcome
                 ret = odds if win else 0.0
                 bot_day[bot]["tips"] += 1
