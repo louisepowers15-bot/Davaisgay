@@ -1,6 +1,6 @@
 {
   "date": "2026-11-27",
-  "settled_at": "2026-11-28T17:55:19.435776+00:00",
+  "settled_at": "2026-11-28T20:02:21.900975+00:00",
   "tips": [
     {
       "bot": "FormFox",
@@ -42,19 +42,6 @@
       "return": 0.0
     },
     {
-      "bot": "ValueSeeker",
-      "match": "Nottingham Forest vs Chelsea",
-      "league": "Premier League",
-      "pick": "away",
-      "pick_label": "Chelsea win",
-      "odds": 2.9,
-      "conf": 60,
-      "outcome": "home",
-      "ft": "3-2",
-      "won": false,
-      "return": 0.0
-    },
-    {
       "bot": "GoalsGuru",
       "match": "Nottingham Forest vs Chelsea",
       "league": "Premier League",
@@ -68,19 +55,6 @@
       "return": 2.5
     },
     {
-      "bot": "DevilAdvocate",
-      "match": "Nottingham Forest vs Chelsea",
-      "league": "Premier League",
-      "pick": "away",
-      "pick_label": "Chelsea win",
-      "odds": 2.9,
-      "conf": 61,
-      "outcome": "home",
-      "ft": "3-2",
-      "won": false,
-      "return": 0.0
-    },
-    {
       "bot": "FormFox",
       "match": "Southampton vs Middlesbrough",
       "league": "Championship",
@@ -120,19 +94,6 @@
       "return": 0.0
     },
     {
-      "bot": "ValueSeeker",
-      "match": "Southampton vs Middlesbrough",
-      "league": "Championship",
-      "pick": "home",
-      "pick_label": "Southampton win",
-      "odds": 2.5,
-      "conf": 60,
-      "outcome": "home",
-      "ft": "2-0",
-      "won": true,
-      "return": 2.5
-    },
-    {
       "bot": "GoalsGuru",
       "match": "Southampton vs Middlesbrough",
       "league": "Championship",
@@ -144,19 +105,6 @@
       "ft": "2-0",
       "won": true,
       "return": 2.5
-    },
-    {
-      "bot": "DevilAdvocate",
-      "match": "Southampton vs Middlesbrough",
-      "league": "Championship",
-      "pick": "away",
-      "pick_label": "Middlesbrough win",
-      "odds": 2.9,
-      "conf": 60,
-      "outcome": "home",
-      "ft": "2-0",
-      "won": false,
-      "return": 0.0
     },
     {
       "bot": "FormFox",
@@ -198,19 +146,6 @@
       "return": 0.0
     },
     {
-      "bot": "ValueSeeker",
-      "match": "Scunthorpe United vs Wealdstone",
-      "league": "National League",
-      "pick": "away",
-      "pick_label": "Wealdstone win",
-      "odds": 2.9,
-      "conf": 66,
-      "outcome": "home",
-      "ft": "4-1",
-      "won": false,
-      "return": 0.0
-    },
-    {
       "bot": "GoalsGuru",
       "match": "Scunthorpe United vs Wealdstone",
       "league": "National League",
@@ -218,19 +153,6 @@
       "pick_label": "Wealdstone win",
       "odds": 2.9,
       "conf": 66,
-      "outcome": "home",
-      "ft": "4-1",
-      "won": false,
-      "return": 0.0
-    },
-    {
-      "bot": "DevilAdvocate",
-      "match": "Scunthorpe United vs Wealdstone",
-      "league": "National League",
-      "pick": "away",
-      "pick_label": "Wealdstone win",
-      "odds": 2.9,
-      "conf": 67,
       "outcome": "home",
       "ft": "4-1",
       "won": false,
@@ -276,19 +198,6 @@
       "return": 2.9
     },
     {
-      "bot": "ValueSeeker",
-      "match": "Levante vs Racing Santander",
-      "league": "La Liga",
-      "pick": "away",
-      "pick_label": "Racing Santander win",
-      "odds": 2.9,
-      "conf": 69,
-      "outcome": "away",
-      "ft": "1-3",
-      "won": true,
-      "return": 2.9
-    },
-    {
       "bot": "GoalsGuru",
       "match": "Levante vs Racing Santander",
       "league": "La Liga",
@@ -296,19 +205,6 @@
       "pick_label": "Racing Santander win",
       "odds": 2.9,
       "conf": 68,
-      "outcome": "away",
-      "ft": "1-3",
-      "won": true,
-      "return": 2.9
-    },
-    {
-      "bot": "DevilAdvocate",
-      "match": "Levante vs Racing Santander",
-      "league": "La Liga",
-      "pick": "away",
-      "pick_label": "Racing Santander win",
-      "odds": 2.9,
-      "conf": 69,
       "outcome": "away",
       "ft": "1-3",
       "won": true,
@@ -354,19 +250,6 @@
       "return": 0.0
     },
     {
-      "bot": "ValueSeeker",
-      "match": "Venezia vs Bologna",
-      "league": "Serie A",
-      "pick": "away",
-      "pick_label": "Bologna win",
-      "odds": 2.9,
-      "conf": 69,
-      "outcome": "draw",
-      "ft": "0-0",
-      "won": false,
-      "return": 0.0
-    },
-    {
       "bot": "GoalsGuru",
       "match": "Venezia vs Bologna",
       "league": "Serie A",
@@ -374,19 +257,6 @@
       "pick_label": "Bologna win",
       "odds": 2.9,
       "conf": 67,
-      "outcome": "draw",
-      "ft": "0-0",
-      "won": false,
-      "return": 0.0
-    },
-    {
-      "bot": "DevilAdvocate",
-      "match": "Venezia vs Bologna",
-      "league": "Serie A",
-      "pick": "away",
-      "pick_label": "Bologna win",
-      "odds": 2.9,
-      "conf": 70,
       "outcome": "draw",
       "ft": "0-0",
       "won": false,
@@ -432,19 +302,6 @@
       "return": 0.0
     },
     {
-      "bot": "ValueSeeker",
-      "match": "Werder Bremen vs Borussia M\u00f6nchengladbach",
-      "league": "Bundesliga",
-      "pick": "home",
-      "pick_label": "Werder Bremen win",
-      "odds": 2.5,
-      "conf": 70,
-      "outcome": "draw",
-      "ft": "3-3",
-      "won": false,
-      "return": 0.0
-    },
-    {
       "bot": "GoalsGuru",
       "match": "Werder Bremen vs Borussia M\u00f6nchengladbach",
       "league": "Bundesliga",
@@ -452,19 +309,6 @@
       "pick_label": "Werder Bremen win",
       "odds": 2.5,
       "conf": 69,
-      "outcome": "draw",
-      "ft": "3-3",
-      "won": false,
-      "return": 0.0
-    },
-    {
-      "bot": "DevilAdvocate",
-      "match": "Werder Bremen vs Borussia M\u00f6nchengladbach",
-      "league": "Bundesliga",
-      "pick": "home",
-      "pick_label": "Werder Bremen win",
-      "odds": 2.5,
-      "conf": 68,
       "outcome": "draw",
       "ft": "3-3",
       "won": false,
@@ -510,19 +354,6 @@
       "return": 0.0
     },
     {
-      "bot": "ValueSeeker",
-      "match": "Brest vs Paris FC",
-      "league": "Ligue 1",
-      "pick": "away",
-      "pick_label": "Paris FC win",
-      "odds": 2.9,
-      "conf": 62,
-      "outcome": "home",
-      "ft": "1-0",
-      "won": false,
-      "return": 0.0
-    },
-    {
       "bot": "GoalsGuru",
       "match": "Brest vs Paris FC",
       "league": "Ligue 1",
@@ -536,19 +367,6 @@
       "return": 0.0
     },
     {
-      "bot": "DevilAdvocate",
-      "match": "Brest vs Paris FC",
-      "league": "Ligue 1",
-      "pick": "away",
-      "pick_label": "Paris FC win",
-      "odds": 2.9,
-      "conf": 62,
-      "outcome": "home",
-      "ft": "1-0",
-      "won": false,
-      "return": 0.0
-    },
-    {
       "bot": "FormFox",
       "match": "FC Groningen vs Willem II",
       "league": "Eredivisie",
@@ -588,19 +406,6 @@
       "return": 0.0
     },
     {
-      "bot": "ValueSeeker",
-      "match": "FC Groningen vs Willem II",
-      "league": "Eredivisie",
-      "pick": "home",
-      "pick_label": "FC Groningen win",
-      "odds": 2.5,
-      "conf": 62,
-      "outcome": "draw",
-      "ft": "1-1",
-      "won": false,
-      "return": 0.0
-    },
-    {
       "bot": "GoalsGuru",
       "match": "FC Groningen vs Willem II",
       "league": "Eredivisie",
@@ -608,19 +413,6 @@
       "pick_label": "FC Groningen win",
       "odds": 2.5,
       "conf": 63,
-      "outcome": "draw",
-      "ft": "1-1",
-      "won": false,
-      "return": 0.0
-    },
-    {
-      "bot": "DevilAdvocate",
-      "match": "FC Groningen vs Willem II",
-      "league": "Eredivisie",
-      "pick": "home",
-      "pick_label": "FC Groningen win",
-      "odds": 2.5,
-      "conf": 60,
       "outcome": "draw",
       "ft": "1-1",
       "won": false,
@@ -666,19 +458,6 @@
       "return": 2.9
     },
     {
-      "bot": "ValueSeeker",
-      "match": "Maritimo vs C.D. Nacional",
-      "league": "Primeira Liga",
-      "pick": "away",
-      "pick_label": "C.D. Nacional win",
-      "odds": 2.9,
-      "conf": 65,
-      "outcome": "away",
-      "ft": "1-2",
-      "won": true,
-      "return": 2.9
-    },
-    {
       "bot": "GoalsGuru",
       "match": "Maritimo vs C.D. Nacional",
       "league": "Primeira Liga",
@@ -686,19 +465,6 @@
       "pick_label": "C.D. Nacional win",
       "odds": 2.9,
       "conf": 63,
-      "outcome": "away",
-      "ft": "1-2",
-      "won": true,
-      "return": 2.9
-    },
-    {
-      "bot": "DevilAdvocate",
-      "match": "Maritimo vs C.D. Nacional",
-      "league": "Primeira Liga",
-      "pick": "away",
-      "pick_label": "C.D. Nacional win",
-      "odds": 2.9,
-      "conf": 65,
       "outcome": "away",
       "ft": "1-2",
       "won": true,
@@ -727,26 +493,12 @@
       "returns": 5.8,
       "odds_sum": 25.299999999999997
     },
-    "ValueSeeker": {
-      "tips": 9,
-      "wins": 3,
-      "stake": 9.0,
-      "returns": 8.3,
-      "odds_sum": 24.9
-    },
     "GoalsGuru": {
       "tips": 9,
       "wins": 4,
       "stake": 9.0,
       "returns": 10.8,
       "odds_sum": 24.5
-    },
-    "DevilAdvocate": {
-      "tips": 9,
-      "wins": 2,
-      "stake": 9.0,
-      "returns": 5.8,
-      "odds_sum": 25.299999999999997
     }
   },
   "consensus": {
@@ -755,5 +507,5 @@
     "stake": 9.0,
     "returns": 8.3
   },
-  "n_settled": 54
+  "n_settled": 36
 }

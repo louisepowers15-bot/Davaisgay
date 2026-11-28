@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "generated_at": "2026-11-28T17:55:22.909659+00:00",
+  "generated_at": "2026-11-28T20:02:26.746573+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -57,6 +57,31 @@
           "outcome": "away",
           "name": "Manchester United vs Brentford",
           "ft": "0-4"
+        },
+        {
+          "id": "401878752",
+          "league": "Premier League",
+          "league_code": "eng.1",
+          "region": "UK",
+          "kickoff": "17:30",
+          "kickoff_iso": "2026-11-28T17:30Z",
+          "home": {
+            "name": "Ipswich Town",
+            "id": "373",
+            "score": 2,
+            "winner": false
+          },
+          "away": {
+            "name": "Aston Villa",
+            "id": "362",
+            "score": 2,
+            "winner": false
+          },
+          "home_score": 2,
+          "away_score": 2,
+          "outcome": "draw",
+          "name": "Ipswich Town vs Aston Villa",
+          "ft": "2-2"
         }
       ]
     },
@@ -1160,6 +1185,31 @@
           "outcome": "draw",
           "name": "Harrogate Town vs Yeovil Town",
           "ft": "0-0"
+        },
+        {
+          "id": "401889169",
+          "league": "National League",
+          "league_code": "eng.5",
+          "region": "UK",
+          "kickoff": "17:30",
+          "kickoff_iso": "2026-11-28T17:30Z",
+          "home": {
+            "name": "Hartlepool United",
+            "id": "323",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Southend United",
+            "id": "310",
+            "score": 2,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 2,
+          "outcome": "away",
+          "name": "Hartlepool United vs Southend United",
+          "ft": "1-2"
         }
       ]
     },
@@ -1267,6 +1317,31 @@
           "outcome": "away",
           "name": "St Mirren vs Kilmarnock",
           "ft": "1-4"
+        },
+        {
+          "id": "401878329",
+          "league": "Scottish Premiership",
+          "league_code": "sco.1",
+          "region": "UK",
+          "kickoff": "17:45",
+          "kickoff_iso": "2026-11-28T17:45Z",
+          "home": {
+            "name": "Motherwell",
+            "id": "266",
+            "score": 3,
+            "winner": true
+          },
+          "away": {
+            "name": "Hibernian",
+            "id": "258",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 3,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "Motherwell vs Hibernian",
+          "ft": "3-0"
         }
       ]
     },
@@ -1324,6 +1399,31 @@
           "outcome": "away",
           "name": "M\u00e1laga vs Athletic Club",
           "ft": "3-4"
+        },
+        {
+          "id": "401882793",
+          "league": "La Liga",
+          "league_code": "esp.1",
+          "region": "Europe",
+          "kickoff": "17:30",
+          "kickoff_iso": "2026-11-28T17:30Z",
+          "home": {
+            "name": "Elche",
+            "id": "3751",
+            "score": 2,
+            "winner": false
+          },
+          "away": {
+            "name": "Atl\u00e9tico Madrid",
+            "id": "1068",
+            "score": 3,
+            "winner": true
+          },
+          "home_score": 2,
+          "away_score": 3,
+          "outcome": "away",
+          "name": "Elche vs Atl\u00e9tico Madrid",
+          "ft": "2-3"
         }
       ]
     },
@@ -1356,6 +1456,31 @@
           "outcome": "home",
           "name": "Frosinone vs Parma",
           "ft": "3-0"
+        },
+        {
+          "id": "401874826",
+          "league": "Serie A",
+          "league_code": "ita.1",
+          "region": "Europe",
+          "kickoff": "17:00",
+          "kickoff_iso": "2026-11-28T17:00Z",
+          "home": {
+            "name": "Torino",
+            "id": "239",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Lazio",
+            "id": "112",
+            "score": 2,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 2,
+          "outcome": "away",
+          "name": "Torino vs Lazio",
+          "ft": "1-2"
         }
       ]
     },
@@ -1463,6 +1588,63 @@
           "outcome": "home",
           "name": "SC Paderborn 07 vs Schalke 04",
           "ft": "8-1"
+        },
+        {
+          "id": "401884726",
+          "league": "Bundesliga",
+          "league_code": "ger.1",
+          "region": "Europe",
+          "kickoff": "17:30",
+          "kickoff_iso": "2026-11-28T17:30Z",
+          "home": {
+            "name": "VfB Stuttgart",
+            "id": "134",
+            "score": 2,
+            "winner": false
+          },
+          "away": {
+            "name": "Eintracht Frankfurt",
+            "id": "125",
+            "score": 2,
+            "winner": false
+          },
+          "home_score": 2,
+          "away_score": 2,
+          "outcome": "draw",
+          "name": "VfB Stuttgart vs Eintracht Frankfurt",
+          "ft": "2-2"
+        }
+      ]
+    },
+    {
+      "name": "Ligue 1",
+      "code": "fra.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401876394",
+          "league": "Ligue 1",
+          "league_code": "fra.1",
+          "region": "Europe",
+          "kickoff": "16:15",
+          "kickoff_iso": "2026-11-28T16:15Z",
+          "home": {
+            "name": "Angers",
+            "id": "7868",
+            "score": 2,
+            "winner": false
+          },
+          "away": {
+            "name": "Lens",
+            "id": "175",
+            "score": 5,
+            "winner": true
+          },
+          "home_score": 2,
+          "away_score": 5,
+          "outcome": "away",
+          "name": "Angers vs Lens",
+          "ft": "2-5"
         }
       ]
     },
@@ -1495,6 +1677,31 @@
           "outcome": "home",
           "name": "Excelsior vs Telstar",
           "ft": "1-0"
+        },
+        {
+          "id": "401875531",
+          "league": "Eredivisie",
+          "league_code": "ned.1",
+          "region": "Europe",
+          "kickoff": "17:45",
+          "kickoff_iso": "2026-11-28T17:45Z",
+          "home": {
+            "name": "PSV Eindhoven",
+            "id": "148",
+            "score": 4,
+            "winner": true
+          },
+          "away": {
+            "name": "Go Ahead Eagles",
+            "id": "3706",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 4,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "PSV Eindhoven vs Go Ahead Eagles",
+          "ft": "4-0"
         }
       ]
     },
@@ -1552,6 +1759,31 @@
           "outcome": "away",
           "name": "Moreirense vs Santa Clara",
           "ft": "0-2"
+        },
+        {
+          "id": "401885393",
+          "league": "Primeira Liga",
+          "league_code": "por.1",
+          "region": "Europe",
+          "kickoff": "18:00",
+          "kickoff_iso": "2026-11-28T18:00Z",
+          "home": {
+            "name": "Acad\u00e9mico de Viseu",
+            "id": "21607",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Alverca",
+            "id": "21613",
+            "score": 2,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 2,
+          "outcome": "away",
+          "name": "Acad\u00e9mico de Viseu vs Alverca",
+          "ft": "1-2"
         }
       ]
     }
@@ -1606,6 +1838,31 @@
       "outcome": "away",
       "name": "Manchester United vs Brentford",
       "ft": "0-4"
+    },
+    {
+      "id": "401878752",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "region": "UK",
+      "kickoff": "17:30",
+      "kickoff_iso": "2026-11-28T17:30Z",
+      "home": {
+        "name": "Ipswich Town",
+        "id": "373",
+        "score": 2,
+        "winner": false
+      },
+      "away": {
+        "name": "Aston Villa",
+        "id": "362",
+        "score": 2,
+        "winner": false
+      },
+      "home_score": 2,
+      "away_score": 2,
+      "outcome": "draw",
+      "name": "Ipswich Town vs Aston Villa",
+      "ft": "2-2"
     },
     {
       "id": "401880135",
@@ -2683,6 +2940,31 @@
       "ft": "0-0"
     },
     {
+      "id": "401889169",
+      "league": "National League",
+      "league_code": "eng.5",
+      "region": "UK",
+      "kickoff": "17:30",
+      "kickoff_iso": "2026-11-28T17:30Z",
+      "home": {
+        "name": "Hartlepool United",
+        "id": "323",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Southend United",
+        "id": "310",
+        "score": 2,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 2,
+      "outcome": "away",
+      "name": "Hartlepool United vs Southend United",
+      "ft": "1-2"
+    },
+    {
       "id": "401878332",
       "league": "Scottish Premiership",
       "league_code": "sco.1",
@@ -2783,6 +3065,31 @@
       "ft": "1-4"
     },
     {
+      "id": "401878329",
+      "league": "Scottish Premiership",
+      "league_code": "sco.1",
+      "region": "UK",
+      "kickoff": "17:45",
+      "kickoff_iso": "2026-11-28T17:45Z",
+      "home": {
+        "name": "Motherwell",
+        "id": "266",
+        "score": 3,
+        "winner": true
+      },
+      "away": {
+        "name": "Hibernian",
+        "id": "258",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 3,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "Motherwell vs Hibernian",
+      "ft": "3-0"
+    },
+    {
       "id": "401882796",
       "league": "La Liga",
       "league_code": "esp.1",
@@ -2833,6 +3140,31 @@
       "ft": "3-4"
     },
     {
+      "id": "401882793",
+      "league": "La Liga",
+      "league_code": "esp.1",
+      "region": "Europe",
+      "kickoff": "17:30",
+      "kickoff_iso": "2026-11-28T17:30Z",
+      "home": {
+        "name": "Elche",
+        "id": "3751",
+        "score": 2,
+        "winner": false
+      },
+      "away": {
+        "name": "Atl\u00e9tico Madrid",
+        "id": "1068",
+        "score": 3,
+        "winner": true
+      },
+      "home_score": 2,
+      "away_score": 3,
+      "outcome": "away",
+      "name": "Elche vs Atl\u00e9tico Madrid",
+      "ft": "2-3"
+    },
+    {
       "id": "401875081",
       "league": "Serie A",
       "league_code": "ita.1",
@@ -2856,6 +3188,31 @@
       "outcome": "home",
       "name": "Frosinone vs Parma",
       "ft": "3-0"
+    },
+    {
+      "id": "401874826",
+      "league": "Serie A",
+      "league_code": "ita.1",
+      "region": "Europe",
+      "kickoff": "17:00",
+      "kickoff_iso": "2026-11-28T17:00Z",
+      "home": {
+        "name": "Torino",
+        "id": "239",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Lazio",
+        "id": "112",
+        "score": 2,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 2,
+      "outcome": "away",
+      "name": "Torino vs Lazio",
+      "ft": "1-2"
     },
     {
       "id": "401884721",
@@ -2958,6 +3315,56 @@
       "ft": "8-1"
     },
     {
+      "id": "401884726",
+      "league": "Bundesliga",
+      "league_code": "ger.1",
+      "region": "Europe",
+      "kickoff": "17:30",
+      "kickoff_iso": "2026-11-28T17:30Z",
+      "home": {
+        "name": "VfB Stuttgart",
+        "id": "134",
+        "score": 2,
+        "winner": false
+      },
+      "away": {
+        "name": "Eintracht Frankfurt",
+        "id": "125",
+        "score": 2,
+        "winner": false
+      },
+      "home_score": 2,
+      "away_score": 2,
+      "outcome": "draw",
+      "name": "VfB Stuttgart vs Eintracht Frankfurt",
+      "ft": "2-2"
+    },
+    {
+      "id": "401876394",
+      "league": "Ligue 1",
+      "league_code": "fra.1",
+      "region": "Europe",
+      "kickoff": "16:15",
+      "kickoff_iso": "2026-11-28T16:15Z",
+      "home": {
+        "name": "Angers",
+        "id": "7868",
+        "score": 2,
+        "winner": false
+      },
+      "away": {
+        "name": "Lens",
+        "id": "175",
+        "score": 5,
+        "winner": true
+      },
+      "home_score": 2,
+      "away_score": 5,
+      "outcome": "away",
+      "name": "Angers vs Lens",
+      "ft": "2-5"
+    },
+    {
       "id": "401875537",
       "league": "Eredivisie",
       "league_code": "ned.1",
@@ -2981,6 +3388,31 @@
       "outcome": "home",
       "name": "Excelsior vs Telstar",
       "ft": "1-0"
+    },
+    {
+      "id": "401875531",
+      "league": "Eredivisie",
+      "league_code": "ned.1",
+      "region": "Europe",
+      "kickoff": "17:45",
+      "kickoff_iso": "2026-11-28T17:45Z",
+      "home": {
+        "name": "PSV Eindhoven",
+        "id": "148",
+        "score": 4,
+        "winner": true
+      },
+      "away": {
+        "name": "Go Ahead Eagles",
+        "id": "3706",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 4,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "PSV Eindhoven vs Go Ahead Eagles",
+      "ft": "4-0"
     },
     {
       "id": "401885392",
@@ -3031,7 +3463,32 @@
       "outcome": "away",
       "name": "Moreirense vs Santa Clara",
       "ft": "0-2"
+    },
+    {
+      "id": "401885393",
+      "league": "Primeira Liga",
+      "league_code": "por.1",
+      "region": "Europe",
+      "kickoff": "18:00",
+      "kickoff_iso": "2026-11-28T18:00Z",
+      "home": {
+        "name": "Acad\u00e9mico de Viseu",
+        "id": "21607",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Alverca",
+        "id": "21613",
+        "score": 2,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 2,
+      "outcome": "away",
+      "name": "Acad\u00e9mico de Viseu vs Alverca",
+      "ft": "1-2"
     }
   ],
-  "match_count": 59
+  "match_count": 68
 }

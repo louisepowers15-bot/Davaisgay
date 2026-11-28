@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "generated_at": "2026-11-28T18:37:34.408846+00:00",
+  "generated_at": "2026-11-28T20:02:11.798019+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -79,32 +79,27 @@
           "priority": 1,
           "kickoff": "17:30",
           "kickoff_iso": "2026-11-28T17:30Z",
-          "status": "in",
+          "status": "post",
           "venue": "Portman Road",
           "home": {
             "name": "Ipswich Town",
             "short": "IPS",
             "id": "373",
-            "record": "3-2-6",
-            "form": "LLDDL",
-            "score": "1",
+            "record": "3-3-6",
+            "form": "DLLDD",
+            "score": "2",
             "winner": false
           },
           "away": {
             "name": "Aston Villa",
             "short": "AVL",
             "id": "362",
-            "record": "3-5-3",
-            "form": "LDDLD",
+            "record": "3-6-3",
+            "form": "DLDDL",
             "score": "2",
             "winner": false
           },
-          "odds": {
-            "home": null,
-            "draw": 270.0,
-            "away": null,
-            "raw": "AVL +110"
-          },
+          "odds": null,
           "name": "Ipswich Town vs Aston Villa"
         }
       ]
@@ -1480,32 +1475,27 @@
           "priority": 5,
           "kickoff": "17:30",
           "kickoff_iso": "2026-11-28T17:30Z",
-          "status": "in",
+          "status": "post",
           "venue": "The Suit Direct Stadium",
           "home": {
             "name": "Hartlepool United",
             "short": "HAR",
             "id": "323",
-            "record": "7-1-11",
-            "form": "DWDLL",
-            "score": "0",
+            "record": "7-1-12",
+            "form": "DWWDL",
+            "score": "1",
             "winner": false
           },
           "away": {
             "name": "Southend United",
             "short": "SOUT",
             "id": "310",
-            "record": "10-5-4",
-            "form": "WLWLD",
-            "score": "1",
-            "winner": false
+            "record": "11-5-4",
+            "form": "DWLWL",
+            "score": "2",
+            "winner": true
           },
-          "odds": {
-            "home": null,
-            "draw": 275.0,
-            "away": null,
-            "raw": "SOUT -105"
-          },
+          "odds": null,
           "name": "Hartlepool United vs Southend United"
         }
       ]
@@ -1648,32 +1638,27 @@
           "priority": 9,
           "kickoff": "17:45",
           "kickoff_iso": "2026-11-28T17:45Z",
-          "status": "in",
+          "status": "post",
           "venue": "Fir Park",
           "home": {
             "name": "Motherwell",
             "short": "MOT",
             "id": "266",
-            "record": "3-4-7",
-            "form": "LDWDL",
-            "score": "2",
-            "winner": false
+            "record": "4-4-7",
+            "form": "WLDWD",
+            "score": "3",
+            "winner": true
           },
           "away": {
             "name": "Hibernian",
             "short": "HIBS",
             "id": "258",
-            "record": "4-2-8",
-            "form": "WLWWD",
+            "record": "4-2-9",
+            "form": "LWLWW",
             "score": "0",
             "winner": false
           },
-          "odds": {
-            "home": null,
-            "draw": 245.0,
-            "away": null,
-            "raw": "HIBS +155"
-          },
+          "odds": null,
           "name": "Motherwell vs Hibernian"
         }
       ]
@@ -1754,32 +1739,27 @@
           "priority": 20,
           "kickoff": "17:30",
           "kickoff_iso": "2026-11-28T17:30Z",
-          "status": "in",
+          "status": "post",
           "venue": "Estadio Mart\u00ednez Valero",
           "home": {
             "name": "Elche",
             "short": "ELC",
             "id": "3751",
-            "record": "2-5-6",
-            "form": "DLLWW",
-            "score": "1",
+            "record": "2-5-7",
+            "form": "LDLLW",
+            "score": "2",
             "winner": false
           },
           "away": {
             "name": "Atl\u00e9tico Madrid",
             "short": "ATM",
             "id": "1068",
-            "record": "10-1-2",
-            "form": "WWLLW",
+            "record": "11-1-2",
+            "form": "WWWLL",
             "score": "3",
-            "winner": false
+            "winner": true
           },
-          "odds": {
-            "home": null,
-            "draw": 370.0,
-            "away": null,
-            "raw": "ATM -230"
-          },
+          "odds": null,
           "name": "Elche vs Atl\u00e9tico Madrid"
         },
         {
@@ -1790,7 +1770,7 @@
           "priority": 20,
           "kickoff": "20:00",
           "kickoff_iso": "2026-11-28T20:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Santiago Bernab\u00e9u",
           "home": {
             "name": "Real Madrid",
@@ -1812,7 +1792,7 @@
           },
           "odds": {
             "home": null,
-            "draw": 800.0,
+            "draw": 850.0,
             "away": null,
             "raw": "RMA -750"
           },
@@ -1865,14 +1845,14 @@
           "priority": 21,
           "kickoff": "17:00",
           "kickoff_iso": "2026-11-28T17:00Z",
-          "status": "in",
+          "status": "post",
           "venue": "Stadio Olimpico Grande Torino",
           "home": {
             "name": "Torino",
             "short": "TOR",
             "id": "239",
-            "record": "4-2-6",
-            "form": "DDLLW",
+            "record": "4-2-7",
+            "form": "LLDLL",
             "score": "1",
             "winner": false
           },
@@ -1880,17 +1860,12 @@
             "name": "Lazio",
             "short": "LAZ",
             "id": "112",
-            "record": "10-2-0",
-            "form": "WDWWW",
+            "record": "11-2-0",
+            "form": "WWDWW",
             "score": "2",
-            "winner": false
+            "winner": true
           },
-          "odds": {
-            "home": null,
-            "draw": 240.0,
-            "away": null,
-            "raw": "LAZ +100"
-          },
+          "odds": null,
           "name": "Torino vs Lazio"
         },
         {
@@ -1901,7 +1876,7 @@
           "priority": 21,
           "kickoff": "19:45",
           "kickoff_iso": "2026-11-28T19:45Z",
-          "status": "pre",
+          "status": "in",
           "venue": "San Siro",
           "home": {
             "name": "Internazionale",
@@ -1923,9 +1898,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 450.0,
+            "draw": 500.0,
             "away": null,
-            "raw": "INT -370"
+            "raw": "INT -475"
           },
           "name": "Internazionale vs Genoa"
         }
@@ -2069,32 +2044,27 @@
           "priority": 22,
           "kickoff": "17:30",
           "kickoff_iso": "2026-11-28T17:30Z",
-          "status": "in",
+          "status": "post",
           "venue": "MHPArena",
           "home": {
             "name": "VfB Stuttgart",
             "short": "VFB",
             "id": "134",
-            "record": "4-1-5",
-            "form": "LDWLW",
-            "score": "1",
+            "record": "4-2-5",
+            "form": "DLDWL",
+            "score": "2",
             "winner": false
           },
           "away": {
             "name": "Eintracht Frankfurt",
             "short": "SGE",
             "id": "125",
-            "record": "4-3-3",
-            "form": "WDWWL",
-            "score": "1",
+            "record": "4-4-3",
+            "form": "DWDWW",
+            "score": "2",
             "winner": false
           },
-          "odds": {
-            "home": null,
-            "draw": 310.0,
-            "away": null,
-            "raw": "VFB -130"
-          },
+          "odds": null,
           "name": "VfB Stuttgart vs Eintracht Frankfurt"
         }
       ]
@@ -2144,7 +2114,7 @@
           "priority": 23,
           "kickoff": "19:45",
           "kickoff_iso": "2026-11-28T19:45Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Stade Oc\u00e9ane",
           "home": {
             "name": "Le Havre AC",
@@ -2161,14 +2131,14 @@
             "id": "180",
             "record": "3-1-7",
             "form": "LLWLL",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
             "home": null,
-            "draw": 250.0,
+            "draw": 260.0,
             "away": null,
-            "raw": "STR +115"
+            "raw": "STR +110"
           },
           "name": "Le Havre AC vs Strasbourg"
         },
@@ -2180,7 +2150,7 @@
           "priority": 23,
           "kickoff": "19:45",
           "kickoff_iso": "2026-11-28T19:45Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Stade Marie-Marvingt",
           "home": {
             "name": "Le Mans",
@@ -2202,9 +2172,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 250.0,
+            "draw": 240.0,
             "away": null,
-            "raw": "LILL +100"
+            "raw": "LILL +110"
           },
           "name": "Le Mans vs Lille"
         },
@@ -2216,7 +2186,7 @@
           "priority": 23,
           "kickoff": "19:45",
           "kickoff_iso": "2026-11-28T19:45Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Allianz Riviera",
           "home": {
             "name": "Nice",
@@ -2224,7 +2194,7 @@
             "id": "2502",
             "record": "5-2-4",
             "form": "DWWWL",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
@@ -2252,7 +2222,7 @@
           "priority": 23,
           "kickoff": "19:45",
           "kickoff_iso": "2026-11-28T19:45Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Parc des Princes",
           "home": {
             "name": "Paris Saint-Germain",
@@ -2276,7 +2246,7 @@
             "home": null,
             "draw": 600.0,
             "away": null,
-            "raw": "PSG -500"
+            "raw": "PSG -450"
           },
           "name": "Paris Saint-Germain vs Lorient"
         }
@@ -2327,32 +2297,27 @@
           "priority": 24,
           "kickoff": "17:45",
           "kickoff_iso": "2026-11-28T17:45Z",
-          "status": "in",
+          "status": "post",
           "venue": "Philips Stadion",
           "home": {
             "name": "PSV Eindhoven",
             "short": "PSV",
             "id": "148",
-            "record": "9-2-2",
-            "form": "LWWLW",
-            "score": "2",
-            "winner": false
+            "record": "10-2-2",
+            "form": "DLWWL",
+            "score": "4",
+            "winner": true
           },
           "away": {
             "name": "Go Ahead Eagles",
             "short": "GAE",
             "id": "3706",
-            "record": "4-5-4",
-            "form": "DWLWW",
+            "record": "4-5-5",
+            "form": "DLWLW",
             "score": "0",
             "winner": false
           },
-          "odds": {
-            "home": null,
-            "draw": 700.0,
-            "away": null,
-            "raw": "PSV -525"
-          },
+          "odds": null,
           "name": "PSV Eindhoven vs Go Ahead Eagles"
         },
         {
@@ -2385,9 +2350,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 320.0,
+            "draw": 0.0,
             "away": null,
-            "raw": "CAM -120"
+            "raw": ""
           },
           "name": "SC Cambuur vs Sparta Rotterdam"
         }
@@ -2469,32 +2434,27 @@
           "priority": 25,
           "kickoff": "18:00",
           "kickoff_iso": "2026-11-28T18:00Z",
-          "status": "in",
+          "status": "post",
           "venue": "Est\u00e1dio do Fontelo",
           "home": {
             "name": "Acad\u00e9mico de Viseu",
             "short": "ACV",
             "id": "21607",
-            "record": "6-2-3",
-            "form": "LWWLW",
-            "score": "0",
+            "record": "6-2-4",
+            "form": "LLWWL",
+            "score": "1",
             "winner": false
           },
           "away": {
             "name": "Alverca",
             "short": "ALV",
             "id": "21613",
-            "record": "3-3-5",
-            "form": "DLLLW",
-            "score": "0",
-            "winner": false
+            "record": "4-3-5",
+            "form": "WDLLL",
+            "score": "2",
+            "winner": true
           },
-          "odds": {
-            "home": null,
-            "draw": 215.0,
-            "away": null,
-            "raw": "ALV +160"
-          },
+          "odds": null,
           "name": "Acad\u00e9mico de Viseu vs Alverca"
         },
         {
@@ -2527,9 +2487,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 275.0,
+            "draw": 250.0,
             "away": null,
-            "raw": "VSC -120"
+            "raw": "VSC +100"
           },
           "name": "Vit\u00f3ria de Guimaraes vs Estrela"
         }
