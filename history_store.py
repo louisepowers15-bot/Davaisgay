@@ -49,44 +49,137 @@ ALIASES = {
     "man utd": "manchester united",
     "manchester utd": "manchester united",
     "man city": "manchester city",
-    "spurs": "tottenham hotspur",
-    "tottenham": "tottenham hotspur",
-    "wolves": "wolverhampton wanderers",
-    "wolverhampton": "wolverhampton wanderers",
-    "newcastle": "newcastle united",
-    "west ham": "west ham united",
-    "west brom": "west bromwich albion",
-    "brighton": "brighton and hove albion",
-    "brighton hove": "brighton and hove albion",
-    "nottingham forest": "nottingham forest",
-    "sheffield united": "sheffield united",
-    "sheff utd": "sheffield united",
-    "sheff wed": "sheffield wednesday",
+    "spurs": "tottenham",
+    "tottenham hotspur": "tottenham",
+    "wolves": "wolverhampton",
+    "wolverhampton wanderers": "wolverhampton",
+    "newcastle united": "newcastle",
+    "west ham united": "west ham",
+    "west brom": "west bromwich",
+    "west bromwich albion": "west bromwich",
+    "brighton and hove albion": "brighton",
+    "brighton hove": "brighton",
+    "sheffield united": "sheffield utd",
+    "sheff utd": "sheffield utd",
+    "sheff wed": "sheffield wed",
+    "sheffield wednesday": "sheffield wed",
     "qpr": "queens park rangers",
     "mk dons": "milton keynes dons",
+    "milton keynes dons": "milton keynes dons",
+    "bristol rvs": "bristol rovers",
+    "bristol rovers": "bristol rovers",
+    "notts county": "notts county",
     "inter": "internazionale",
     "milan": "ac milan",
     "atletico": "atletico madrid",
     "atl madrid": "atletico madrid",
+    "atletico madrid": "atletico madrid",
+    "athletic club": "ath bilbao",
+    "athletic bilbao": "ath bilbao",
+    "ath bilbao": "ath bilbao",
     "betis": "real betis",
     "sociedad": "real sociedad",
     "psg": "paris saint germain",
     "paris sg": "paris saint germain",
     "bayern": "bayern munich",
     "dortmund": "borussia dortmund",
-    "m'gladbach": "borussia monchengladbach",
-    "gladbach": "borussia monchengladbach",
+    "m'gladbach": "monchengladbach",
+    "gladbach": "monchengladbach",
+    "borussia monchengladbach": "monchengladbach",
     "frankfurt": "eintracht frankfurt",
     "leverkusen": "bayer leverkusen",
+    "fc cologne": "fc koln",
+    "cologne": "fc koln",
+    "1 fc koln": "fc koln",
+    "1. fc koln": "fc koln",
+    "fc koln": "fc koln",
+    "hamburg sv": "hamburg",
+    "hamburger sv": "hamburg",
+    "1 fc union berlin": "union berlin",
+    "1. fc union berlin": "union berlin",
+    "union berlin": "union berlin",
+    "vfb stuttgart": "stuttgart",
+    "sc paderborn 07": "paderborn",
+    "paderborn 07": "paderborn",
+    "sv elversberg": "elversberg",
+    "rayo vallecano": "vallecano",
+    "alaves": "alaves",
+    "deportivo alaves": "alaves",
+    "malaga": "malaga",
+    "le havre ac": "le havre",
+    "le havre": "le havre",
+    "academico de viseu": "academico viseu",
+    "vitoria de guimaraes": "guimaraes",
+    "vitoria guimaraes": "guimaraes",
+    "fc halifax town": "halifax",
+    "forest green rovers": "forest green",
+    "kidderminster harriers": "kidderminster",
+    "boston united": "boston",
+    "malaga": "malaga",
+    "málaga": "malaga",
+    "atletico madrid": "ath madrid",
+    "atlético madrid": "ath madrid",
+    "ath madrid": "ath madrid",
+    "alaves": "alaves",
+    "alavés": "alaves",
+    "eintracht frankfurt": "ein frankfurt",
+    "frankfurt": "ein frankfurt",
+    "academico de viseu": "academico viseu",
+    "académico de viseu": "academico viseu",
 }
+
+
 
 def norm(name: str) -> str:
     s = (name or "").lower().strip()
     s = ALIASES.get(s, s)
-    s = ALIASES.get(s, s)  # double in case chained
-    s = re.sub(r"\b(fc|afc|cf|sc|united|utd)\b", " ", s)
-    s = re.sub(r"[^a-z0-9]+", " ", s)
-    return " ".join(s.split())
+    s = ALIASES.get(s, s)
+    # Word-boundary strip of common noise tokens
+    noise_words = [
+        "fc", "afc", "cf", "sc", "ssc", "ac", "as", "sv", "vfb", "vfl", "bsc",
+        "united", "utd", "city", "town", "rovers", "wanderers", "athletic",
+        "hotspur", "albion", "argyle", "county", "wednesday", "orient",
+        "alexandra", "stanley", "harriers", "north", "end",
+    ]
+    parts = re.split(r"[^a-z0-9]+", s)
+    parts = [p for p in parts if p and p not in noise_words and p != "1"]
+    s = " ".join(parts)
+    s = ALIASES.get(s, s)
+    return s
+
+
+def _team_index(matches: list) -> dict:
+    """norm -> list of original names seen."""
+    idx = {}
+    for m in matches:
+        for key in ("home_name", "away_name"):
+            n = m.get(key) or ""
+            if not n:
+                continue
+            k = norm(n)
+            idx.setdefault(k, set()).add(n)
+    return idx
+
+
+def resolve_team(matches: list, team: str) -> str:
+    """Map ESPN-style name onto a norm key present in history when possible."""
+    nt = norm(team)
+    if not nt:
+        return nt
+    idx = getattr(resolve_team, "_idx", None)
+    idx_src = getattr(resolve_team, "_src", None)
+    if idx is None or idx_src is not matches:
+        idx = {norm(n) for m in matches for n in (m.get("home_name"), m.get("away_name")) if n}
+        resolve_team._idx = idx
+        resolve_team._src = matches
+    if nt in idx:
+        return nt
+    # substring match either way
+    for k in idx:
+        if nt in k or k in nt:
+            return k
+    return nt
+
 
 
 def load_matches() -> list:
@@ -200,7 +293,7 @@ def rebuild_from_results() -> dict:
 
 def team_results(matches: list, team: str) -> list:
     """All results for team, newest first, with venue and result from their POV."""
-    nt = norm(team)
+    nt = resolve_team(matches, team)
     out = []
     for m in matches:
         hn, an = norm(m.get("home_name") or ""), norm(m.get("away_name") or "")
@@ -378,7 +471,7 @@ def head_to_head(matches: list, team_a: str, team_b: str, limit: int = 6) -> dic
     Previous meetings between team_a and team_b, newest first.
     Results from team_a's perspective in each meeting.
     """
-    na, nb = norm(team_a), norm(team_b)
+    na, nb = resolve_team(matches, team_a), resolve_team(matches, team_b)
     rows = []
     for m in matches:
         hn, an = norm(m.get("home_name") or ""), norm(m.get("away_name") or "")

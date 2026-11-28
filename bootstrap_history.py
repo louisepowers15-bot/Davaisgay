@@ -22,6 +22,7 @@ LEAGUES = {
     "F1": ("Ligue 1", "fra.1"),
     "N1": ("Eredivisie", "ned.1"),
     "P1": ("Primeira Liga", "por.1"),
+    "EC": ("National League", "eng.5"),
 }
 SEASONS = ["2627", "2526"]
 
