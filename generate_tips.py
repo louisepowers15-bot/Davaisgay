@@ -356,93 +356,117 @@ def goals_tip(match: dict, factors: dict, rng: random.Random) -> dict:
 
 
 def bot_pick(bot: str, match: dict, factors: dict, dec_odds: dict, rng: random.Random) -> dict:
+    """Score home / draw / away. Draws must be reachable when sides are close."""
     w = WEIGHTS[bot]
     imp = implied_probs(dec_odds)
     hf, af = factors["home_form"], factors["away_form"]
-    gap = hf - af  # +ve = home stronger on blended form/season
+    gap = hf - af  # +ve = home stronger
 
-    # Base from quality; home edge is small
-    h = 0.30 + 0.40 * hf + 0.06 * factors["home_adv"] + 0.10 * max(0, gap)
-    a = 0.30 + 0.40 * af + 0.10 * max(0, -gap)
-    closeness = max(0.0, 1.0 - abs(gap) * 2.5)
-    d = 0.20 + 0.20 * closeness
+    # Season draw tendency (0-1-ish)
+    hd = float((factors.get("home_draw_pct") if factors.get("home_draw_pct") is not None else 0.25) or 0.25)
+    ad = float((factors.get("away_draw_pct") if factors.get("away_draw_pct") is not None else 0.25) or 0.25)
+    draw_tend = 0.5 * (hd + ad)
+    try:
+        hs = (match.get("stats") or {}).get("home") or {}
+        aws = (match.get("stats") or {}).get("away") or {}
+        def _dp(rec):
+            parts = str(rec or "").replace("–", "-").split("-")
+            if len(parts) >= 3:
+                w, dr, l = int(parts[0]), int(parts[1]), int(parts[2])
+                n = w + dr + l
+                return (dr / n) if n else 0.25
+            return 0.25
+        hd2, ad2 = _dp(hs.get("record")), _dp(aws.get("record"))
+        draw_tend = 0.5 * (hd2 + ad2)
+    except Exception:
+        pass
 
-    h += w["home_form"] * hf * 0.10 + w["home_adv"] * factors["home_adv"] * 0.05
-    a += w["away_form"] * af * 0.10
-    d += w["upset"] * 0.04
+    # Base rates — draw starts competitive, not a residual
+    h = 0.28 + 0.36 * hf + 0.05 * factors.get("home_adv", 0.5) + 0.12 * max(0.0, gap)
+    a = 0.28 + 0.36 * af + 0.12 * max(0.0, -gap)
+    closeness = max(0.0, 1.0 - abs(gap) * 3.0)  # 1 when equal, 0 when |gap|~0.33
+    d = 0.22 + 0.22 * closeness + 0.14 * draw_tend
 
-    # If away is clearly better on season+form, do not let home edge invent a home win
-    if gap <= -0.12:
-        h *= 0.88
+    # Weight personality (light)
+    h += w["home_form"] * hf * 0.08 + w["home_adv"] * factors.get("home_adv", 0.5) * 0.04
+    a += w["away_form"] * af * 0.08
+    d += w["upset"] * 0.03
+
+    # Clear quality gaps still matter, but not wipe-outs for draws when mid-table clash
+    if gap <= -0.14:
+        h *= 0.86
         a *= 1.12
-        d *= 1.05
-    elif gap >= 0.12:
-        h *= 1.08
-        a *= 0.92
+        d *= 0.92
+    elif gap >= 0.14:
+        h *= 1.12
+        a *= 0.86
+        d *= 0.92
+    elif abs(gap) <= 0.07:
+        # Toss-up: real draw territory
+        d *= 1.10
+        h *= 0.93
+        a *= 0.93
+    elif abs(gap) <= 0.11:
+        d *= 1.06
+        h *= 0.98
+        a *= 0.98
 
     h2h = factors.get("h2h") or {}
     if h2h.get("n", 0) >= 2:
         n = h2h["n"]
-        # Mild H2H only — form stays primary
         h += 0.03 * (h2h.get("wins", 0) / n)
         a += 0.03 * (h2h.get("losses", 0) / n)
-        d += 0.04 * (h2h.get("draws", 0) / n)
+        d += 0.06 * (h2h.get("draws", 0) / n)  # H2H draws count more for the draw
 
     if factors.get("is_derby"):
-        # Derbies are chaotic: lift draw, shrink big side lean
-        d *= 1.15
-        h *= 0.96
-        a *= 0.96
+        d *= 1.18
+        h *= 0.94
+        a *= 0.94
 
     # --- bot personalities ---
     if bot == "FormFox":
-        # Trust the gap; less home-field romance
-        if abs(gap) >= 0.08:
+        if abs(gap) >= 0.12:
             if gap > 0:
                 h *= 1.08
             else:
                 a *= 1.08
-            d *= 0.92
+            d *= 0.90
+        elif abs(gap) <= 0.06:
+            d *= 1.05  # FormFox will call draws when form is level
     elif bot == "HomeStrong":
-        # Only lean home if home is not clearly inferior
         if gap >= -0.05:
-            h *= 1.16
+            h *= 1.14
             d *= 0.94
         else:
-            # refuse to invent home wins vs better away sides
             h *= 0.95
-            a *= 1.06
+            a *= 1.05
+            # level-ish away-better games can still be draws
+            if abs(gap) <= 0.10:
+                d *= 1.06
     elif bot == "AwayHunter":
-        a *= 1.14
+        a *= 1.12
         h *= 0.94
-        # happy to take away wins when away form is solid
+        if af >= hf and abs(gap) <= 0.10:
+            d *= 1.05
         if af >= hf:
-            a *= 1.06
-            d *= 0.94
+            a *= 1.05
     elif bot == "TrendSpotter":
-        tot = h + d + a
+        tot = max(0.01, h + d + a)
         ph, pd, pa = h / tot, d / tot, a / tot
-        h += max(0, ph - imp["home"]) * 0.28
-        a += max(0, pa - imp["away"]) * 0.28
-        d += max(0, pd - imp["draw"]) * 0.22
-        if abs(gap) >= 0.10:
-            d *= 0.94
+        h += max(0, ph - imp["home"]) * 0.22
+        a += max(0, pa - imp["away"]) * 0.22
+        d += max(0, pd - imp["draw"]) * 0.30  # value on draws when market short-prices a side
+        if abs(gap) <= 0.08:
+            d *= 1.10
 
+    # Market draw price high often means market sees a winner — slight fade of long draws
+    # but if both sides short, draw is live
+    if imp.get("draw", 0) >= 0.30:
+        d *= 1.06
 
-    if abs(gap) >= 0.20:
-        d *= 0.78
-        if gap > 0:
-            h *= 1.06
-        else:
-            a *= 1.06
-    elif abs(gap) <= 0.06:
-        d *= 1.10
-        h *= 0.97
-        a *= 0.97
-
-    h += rng.uniform(-0.02, 0.02)
-    d += rng.uniform(-0.02, 0.02)
-    a += rng.uniform(-0.02, 0.02)
+    h += rng.uniform(-0.015, 0.015)
+    d += rng.uniform(-0.015, 0.015)
+    a += rng.uniform(-0.015, 0.015)
     total = max(0.01, h + d + a)
     probs = {"home": h / total, "draw": d / total, "away": a / total}
     pick = max(probs, key=probs.get)
