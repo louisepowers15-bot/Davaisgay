@@ -183,15 +183,18 @@ def rebuild_leaderboard() -> dict:
     }
     bots = {b: empty() for b in BOTS}
     consensus = empty()
-    by_day = []
     last = None
+    # per-bot tip history (newest first), for click-through UI
+    history = {b: [] for b in BOTS}
+    history["Consensus"] = []
 
     for path in sorted(ROOT.glob("settled-*.json")):
-        data = load_json(path)
-        if not data:
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
             continue
-        last = data.get("date")
-        day_pnl = 0.0
+        day = data.get("date") or path.stem.replace("settled-", "")
+        last = day
         for b, st in (data.get("bots") or {}).items():
             if b not in bots:
                 bots[b] = empty()
@@ -200,42 +203,70 @@ def rebuild_leaderboard() -> dict:
             bots[b]["stake"] += float(st.get("stake") or 0)
             bots[b]["returns"] += float(st.get("returns") or 0)
             bots[b]["odds_sum"] += float(st.get("odds_sum") or 0)
-            day_pnl += float(st.get("returns") or 0) - float(st.get("stake") or 0)
         c = data.get("consensus") or {}
         consensus["tips"] += int(c.get("tips") or 0)
         consensus["wins"] += int(c.get("wins") or 0)
         consensus["stake"] += float(c.get("stake") or 0)
         consensus["returns"] += float(c.get("returns") or 0)
-        by_day.append({"date": data.get("date"), "pnl": round(day_pnl, 2)})
 
-    def finalise(st: dict) -> dict:
+        for row in data.get("tips") or []:
+            bot = row.get("bot") or ""
+            entry = {
+                "date": day,
+                "match": row.get("match") or "",
+                "league": row.get("league") or "",
+                "pick": row.get("pick_label") or row.get("pick") or "",
+                "odds": row.get("odds"),
+                "conf": row.get("conf"),
+                "outcome": row.get("outcome"),
+                "ft": row.get("ft") or "",
+                "won": bool(row.get("won")),
+                "pnl": round(float(row.get("return") or 0) - 1.0, 2) if row.get("won") else -1.0,
+            }
+            if bot in history:
+                history[bot].append(entry)
+
+    def finalise(st):
         tips = st["tips"]
-        stake = st["stake"] or 1e-9
+        stake = st["stake"] or tips or 0
         st["win_pct"] = round(100.0 * st["wins"] / tips, 1) if tips else 0.0
-        st["roi"] = round(100.0 * (st["returns"] - st["stake"]) / stake, 1) if tips else 0.0
-        st["pnl"] = round(st["returns"] - st["stake"], 2)
+        profit = st["returns"] - stake
+        st["pnl"] = round(profit, 2)
+        st["roi"] = round(100.0 * profit / stake, 1) if stake else 0.0
         st["avg_odds"] = round(st["odds_sum"] / tips, 2) if tips else 0.0
         return st
 
-    for b in bots:
+    for b in list(bots.keys()):
         bots[b] = finalise(bots[b])
     consensus = finalise(consensus)
 
-    lb = {
+    # newest first, keep last 40 per bot
+    for b in history:
+        history[b] = list(reversed(history[b]))[:40]
+
+    ranked = sorted(bots.items(), key=lambda x: (x[1]["roi"], x[1]["pnl"]), reverse=True)
+    best_roi = ranked[0][0] if ranked else None
+    ranked_sr = sorted(bots.items(), key=lambda x: (x[1]["win_pct"], x[1]["tips"]), reverse=True)
+    best_sr = ranked_sr[0][0] if ranked_sr else None
+
+    out = {
         "updated_at": datetime.now(timezone.utc).isoformat(),
         "last_settled": last,
         "stake_unit": 1.0,
         "bots": bots,
         "consensus": consensus,
-        "daily_pnl": by_day[-14:],
-        "note": "Level £1 win stakes on 1X2 tips. ROI = (returns - stake) / stake.",
+        "best_roi": best_roi,
+        "best_strike": best_sr,
+        "history": history,
+        "note": "Win tips £1 stake · click a bot for recent settled tips",
     }
-    (ROOT / "leaderboard.json").write_text(json.dumps(lb, indent=2), encoding="utf-8")
+    path = ROOT / "leaderboard.json"
+    path.write_text(json.dumps(out, indent=2), encoding="utf-8")
     print(f"Leaderboard updated last_settled={last}")
-    for b, st in sorted(bots.items(), key=lambda x: -x[1]["roi"]):
+    for b, st in ranked[:6]:
         print(f"  {b}: tips={st['tips']} win%={st['win_pct']} ROI={st['roi']}%")
-    print(f"  Consensus: tips={consensus['tips']} win%={consensus['win_pct']} ROI={consensus['roi']}%")
-    return lb
+    return out
+
 
 
 def main():
