@@ -21,10 +21,7 @@ except ImportError:
     history_store = None
 
 ROOT = Path(__file__).resolve().parent
-BOTS = [
-    "FormFox", "HomeStrong", "AwayHunter",
-    "ValueSeeker", "GoalsGuru", "DevilAdvocate",
-]
+BOTS = ["FormFox", "HomeStrong", "AwayHunter", "GoalsGuru"]
 
 
 def parse_date(arg: str) -> date:
@@ -197,7 +194,7 @@ def rebuild_leaderboard() -> dict:
         last = day
         for b, st in (data.get("bots") or {}).items():
             if b not in bots:
-                bots[b] = empty()
+                continue  # dropped bots ignored
             bots[b]["tips"] += int(st.get("tips") or 0)
             bots[b]["wins"] += int(st.get("wins") or 0)
             bots[b]["stake"] += float(st.get("stake") or 0)

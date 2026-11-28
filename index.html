@@ -342,6 +342,7 @@
       <button class="main-tab" data-tab="cups">🏆 Cups</button>
       <button class="main-tab" data-tab="uefa">⭐ UEFA</button>
       <button class="main-tab" data-tab="international">🌍 International</button>
+      <button class="main-tab" data-tab="tomorrow">🌅 Tomorrow</button>
       <button class="main-tab" data-tab="leaderboard">🏅 Leaderboard</button>
     </div>
     <p class="hint" id="hint">Tap a league → games · Tap a game → stats, scoreline &amp; bet builder · Tight games are skipped</p>
@@ -551,10 +552,31 @@ function renderMatch(m) {
   return html;
 }
 
+function renderLeaguesAll(data) {
+  // All leagues for tomorrow tab (not filtered by UK/Europe)
+  if (!data || !(data.leagues || []).length) {
+    return '<p class="empty">No fixtures loaded for this date.</p>';
+  }
+  let html = '<p class="hint">Tomorrow · ' + (data.date || "") + '</p>';
+  const leagues = (data.leagues || []).slice().sort((a, b) => (a.name || "").localeCompare(b.name || ""));
+  leagues.forEach(lg => {
+    const tipped = lg.tipped_count != null ? lg.tipped_count : (lg.matches || []).filter(m => m.tippable !== false && (m.consensus || {}).pick).length;
+    const total = (lg.matches || []).length;
+    html += '<div class="league">';
+    html += '<div class="league-head" onclick="this.parentElement.classList.toggle(\'open\')">';
+    html += "<span>" + lg.name + "</span>";
+    html += '<span class="count">' + tipped + " tipped · " + total + " games <span class=\"chev\">▶</span></span>";
+    html += "</div><div class=\"league-body\">";
+    (lg.matches || []).forEach(m => { html += renderMatch(m); });
+    html += "</div></div>";
+  });
+  return html;
+}
+
 function renderLeagues(data, tab) {
   const leagues = leaguesForTab(data, tab);
   if (!leagues.length) {
-    return '<p class="empty">No leagues in this section for today.<br>UK league games are mostly weekends; UEFA cups often midweek.</p>';
+    return '<p class="empty">Nothing scheduled in this section for this date.<br>Cups & UEFA usually midweek; internationals on international breaks only.</p>';
   }
   let html = "";
   leagues.forEach(lg => {
@@ -573,14 +595,12 @@ function renderLeagues(data, tab) {
 
 function botStyle(name) {
   const map = {
-    "FormFox": "Form first · home/away last-5",
-    "HomeStrong": "Home advantage bias",
-    "AwayHunter": "Away value · travel form",
-    "ValueSeeker": "Bigger prices · underdogs",
-    "GoalsGuru": "Goals / BTTS lean",
-    "DevilAdvocate": "Contrarian · fade favourites",
+    "FormFox": "Form & season quality first",
+    "HomeStrong": "Home advantage specialist",
+    "AwayHunter": "Away form / travel specialist",
+    "GoalsGuru": "Goals intensity · BTTS / O-U lean",
   };
-  return map[name] || "Mixed 1X2 tips";
+  return map[name] || "1X2 tipster";
 }
 
 function collectBotTips(botName) {
@@ -785,7 +805,15 @@ function render() {
     return;
   }
   hint.style.display = "";
-  // Prefer today; if empty leagues for tab, still show today structure
+  if (currentTab === "tomorrow") {
+    if (!tomorrowData || !(tomorrowData.leagues || []).length) {
+      el.innerHTML = '<p class="empty">No tips for tomorrow yet.<br>Morning workflow writes tips when fixtures appear.</p>';
+    } else {
+      // Show all regions for tomorrow (same accordion layout)
+      el.innerHTML = renderLeaguesAll(tomorrowData);
+    }
+    return;
+  }
   el.innerHTML = renderLeagues(todayData, currentTab);
 }
 

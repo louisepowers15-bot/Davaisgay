@@ -47,22 +47,18 @@ LEAGUE_CATEGORY = {
 }
 
 BOT_NAMES = [
-    "FormFox",
-    "HomeStrong",
-    "AwayHunter",
-    "ValueSeeker",
-    "GoalsGuru",
-    "DevilAdvocate",
+    "FormFox",       # pure form / season quality
+    "HomeStrong",    # home advantage specialist
+    "AwayHunter",    # away form / travel specialist
+    "GoalsGuru",     # goals intensity specialist (still tips 1X2 + goals builder lean)
 ]
 
-# Each bot leans differently on 1X2 factors
+# Each bot leans differently — must sum meaningfully different picks
 WEIGHTS = {
-    "FormFox":       {"home_form": 0.28, "away_form": 0.28, "home_adv": 0.12, "value": 0.12, "goals": 0.10, "upset": 0.10},
-    "HomeStrong":    {"home_form": 0.22, "away_form": 0.12, "home_adv": 0.35, "value": 0.10, "goals": 0.11, "upset": 0.10},
-    "AwayHunter":    {"home_form": 0.12, "away_form": 0.30, "home_adv": 0.08, "value": 0.20, "goals": 0.15, "upset": 0.15},
-    "ValueSeeker":   {"home_form": 0.15, "away_form": 0.15, "home_adv": 0.10, "value": 0.40, "goals": 0.10, "upset": 0.10},
-    "GoalsGuru":     {"home_form": 0.15, "away_form": 0.15, "home_adv": 0.10, "value": 0.15, "goals": 0.35, "upset": 0.10},
-    "DevilAdvocate": {"home_form": 0.18, "away_form": 0.18, "home_adv": 0.08, "value": 0.18, "goals": 0.13, "upset": 0.25},
+    "FormFox":    {"home_form": 0.32, "away_form": 0.32, "home_adv": 0.08, "value": 0.08, "goals": 0.10, "upset": 0.10},
+    "HomeStrong": {"home_form": 0.20, "away_form": 0.10, "home_adv": 0.42, "value": 0.08, "goals": 0.10, "upset": 0.10},
+    "AwayHunter": {"home_form": 0.10, "away_form": 0.36, "home_adv": 0.05, "value": 0.18, "goals": 0.16, "upset": 0.15},
+    "GoalsGuru":  {"home_form": 0.16, "away_form": 0.16, "home_adv": 0.08, "value": 0.12, "goals": 0.40, "upset": 0.08},
 }
 
 
@@ -360,38 +356,45 @@ def bot_pick(bot: str, match: dict, factors: dict, dec_odds: dict, rng: random.R
         h *= 0.96
         a *= 0.96
 
-    if bot == "HomeStrong":
+    # --- bot personalities ---
+    if bot == "FormFox":
+        # Trust the gap; less home-field romance
+        if abs(gap) >= 0.08:
+            if gap > 0:
+                h *= 1.08
+            else:
+                a *= 1.08
+            d *= 0.92
+    elif bot == "HomeStrong":
         # Only lean home if home is not clearly inferior
         if gap >= -0.05:
-            h *= 1.10
+            h *= 1.16
+            d *= 0.94
         else:
-            h *= 1.02  # weak home lean only
-        d *= 0.96
-    if bot == "AwayHunter":
-        a *= 1.10
-        d *= 0.96
-    if bot == "ValueSeeker":
-        tot = h + d + a
-        ph, pd, pa = h / tot, d / tot, a / tot
-        h += max(0, ph - imp["home"]) * 0.4
-        a += max(0, pa - imp["away"]) * 0.4
-        d += max(0, pd - imp["draw"]) * 0.35
-    if bot == "DevilAdvocate":
-        shortest = min(dec_odds, key=dec_odds.get)
-        if shortest == "home":
-            h *= 0.9
-            a *= 1.08
-            d *= 1.05
-        elif shortest == "away":
-            a *= 0.9
-            h *= 1.08
+            # refuse to invent home wins vs better away sides
+            h *= 0.95
+            a *= 1.06
+    elif bot == "AwayHunter":
+        a *= 1.14
+        h *= 0.94
+        # happy to take away wins when away form is solid
+        if af >= hf:
+            a *= 1.06
+            d *= 0.94
+    elif bot == "GoalsGuru":
+        # Prefer decisive 1X2 when both sides score a lot; draws when both dry
+        gh = factors.get("goals_home_rate")  # optional
+        ga = factors.get("goals_away_rate")
+        # fallback from form gap: open games -> fade pure draws
+        if abs(gap) <= 0.07:
+            # tight + goals unknown → still allow draw
             d *= 1.05
         else:
-            d *= 0.9
-            h *= 1.05
-            a *= 1.05
-    if bot == "GoalsGuru":
-        d *= 0.94
+            d *= 0.88  # goal-fests rarely 0-0 / 1-1 only
+            if gap > 0:
+                h *= 1.07
+            else:
+                a *= 1.07
 
     if abs(gap) >= 0.20:
         d *= 0.78
@@ -433,12 +436,10 @@ def reason_for(bot: str, match: dict, factors: dict, pick: str, conf: int, dec_o
     sentences = []
 
     openers = {
-        "FormFox": f"FormFox leans {outcome_label(pick, match)} in {home} vs {away}.",
-        "HomeStrong": f"HomeStrong backs the home angle: {outcome_label(pick, match)}.",
-        "AwayHunter": f"AwayHunter's read is {outcome_label(pick, match)}.",
-        "ValueSeeker": f"ValueSeeker finds the price for {outcome_label(pick, match)}.",
-        "GoalsGuru": f"GoalsGuru's 1X2 call is {outcome_label(pick, match)}.",
-        "DevilAdvocate": f"DevilAdvocate goes against the obvious: {outcome_label(pick, match)}.",
+        "FormFox": f"FormFox (form/season) leans {outcome_label(pick, match)} in {home} vs {away}.",
+        "HomeStrong": f"HomeStrong (home specialist) backs {outcome_label(pick, match)}.",
+        "AwayHunter": f"AwayHunter (away specialist) lands on {outcome_label(pick, match)}.",
+        "GoalsGuru": f"GoalsGuru (goals lean) 1X2 call: {outcome_label(pick, match)}.",
     }
     sentences.append(openers.get(bot, f"Selection: {outcome_label(pick, match)}."))
 
@@ -760,7 +761,7 @@ def build_tips(d: date, fixtures: dict) -> dict:
         "meta": {
             "bots": BOT_NAMES,
             "freeze_policy": "first_write_wins",
-            "note": "1X2 tips from season records/form proxies on ESPN feed. Not betting advice.",
+            "note": "4 bots: FormFox (form), HomeStrong (home), AwayHunter (away), GoalsGuru (goals). Not betting advice.",
         },
     }
 
