@@ -100,12 +100,70 @@ def settle_day(d: date) -> dict | None:
             if outcome not in ("home", "draw", "away"):
                 continue
 
+            # FT goals for GoalsGuru Over 2.5 settlement
+            try:
+                hs = int(res.get("home_score") if res.get("home_score") is not None else str(res.get("ft") or "0-0").split("-")[0])
+                ags = int(res.get("away_score") if res.get("away_score") is not None else str(res.get("ft") or "0-0").split("-")[1])
+                total_goals = hs + ags
+            except Exception:
+                total_goals = None
+
             # per-bot tips
             for t in match.get("tips") or []:
                 bot = t.get("bot")
                 if bot not in bot_day:
                     continue
                 pick = t.get("pick")
+                kind = t.get("kind") or ""
+                pick_label = (t.get("pick_label") or "")
+
+                # GoalsGuru: only Over 2.5 Yes/No (never 1X2)
+                if bot == "GoalsGuru":
+                    if kind != "goals" and "Over 2.5" not in pick_label and not str(pick).startswith("over25"):
+                        continue
+                    if total_goals is None:
+                        continue
+                    sel = (t.get("selection") or t.get("over25") or "").strip().title()
+                    if not sel:
+                        if "yes" in str(pick).lower() or "Yes" in pick_label:
+                            sel = "Yes"
+                        elif "no" in str(pick).lower() or "No" in pick_label:
+                            sel = "No"
+                        else:
+                            continue
+                    actual_over = total_goals >= 3  # Over 2.5
+                    win = (sel == "Yes" and actual_over) or (sel == "No" and not actual_over)
+                    # typical Over 2.5 price estimate if none
+                    try:
+                        odds = float(t.get("odds") or 1.85)
+                    except (TypeError, ValueError):
+                        odds = 1.85
+                    odds = max(1.01, odds)
+                    ret = odds if win else 0.0
+                    bot_day[bot]["tips"] += 1
+                    bot_day[bot]["stake"] += 1.0
+                    bot_day[bot]["returns"] += ret
+                    bot_day[bot]["odds_sum"] += odds
+                    if win:
+                        bot_day[bot]["wins"] += 1
+                    settled_tips.append({
+                        "bot": bot,
+                        "match": match.get("name"),
+                        "league": lg.get("name"),
+                        "pick": f"over25_{sel.lower()}",
+                        "pick_label": f"Over 2.5: {sel}",
+                        "odds": odds,
+                        "conf": t.get("conf"),
+                        "outcome": f"FT {res.get('ft')} ({total_goals} goals)",
+                        "ft": res.get("ft"),
+                        "total_goals": total_goals,
+                        "won": win,
+                        "return": round(ret, 4),
+                        "kind": "goals",
+                    })
+                    continue
+
+                # 1X2 bots only
                 try:
                     odds = float(t.get("odds") or (match.get("odds") or {}).get(pick) or 2.5)
                 except (TypeError, ValueError):
@@ -133,6 +191,7 @@ def settle_day(d: date) -> dict | None:
                     "ft": res.get("ft"),
                     "won": win,
                     "return": round(ret, 4),
+                    "kind": "1x2",
                 })
 
             # consensus (3+ bots)
@@ -194,14 +253,16 @@ def rebuild_leaderboard() -> dict:
             continue
         day = data.get("date") or path.stem.replace("settled-", "")
         last = day
-        for b, st in (data.get("bots") or {}).items():
+        for b, st_b in (data.get("bots") or {}).items():
             if b not in bots:
                 continue  # dropped bots ignored
-            bots[b]["tips"] += int(st.get("tips") or 0)
-            bots[b]["wins"] += int(st.get("wins") or 0)
-            bots[b]["stake"] += float(st.get("stake") or 0)
-            bots[b]["returns"] += float(st.get("returns") or 0)
-            bots[b]["odds_sum"] += float(st.get("odds_sum") or 0)
+            if b == "GoalsGuru":
+                continue  # rebuilt only from goals tip rows below
+            bots[b]["tips"] += int(st_b.get("tips") or 0)
+            bots[b]["wins"] += int(st_b.get("wins") or 0)
+            bots[b]["stake"] += float(st_b.get("stake") or 0)
+            bots[b]["returns"] += float(st_b.get("returns") or 0)
+            bots[b]["odds_sum"] += float(st_b.get("odds_sum") or 0)
         c = data.get("consensus") or {}
         consensus["tips"] += int(c.get("tips") or 0)
         consensus["wins"] += int(c.get("wins") or 0)
@@ -210,6 +271,10 @@ def rebuild_leaderboard() -> dict:
 
         for row in data.get("tips") or []:
             bot = row.get("bot") or ""
+            # GoalsGuru track record starts with goals markets only
+            if bot == "GoalsGuru":
+                if row.get("kind") != "goals" and not str(row.get("pick") or "").startswith("over25"):
+                    continue
             entry = {
                 "date": day,
                 "match": row.get("match") or "",
@@ -224,6 +289,13 @@ def rebuild_leaderboard() -> dict:
             }
             if bot in history:
                 history[bot].append(entry)
+            if bot == "GoalsGuru" and bot in bots:
+                bots[bot]["tips"] += 1
+                bots[bot]["stake"] += 1.0
+                bots[bot]["returns"] += float(row.get("return") or 0)
+                bots[bot]["odds_sum"] += float(row.get("odds") or 1.85)
+                if row.get("won"):
+                    bots[bot]["wins"] += 1
 
     def finalise(st):
         tips = st["tips"]
