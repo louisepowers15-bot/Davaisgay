@@ -370,13 +370,14 @@
 const TAB_ORDER = {
   uk: ["Premier League", "Championship", "League One", "League Two", "National League", "Scottish Premiership", "Scottish Championship"],
   europe: ["La Liga", "Serie A", "Bundesliga", "Ligue 1", "Eredivisie", "Primeira Liga"],
-  cups: ["FA Cup", "EFL Cup", "EFL Trophy", "Scottish Cup", "Scottish League Cup"],
+  cups: ["FA Cup", "EFL Cup", "EFL Trophy", "Scottish League Cup", "Copa del Rey", "Coppa Italia", "DFB-Pokal", "Coupe de France"],
   uefa: ["Champions League", "Europa League", "Conference League"],
   international: [],
 };
 
 let todayData = null;
 let tomorrowData = null;
+let upcomingCupsData = null;
 let leaderboardData = null;
 let currentTab = "uk";
 
@@ -614,9 +615,22 @@ function renderLeaguesAll(data) {
 }
 
 function renderLeagues(data, tab) {
-  const leagues = leaguesForTab(data, tab);
+  let leagues = leaguesForTab(data, tab);
+  // UK: always show full league list (empty days still appear as dropdowns)
+  if (tab === "uk") {
+    const have = new Set(leagues.map(l => l.name));
+    (TAB_ORDER.uk || []).forEach(name => {
+      if (!have.has(name)) {
+        leagues.push({ name: name, category: "uk", matches: [], tipped_count: 0 });
+      }
+    });
+    leagues.sort((a, b) => {
+      const ia = TAB_ORDER.uk.indexOf(a.name), ib = TAB_ORDER.uk.indexOf(b.name);
+      return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
+    });
+  }
   if (!leagues.length) {
-    return '<p class="empty">Nothing scheduled in this section for this date.<br>Cups & UEFA usually midweek; internationals on international breaks only.</p>';
+    return '<p class="empty">Nothing scheduled in this section for this date.<br>Cups & UEFA open the upcoming schedule when no games tip today.</p>';
   }
   let html = "";
   leagues.forEach(lg => {
@@ -886,6 +900,68 @@ function renderAccas(data) {
   return html;
 }
 
+
+function renderUpcomingCups(kind) {
+  // kind: "cups" | "uefa"
+  const data = upcomingCupsData;
+  if (!data) {
+    return '<p class="empty">Upcoming cups file missing (upcoming-cups.json).<br>Run scrape_upcoming_cups.py and upload it.</p>';
+  }
+  const list = kind === "uefa" ? (data.uefa || []) : (data.cups || []);
+  if (!list.length) return '<p class="empty">No upcoming competitions loaded.</p>';
+  let html = '<p class="hint">Next fixtures ' + (data.from || "") + ' → ' + (data.to || "") +
+    ' · Tips generate on match day · not live tips yet</p>';
+  // Group UK cups under UK region header for cups tab
+  if (kind === "cups") {
+    const groups = { UK: [], Europe: [] };
+    list.forEach(c => {
+      const g = c.group || (c.region === "UK" ? "UK" : "Europe");
+      (groups[g] || (groups[g] = [])).push(c);
+    });
+    ["UK", "Europe"].forEach(gname => {
+      const comps = groups[gname] || [];
+      if (!comps.length) return;
+      html += '<div class="section-title">' + gname + ' domestic cups</div>';
+      comps.forEach(c => { html += renderUpcomingComp(c); });
+    });
+  } else {
+    html += '<div class="section-title">UEFA competitions</div>';
+    list.forEach(c => { html += renderUpcomingComp(c); });
+  }
+  return html;
+}
+
+function renderUpcomingComp(c) {
+  const matches = c.matches || [];
+  let html = '<div class="league">';
+  html += '<div class="league-head" onclick="this.parentElement.classList.toggle(\'open\')">';
+  html += '<span>' + (c.name || "") + '</span>';
+  html += '<span class="count">' + matches.length + ' upcoming <span class="chev">▶</span></span>';
+  html += '</div><div class="league-body">';
+  if (!matches.length) {
+    html += '<p class="stat-note">No fixtures in the next window.</p>';
+  } else {
+    // group by date
+    const byDate = {};
+    matches.forEach(m => {
+      const d = m.date || "?";
+      (byDate[d] || (byDate[d] = [])).push(m);
+    });
+    Object.keys(byDate).sort().forEach(d => {
+      html += '<div class="meta" style="margin:0.5rem 0 0.25rem;color:var(--gold)">' + d + '</div>';
+      byDate[d].forEach(m => {
+        html += '<div class="match"><div class="match-row">';
+        html += '<span class="kick">' + (m.kickoff || "") + '</span>';
+        html += '<span class="vs-name">' + (m.name || "") + '</span>';
+        html += '<span class="pred skip">Tips on match day</span>';
+        html += '</div></div>';
+      });
+    });
+  }
+  html += '</div></div>';
+  return html;
+}
+
 function renderHotPicks(data) {
   const list = (data && data.hot_picks) || [];
   if (!list.length) return '<p class="empty">No hot picks today — bots were split or confidence was low.</p>';
@@ -966,6 +1042,18 @@ function render() {
     el.innerHTML = renderAccas(todayData);
     return;
   }
+  if (currentTab === "cups" || currentTab === "uefa") {
+    hint.style.display = "none";
+    // Prefer today's tipped cup games if any; else upcoming schedule
+    const todayList = leaguesForTab(todayData, currentTab);
+    if (todayList.length) {
+      hint.style.display = "";
+      el.innerHTML = renderLeagues(todayData, currentTab);
+    } else {
+      el.innerHTML = renderUpcomingCups(currentTab);
+    }
+    return;
+  }
   hint.style.display = "";
   if (currentTab === "tomorrow") {
     if (!tomorrowData || !(tomorrowData.leagues || []).length) {
@@ -992,6 +1080,7 @@ document.getElementById("main-tabs").addEventListener("click", e => {
     const day = isoToday();
     todayData = await loadJSON("tips-" + day + ".json");
     tomorrowData = await loadJSON("tips-" + isoTomorrow() + ".json");
+    upcomingCupsData = await loadJSON("upcoming-cups.json");
     leaderboardData = await loadJSON("leaderboard.json");
     if ((!todayData || !(todayData.leagues || []).length) && tomorrowData && (tomorrowData.leagues || []).length) {
       todayData = tomorrowData;

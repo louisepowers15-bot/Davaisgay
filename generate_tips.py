@@ -314,6 +314,27 @@ def score_match_sides(match: dict, hist_matches: list | None = None) -> dict:
 
 
 
+
+def draw_miss_rate() -> float:
+    """Fraction of settled 1X2 tips that picked a win but finished draw."""
+    total = miss = 0
+    for path in ROOT.glob("settled-*.json"):
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        for tip in data.get("tips") or []:
+            pick = tip.get("pick")
+            if pick not in ("home", "draw", "away"):
+                continue
+            total += 1
+            if tip.get("outcome") == "draw" and pick in ("home", "away"):
+                miss += 1
+    if total < 8:
+        return 0.12  # prior: football draws are common
+    return miss / total
+
+
 def goals_tip(match: dict, factors: dict, rng: random.Random) -> dict:
     """
     GoalsGuru: Over 2.5 Yes/No + confidence from recent scored/conceded.
@@ -433,7 +454,9 @@ def bot_pick(bot: str, match: dict, factors: dict, dec_odds: dict, rng: random.R
     h = 0.28 + 0.36 * hf + 0.05 * factors.get("home_adv", 0.5) + 0.12 * max(0.0, gap)
     a = 0.28 + 0.36 * af + 0.12 * max(0.0, -gap)
     closeness = max(0.0, 1.0 - abs(gap) * 3.0)  # 1 when equal, 0 when |gap|~0.33
-    d = 0.22 + 0.22 * closeness + 0.14 * draw_tend
+    # Learn from settled: when win tips often draw, lift draw base
+    miss = draw_miss_rate()
+    d = 0.24 + 0.26 * closeness + 0.16 * draw_tend + 0.35 * miss
 
     # Weight personality (light)
     h += w["home_form"] * hf * 0.08 + w["home_adv"] * factors.get("home_adv", 0.5) * 0.04
@@ -449,15 +472,15 @@ def bot_pick(bot: str, match: dict, factors: dict, dec_odds: dict, rng: random.R
         h *= 1.12
         a *= 0.86
         d *= 0.92
-    elif abs(gap) <= 0.07:
-        # Toss-up: real draw territory
-        d *= 1.10
-        h *= 0.93
-        a *= 0.93
-    elif abs(gap) <= 0.11:
-        d *= 1.06
-        h *= 0.98
-        a *= 0.98
+    elif abs(gap) <= 0.08:
+        # Toss-up / tight: draws are very live in football
+        d *= 1.22
+        h *= 0.90
+        a *= 0.90
+    elif abs(gap) <= 0.13:
+        d *= 1.12
+        h *= 0.95
+        a *= 0.95
 
     h2h = factors.get("h2h") or {}
     if h2h.get("n", 0) >= 2:
@@ -473,14 +496,14 @@ def bot_pick(bot: str, match: dict, factors: dict, dec_odds: dict, rng: random.R
 
     # --- bot personalities ---
     if bot == "FormFox":
-        if abs(gap) >= 0.12:
+        if abs(gap) >= 0.15:
             if gap > 0:
-                h *= 1.08
+                h *= 1.07
             else:
-                a *= 1.08
-            d *= 0.90
-        elif abs(gap) <= 0.06:
-            d *= 1.05  # FormFox will call draws when form is level
+                a *= 1.07
+            d *= 0.92
+        elif abs(gap) <= 0.08:
+            d *= 1.12  # FormFox will call draws when form is level
     elif bot == "HomeStrong":
         if gap >= -0.05:
             h *= 1.14

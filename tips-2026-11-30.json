@@ -1,0 +1,2846 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-29T14:17:42.754332+00:00",
+  "frozen": true,
+  "leagues": [
+    {
+      "name": "La Liga",
+      "code": "esp.1",
+      "region": "Europe",
+      "category": "europe",
+      "priority": 20,
+      "matches": [
+        {
+          "id": "401882792",
+          "name": "Espanyol vs Getafe",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-11-30T20:00Z",
+          "status": "pre",
+          "venue": "RCDE Stadium",
+          "home": {
+            "name": "Espanyol",
+            "short": "ESP",
+            "id": "88",
+            "record": "4-3-6",
+            "form": "WDWLL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Getafe",
+            "short": "GET",
+            "id": "2922",
+            "record": "3-3-7",
+            "form": "DLLLW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 2.5,
+            "draw": 3.2,
+            "away": 2.9
+          },
+          "consensus": {
+            "pick": "home",
+            "pick_label": "Espanyol win",
+            "bot_count": 4,
+            "avg_conf": 65.0,
+            "strength": "strong",
+            "odds_est": false,
+            "bots": [
+              "FormFox",
+              "HomeStrong",
+              "AwayHunter",
+              "TrendSpotter"
+            ],
+            "odds": 2.5,
+            "tippable": true
+          },
+          "bet_builder": {
+            "legs": [
+              {
+                "market": "Match result",
+                "selection": "Espanyol to win",
+                "note": "Consensus 1X2"
+              },
+              {
+                "market": "Both teams to score",
+                "selection": "No",
+                "note": "One side looks weaker going forward"
+              },
+              {
+                "market": "Total goals",
+                "selection": "Under 2.5",
+                "note": "Tighter total expected"
+              },
+              {
+                "market": "Total corners",
+                "selection": "Under 10.5",
+                "note": "Proxy only \u2014 free feed has no corner averages yet"
+              },
+              {
+                "market": "Total cards",
+                "selection": "Under 4.5",
+                "note": "One-sided lean may mean fewer cards (proxy)"
+              }
+            ],
+            "scoreline": "2-0",
+            "safer_alternative": "Espanyol win or draw (1X)",
+            "disclaimer": "Corners/cards legs are proxies until richer stats are stored. Always check live prices. Not betting advice."
+          },
+          "stats": {
+            "home": {
+              "name": "Espanyol",
+              "side": "home",
+              "record": "4-3-6",
+              "wins": 4,
+              "draws": 3,
+              "losses": 6,
+              "win_pct": 30.8,
+              "overall_form_last3": "WLL",
+              "overall_form_last3_record": "\u2014",
+              "venue_form_last5": "\u2014",
+              "venue_form_record": "\u2014",
+              "venue_form_label": "Last 5 at home",
+              "l3_gf": null,
+              "l3_ga": null,
+              "l3_cs": null,
+              "venue_l5_gf": null,
+              "venue_l5_ga": null,
+              "venue_l5_cs": null,
+              "overall3_matches": [],
+              "venue_matches": [],
+              "position": null,
+              "position_label": null,
+              "streaks": {},
+              "streaks_venue": {},
+              "flags": [],
+              "btts_last3": null,
+              "btts_last5": null,
+              "btts_last10": null,
+              "btts_venue_last5": null,
+              "note": ""
+            },
+            "away": {
+              "name": "Getafe",
+              "side": "away",
+              "record": "3-3-7",
+              "wins": 3,
+              "draws": 3,
+              "losses": 7,
+              "win_pct": 23.1,
+              "overall_form_last3": "LLW",
+              "overall_form_last3_record": "1-0-2",
+              "venue_form_last5": "LLLLL",
+              "venue_form_record": "0-0-5",
+              "venue_form_label": "Last 5 away",
+              "l3_gf": 3,
+              "l3_ga": 6,
+              "l3_cs": 0,
+              "venue_l5_gf": 0,
+              "venue_l5_ga": 11,
+              "venue_l5_cs": 0,
+              "overall3_matches": [
+                {
+                  "date": "2026-11-22",
+                  "venue": "H",
+                  "opponent": "Ath Madrid",
+                  "gf": 0,
+                  "ga": 3,
+                  "ft": "0-3",
+                  "result": "L",
+                  "league": "La Liga",
+                  "red_cards": 1,
+                  "penalties": null,
+                  "opp_strength": "top",
+                  "opp_label": "vs stronger side"
+                },
+                {
+                  "date": "2026-11-08",
+                  "venue": "A",
+                  "opponent": "Villarreal",
+                  "gf": 0,
+                  "ga": 2,
+                  "ft": "0-2",
+                  "result": "L",
+                  "league": "La Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-01",
+                  "venue": "H",
+                  "opponent": "Sevilla",
+                  "gf": 3,
+                  "ga": 1,
+                  "ft": "3-1",
+                  "result": "W",
+                  "league": "La Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "venue_matches": [
+                {
+                  "date": "2026-11-08",
+                  "venue": "A",
+                  "opponent": "Villarreal",
+                  "gf": 0,
+                  "ga": 2,
+                  "ft": "0-2",
+                  "result": "L",
+                  "league": "La Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-25",
+                  "venue": "A",
+                  "opponent": "Ath Bilbao",
+                  "gf": 0,
+                  "ga": 4,
+                  "ft": "0-4",
+                  "result": "L",
+                  "league": "La Liga",
+                  "red_cards": 1,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-10",
+                  "venue": "A",
+                  "opponent": "Barcelona",
+                  "gf": 0,
+                  "ga": 3,
+                  "ft": "0-3",
+                  "result": "L",
+                  "league": "La Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "top",
+                  "opp_label": "vs stronger side"
+                },
+                {
+                  "date": "2026-09-17",
+                  "venue": "A",
+                  "opponent": "Betis",
+                  "gf": 0,
+                  "ga": 1,
+                  "ft": "0-1",
+                  "result": "L",
+                  "league": "La Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-08-31",
+                  "venue": "A",
+                  "opponent": "Osasuna",
+                  "gf": 0,
+                  "ga": 1,
+                  "ft": "0-1",
+                  "result": "L",
+                  "league": "La Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                }
+              ],
+              "position": 15,
+              "position_label": "15/20",
+              "streaks": {
+                "unbeaten": 0,
+                "wins": 0,
+                "clean_sheets": 0,
+                "scoring": 0,
+                "winless": 2
+              },
+              "streaks_venue": {
+                "unbeaten": 0,
+                "wins": 0,
+                "clean_sheets": 0,
+                "scoring": 0,
+                "winless": 8
+              },
+              "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 4,
+                "pct": 40,
+                "label": "4/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 0,
+                "pct": 0,
+                "label": "0/5"
+              },
+              "note": "",
+              "position_band": "mid"
+            },
+            "h2h": {
+              "n": 0,
+              "record": "0-0-0",
+              "chars": "",
+              "label": "H2H (from Espanyol view)",
+              "matches": []
+            },
+            "is_derby": false
+          },
+          "tippable": true,
+          "tips": [
+            {
+              "bot": "FormFox",
+              "pick": "home",
+              "pick_label": "Espanyol win",
+              "conf": 66,
+              "odds": 2.5,
+              "probs": {
+                "home": 0.491,
+                "draw": 0.246,
+                "away": 0.264
+              },
+              "reason": "FormFox (form/season) leans Espanyol win in Espanyol vs Getafe. Espanyol last 5 overall: WDWLL (2-1-2 in that run). Getafe last 5 overall: LLLLL (0-0-5). Espanyol season record is 4-3-6 (wins-draws-losses overall), 31% wins, 1.15 pts/game. Getafe season record is 3-3-7 (W-D-L overall), 23% wins, 0.92 pts/game. Recent form edges toward Espanyol in La Liga (price about 2.50). Confidence 66%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "HomeStrong",
+              "pick": "home",
+              "pick_label": "Espanyol win",
+              "conf": 67,
+              "odds": 2.5,
+              "probs": {
+                "home": 0.523,
+                "draw": 0.235,
+                "away": 0.242
+              },
+              "reason": "HomeStrong (home specialist) backs Espanyol win. Espanyol last 5 overall: WDWLL (2-1-2 in that run). Getafe last 5 overall: LLLLL (0-0-5). Espanyol season record is 4-3-6 (wins-draws-losses overall), 31% wins, 1.15 pts/game. Getafe season record is 3-3-7 (W-D-L overall), 23% wins, 0.92 pts/game. Recent form edges toward Espanyol in La Liga (price about 2.50). Confidence 67%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "AwayHunter",
+              "pick": "home",
+              "pick_label": "Espanyol win",
+              "conf": 62,
+              "odds": 2.5,
+              "probs": {
+                "home": 0.425,
+                "draw": 0.275,
+                "away": 0.301
+              },
+              "reason": "AwayHunter (away specialist) lands on Espanyol win. Espanyol last 5 overall: WDWLL (2-1-2 in that run). Getafe last 5 overall: LLLLL (0-0-5). Espanyol season record is 4-3-6 (wins-draws-losses overall), 31% wins, 1.15 pts/game. Getafe season record is 3-3-7 (W-D-L overall), 23% wins, 0.92 pts/game. Recent form edges toward Espanyol in La Liga (price about 2.50). Confidence 62%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "TrendSpotter",
+              "pick": "home",
+              "pick_label": "Espanyol win",
+              "conf": 65,
+              "odds": 2.5,
+              "probs": {
+                "home": 0.474,
+                "draw": 0.261,
+                "away": 0.264
+              },
+              "reason": "TrendSpotter (momentum/value) selects Espanyol win. Espanyol last 5 overall: WDWLL (2-1-2 in that run). Getafe last 5 overall: LLLLL (0-0-5). Espanyol season record is 4-3-6 (wins-draws-losses overall), 31% wins, 1.15 pts/game. Getafe season record is 3-3-7 (W-D-L overall), 23% wins, 0.92 pts/game. Recent form edges toward Espanyol in La Liga (price about 2.50). Confidence 65%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "GoalsGuru",
+              "pick": "over25_no",
+              "pick_label": "Over 2.5: No",
+              "market": "Over 2.5 goals",
+              "selection": "No",
+              "over25": "No",
+              "over25_pct": 73,
+              "over25_prob": 0.405,
+              "btts": "No",
+              "btts_pct": 65,
+              "exp_goals": 2.3,
+              "conf": 73,
+              "odds": null,
+              "probs": {},
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~2.30 goals: home attack 1.2 vs away defence 2.2, away attack 0.0 vs home defence 1.2. Over 2.5: No (73%, model 41%). BTTS lean No (65%) \u2014 home BTTS \u2014, away BTTS 4/10 (40%).",
+              "kind": "goals",
+              "stars": 0
+            }
+          ]
+        }
+      ],
+      "tipped_count": 1
+    },
+    {
+      "name": "Serie A",
+      "code": "ita.1",
+      "region": "Europe",
+      "category": "europe",
+      "priority": 21,
+      "matches": [
+        {
+          "id": "401875095",
+          "name": "Lecce vs Atalanta",
+          "kickoff": "17:30",
+          "kickoff_iso": "2026-11-30T17:30Z",
+          "status": "pre",
+          "venue": "Via Del Mare",
+          "home": {
+            "name": "Lecce",
+            "short": "LEC",
+            "id": "113",
+            "record": "3-1-8",
+            "form": "LDLLL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Atalanta",
+            "short": "ATA",
+            "id": "105",
+            "record": "4-3-5",
+            "form": "WDWDL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 2.5,
+            "draw": 3.75,
+            "away": 2.9
+          },
+          "consensus": {
+            "pick": "away",
+            "pick_label": "Atalanta win",
+            "bot_count": 4,
+            "avg_conf": 63.8,
+            "strength": "strong",
+            "odds_est": false,
+            "bots": [
+              "FormFox",
+              "HomeStrong",
+              "AwayHunter",
+              "TrendSpotter"
+            ],
+            "odds": 2.9,
+            "tippable": true
+          },
+          "bet_builder": {
+            "legs": [
+              {
+                "market": "Match result",
+                "selection": "Atalanta to win",
+                "note": "Consensus 1X2"
+              },
+              {
+                "market": "Both teams to score",
+                "selection": "No",
+                "note": "One side looks weaker going forward"
+              },
+              {
+                "market": "Total goals",
+                "selection": "Under 2.5",
+                "note": "Tighter total expected"
+              },
+              {
+                "market": "Total corners",
+                "selection": "Under 10.5",
+                "note": "Proxy only \u2014 free feed has no corner averages yet"
+              },
+              {
+                "market": "Total cards",
+                "selection": "Under 4.5",
+                "note": "One-sided lean may mean fewer cards (proxy)"
+              }
+            ],
+            "scoreline": "0-2",
+            "safer_alternative": "Atalanta win or draw (X2)",
+            "disclaimer": "Corners/cards legs are proxies until richer stats are stored. Always check live prices. Not betting advice."
+          },
+          "stats": {
+            "home": {
+              "name": "Lecce",
+              "side": "home",
+              "record": "3-1-8",
+              "wins": 3,
+              "draws": 1,
+              "losses": 8,
+              "win_pct": 25.0,
+              "overall_form_last3": "LDL",
+              "overall_form_last3_record": "0-1-2",
+              "venue_form_last5": "LLLWL",
+              "venue_form_record": "1-0-4",
+              "venue_form_label": "Last 5 at home",
+              "l3_gf": 2,
+              "l3_ga": 6,
+              "l3_cs": 0,
+              "venue_l5_gf": 5,
+              "venue_l5_ga": 12,
+              "venue_l5_cs": 0,
+              "overall3_matches": [
+                {
+                  "date": "2026-11-21",
+                  "venue": "A",
+                  "opponent": "Lazio",
+                  "gf": 0,
+                  "ga": 3,
+                  "ft": "0-3",
+                  "result": "L",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-07",
+                  "venue": "A",
+                  "opponent": "Torino",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-01",
+                  "venue": "H",
+                  "opponent": "Genoa",
+                  "gf": 1,
+                  "ga": 2,
+                  "ft": "1-2",
+                  "result": "L",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                }
+              ],
+              "venue_matches": [
+                {
+                  "date": "2026-11-01",
+                  "venue": "H",
+                  "opponent": "Genoa",
+                  "gf": 1,
+                  "ga": 2,
+                  "ft": "1-2",
+                  "result": "L",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-10-25",
+                  "venue": "H",
+                  "opponent": "Juventus",
+                  "gf": 0,
+                  "ga": 2,
+                  "ft": "0-2",
+                  "result": "L",
+                  "league": "Serie A",
+                  "red_cards": 1,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-11",
+                  "venue": "H",
+                  "opponent": "Bologna",
+                  "gf": 1,
+                  "ga": 2,
+                  "ft": "1-2",
+                  "result": "L",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-09-13",
+                  "venue": "H",
+                  "opponent": "Monza",
+                  "gf": 3,
+                  "ga": 2,
+                  "ft": "3-2",
+                  "result": "W",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-08-31",
+                  "venue": "H",
+                  "opponent": "Roma",
+                  "gf": 0,
+                  "ga": 4,
+                  "ft": "0-4",
+                  "result": "L",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "top",
+                  "opp_label": "vs stronger side"
+                }
+              ],
+              "position": 15,
+              "position_label": "15/20",
+              "streaks": {
+                "unbeaten": 0,
+                "wins": 0,
+                "clean_sheets": 0,
+                "scoring": 0,
+                "winless": 5
+              },
+              "streaks_venue": {
+                "unbeaten": 0,
+                "wins": 0,
+                "clean_sheets": 0,
+                "scoring": 1,
+                "winless": 3
+              },
+              "flags": [
+                "Winless in last 5 overall"
+              ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 5,
+                "pct": 50,
+                "label": "5/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "note": "",
+              "position_band": "mid"
+            },
+            "away": {
+              "name": "Atalanta",
+              "side": "away",
+              "record": "4-3-5",
+              "wins": 4,
+              "draws": 3,
+              "losses": 5,
+              "win_pct": 33.3,
+              "overall_form_last3": "DWL",
+              "overall_form_last3_record": "1-1-1",
+              "venue_form_last5": "WDLLL",
+              "venue_form_record": "1-1-3",
+              "venue_form_label": "Last 5 away",
+              "l3_gf": 5,
+              "l3_ga": 7,
+              "l3_cs": 1,
+              "venue_l5_gf": 6,
+              "venue_l5_ga": 9,
+              "venue_l5_cs": 1,
+              "overall3_matches": [
+                {
+                  "date": "2026-11-22",
+                  "venue": "H",
+                  "opponent": "Inter",
+                  "gf": 4,
+                  "ga": 4,
+                  "ft": "4-4",
+                  "result": "D",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "top",
+                  "opp_label": "vs stronger side"
+                },
+                {
+                  "date": "2026-11-08",
+                  "venue": "A",
+                  "opponent": "Monza",
+                  "gf": 1,
+                  "ga": 0,
+                  "ft": "1-0",
+                  "result": "W",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-11-02",
+                  "venue": "H",
+                  "opponent": "Parma",
+                  "gf": 0,
+                  "ga": 3,
+                  "ft": "0-3",
+                  "result": "L",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                }
+              ],
+              "venue_matches": [
+                {
+                  "date": "2026-11-08",
+                  "venue": "A",
+                  "opponent": "Monza",
+                  "gf": 1,
+                  "ga": 0,
+                  "ft": "1-0",
+                  "result": "W",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-10-29",
+                  "venue": "A",
+                  "opponent": "Fiorentina",
+                  "gf": 2,
+                  "ga": 2,
+                  "ft": "2-2",
+                  "result": "D",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-10-18",
+                  "venue": "A",
+                  "opponent": "Milan",
+                  "gf": 2,
+                  "ga": 3,
+                  "ft": "2-3",
+                  "result": "L",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "top",
+                  "opp_label": "vs stronger side"
+                },
+                {
+                  "date": "2026-09-20",
+                  "venue": "A",
+                  "opponent": "Juventus",
+                  "gf": 0,
+                  "ga": 2,
+                  "ft": "0-2",
+                  "result": "L",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-09-05",
+                  "venue": "A",
+                  "opponent": "Roma",
+                  "gf": 1,
+                  "ga": 2,
+                  "ft": "1-2",
+                  "result": "L",
+                  "league": "Serie A",
+                  "red_cards": 1,
+                  "penalties": null,
+                  "opp_strength": "top",
+                  "opp_label": "vs stronger side"
+                }
+              ],
+              "position": 12,
+              "position_label": "12/20",
+              "streaks": {
+                "unbeaten": 2,
+                "wins": 0,
+                "clean_sheets": 0,
+                "scoring": 2,
+                "winless": 1
+              },
+              "streaks_venue": {
+                "unbeaten": 2,
+                "wins": 1,
+                "clean_sheets": 1,
+                "scoring": 3,
+                "winless": 0
+              },
+              "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 7,
+                "pct": 70,
+                "label": "7/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "note": "",
+              "position_band": "mid"
+            },
+            "h2h": {
+              "n": 2,
+              "record": "0-0-2",
+              "chars": "LL",
+              "label": "H2H (from Lecce view)",
+              "matches": [
+                {
+                  "date": "2026-04-06",
+                  "venue": "H",
+                  "opponent": "Atalanta",
+                  "gf": 0,
+                  "ga": 3,
+                  "ft": "0-3",
+                  "result": "L",
+                  "league": "Serie A",
+                  "home_name": "Lecce",
+                  "away_name": "Atalanta",
+                  "score_home": 0,
+                  "score_away": 3
+                },
+                {
+                  "date": "2025-09-14",
+                  "venue": "A",
+                  "opponent": "Atalanta",
+                  "gf": 1,
+                  "ga": 4,
+                  "ft": "1-4",
+                  "result": "L",
+                  "league": "Serie A",
+                  "home_name": "Atalanta",
+                  "away_name": "Lecce",
+                  "score_home": 4,
+                  "score_away": 1
+                }
+              ]
+            },
+            "is_derby": false
+          },
+          "tippable": true,
+          "tips": [
+            {
+              "bot": "FormFox",
+              "pick": "away",
+              "pick_label": "Atalanta win",
+              "conf": 64,
+              "odds": 2.9,
+              "probs": {
+                "home": 0.278,
+                "draw": 0.261,
+                "away": 0.461
+              },
+              "reason": "FormFox (form/season) leans Atalanta win in Lecce vs Atalanta. Lecce last 5 overall: LLLWL (1-0-4 in that run). Atalanta last 5 overall: WDLLL (1-1-3). Lecce season record is 3-1-8 (wins-draws-losses overall), 25% wins, 0.83 pts/game. Atalanta season record is 4-3-5 (W-D-L overall), 33% wins, 1.25 pts/game. Recent form edges toward Atalanta away from home (price about 2.90). H2H last 2 (mild factor only): LL from Lecce's view \u2014 form still leads. Confidence 64%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "HomeStrong",
+              "pick": "away",
+              "pick_label": "Atalanta win",
+              "conf": 63,
+              "odds": 2.9,
+              "probs": {
+                "home": 0.26,
+                "draw": 0.295,
+                "away": 0.445
+              },
+              "reason": "HomeStrong (home specialist) backs Atalanta win. Lecce last 5 overall: LLLWL (1-0-4 in that run). Atalanta last 5 overall: WDLLL (1-1-3). Lecce season record is 3-1-8 (wins-draws-losses overall), 25% wins, 0.83 pts/game. Atalanta season record is 4-3-5 (W-D-L overall), 33% wins, 1.25 pts/game. Recent form edges toward Atalanta away from home (price about 2.90). H2H last 2 (mild factor only): LL from Lecce's view \u2014 form still leads. Confidence 63%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "AwayHunter",
+              "pick": "away",
+              "pick_label": "Atalanta win",
+              "conf": 65,
+              "odds": 2.9,
+              "probs": {
+                "home": 0.235,
+                "draw": 0.277,
+                "away": 0.488
+              },
+              "reason": "AwayHunter (away specialist) lands on Atalanta win. Lecce last 5 overall: LLLWL (1-0-4 in that run). Atalanta last 5 overall: WDLLL (1-1-3). Lecce season record is 3-1-8 (wins-draws-losses overall), 25% wins, 0.83 pts/game. Atalanta season record is 4-3-5 (W-D-L overall), 33% wins, 1.25 pts/game. Recent form edges toward Atalanta away from home (price about 2.90). H2H last 2 (mild factor only): LL from Lecce's view \u2014 form still leads. Confidence 65%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "TrendSpotter",
+              "pick": "away",
+              "pick_label": "Atalanta win",
+              "conf": 63,
+              "odds": 2.9,
+              "probs": {
+                "home": 0.263,
+                "draw": 0.301,
+                "away": 0.436
+              },
+              "reason": "TrendSpotter (momentum/value) selects Atalanta win. Lecce last 5 overall: LLLWL (1-0-4 in that run). Atalanta last 5 overall: WDLLL (1-1-3). Lecce season record is 3-1-8 (wins-draws-losses overall), 25% wins, 0.83 pts/game. Atalanta season record is 4-3-5 (W-D-L overall), 33% wins, 1.25 pts/game. Recent form edges toward Atalanta away from home (price about 2.90). H2H last 2 (mild factor only): LL from Lecce's view \u2014 form still leads. Confidence 63%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "GoalsGuru",
+              "pick": "over25_yes",
+              "pick_label": "Over 2.5: Yes",
+              "market": "Over 2.5 goals",
+              "selection": "Yes",
+              "over25": "Yes",
+              "over25_pct": 79,
+              "over25_prob": 0.764,
+              "btts": "Yes",
+              "btts_pct": 57,
+              "exp_goals": 3.26,
+              "conf": 79,
+              "odds": null,
+              "probs": {},
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~3.26 goals: home attack 1.0 vs away defence 1.8, away attack 1.2 vs home defence 2.4. Over 2.5: Yes (79%, model 76%). BTTS lean Yes (57%) \u2014 home BTTS 5/10 (50%), away BTTS 7/10 (70%).",
+              "kind": "goals",
+              "stars": 0
+            }
+          ]
+        },
+        {
+          "id": "401875019",
+          "name": "Cagliari vs AC Milan",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-11-30T19:45Z",
+          "status": "pre",
+          "venue": "Unipol Domus",
+          "home": {
+            "name": "Cagliari",
+            "short": "CAG",
+            "id": "2925",
+            "record": "5-1-6",
+            "form": "LWLLL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "AC Milan",
+            "short": "MIL",
+            "id": "103",
+            "record": "8-3-1",
+            "form": "WWWLW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 2.5,
+            "draw": 3.75,
+            "away": 2.9
+          },
+          "consensus": {
+            "pick": "away",
+            "pick_label": "AC Milan win",
+            "bot_count": 4,
+            "avg_conf": 66.2,
+            "strength": "strong",
+            "odds_est": false,
+            "bots": [
+              "FormFox",
+              "HomeStrong",
+              "AwayHunter",
+              "TrendSpotter"
+            ],
+            "odds": 2.9,
+            "tippable": true
+          },
+          "bet_builder": {
+            "legs": [
+              {
+                "market": "Match result",
+                "selection": "AC Milan to win",
+                "note": "Consensus 1X2"
+              },
+              {
+                "market": "Both teams to score",
+                "selection": "Yes",
+                "note": "Both sides show enough attacking form proxy"
+              },
+              {
+                "market": "Total goals",
+                "selection": "Over 2.5",
+                "note": "Open-game lean from combined form"
+              },
+              {
+                "market": "Total corners",
+                "selection": "Over 9.5",
+                "note": "Proxy only \u2014 free feed has no corner averages yet"
+              },
+              {
+                "market": "Total cards",
+                "selection": "Under 4.5",
+                "note": "One-sided lean may mean fewer cards (proxy)"
+              }
+            ],
+            "scoreline": "1-2",
+            "safer_alternative": "AC Milan win or draw (X2)",
+            "disclaimer": "Corners/cards legs are proxies until richer stats are stored. Always check live prices. Not betting advice."
+          },
+          "stats": {
+            "home": {
+              "name": "Cagliari",
+              "side": "home",
+              "record": "5-1-6",
+              "wins": 5,
+              "draws": 1,
+              "losses": 6,
+              "win_pct": 41.7,
+              "overall_form_last3": "LWL",
+              "overall_form_last3_record": "1-0-2",
+              "venue_form_last5": "WLDWL",
+              "venue_form_record": "2-1-2",
+              "venue_form_label": "Last 5 at home",
+              "l3_gf": 2,
+              "l3_ga": 4,
+              "l3_cs": 1,
+              "venue_l5_gf": 3,
+              "venue_l5_ga": 4,
+              "venue_l5_cs": 2,
+              "overall3_matches": [
+                {
+                  "date": "2026-11-21",
+                  "venue": "A",
+                  "opponent": "Como",
+                  "gf": 0,
+                  "ga": 2,
+                  "ft": "0-2",
+                  "result": "L",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "top",
+                  "opp_label": "vs stronger side"
+                },
+                {
+                  "date": "2026-11-07",
+                  "venue": "H",
+                  "opponent": "Frosinone",
+                  "gf": 1,
+                  "ga": 0,
+                  "ft": "1-0",
+                  "result": "W",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-01",
+                  "venue": "A",
+                  "opponent": "Lazio",
+                  "gf": 1,
+                  "ga": 2,
+                  "ft": "1-2",
+                  "result": "L",
+                  "league": "Serie A",
+                  "red_cards": 1,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "venue_matches": [
+                {
+                  "date": "2026-11-07",
+                  "venue": "H",
+                  "opponent": "Frosinone",
+                  "gf": 1,
+                  "ga": 0,
+                  "ft": "1-0",
+                  "result": "W",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-24",
+                  "venue": "H",
+                  "opponent": "Bologna",
+                  "gf": 0,
+                  "ga": 2,
+                  "ft": "0-2",
+                  "result": "L",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-11",
+                  "venue": "H",
+                  "opponent": "Juventus",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-09-07",
+                  "venue": "H",
+                  "opponent": "Lecce",
+                  "gf": 1,
+                  "ga": 0,
+                  "ft": "1-0",
+                  "result": "W",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-08-30",
+                  "venue": "H",
+                  "opponent": "Inter",
+                  "gf": 0,
+                  "ga": 1,
+                  "ft": "0-1",
+                  "result": "L",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "top",
+                  "opp_label": "vs stronger side"
+                }
+              ],
+              "position": 11,
+              "position_label": "11/20",
+              "streaks": {
+                "unbeaten": 0,
+                "wins": 0,
+                "clean_sheets": 0,
+                "scoring": 0,
+                "winless": 1
+              },
+              "streaks_venue": {
+                "unbeaten": 1,
+                "wins": 1,
+                "clean_sheets": 1,
+                "scoring": 1,
+                "winless": 0
+              },
+              "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 4,
+                "pct": 40,
+                "label": "4/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 1,
+                "pct": 20,
+                "label": "1/5"
+              },
+              "note": "",
+              "position_band": "mid"
+            },
+            "away": {
+              "name": "AC Milan",
+              "side": "away",
+              "record": "8-3-1",
+              "wins": 8,
+              "draws": 3,
+              "losses": 1,
+              "win_pct": 66.7,
+              "overall_form_last3": "WWW",
+              "overall_form_last3_record": "3-0-0",
+              "venue_form_last5": "WWDDD",
+              "venue_form_record": "2-3-0",
+              "venue_form_label": "Last 5 away",
+              "l3_gf": 10,
+              "l3_ga": 3,
+              "l3_cs": 0,
+              "venue_l5_gf": 8,
+              "venue_l5_ga": 5,
+              "venue_l5_cs": 1,
+              "overall3_matches": [
+                {
+                  "date": "2026-11-22",
+                  "venue": "H",
+                  "opponent": "Frosinone",
+                  "gf": 5,
+                  "ga": 1,
+                  "ft": "5-1",
+                  "result": "W",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-08",
+                  "venue": "A",
+                  "opponent": "Genoa",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-10-31",
+                  "venue": "H",
+                  "opponent": "Inter",
+                  "gf": 3,
+                  "ga": 1,
+                  "ft": "3-1",
+                  "result": "W",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "top",
+                  "opp_label": "vs stronger side"
+                }
+              ],
+              "venue_matches": [
+                {
+                  "date": "2026-11-08",
+                  "venue": "A",
+                  "opponent": "Genoa",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-10-25",
+                  "venue": "A",
+                  "opponent": "Udinese",
+                  "gf": 2,
+                  "ga": 0,
+                  "ft": "2-0",
+                  "result": "W",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-10-11",
+                  "venue": "A",
+                  "opponent": "Sassuolo",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-09-12",
+                  "venue": "A",
+                  "opponent": "Lazio",
+                  "gf": 2,
+                  "ga": 2,
+                  "ft": "2-2",
+                  "result": "D",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-09-06",
+                  "venue": "A",
+                  "opponent": "Juventus",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "Serie A",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "position": 4,
+              "position_label": "4/20",
+              "streaks": {
+                "unbeaten": 3,
+                "wins": 3,
+                "clean_sheets": 0,
+                "scoring": 15,
+                "winless": 0
+              },
+              "streaks_venue": {
+                "unbeaten": 7,
+                "wins": 2,
+                "clean_sheets": 0,
+                "scoring": 7,
+                "winless": 0
+              },
+              "flags": [
+                "Unbeaten in last 7 away"
+              ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 3,
+                "pct": 100,
+                "label": "3/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 8,
+                "pct": 80,
+                "label": "8/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
+              "note": "",
+              "position_band": "top"
+            },
+            "h2h": {
+              "n": 2,
+              "record": "1-0-1",
+              "chars": "WL",
+              "label": "H2H (from Cagliari view)",
+              "matches": [
+                {
+                  "date": "2026-05-24",
+                  "venue": "A",
+                  "opponent": "Milan",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "Serie A",
+                  "home_name": "Milan",
+                  "away_name": "Cagliari",
+                  "score_home": 1,
+                  "score_away": 2
+                },
+                {
+                  "date": "2026-01-02",
+                  "venue": "H",
+                  "opponent": "Milan",
+                  "gf": 0,
+                  "ga": 1,
+                  "ft": "0-1",
+                  "result": "L",
+                  "league": "Serie A",
+                  "home_name": "Cagliari",
+                  "away_name": "Milan",
+                  "score_home": 0,
+                  "score_away": 1
+                }
+              ]
+            },
+            "is_derby": false
+          },
+          "tippable": true,
+          "tips": [
+            {
+              "bot": "FormFox",
+              "pick": "away",
+              "pick_label": "AC Milan win",
+              "conf": 66,
+              "odds": 2.9,
+              "probs": {
+                "home": 0.295,
+                "draw": 0.206,
+                "away": 0.499
+              },
+              "reason": "FormFox (form/season) leans AC Milan win in Cagliari vs AC Milan. Cagliari last 5 overall: WLDWL (2-1-2 in that run). AC Milan last 5 overall: WWDDD (2-3-0, unbeaten). Cagliari season record is 5-1-6 (wins-draws-losses overall), 42% wins, 1.33 pts/game. AC Milan season record is 8-3-1 (W-D-L overall), 67% wins, 2.25 pts/game. Recent form edges toward AC Milan away from home (price about 2.90). H2H last 2 (mild factor only): WL from Cagliari's view \u2014 form still leads. Confidence 66%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "HomeStrong",
+              "pick": "away",
+              "pick_label": "AC Milan win",
+              "conf": 66,
+              "odds": 2.9,
+              "probs": {
+                "home": 0.291,
+                "draw": 0.216,
+                "away": 0.493
+              },
+              "reason": "HomeStrong (home specialist) backs AC Milan win. Cagliari last 5 overall: WLDWL (2-1-2 in that run). AC Milan last 5 overall: WWDDD (2-3-0, unbeaten). Cagliari season record is 5-1-6 (wins-draws-losses overall), 42% wins, 1.33 pts/game. AC Milan season record is 8-3-1 (W-D-L overall), 67% wins, 2.25 pts/game. Recent form edges toward AC Milan away from home (price about 2.90). H2H last 2 (mild factor only): WL from Cagliari's view \u2014 form still leads. Confidence 66%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "AwayHunter",
+              "pick": "away",
+              "pick_label": "AC Milan win",
+              "conf": 68,
+              "odds": 2.9,
+              "probs": {
+                "home": 0.263,
+                "draw": 0.205,
+                "away": 0.532
+              },
+              "reason": "AwayHunter (away specialist) lands on AC Milan win. Cagliari last 5 overall: WLDWL (2-1-2 in that run). AC Milan last 5 overall: WWDDD (2-3-0, unbeaten). Cagliari season record is 5-1-6 (wins-draws-losses overall), 42% wins, 1.33 pts/game. AC Milan season record is 8-3-1 (W-D-L overall), 67% wins, 2.25 pts/game. Recent form edges toward AC Milan away from home (price about 2.90). H2H last 2 (mild factor only): WL from Cagliari's view \u2014 form still leads. Confidence 68%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "TrendSpotter",
+              "pick": "away",
+              "pick_label": "AC Milan win",
+              "conf": 65,
+              "odds": 2.9,
+              "probs": {
+                "home": 0.303,
+                "draw": 0.218,
+                "away": 0.478
+              },
+              "reason": "TrendSpotter (momentum/value) selects AC Milan win. Cagliari last 5 overall: WLDWL (2-1-2 in that run). AC Milan last 5 overall: WWDDD (2-3-0, unbeaten). Cagliari season record is 5-1-6 (wins-draws-losses overall), 42% wins, 1.33 pts/game. AC Milan season record is 8-3-1 (W-D-L overall), 67% wins, 2.25 pts/game. Recent form edges toward AC Milan away from home (price about 2.90). H2H last 2 (mild factor only): WL from Cagliari's view \u2014 form still leads. Confidence 65%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "GoalsGuru",
+              "pick": "over25_no",
+              "pick_label": "Over 2.5: No",
+              "market": "Over 2.5 goals",
+              "selection": "No",
+              "over25": "No",
+              "over25_pct": 77,
+              "over25_prob": 0.294,
+              "btts": "Yes",
+              "btts_pct": 54,
+              "exp_goals": 1.97,
+              "conf": 77,
+              "odds": null,
+              "probs": {},
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~1.97 goals: home attack 0.6 vs away defence 1.0, away attack 1.6 vs home defence 0.8. Over 2.5: No (77%, model 29%). BTTS lean Yes (54%) \u2014 home BTTS 4/10 (40%), away BTTS 8/10 (80%).",
+              "kind": "goals",
+              "stars": 0
+            }
+          ]
+        }
+      ],
+      "tipped_count": 2
+    },
+    {
+      "name": "Primeira Liga",
+      "code": "por.1",
+      "region": "Europe",
+      "category": "europe",
+      "priority": 25,
+      "matches": [
+        {
+          "id": "401885386",
+          "name": "Benfica vs FC Famalicao",
+          "kickoff": "20:15",
+          "kickoff_iso": "2026-11-30T20:15Z",
+          "status": "pre",
+          "venue": "Est\u00e1dio da Luz",
+          "home": {
+            "name": "Benfica",
+            "short": "SLB",
+            "id": "1929",
+            "record": "9-1-1",
+            "form": "LWWWW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "FC Famalicao",
+            "short": "FCF",
+            "id": "12698",
+            "record": "3-4-4",
+            "form": "WLWLL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 2.5,
+            "draw": 7.5,
+            "away": 2.9
+          },
+          "consensus": {
+            "pick": "home",
+            "pick_label": "Benfica win",
+            "bot_count": 4,
+            "avg_conf": 67.5,
+            "strength": "strong",
+            "odds_est": false,
+            "bots": [
+              "FormFox",
+              "HomeStrong",
+              "AwayHunter",
+              "TrendSpotter"
+            ],
+            "odds": 2.5,
+            "tippable": true
+          },
+          "bet_builder": {
+            "legs": [
+              {
+                "market": "Match result",
+                "selection": "Benfica to win",
+                "note": "Consensus 1X2"
+              },
+              {
+                "market": "Both teams to score",
+                "selection": "Yes",
+                "note": "Both sides show enough attacking form proxy"
+              },
+              {
+                "market": "Total goals",
+                "selection": "Over 2.5",
+                "note": "Open-game lean from combined form"
+              },
+              {
+                "market": "Total corners",
+                "selection": "Over 9.5",
+                "note": "Proxy only \u2014 free feed has no corner averages yet"
+              },
+              {
+                "market": "Total cards",
+                "selection": "Under 4.5",
+                "note": "One-sided lean may mean fewer cards (proxy)"
+              }
+            ],
+            "scoreline": "2-1",
+            "safer_alternative": "Benfica win or draw (1X)",
+            "disclaimer": "Corners/cards legs are proxies until richer stats are stored. Always check live prices. Not betting advice."
+          },
+          "stats": {
+            "home": {
+              "name": "Benfica",
+              "side": "home",
+              "record": "9-1-1",
+              "wins": 9,
+              "draws": 1,
+              "losses": 1,
+              "win_pct": 81.8,
+              "overall_form_last3": "WWW",
+              "overall_form_last3_record": "3-0-0",
+              "venue_form_last5": "WWWWD",
+              "venue_form_record": "4-1-0",
+              "venue_form_label": "Last 5 at home",
+              "l3_gf": 6,
+              "l3_ga": 3,
+              "l3_cs": 1,
+              "venue_l5_gf": 10,
+              "venue_l5_ga": 4,
+              "venue_l5_cs": 2,
+              "overall3_matches": [
+                {
+                  "date": "2026-11-08",
+                  "venue": "A",
+                  "opponent": "Estrela",
+                  "gf": 3,
+                  "ga": 2,
+                  "ft": "3-2",
+                  "result": "W",
+                  "league": "Primeira Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-11-02",
+                  "venue": "H",
+                  "opponent": "Alverca",
+                  "gf": 1,
+                  "ga": 0,
+                  "ft": "1-0",
+                  "result": "W",
+                  "league": "Primeira Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-10-26",
+                  "venue": "A",
+                  "opponent": "Santa Clara",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "Primeira Liga",
+                  "red_cards": 1,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "venue_matches": [
+                {
+                  "date": "2026-11-02",
+                  "venue": "H",
+                  "opponent": "Alverca",
+                  "gf": 1,
+                  "ga": 0,
+                  "ft": "1-0",
+                  "result": "W",
+                  "league": "Primeira Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-10-11",
+                  "venue": "H",
+                  "opponent": "Guimaraes",
+                  "gf": 2,
+                  "ga": 0,
+                  "ft": "2-0",
+                  "result": "W",
+                  "league": "Primeira Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-09-13",
+                  "venue": "H",
+                  "opponent": "Gil Vicente",
+                  "gf": 3,
+                  "ga": 1,
+                  "ft": "3-1",
+                  "result": "W",
+                  "league": "Primeira Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-08-31",
+                  "venue": "H",
+                  "opponent": "Estoril",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "Primeira Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-08-09",
+                  "venue": "H",
+                  "opponent": "Academico Viseu",
+                  "gf": 2,
+                  "ga": 2,
+                  "ft": "2-2",
+                  "result": "D",
+                  "league": "Primeira Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "position": 2,
+              "position_label": "2/18",
+              "streaks": {
+                "unbeaten": 4,
+                "wins": 4,
+                "clean_sheets": 0,
+                "scoring": 25,
+                "winless": 0
+              },
+              "streaks_venue": {
+                "unbeaten": 22,
+                "wins": 4,
+                "clean_sheets": 2,
+                "scoring": 22,
+                "winless": 0
+              },
+              "flags": [
+                "Won last 4 overall",
+                "Unbeaten in last 22 at home"
+              ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 5,
+                "pct": 50,
+                "label": "5/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "note": "",
+              "position_band": "top"
+            },
+            "away": {
+              "name": "FC Famalicao",
+              "side": "away",
+              "record": "3-4-4",
+              "wins": 3,
+              "draws": 4,
+              "losses": 4,
+              "win_pct": 27.3,
+              "overall_form_last3": "WLW",
+              "overall_form_last3_record": "2-0-1",
+              "venue_form_last5": "LWWDL",
+              "venue_form_record": "2-1-2",
+              "venue_form_label": "Last 5 away",
+              "l3_gf": 5,
+              "l3_ga": 3,
+              "l3_cs": 2,
+              "venue_l5_gf": 10,
+              "venue_l5_ga": 6,
+              "venue_l5_cs": 2,
+              "overall3_matches": [
+                {
+                  "date": "2026-11-06",
+                  "venue": "H",
+                  "opponent": "Arouca",
+                  "gf": 1,
+                  "ga": 0,
+                  "ft": "1-0",
+                  "result": "W",
+                  "league": "Primeira Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-01",
+                  "venue": "A",
+                  "opponent": "Sp Braga",
+                  "gf": 0,
+                  "ga": 3,
+                  "ft": "0-3",
+                  "result": "L",
+                  "league": "Primeira Liga",
+                  "red_cards": 1,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-25",
+                  "venue": "A",
+                  "opponent": "Rio Ave",
+                  "gf": 4,
+                  "ga": 0,
+                  "ft": "4-0",
+                  "result": "W",
+                  "league": "Primeira Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                }
+              ],
+              "venue_matches": [
+                {
+                  "date": "2026-11-01",
+                  "venue": "A",
+                  "opponent": "Sp Braga",
+                  "gf": 0,
+                  "ga": 3,
+                  "ft": "0-3",
+                  "result": "L",
+                  "league": "Primeira Liga",
+                  "red_cards": 1,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-25",
+                  "venue": "A",
+                  "opponent": "Rio Ave",
+                  "gf": 4,
+                  "ga": 0,
+                  "ft": "4-0",
+                  "result": "W",
+                  "league": "Primeira Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-09-19",
+                  "venue": "A",
+                  "opponent": "Nacional",
+                  "gf": 4,
+                  "ga": 0,
+                  "ft": "4-0",
+                  "result": "W",
+                  "league": "Primeira Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-09-05",
+                  "venue": "A",
+                  "opponent": "Estrela",
+                  "gf": 2,
+                  "ga": 2,
+                  "ft": "2-2",
+                  "result": "D",
+                  "league": "Primeira Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-08-23",
+                  "venue": "A",
+                  "opponent": "Santa Clara",
+                  "gf": 0,
+                  "ga": 1,
+                  "ft": "0-1",
+                  "result": "L",
+                  "league": "Primeira Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "position": 10,
+              "position_label": "10/18",
+              "streaks": {
+                "unbeaten": 1,
+                "wins": 1,
+                "clean_sheets": 1,
+                "scoring": 1,
+                "winless": 0
+              },
+              "streaks_venue": {
+                "unbeaten": 0,
+                "wins": 0,
+                "clean_sheets": 0,
+                "scoring": 0,
+                "winless": 1
+              },
+              "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 0,
+                "pct": 0,
+                "label": "0/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 1,
+                "pct": 20,
+                "label": "1/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 4,
+                "pct": 40,
+                "label": "4/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 1,
+                "pct": 20,
+                "label": "1/5"
+              },
+              "note": "",
+              "position_band": "mid"
+            },
+            "h2h": {
+              "n": 2,
+              "record": "1-1-0",
+              "chars": "DW",
+              "label": "H2H (from Benfica view)",
+              "matches": [
+                {
+                  "date": "2026-05-02",
+                  "venue": "A",
+                  "opponent": "Famalicao",
+                  "gf": 2,
+                  "ga": 2,
+                  "ft": "2-2",
+                  "result": "D",
+                  "league": "Primeira Liga",
+                  "home_name": "Famalicao",
+                  "away_name": "Benfica",
+                  "score_home": 2,
+                  "score_away": 2
+                },
+                {
+                  "date": "2025-12-22",
+                  "venue": "H",
+                  "opponent": "Famalicao",
+                  "gf": 1,
+                  "ga": 0,
+                  "ft": "1-0",
+                  "result": "W",
+                  "league": "Primeira Liga",
+                  "home_name": "Benfica",
+                  "away_name": "Famalicao",
+                  "score_home": 1,
+                  "score_away": 0
+                }
+              ]
+            },
+            "is_derby": false
+          },
+          "tippable": true,
+          "tips": [
+            {
+              "bot": "FormFox",
+              "pick": "home",
+              "pick_label": "Benfica win",
+              "conf": 69,
+              "odds": 2.5,
+              "probs": {
+                "home": 0.557,
+                "draw": 0.18,
+                "away": 0.263
+              },
+              "reason": "FormFox (form/season) leans Benfica win in Benfica vs FC Famalicao. Benfica last 5 overall: WWWWD (4-1-0 in that run, unbeaten). FC Famalicao last 5 overall: LWWDL (2-1-2). Benfica season record is 9-1-1 (wins-draws-losses overall), 82% wins, 2.55 pts/game. FC Famalicao season record is 3-4-4 (W-D-L overall), 27% wins, 1.18 pts/game. Recent form edges toward Benfica in Primeira Liga (price about 2.50). H2H last 2 (mild factor only): DW from Benfica's view \u2014 form still leads. Confidence 69%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "HomeStrong",
+              "pick": "home",
+              "pick_label": "Benfica win",
+              "conf": 69,
+              "odds": 2.5,
+              "probs": {
+                "home": 0.557,
+                "draw": 0.183,
+                "away": 0.26
+              },
+              "reason": "HomeStrong (home specialist) backs Benfica win. Benfica last 5 overall: WWWWD (4-1-0 in that run, unbeaten). FC Famalicao last 5 overall: LWWDL (2-1-2). Benfica season record is 9-1-1 (wins-draws-losses overall), 82% wins, 2.55 pts/game. FC Famalicao season record is 3-4-4 (W-D-L overall), 27% wins, 1.18 pts/game. Recent form edges toward Benfica in Primeira Liga (price about 2.50). H2H last 2 (mild factor only): DW from Benfica's view \u2014 form still leads. Confidence 69%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "AwayHunter",
+              "pick": "home",
+              "pick_label": "Benfica win",
+              "conf": 65,
+              "odds": 2.5,
+              "probs": {
+                "home": 0.481,
+                "draw": 0.201,
+                "away": 0.318
+              },
+              "reason": "AwayHunter (away specialist) lands on Benfica win. Benfica last 5 overall: WWWWD (4-1-0 in that run, unbeaten). FC Famalicao last 5 overall: LWWDL (2-1-2). Benfica season record is 9-1-1 (wins-draws-losses overall), 82% wins, 2.55 pts/game. FC Famalicao season record is 3-4-4 (W-D-L overall), 27% wins, 1.18 pts/game. Recent form edges toward Benfica in Primeira Liga (price about 2.50). H2H last 2 (mild factor only): DW from Benfica's view \u2014 form still leads. Confidence 65%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "TrendSpotter",
+              "pick": "home",
+              "pick_label": "Benfica win",
+              "conf": 67,
+              "odds": 2.5,
+              "probs": {
+                "home": 0.523,
+                "draw": 0.218,
+                "away": 0.259
+              },
+              "reason": "TrendSpotter (momentum/value) selects Benfica win. Benfica last 5 overall: WWWWD (4-1-0 in that run, unbeaten). FC Famalicao last 5 overall: LWWDL (2-1-2). Benfica season record is 9-1-1 (wins-draws-losses overall), 82% wins, 2.55 pts/game. FC Famalicao season record is 3-4-4 (W-D-L overall), 27% wins, 1.18 pts/game. Recent form edges toward Benfica in Primeira Liga (price about 2.50). H2H last 2 (mild factor only): DW from Benfica's view \u2014 form still leads. Confidence 67%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "GoalsGuru",
+              "pick": "over25_yes",
+              "pick_label": "Over 2.5: Yes",
+              "market": "Over 2.5 goals",
+              "selection": "Yes",
+              "over25": "Yes",
+              "over25_pct": 75,
+              "over25_prob": 0.67,
+              "btts": "Yes",
+              "btts_pct": 61,
+              "exp_goals": 3.01,
+              "conf": 75,
+              "odds": null,
+              "probs": {},
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~3.01 goals: home attack 2.0 vs away defence 1.2, away attack 2.0 vs home defence 0.8. Over 2.5: Yes (75%, model 67%). BTTS lean Yes (61%) \u2014 home BTTS 5/10 (50%), away BTTS 4/10 (40%).",
+              "kind": "goals",
+              "stars": 0
+            }
+          ]
+        },
+        {
+          "id": "401885391",
+          "name": "Casa Pia vs Braga",
+          "kickoff": "20:15",
+          "kickoff_iso": "2026-11-30T20:15Z",
+          "status": "pre",
+          "venue": "Est\u00e1dio Municipal de Rio Maior",
+          "home": {
+            "name": "Casa Pia",
+            "short": "CPAC",
+            "id": "21581",
+            "record": "2-2-7",
+            "form": "DDLWW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Braga",
+            "short": "SCB",
+            "id": "2994",
+            "record": "5-2-4",
+            "form": "WWWDW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 2.5,
+            "draw": 4.3,
+            "away": 2.9
+          },
+          "consensus": {
+            "pick": "away",
+            "pick_label": "Braga win",
+            "bot_count": 4,
+            "avg_conf": 65.0,
+            "strength": "strong",
+            "odds_est": false,
+            "bots": [
+              "FormFox",
+              "HomeStrong",
+              "AwayHunter",
+              "TrendSpotter"
+            ],
+            "odds": 2.9,
+            "tippable": true
+          },
+          "bet_builder": {
+            "legs": [
+              {
+                "market": "Match result",
+                "selection": "Braga to win",
+                "note": "Consensus 1X2"
+              },
+              {
+                "market": "Both teams to score",
+                "selection": "No",
+                "note": "One side looks weaker going forward"
+              },
+              {
+                "market": "Total goals",
+                "selection": "Under 2.5",
+                "note": "Tighter total expected"
+              },
+              {
+                "market": "Total corners",
+                "selection": "Under 10.5",
+                "note": "Proxy only \u2014 free feed has no corner averages yet"
+              },
+              {
+                "market": "Total cards",
+                "selection": "Under 4.5",
+                "note": "One-sided lean may mean fewer cards (proxy)"
+              }
+            ],
+            "scoreline": "0-2",
+            "safer_alternative": "Braga win or draw (X2)",
+            "disclaimer": "Corners/cards legs are proxies until richer stats are stored. Always check live prices. Not betting advice."
+          },
+          "stats": {
+            "home": {
+              "name": "Casa Pia",
+              "side": "home",
+              "record": "2-2-7",
+              "wins": 2,
+              "draws": 2,
+              "losses": 7,
+              "win_pct": 18.2,
+              "overall_form_last3": "DLW",
+              "overall_form_last3_record": "1-1-1",
+              "venue_form_last5": "LLLLL",
+              "venue_form_record": "0-0-5",
+              "venue_form_label": "Last 5 at home",
+              "l3_gf": 3,
+              "l3_ga": 3,
+              "l3_cs": 1,
+              "venue_l5_gf": 1,
+              "venue_l5_ga": 15,
+              "venue_l5_cs": 0,
+              "overall3_matches": [
+                {
+                  "date": "2026-11-07",
+                  "venue": "A",
+                  "opponent": "Alverca",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "Primeira Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-10-30",
+                  "venue": "H",
+                  "opponent": "Sp Lisbon",
+                  "gf": 0,
+                  "ga": 2,
+                  "ft": "0-2",
+                  "result": "L",
+                  "league": "Primeira Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "top",
+                  "opp_label": "vs stronger side"
+                },
+                {
+                  "date": "2026-10-24",
+                  "venue": "A",
+                  "opponent": "Estrela",
+                  "gf": 2,
+                  "ga": 0,
+                  "ft": "2-0",
+                  "result": "W",
+                  "league": "Primeira Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                }
+              ],
+              "venue_matches": [
+                {
+                  "date": "2026-10-30",
+                  "venue": "H",
+                  "opponent": "Sp Lisbon",
+                  "gf": 0,
+                  "ga": 2,
+                  "ft": "0-2",
+                  "result": "L",
+                  "league": "Primeira Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "top",
+                  "opp_label": "vs stronger side"
+                },
+                {
+                  "date": "2026-10-10",
+                  "venue": "H",
+                  "opponent": "Santa Clara",
+                  "gf": 0,
+                  "ga": 1,
+                  "ft": "0-1",
+                  "result": "L",
+                  "league": "Primeira Liga",
+                  "red_cards": 1,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-09-12",
+                  "venue": "H",
+                  "opponent": "Porto",
+                  "gf": 1,
+                  "ga": 4,
+                  "ft": "1-4",
+                  "result": "L",
+                  "league": "Primeira Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "top",
+                  "opp_label": "vs stronger side"
+                },
+                {
+                  "date": "2026-08-30",
+                  "venue": "H",
+                  "opponent": "Moreirense",
+                  "gf": 0,
+                  "ga": 1,
+                  "ft": "0-1",
+                  "result": "L",
+                  "league": "Primeira Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-08-17",
+                  "venue": "H",
+                  "opponent": "Benfica",
+                  "gf": 0,
+                  "ga": 7,
+                  "ft": "0-7",
+                  "result": "L",
+                  "league": "Primeira Liga",
+                  "red_cards": 1,
+                  "penalties": null,
+                  "opp_strength": "top",
+                  "opp_label": "vs stronger side"
+                }
+              ],
+              "position": 15,
+              "position_label": "15/18",
+              "streaks": {
+                "unbeaten": 1,
+                "wins": 0,
+                "clean_sheets": 0,
+                "scoring": 1,
+                "winless": 2
+              },
+              "streaks_venue": {
+                "unbeaten": 0,
+                "wins": 0,
+                "clean_sheets": 0,
+                "scoring": 0,
+                "winless": 11
+              },
+              "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 3,
+                "pct": 30,
+                "label": "3/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 1,
+                "pct": 20,
+                "label": "1/5"
+              },
+              "note": "",
+              "position_band": "bottom"
+            },
+            "away": {
+              "name": "Braga",
+              "side": "away",
+              "record": "5-2-4",
+              "wins": 5,
+              "draws": 2,
+              "losses": 4,
+              "win_pct": 45.5,
+              "overall_form_last3": "WWL",
+              "overall_form_last3_record": "2-0-1",
+              "venue_form_last5": "WLDLW",
+              "venue_form_record": "2-1-2",
+              "venue_form_label": "Last 5 away",
+              "l3_gf": 4,
+              "l3_ga": 1,
+              "l3_cs": 2,
+              "venue_l5_gf": 4,
+              "venue_l5_ga": 4,
+              "venue_l5_cs": 2,
+              "overall3_matches": [
+                {
+                  "date": "2026-11-08",
+                  "venue": "A",
+                  "opponent": "Rio Ave",
+                  "gf": 1,
+                  "ga": 0,
+                  "ft": "1-0",
+                  "result": "W",
+                  "league": "Primeira Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-11-01",
+                  "venue": "H",
+                  "opponent": "Famalicao",
+                  "gf": 3,
+                  "ga": 0,
+                  "ft": "3-0",
+                  "result": "W",
+                  "league": "Primeira Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-25",
+                  "venue": "A",
+                  "opponent": "Nacional",
+                  "gf": 0,
+                  "ga": 1,
+                  "ft": "0-1",
+                  "result": "L",
+                  "league": "Primeira Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                }
+              ],
+              "venue_matches": [
+                {
+                  "date": "2026-11-08",
+                  "venue": "A",
+                  "opponent": "Rio Ave",
+                  "gf": 1,
+                  "ga": 0,
+                  "ft": "1-0",
+                  "result": "W",
+                  "league": "Primeira Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-10-25",
+                  "venue": "A",
+                  "opponent": "Nacional",
+                  "gf": 0,
+                  "ga": 1,
+                  "ft": "0-1",
+                  "result": "L",
+                  "league": "Primeira Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-09-20",
+                  "venue": "A",
+                  "opponent": "Santa Clara",
+                  "gf": 0,
+                  "ga": 0,
+                  "ft": "0-0",
+                  "result": "D",
+                  "league": "Primeira Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-09-10",
+                  "venue": "A",
+                  "opponent": "Estrela",
+                  "gf": 1,
+                  "ga": 2,
+                  "ft": "1-2",
+                  "result": "L",
+                  "league": "Primeira Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-09-05",
+                  "venue": "A",
+                  "opponent": "Alverca",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "Primeira Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                }
+              ],
+              "position": null,
+              "position_label": null,
+              "streaks": {
+                "unbeaten": 2,
+                "wins": 2,
+                "clean_sheets": 2,
+                "scoring": 2,
+                "winless": 0
+              },
+              "streaks_venue": {
+                "unbeaten": 1,
+                "wins": 1,
+                "clean_sheets": 1,
+                "scoring": 1,
+                "winless": 0
+              },
+              "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 0,
+                "pct": 0,
+                "label": "0/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 4,
+                "pct": 40,
+                "label": "4/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
+              "note": ""
+            },
+            "h2h": {
+              "n": 2,
+              "record": "0-0-2",
+              "chars": "LL",
+              "label": "H2H (from Casa Pia view)",
+              "matches": [
+                {
+                  "date": "2026-04-23",
+                  "venue": "H",
+                  "opponent": "Sp Braga",
+                  "gf": 0,
+                  "ga": 1,
+                  "ft": "0-1",
+                  "result": "L",
+                  "league": "Primeira Liga",
+                  "home_name": "Casa Pia",
+                  "away_name": "Sp Braga",
+                  "score_home": 0,
+                  "score_away": 1
+                },
+                {
+                  "date": "2025-10-26",
+                  "venue": "A",
+                  "opponent": "Sp Braga",
+                  "gf": 0,
+                  "ga": 4,
+                  "ft": "0-4",
+                  "result": "L",
+                  "league": "Primeira Liga",
+                  "home_name": "Sp Braga",
+                  "away_name": "Casa Pia",
+                  "score_home": 4,
+                  "score_away": 0
+                }
+              ]
+            },
+            "is_derby": false
+          },
+          "tippable": true,
+          "tips": [
+            {
+              "bot": "FormFox",
+              "pick": "away",
+              "pick_label": "Braga win",
+              "conf": 65,
+              "odds": 2.9,
+              "probs": {
+                "home": 0.281,
+                "draw": 0.237,
+                "away": 0.483
+              },
+              "reason": "FormFox (form/season) leans Braga win in Casa Pia vs Braga. Casa Pia last 5 overall: LLLLL (0-0-5 in that run). Braga last 5 overall: WLDLW (2-1-2). Casa Pia season record is 2-2-7 (wins-draws-losses overall), 18% wins, 0.73 pts/game. Braga season record is 5-2-4 (W-D-L overall), 45% wins, 1.55 pts/game. Recent form edges toward Braga away from home (price about 2.90). H2H last 2 (mild factor only): LL from Casa Pia's view \u2014 form still leads. Confidence 65%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "HomeStrong",
+              "pick": "away",
+              "pick_label": "Braga win",
+              "conf": 65,
+              "odds": 2.9,
+              "probs": {
+                "home": 0.259,
+                "draw": 0.267,
+                "away": 0.474
+              },
+              "reason": "HomeStrong (home specialist) backs Braga win. Casa Pia last 5 overall: LLLLL (0-0-5 in that run). Braga last 5 overall: WLDLW (2-1-2). Casa Pia season record is 2-2-7 (wins-draws-losses overall), 18% wins, 0.73 pts/game. Braga season record is 5-2-4 (W-D-L overall), 45% wins, 1.55 pts/game. Recent form edges toward Braga away from home (price about 2.90). H2H last 2 (mild factor only): LL from Casa Pia's view \u2014 form still leads. Confidence 65%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "AwayHunter",
+              "pick": "away",
+              "pick_label": "Braga win",
+              "conf": 66,
+              "odds": 2.9,
+              "probs": {
+                "home": 0.235,
+                "draw": 0.259,
+                "away": 0.505
+              },
+              "reason": "AwayHunter (away specialist) lands on Braga win. Casa Pia last 5 overall: LLLLL (0-0-5 in that run). Braga last 5 overall: WLDLW (2-1-2). Casa Pia season record is 2-2-7 (wins-draws-losses overall), 18% wins, 0.73 pts/game. Braga season record is 5-2-4 (W-D-L overall), 45% wins, 1.55 pts/game. Recent form edges toward Braga away from home (price about 2.90). H2H last 2 (mild factor only): LL from Casa Pia's view \u2014 form still leads. Confidence 66%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "TrendSpotter",
+              "pick": "away",
+              "pick_label": "Braga win",
+              "conf": 64,
+              "odds": 2.9,
+              "probs": {
+                "home": 0.281,
+                "draw": 0.259,
+                "away": 0.46
+              },
+              "reason": "TrendSpotter (momentum/value) selects Braga win. Casa Pia last 5 overall: LLLLL (0-0-5 in that run). Braga last 5 overall: WLDLW (2-1-2). Casa Pia season record is 2-2-7 (wins-draws-losses overall), 18% wins, 0.73 pts/game. Braga season record is 5-2-4 (W-D-L overall), 45% wins, 1.55 pts/game. Recent form edges toward Braga away from home (price about 2.90). H2H last 2 (mild factor only): LL from Casa Pia's view \u2014 form still leads. Confidence 64%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "GoalsGuru",
+              "pick": "over25_no",
+              "pick_label": "Over 2.5: No",
+              "market": "Over 2.5 goals",
+              "selection": "No",
+              "over25": "No",
+              "over25_pct": 72,
+              "over25_prob": 0.433,
+              "btts": "No",
+              "btts_pct": 65,
+              "exp_goals": 2.44,
+              "conf": 72,
+              "odds": null,
+              "probs": {},
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~2.44 goals: home attack 0.2 vs away defence 0.8, away attack 0.8 vs home defence 3.0. Over 2.5: No (72%, model 43%). BTTS lean No (65%) \u2014 home BTTS 3/10 (30%), away BTTS 4/10 (40%).",
+              "kind": "goals",
+              "stars": 0
+            }
+          ]
+        }
+      ],
+      "tipped_count": 2
+    }
+  ],
+  "hot_picks": [
+    {
+      "league": "Primeira Liga",
+      "category": "europe",
+      "match": "Benfica vs FC Famalicao",
+      "kickoff": "20:15",
+      "pick": "home",
+      "pick_label": "Benfica win",
+      "bot_count": 4,
+      "avg_conf": 67.5,
+      "odds": 2.5,
+      "strength": "strong",
+      "scoreline": "2-1"
+    }
+  ],
+  "singles": [
+    {
+      "league": "Primeira Liga",
+      "category": "europe",
+      "match": "Benfica vs FC Famalicao",
+      "kickoff": "20:15",
+      "pick": "home",
+      "pick_label": "Benfica win",
+      "bot_count": 4,
+      "avg_conf": 67.5,
+      "odds": 2.5,
+      "strength": "strong",
+      "scoreline": "2-1",
+      "stake_label": "\u00a31 win",
+      "kind": "single"
+    }
+  ],
+  "doubles": [
+    {
+      "kind": "double",
+      "legs": [
+        {
+          "match": "Benfica vs FC Famalicao",
+          "league": "Primeira Liga",
+          "kickoff": "20:15",
+          "pick_label": "Benfica win",
+          "odds": 2.5,
+          "avg_conf": 67.5,
+          "bot_count": 4
+        },
+        {
+          "match": "Cagliari vs AC Milan",
+          "league": "Serie A",
+          "kickoff": "19:45",
+          "pick_label": "AC Milan win",
+          "odds": 2.9,
+          "avg_conf": 66.2,
+          "bot_count": 4
+        }
+      ],
+      "combined_odds": 7.25,
+      "avg_conf": 66.8,
+      "bot_agree": 4
+    }
+  ],
+  "trebles": [
+    {
+      "kind": "treble",
+      "legs": [
+        {
+          "match": "Benfica vs FC Famalicao",
+          "league": "Primeira Liga",
+          "kickoff": "20:15",
+          "pick_label": "Benfica win",
+          "odds": 2.5,
+          "avg_conf": 67.5,
+          "bot_count": 4
+        },
+        {
+          "match": "Espanyol vs Getafe",
+          "league": "La Liga",
+          "kickoff": "20:00",
+          "pick_label": "Espanyol win",
+          "odds": 2.5,
+          "avg_conf": 65.0,
+          "bot_count": 4
+        },
+        {
+          "match": "Casa Pia vs Braga",
+          "league": "Primeira Liga",
+          "kickoff": "20:15",
+          "pick_label": "Braga win",
+          "odds": 2.9,
+          "avg_conf": 65.0,
+          "bot_count": 4
+        }
+      ],
+      "combined_odds": 18.12,
+      "avg_conf": 65.8,
+      "bot_agree": 4,
+      "note": "Does not use both legs from today's double"
+    }
+  ],
+  "multi": {
+    "single": {
+      "league": "Primeira Liga",
+      "category": "europe",
+      "match": "Benfica vs FC Famalicao",
+      "kickoff": "20:15",
+      "pick": "home",
+      "pick_label": "Benfica win",
+      "bot_count": 4,
+      "avg_conf": 67.5,
+      "odds": 2.5,
+      "strength": "strong",
+      "scoreline": "2-1",
+      "stake_label": "\u00a31 win",
+      "kind": "single"
+    },
+    "double": {
+      "kind": "double",
+      "legs": [
+        {
+          "match": "Benfica vs FC Famalicao",
+          "league": "Primeira Liga",
+          "kickoff": "20:15",
+          "pick_label": "Benfica win",
+          "odds": 2.5,
+          "avg_conf": 67.5,
+          "bot_count": 4
+        },
+        {
+          "match": "Cagliari vs AC Milan",
+          "league": "Serie A",
+          "kickoff": "19:45",
+          "pick_label": "AC Milan win",
+          "odds": 2.9,
+          "avg_conf": 66.2,
+          "bot_count": 4
+        }
+      ],
+      "combined_odds": 7.25,
+      "avg_conf": 66.8,
+      "bot_agree": 4
+    },
+    "treble": {
+      "kind": "treble",
+      "legs": [
+        {
+          "match": "Benfica vs FC Famalicao",
+          "league": "Primeira Liga",
+          "kickoff": "20:15",
+          "pick_label": "Benfica win",
+          "odds": 2.5,
+          "avg_conf": 67.5,
+          "bot_count": 4
+        },
+        {
+          "match": "Espanyol vs Getafe",
+          "league": "La Liga",
+          "kickoff": "20:00",
+          "pick_label": "Espanyol win",
+          "odds": 2.5,
+          "avg_conf": 65.0,
+          "bot_count": 4
+        },
+        {
+          "match": "Casa Pia vs Braga",
+          "league": "Primeira Liga",
+          "kickoff": "20:15",
+          "pick_label": "Braga win",
+          "odds": 2.9,
+          "avg_conf": 65.0,
+          "bot_count": 4
+        }
+      ],
+      "combined_odds": 18.12,
+      "avg_conf": 65.8,
+      "bot_agree": 4,
+      "note": "Does not use both legs from today's double"
+    }
+  },
+  "meta": {
+    "bots": [
+      "FormFox",
+      "HomeStrong",
+      "AwayHunter",
+      "TrendSpotter",
+      "GoalsGuru"
+    ],
+    "freeze_policy": "first_write_wins",
+    "note": "4\u00d71X2 (FormFox, HomeStrong, AwayHunter, TrendSpotter) + GoalsGuru goals-only. Not betting advice."
+  },
+  "published": true
+}
