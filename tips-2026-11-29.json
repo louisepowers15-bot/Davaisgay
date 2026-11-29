@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-28T20:47:07.458730+00:00",
+  "generated_at": "2026-11-29T13:59:38.820062+00:00",
   "frozen": true,
   "leagues": [
     {
@@ -46,6 +46,7 @@
             "bot_count": 4,
             "avg_conf": 65.2,
             "strength": "strong",
+            "odds_est": false,
             "bots": [
               "FormFox",
               "HomeStrong",
@@ -240,6 +241,30 @@
                 "winless": 0
               },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 1,
+                "pct": 20,
+                "label": "1/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 4,
+                "pct": 40,
+                "label": "4/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
               "note": "",
               "position_band": "mid"
             },
@@ -397,6 +422,30 @@
               "flags": [
                 "Unbeaten in last 6 away"
               ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 1,
+                "pct": 20,
+                "label": "1/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 2,
+                "pct": 20,
+                "label": "2/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
               "note": "",
               "position_band": "top"
             },
@@ -502,16 +551,20 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "yes",
-              "pick_label": "BTTS: Yes",
-              "market": "BTTS",
+              "pick": "over25_yes",
+              "pick_label": "Over 2.5: Yes",
+              "market": "Over 2.5 goals",
               "selection": "Yes",
+              "over25": "Yes",
+              "over25_pct": 71,
+              "over25_prob": 0.541,
               "btts": "Yes",
-              "exp_goals": 2.3,
-              "conf": 57,
+              "btts_pct": 56,
+              "exp_goals": 2.6,
+              "conf": 71,
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru projects ~2.3 goals (home ~1.2 / away ~1.1 pg). Tip: BTTS \u2014 Yes. BTTS lean: Yes.",
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~2.60 goals: home attack 1.6 vs away defence 0.4, away attack 2.2 vs home defence 1.0. Over 2.5: Yes (71%, model 54%). BTTS lean Yes (56%) \u2014 home BTTS 4/10 (40%), away BTTS 2/10 (20%).",
               "kind": "goals",
               "stars": 0
             }
@@ -553,6 +606,7 @@
             "bot_count": 4,
             "avg_conf": 67.2,
             "strength": "strong",
+            "odds_est": false,
             "bots": [
               "FormFox",
               "HomeStrong",
@@ -750,6 +804,30 @@
                 "Unbeaten in last 5 at home",
                 "3 home clean sheets in a row"
               ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 0,
+                "pct": 0,
+                "label": "0/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 0,
+                "pct": 0,
+                "label": "0/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 2,
+                "pct": 20,
+                "label": "2/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 1,
+                "pct": 20,
+                "label": "1/5"
+              },
               "note": "",
               "position_band": "top"
             },
@@ -905,6 +983,30 @@
                 "winless": 1
               },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 6,
+                "pct": 60,
+                "label": "6/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
               "note": "",
               "position_band": "mid"
             },
@@ -1010,16 +1112,20 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "yes",
-              "pick_label": "BTTS: Yes",
-              "market": "BTTS",
+              "pick": "over25_yes",
+              "pick_label": "Over 2.5: Yes",
+              "market": "Over 2.5 goals",
               "selection": "Yes",
+              "over25": "Yes",
+              "over25_pct": 78,
+              "over25_prob": 0.745,
               "btts": "Yes",
-              "exp_goals": 2.2,
-              "conf": 60,
+              "btts_pct": 59,
+              "exp_goals": 3.15,
+              "conf": 78,
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru projects ~2.2 goals (home ~1.2 / away ~1.1 pg). Tip: BTTS \u2014 Yes. BTTS lean: Yes.",
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~3.15 goals: home attack 3.0 vs away defence 1.8, away attack 1.4 vs home defence 0.2. Over 2.5: Yes (78%, model 75%). BTTS lean Yes (59%) \u2014 home BTTS 2/10 (20%), away BTTS 6/10 (60%).",
               "kind": "goals",
               "stars": 0
             }
@@ -1061,6 +1167,7 @@
             "bot_count": 2,
             "avg_conf": 58.5,
             "strength": "skip",
+            "odds_est": false,
             "bots": [],
             "odds": null,
             "tippable": false
@@ -1226,6 +1333,30 @@
               "flags": [
                 "Winless in last 5 overall"
               ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 6,
+                "pct": 60,
+                "label": "6/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
               "note": "",
               "position_band": "bottom"
             },
@@ -1383,6 +1514,30 @@
               "flags": [
                 "Unbeaten in last 10 at home"
               ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 5,
+                "pct": 50,
+                "label": "5/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
               "note": "",
               "position_band": "mid"
             },
@@ -1434,6 +1589,7 @@
             "bot_count": 4,
             "avg_conf": 66.2,
             "strength": "strong",
+            "odds_est": false,
             "bots": [
               "FormFox",
               "HomeStrong",
@@ -1630,6 +1786,30 @@
               "flags": [
                 "Unbeaten in last 5 overall"
               ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 3,
+                "pct": 100,
+                "label": "3/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 6,
+                "pct": 60,
+                "label": "6/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
               "note": "",
               "position_band": "bottom"
             },
@@ -1789,6 +1969,30 @@
                 "Won last 5 overall",
                 "3 home clean sheets in a row"
               ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 1,
+                "pct": 20,
+                "label": "1/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 5,
+                "pct": 50,
+                "label": "5/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
               "note": "",
               "position_band": "mid"
             },
@@ -1894,16 +2098,20 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "yes",
-              "pick_label": "BTTS: Yes",
-              "market": "BTTS",
+              "pick": "over25_yes",
+              "pick_label": "Over 2.5: Yes",
+              "market": "Over 2.5 goals",
               "selection": "Yes",
+              "over25": "Yes",
+              "over25_pct": 80,
+              "over25_prob": 0.779,
               "btts": "Yes",
-              "exp_goals": 2.21,
-              "conf": 57,
+              "btts_pct": 64,
+              "exp_goals": 3.36,
+              "conf": 80,
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru projects ~2.2 goals (home ~1.2 / away ~1.1 pg). Tip: BTTS \u2014 Yes. BTTS lean: Yes.",
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~3.36 goals: home attack 1.4 vs away defence 2.0, away attack 1.8 vs home defence 1.6. Over 2.5: Yes (80%, model 78%). BTTS lean Yes (64%) \u2014 home BTTS 6/10 (60%), away BTTS 5/10 (50%).",
               "kind": "goals",
               "stars": 0
             }
@@ -1945,6 +2153,7 @@
             "bot_count": 2,
             "avg_conf": 59.0,
             "strength": "skip",
+            "odds_est": false,
             "bots": [],
             "odds": null,
             "tippable": false
@@ -2108,6 +2317,30 @@
                 "winless": 0
               },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 1,
+                "pct": 20,
+                "label": "1/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 3,
+                "pct": 30,
+                "label": "3/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 0,
+                "pct": 0,
+                "label": "0/5"
+              },
               "note": "",
               "position_band": "bottom"
             },
@@ -2263,6 +2496,30 @@
                 "winless": 1
               },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 0,
+                "pct": 0,
+                "label": "0/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 1,
+                "pct": 20,
+                "label": "1/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 3,
+                "pct": 30,
+                "label": "3/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 1,
+                "pct": 20,
+                "label": "1/5"
+              },
               "note": "",
               "position_band": "mid"
             },
@@ -2343,6 +2600,7 @@
             "bot_count": 4,
             "avg_conf": 68.0,
             "strength": "strong",
+            "odds_est": false,
             "bots": [
               "FormFox",
               "HomeStrong",
@@ -2540,6 +2798,30 @@
                 "Unbeaten in last 6 overall",
                 "Unbeaten in last 8 at home"
               ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 1,
+                "pct": 20,
+                "label": "1/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 3,
+                "pct": 30,
+                "label": "3/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
               "note": "",
               "position_band": "top"
             },
@@ -2697,6 +2979,30 @@
               "flags": [
                 "Winless in last 10 overall"
               ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 6,
+                "pct": 60,
+                "label": "6/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
               "note": "",
               "position_band": "top"
             },
@@ -2830,16 +3136,20 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "yes",
-              "pick_label": "BTTS: Yes",
-              "market": "BTTS",
+              "pick": "over25_yes",
+              "pick_label": "Over 2.5: Yes",
+              "market": "Over 2.5 goals",
               "selection": "Yes",
+              "over25": "Yes",
+              "over25_pct": 75,
+              "over25_prob": 0.65,
               "btts": "Yes",
-              "exp_goals": 2.42,
-              "conf": 57,
+              "btts_pct": 58,
+              "exp_goals": 2.96,
+              "conf": 75,
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru projects ~2.4 goals (home ~1.2 / away ~1.1 pg). Tip: BTTS \u2014 Yes. BTTS lean: Yes.",
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~2.96 goals: home attack 2.0 vs away defence 2.6, away attack 0.8 vs home defence 0.4. Over 2.5: Yes (75%, model 65%). BTTS lean Yes (58%) \u2014 home BTTS 3/10 (30%), away BTTS 6/10 (60%).",
               "kind": "goals",
               "stars": 0
             }
@@ -2891,6 +3201,7 @@
             "bot_count": 4,
             "avg_conf": 65.8,
             "strength": "strong",
+            "odds_est": false,
             "bots": [
               "FormFox",
               "HomeStrong",
@@ -3085,6 +3396,30 @@
                 "winless": 1
               },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 3,
+                "pct": 100,
+                "label": "3/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 6,
+                "pct": 60,
+                "label": "6/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
               "note": "",
               "position_band": "mid"
             },
@@ -3240,6 +3575,30 @@
                 "winless": 9
               },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 7,
+                "pct": 70,
+                "label": "7/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
               "note": "",
               "position_band": "bottom"
             },
@@ -3316,16 +3675,20 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "yes",
-              "pick_label": "BTTS: Yes",
-              "market": "BTTS",
+              "pick": "over25_yes",
+              "pick_label": "Over 2.5: Yes",
+              "market": "Over 2.5 goals",
               "selection": "Yes",
+              "over25": "Yes",
+              "over25_pct": 75,
+              "over25_prob": 0.67,
               "btts": "Yes",
-              "exp_goals": 2.25,
-              "conf": 59,
+              "btts_pct": 66,
+              "exp_goals": 2.97,
+              "conf": 75,
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru projects ~2.2 goals (home ~1.2 / away ~1.1 pg). Tip: BTTS \u2014 Yes. BTTS lean: Yes.",
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~2.97 goals: home attack 2.2 vs away defence 2.0, away attack 0.8 vs home defence 1.0. Over 2.5: Yes (75%, model 67%). BTTS lean Yes (66%) \u2014 home BTTS 6/10 (60%), away BTTS 7/10 (70%).",
               "kind": "goals",
               "stars": 0
             }
@@ -3377,6 +3740,7 @@
             "bot_count": 4,
             "avg_conf": 67.5,
             "strength": "strong",
+            "odds_est": false,
             "bots": [
               "FormFox",
               "HomeStrong",
@@ -3445,6 +3809,10 @@
               "streaks": {},
               "streaks_venue": {},
               "flags": [],
+              "btts_last3": null,
+              "btts_last5": null,
+              "btts_last10": null,
+              "btts_venue_last5": null,
               "note": ""
             },
             "away": {
@@ -3599,6 +3967,30 @@
                 "winless": 1
               },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 5,
+                "pct": 50,
+                "label": "5/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
               "note": "",
               "position_band": "top"
             },
@@ -3675,16 +4067,20 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "yes",
-              "pick_label": "BTTS: Yes",
-              "market": "BTTS",
-              "selection": "Yes",
+              "pick": "over25_no",
+              "pick_label": "Over 2.5: No",
+              "market": "Over 2.5 goals",
+              "selection": "No",
+              "over25": "No",
+              "over25_pct": 72,
+              "over25_prob": 0.409,
               "btts": "Yes",
-              "exp_goals": 2.27,
-              "conf": 59,
+              "btts_pct": 61,
+              "exp_goals": 2.34,
+              "conf": 72,
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru projects ~2.3 goals (home ~1.2 / away ~1.1 pg). Tip: BTTS \u2014 Yes. BTTS lean: Yes.",
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~2.34 goals: home attack 1.2 vs away defence 0.8, away attack 1.4 vs home defence 1.2. Over 2.5: No (72%, model 41%). BTTS lean Yes (61%) \u2014 home BTTS \u2014, away BTTS 5/10 (50%).",
               "kind": "goals",
               "stars": 0
             }
@@ -3736,6 +4132,7 @@
             "bot_count": 3,
             "avg_conf": 60.7,
             "strength": "lean",
+            "odds_est": false,
             "bots": [
               "FormFox",
               "AwayHunter",
@@ -3929,6 +4326,30 @@
                 "winless": 7
               },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 0,
+                "pct": 0,
+                "label": "0/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 1,
+                "pct": 20,
+                "label": "1/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 3,
+                "pct": 30,
+                "label": "3/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
               "note": "",
               "position_band": "bottom"
             },
@@ -4084,6 +4505,30 @@
                 "winless": 5
               },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 5,
+                "pct": 50,
+                "label": "5/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
               "note": "",
               "position_band": "mid"
             },
@@ -4189,16 +4634,20 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "yes",
-              "pick_label": "BTTS: Yes",
-              "market": "BTTS",
+              "pick": "over25_yes",
+              "pick_label": "Over 2.5: Yes",
+              "market": "Over 2.5 goals",
               "selection": "Yes",
-              "btts": "Yes",
-              "exp_goals": 2.37,
-              "conf": 57,
+              "over25": "Yes",
+              "over25_pct": 84,
+              "over25_prob": 0.9,
+              "btts": "No",
+              "btts_pct": 57,
+              "exp_goals": 3.94,
+              "conf": 84,
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru projects ~2.4 goals (home ~1.2 / away ~1.1 pg). Tip: BTTS \u2014 Yes. BTTS lean: Yes.",
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~3.94 goals: home attack 0.6 vs away defence 3.6, away attack 1.0 vs home defence 2.6. Over 2.5: Yes (84%, model 90%). BTTS lean No (57%) \u2014 home BTTS 3/10 (30%), away BTTS 5/10 (50%).",
               "kind": "goals",
               "stars": 0
             }
@@ -4238,8 +4687,9 @@
             "pick": "away",
             "pick_label": "Barcelona win",
             "bot_count": 4,
-            "avg_conf": 69.2,
+            "avg_conf": 68.8,
             "strength": "strong",
+            "odds_est": false,
             "bots": [
               "FormFox",
               "HomeStrong",
@@ -4277,7 +4727,7 @@
                 "note": "One-sided lean may mean fewer cards (proxy)"
               }
             ],
-            "scoreline": "0-2",
+            "scoreline": "1-2",
             "safer_alternative": "Barcelona win or draw (X2)",
             "disclaimer": "Corners/cards legs are proxies until richer stats are stored. Always check live prices. Not betting advice."
           },
@@ -4290,24 +4740,174 @@
               "draws": 6,
               "losses": 4,
               "win_pct": 23.1,
-              "overall_form_last3": "WWL",
-              "overall_form_last3_record": "\u2014",
-              "venue_form_last5": "\u2014",
-              "venue_form_record": "\u2014",
+              "overall_form_last3": "LDW",
+              "overall_form_last3_record": "1-1-1",
+              "venue_form_last5": "WDDLW",
+              "venue_form_record": "2-2-1",
               "venue_form_label": "Last 5 at home",
-              "l3_gf": null,
-              "l3_ga": null,
-              "l3_cs": null,
-              "venue_l5_gf": null,
-              "venue_l5_ga": null,
-              "venue_l5_cs": null,
-              "overall3_matches": [],
-              "venue_matches": [],
+              "l3_gf": 3,
+              "l3_ga": 4,
+              "l3_cs": 1,
+              "venue_l5_gf": 7,
+              "venue_l5_ga": 5,
+              "venue_l5_cs": 0,
+              "overall3_matches": [
+                {
+                  "date": "2026-11-21",
+                  "venue": "A",
+                  "opponent": "Alaves",
+                  "gf": 1,
+                  "ga": 3,
+                  "ft": "1-3",
+                  "result": "L",
+                  "league": "La Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-11-07",
+                  "venue": "A",
+                  "opponent": "Espanol",
+                  "gf": 0,
+                  "ga": 0,
+                  "ft": "0-0",
+                  "result": "D",
+                  "league": "La Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-02",
+                  "venue": "H",
+                  "opponent": "Osasuna",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "La Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                }
+              ],
+              "venue_matches": [
+                {
+                  "date": "2026-11-02",
+                  "venue": "H",
+                  "opponent": "Osasuna",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "La Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-10-16",
+                  "venue": "H",
+                  "opponent": "Levante",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "La Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-09-20",
+                  "venue": "H",
+                  "opponent": "Betis",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "La Liga",
+                  "red_cards": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-09-16",
+                  "venue": "H",
+                  "opponent": "Sevilla",
+                  "gf": 0,
+                  "ga": 1,
+                  "ft": "0-1",
+                  "result": "L",
+                  "league": "La Liga",
+                  "red_cards": 1,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-08-30",
+                  "venue": "H",
+                  "opponent": "Valencia",
+                  "gf": 3,
+                  "ga": 1,
+                  "ft": "3-1",
+                  "result": "W",
+                  "league": "La Liga",
+                  "red_cards": 1,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
               "position": null,
               "position_label": null,
-              "streaks": {},
-              "streaks_venue": {},
+              "streaks": {
+                "unbeaten": 0,
+                "wins": 0,
+                "clean_sheets": 0,
+                "scoring": 1,
+                "winless": 2
+              },
+              "streaks_venue": {
+                "unbeaten": 3,
+                "wins": 1,
+                "clean_sheets": 0,
+                "scoring": 3,
+                "winless": 0
+              },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 7,
+                "pct": 70,
+                "label": "7/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
               "note": ""
             },
             "away": {
@@ -4465,6 +5065,30 @@
                 "Won last 4 overall",
                 "Unbeaten in last 7 away"
               ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 3,
+                "pct": 100,
+                "label": "3/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 5,
+                "pct": 100,
+                "label": "5/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 9,
+                "pct": 90,
+                "label": "9/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 5,
+                "pct": 100,
+                "label": "5/5"
+              },
               "note": "",
               "position_band": "top"
             },
@@ -4483,14 +5107,14 @@
               "bot": "FormFox",
               "pick": "away",
               "pick_label": "Barcelona win",
-              "conf": 70,
+              "conf": 69,
               "odds": 2.9,
               "probs": {
-                "home": 0.271,
+                "home": 0.277,
                 "draw": 0.155,
-                "away": 0.573
+                "away": 0.568
               },
-              "reason": "FormFox (form/season) leans Barcelona win in Deportivo vs Barcelona. Deportivo last 5 overall: LDWWL (2-1-2 in that run). Barcelona last 5 overall: WWWWW (5-0-0, unbeaten). Deportivo season record is 3-6-4 (wins-draws-losses overall), 23% wins, 1.15 pts/game. Barcelona season record is 12-0-1 (W-D-L overall), 92% wins, 2.77 pts/game. Recent form edges toward Barcelona away from home (price about 2.90). Confidence 70%.",
+              "reason": "FormFox (form/season) leans Barcelona win in Deportivo vs Barcelona. Deportivo last 5 overall: WDDLW (2-2-1 in that run). Barcelona last 5 overall: WWWWW (5-0-0, unbeaten). Deportivo season record is 3-6-4 (wins-draws-losses overall), 23% wins, 1.15 pts/game. Barcelona season record is 12-0-1 (W-D-L overall), 92% wins, 2.77 pts/game. Recent form edges toward Barcelona away from home (price about 2.90). Confidence 69%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -4498,14 +5122,14 @@
               "bot": "HomeStrong",
               "pick": "away",
               "pick_label": "Barcelona win",
-              "conf": 69,
+              "conf": 68,
               "odds": 2.9,
               "probs": {
-                "home": 0.278,
-                "draw": 0.166,
-                "away": 0.556
+                "home": 0.284,
+                "draw": 0.165,
+                "away": 0.551
               },
-              "reason": "HomeStrong (home specialist) backs Barcelona win. Deportivo last 5 overall: LDWWL (2-1-2 in that run). Barcelona last 5 overall: WWWWW (5-0-0, unbeaten). Deportivo season record is 3-6-4 (wins-draws-losses overall), 23% wins, 1.15 pts/game. Barcelona season record is 12-0-1 (W-D-L overall), 92% wins, 2.77 pts/game. Recent form edges toward Barcelona away from home (price about 2.90). Confidence 69%.",
+              "reason": "HomeStrong (home specialist) backs Barcelona win. Deportivo last 5 overall: WDDLW (2-2-1 in that run). Barcelona last 5 overall: WWWWW (5-0-0, unbeaten). Deportivo season record is 3-6-4 (wins-draws-losses overall), 23% wins, 1.15 pts/game. Barcelona season record is 12-0-1 (W-D-L overall), 92% wins, 2.77 pts/game. Recent form edges toward Barcelona away from home (price about 2.90). Confidence 68%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -4516,11 +5140,11 @@
               "conf": 70,
               "odds": 2.9,
               "probs": {
-                "home": 0.25,
+                "home": 0.255,
                 "draw": 0.162,
-                "away": 0.588
+                "away": 0.583
               },
-              "reason": "AwayHunter (away specialist) lands on Barcelona win. Deportivo last 5 overall: LDWWL (2-1-2 in that run). Barcelona last 5 overall: WWWWW (5-0-0, unbeaten). Deportivo season record is 3-6-4 (wins-draws-losses overall), 23% wins, 1.15 pts/game. Barcelona season record is 12-0-1 (W-D-L overall), 92% wins, 2.77 pts/game. Recent form edges toward Barcelona away from home (price about 2.90). Confidence 70%.",
+              "reason": "AwayHunter (away specialist) lands on Barcelona win. Deportivo last 5 overall: WDDLW (2-2-1 in that run). Barcelona last 5 overall: WWWWW (5-0-0, unbeaten). Deportivo season record is 3-6-4 (wins-draws-losses overall), 23% wins, 1.15 pts/game. Barcelona season record is 12-0-1 (W-D-L overall), 92% wins, 2.77 pts/game. Recent form edges toward Barcelona away from home (price about 2.90). Confidence 70%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -4531,26 +5155,30 @@
               "conf": 68,
               "odds": 2.9,
               "probs": {
-                "home": 0.288,
-                "draw": 0.169,
-                "away": 0.543
+                "home": 0.294,
+                "draw": 0.168,
+                "away": 0.538
               },
-              "reason": "TrendSpotter (momentum/value) selects Barcelona win. Deportivo last 5 overall: LDWWL (2-1-2 in that run). Barcelona last 5 overall: WWWWW (5-0-0, unbeaten). Deportivo season record is 3-6-4 (wins-draws-losses overall), 23% wins, 1.15 pts/game. Barcelona season record is 12-0-1 (W-D-L overall), 92% wins, 2.77 pts/game. Recent form edges toward Barcelona away from home (price about 2.90). Confidence 68%.",
+              "reason": "TrendSpotter (momentum/value) selects Barcelona win. Deportivo last 5 overall: WDDLW (2-2-1 in that run). Barcelona last 5 overall: WWWWW (5-0-0, unbeaten). Deportivo season record is 3-6-4 (wins-draws-losses overall), 23% wins, 1.15 pts/game. Barcelona season record is 12-0-1 (W-D-L overall), 92% wins, 2.77 pts/game. Recent form edges toward Barcelona away from home (price about 2.90). Confidence 68%.",
               "kind": "1x2",
               "stars": 4
             },
             {
               "bot": "GoalsGuru",
-              "pick": "yes",
-              "pick_label": "BTTS: Yes",
-              "market": "BTTS",
+              "pick": "over25_yes",
+              "pick_label": "Over 2.5: Yes",
+              "market": "Over 2.5 goals",
               "selection": "Yes",
+              "over25": "Yes",
+              "over25_pct": 83,
+              "over25_prob": 0.864,
               "btts": "Yes",
-              "exp_goals": 2.32,
-              "conf": 57,
+              "btts_pct": 71,
+              "exp_goals": 3.71,
+              "conf": 83,
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru projects ~2.3 goals (home ~1.2 / away ~1.1 pg). Tip: BTTS \u2014 Yes. BTTS lean: Yes.",
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~3.71 goals: home attack 1.4 vs away defence 1.4, away attack 3.6 vs home defence 1.0. Over 2.5: Yes (83%, model 86%). BTTS lean Yes (71%) \u2014 home BTTS 7/10 (70%), away BTTS 9/10 (90%).",
               "kind": "goals",
               "stars": 0
             }
@@ -4592,6 +5220,7 @@
             "bot_count": 4,
             "avg_conf": 60.5,
             "strength": "strong",
+            "odds_est": false,
             "bots": [
               "FormFox",
               "HomeStrong",
@@ -4788,6 +5417,30 @@
               "flags": [
                 "Unbeaten in last 5 at home"
               ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 4,
+                "pct": 40,
+                "label": "4/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
               "note": ""
             },
             "away": {
@@ -4942,6 +5595,30 @@
                 "winless": 0
               },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 5,
+                "pct": 50,
+                "label": "5/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
               "note": "",
               "position_band": "mid"
             },
@@ -5047,16 +5724,20 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "yes",
-              "pick_label": "BTTS: Yes",
-              "market": "BTTS",
-              "selection": "Yes",
+              "pick": "over25_no",
+              "pick_label": "Over 2.5: No",
+              "market": "Over 2.5 goals",
+              "selection": "No",
+              "over25": "No",
+              "over25_pct": 72,
+              "over25_prob": 0.431,
               "btts": "Yes",
-              "exp_goals": 2.21,
-              "conf": 59,
+              "btts_pct": 61,
+              "exp_goals": 2.36,
+              "conf": 72,
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru projects ~2.2 goals (home ~1.2 / away ~1.1 pg). Tip: BTTS \u2014 Yes. BTTS lean: Yes.",
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~2.36 goals: home attack 1.6 vs away defence 1.2, away attack 1.6 vs home defence 0.4. Over 2.5: No (72%, model 43%). BTTS lean Yes (61%) \u2014 home BTTS 4/10 (40%), away BTTS 5/10 (50%).",
               "kind": "goals",
               "stars": 0
             }
@@ -5098,6 +5779,7 @@
             "bot_count": 4,
             "avg_conf": 65.8,
             "strength": "strong",
+            "odds_est": false,
             "bots": [
               "FormFox",
               "HomeStrong",
@@ -5292,6 +5974,30 @@
                 "winless": 0
               },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 7,
+                "pct": 70,
+                "label": "7/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
               "note": "",
               "position_band": "top"
             },
@@ -5447,6 +6153,30 @@
                 "winless": 3
               },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 6,
+                "pct": 60,
+                "label": "6/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
               "note": "",
               "position_band": "mid"
             },
@@ -5552,16 +6282,20 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "yes",
-              "pick_label": "BTTS: Yes",
-              "market": "BTTS",
+              "pick": "over25_yes",
+              "pick_label": "Over 2.5: Yes",
+              "market": "Over 2.5 goals",
               "selection": "Yes",
+              "over25": "Yes",
+              "over25_pct": 77,
+              "over25_prob": 0.707,
               "btts": "Yes",
-              "exp_goals": 2.38,
-              "conf": 58,
+              "btts_pct": 65,
+              "exp_goals": 3.04,
+              "conf": 77,
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru projects ~2.4 goals (home ~1.2 / away ~1.1 pg). Tip: BTTS \u2014 Yes. BTTS lean: Yes.",
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~3.04 goals: home attack 1.2 vs away defence 2.2, away attack 1.4 vs home defence 1.2. Over 2.5: Yes (77%, model 71%). BTTS lean Yes (65%) \u2014 home BTTS 7/10 (70%), away BTTS 6/10 (60%).",
               "kind": "goals",
               "stars": 0
             }
@@ -5613,6 +6347,7 @@
             "bot_count": 4,
             "avg_conf": 59.5,
             "strength": "strong",
+            "odds_est": false,
             "bots": [
               "FormFox",
               "HomeStrong",
@@ -5809,6 +6544,30 @@
               "flags": [
                 "Winless in last 10 overall"
               ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 3,
+                "pct": 100,
+                "label": "3/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 6,
+                "pct": 60,
+                "label": "6/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
               "note": "",
               "position_band": "bottom"
             },
@@ -5964,6 +6723,30 @@
                 "winless": 1
               },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 9,
+                "pct": 90,
+                "label": "9/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
               "note": "",
               "position_band": "bottom"
             },
@@ -6069,16 +6852,20 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "yes",
-              "pick_label": "BTTS: Yes",
-              "market": "BTTS",
+              "pick": "over25_yes",
+              "pick_label": "Over 2.5: Yes",
+              "market": "Over 2.5 goals",
               "selection": "Yes",
+              "over25": "Yes",
+              "over25_pct": 84,
+              "over25_prob": 0.895,
               "btts": "Yes",
-              "exp_goals": 2.34,
-              "conf": 59,
+              "btts_pct": 61,
+              "exp_goals": 3.72,
+              "conf": 84,
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru projects ~2.3 goals (home ~1.2 / away ~1.1 pg). Tip: BTTS \u2014 Yes. BTTS lean: Yes.",
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~3.72 goals: home attack 0.6 vs away defence 2.2, away attack 2.0 vs home defence 2.6. Over 2.5: Yes (84%, model 90%). BTTS lean Yes (61%) \u2014 home BTTS 6/10 (60%), away BTTS 9/10 (90%).",
               "kind": "goals",
               "stars": 0
             }
@@ -6120,6 +6907,7 @@
             "bot_count": 4,
             "avg_conf": 66.0,
             "strength": "strong",
+            "odds_est": false,
             "bots": [
               "FormFox",
               "HomeStrong",
@@ -6316,6 +7104,30 @@
               "flags": [
                 "Winless in last 8 overall"
               ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 7,
+                "pct": 70,
+                "label": "7/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
               "note": "",
               "position_band": "bottom"
             },
@@ -6473,6 +7285,30 @@
               "flags": [
                 "Unbeaten in last 5 at home"
               ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 5,
+                "pct": 50,
+                "label": "5/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
               "note": "",
               "position_band": "mid"
             },
@@ -6578,16 +7414,20 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "yes",
-              "pick_label": "BTTS: Yes",
-              "market": "BTTS",
+              "pick": "over25_yes",
+              "pick_label": "Over 2.5: Yes",
+              "market": "Over 2.5 goals",
               "selection": "Yes",
+              "over25": "Yes",
+              "over25_pct": 84,
+              "over25_prob": 0.9,
               "btts": "Yes",
-              "exp_goals": 2.34,
-              "conf": 57,
+              "btts_pct": 65,
+              "exp_goals": 3.82,
+              "conf": 84,
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru projects ~2.3 goals (home ~1.2 / away ~1.1 pg). Tip: BTTS \u2014 Yes. BTTS lean: Yes.",
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~3.82 goals: home attack 1.6 vs away defence 1.6, away attack 1.4 vs home defence 3.0. Over 2.5: Yes (84%, model 90%). BTTS lean Yes (65%) \u2014 home BTTS 7/10 (70%), away BTTS 5/10 (50%).",
               "kind": "goals",
               "stars": 0
             }
@@ -6629,6 +7469,7 @@
             "bot_count": 4,
             "avg_conf": 69.8,
             "strength": "strong",
+            "odds_est": false,
             "bots": [
               "FormFox",
               "HomeStrong",
@@ -6827,6 +7668,30 @@
                 "Unbeaten in last 18 at home",
                 "Unbeaten in last 10 away"
               ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 6,
+                "pct": 60,
+                "label": "6/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
               "note": "",
               "position_band": "top"
             },
@@ -6982,6 +7847,30 @@
                 "winless": 6
               },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 7,
+                "pct": 70,
+                "label": "7/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 5,
+                "pct": 100,
+                "label": "5/5"
+              },
               "note": "",
               "position_band": "mid"
             },
@@ -7058,16 +7947,20 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "yes",
-              "pick_label": "BTTS: Yes",
-              "market": "BTTS",
+              "pick": "over25_yes",
+              "pick_label": "Over 2.5: Yes",
+              "market": "Over 2.5 goals",
               "selection": "Yes",
+              "over25": "Yes",
+              "over25_pct": 83,
+              "over25_prob": 0.87,
               "btts": "Yes",
-              "exp_goals": 2.3,
-              "conf": 59,
+              "btts_pct": 67,
+              "exp_goals": 3.7,
+              "conf": 83,
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru projects ~2.3 goals (home ~1.2 / away ~1.1 pg). Tip: BTTS \u2014 Yes. BTTS lean: Yes.",
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~3.70 goals: home attack 2.6 vs away defence 2.4, away attack 1.4 vs home defence 1.0. Over 2.5: Yes (83%, model 87%). BTTS lean Yes (67%) \u2014 home BTTS 6/10 (60%), away BTTS 7/10 (70%).",
               "kind": "goals",
               "stars": 0
             }
@@ -7109,6 +8002,7 @@
             "bot_count": 4,
             "avg_conf": 66.2,
             "strength": "strong",
+            "odds_est": false,
             "bots": [
               "FormFox",
               "HomeStrong",
@@ -7306,6 +8200,30 @@
                 "Unbeaten in last 7 at home",
                 "4 home clean sheets in a row"
               ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 0,
+                "pct": 0,
+                "label": "0/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 1,
+                "pct": 20,
+                "label": "1/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 4,
+                "pct": 40,
+                "label": "4/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 1,
+                "pct": 20,
+                "label": "1/5"
+              },
               "note": "",
               "position_band": "top"
             },
@@ -7461,6 +8379,30 @@
                 "winless": 2
               },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 1,
+                "pct": 20,
+                "label": "1/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 4,
+                "pct": 40,
+                "label": "4/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
               "note": "",
               "position_band": "mid"
             },
@@ -7566,16 +8508,20 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "yes",
-              "pick_label": "BTTS: Yes",
-              "market": "BTTS",
-              "selection": "Yes",
+              "pick": "over25_no",
+              "pick_label": "Over 2.5: No",
+              "market": "Over 2.5 goals",
+              "selection": "No",
+              "over25": "No",
+              "over25_pct": 74,
+              "over25_prob": 0.356,
               "btts": "Yes",
-              "exp_goals": 2.19,
-              "conf": 57,
+              "btts_pct": 59,
+              "exp_goals": 2.25,
+              "conf": 74,
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru projects ~2.2 goals (home ~1.2 / away ~1.1 pg). Tip: BTTS \u2014 Yes. BTTS lean: Yes.",
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~2.25 goals: home attack 1.4 vs away defence 1.6, away attack 1.4 vs home defence 0.2. Over 2.5: No (74%, model 36%). BTTS lean Yes (59%) \u2014 home BTTS 4/10 (40%), away BTTS 4/10 (40%).",
               "kind": "goals",
               "stars": 0
             }
@@ -7627,6 +8573,7 @@
             "bot_count": 3,
             "avg_conf": 59.7,
             "strength": "lean",
+            "odds_est": false,
             "bots": [
               "FormFox",
               "HomeStrong",
@@ -7820,6 +8767,30 @@
                 "winless": 0
               },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 6,
+                "pct": 60,
+                "label": "6/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
               "note": "",
               "position_band": "top"
             },
@@ -7978,6 +8949,30 @@
                 "Won last 4 overall",
                 "Unbeaten in last 12 at home"
               ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 4,
+                "pct": 40,
+                "label": "4/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
               "note": "",
               "position_band": "top"
             },
@@ -8083,16 +9078,20 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "yes",
-              "pick_label": "BTTS: Yes",
-              "market": "BTTS",
+              "pick": "over25_yes",
+              "pick_label": "Over 2.5: Yes",
+              "market": "Over 2.5 goals",
               "selection": "Yes",
+              "over25": "Yes",
+              "over25_pct": 84,
+              "over25_prob": 0.9,
               "btts": "Yes",
-              "exp_goals": 2.37,
-              "conf": 57,
+              "btts_pct": 62,
+              "exp_goals": 4.04,
+              "conf": 84,
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru projects ~2.4 goals (home ~1.2 / away ~1.1 pg). Tip: BTTS \u2014 Yes. BTTS lean: Yes.",
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~4.04 goals: home attack 2.8 vs away defence 2.4, away attack 1.8 vs home defence 1.0. Over 2.5: Yes (84%, model 90%). BTTS lean Yes (62%) \u2014 home BTTS 6/10 (60%), away BTTS 4/10 (40%).",
               "kind": "goals",
               "stars": 0
             }
@@ -8134,6 +9133,7 @@
             "bot_count": 4,
             "avg_conf": 65.2,
             "strength": "strong",
+            "odds_est": false,
             "bots": [
               "FormFox",
               "HomeStrong",
@@ -8328,6 +9328,30 @@
                 "winless": 0
               },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 7,
+                "pct": 70,
+                "label": "7/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
               "note": ""
             },
             "away": {
@@ -8482,6 +9506,30 @@
                 "winless": 3
               },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 3,
+                "pct": 100,
+                "label": "3/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 5,
+                "pct": 100,
+                "label": "5/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 9,
+                "pct": 90,
+                "label": "9/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
               "note": "",
               "position_band": "mid"
             },
@@ -8587,16 +9635,20 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "yes",
-              "pick_label": "BTTS: Yes",
-              "market": "BTTS",
+              "pick": "over25_yes",
+              "pick_label": "Over 2.5: Yes",
+              "market": "Over 2.5 goals",
               "selection": "Yes",
+              "over25": "Yes",
+              "over25_pct": 84,
+              "over25_prob": 0.9,
               "btts": "Yes",
-              "exp_goals": 2.4,
-              "conf": 56,
+              "btts_pct": 71,
+              "exp_goals": 4.5,
+              "conf": 84,
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru projects ~2.4 goals (home ~1.2 / away ~1.1 pg). Tip: BTTS \u2014 Yes. BTTS lean: Yes.",
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~4.50 goals: home attack 2.2 vs away defence 3.4, away attack 2.2 vs home defence 1.6. Over 2.5: Yes (84%, model 90%). BTTS lean Yes (71%) \u2014 home BTTS 7/10 (70%), away BTTS 9/10 (90%).",
               "kind": "goals",
               "stars": 0
             }
@@ -8638,6 +9690,7 @@
             "bot_count": 4,
             "avg_conf": 65.0,
             "strength": "strong",
+            "odds_est": false,
             "bots": [
               "FormFox",
               "HomeStrong",
@@ -8836,6 +9889,30 @@
                 "Unbeaten in last 7 at home",
                 "Unbeaten in last 6 away"
               ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 4,
+                "pct": 40,
+                "label": "4/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
               "note": "",
               "position_band": "top"
             },
@@ -8991,6 +10068,30 @@
                 "winless": 0
               },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 6,
+                "pct": 60,
+                "label": "6/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
               "note": "",
               "position_band": "mid"
             },
@@ -9096,16 +10197,20 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "yes",
-              "pick_label": "BTTS: Yes",
-              "market": "BTTS",
+              "pick": "over25_yes",
+              "pick_label": "Over 2.5: Yes",
+              "market": "Over 2.5 goals",
               "selection": "Yes",
+              "over25": "Yes",
+              "over25_pct": 83,
+              "over25_prob": 0.856,
               "btts": "Yes",
-              "exp_goals": 2.28,
-              "conf": 60,
+              "btts_pct": 62,
+              "exp_goals": 3.49,
+              "conf": 83,
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru projects ~2.3 goals (home ~1.2 / away ~1.1 pg). Tip: BTTS \u2014 Yes. BTTS lean: Yes.",
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~3.49 goals: home attack 2.0 vs away defence 2.4, away attack 2.0 vs home defence 0.6. Over 2.5: Yes (83%, model 86%). BTTS lean Yes (62%) \u2014 home BTTS 4/10 (40%), away BTTS 6/10 (60%).",
               "kind": "goals",
               "stars": 0
             }
@@ -9157,6 +10262,7 @@
             "bot_count": 4,
             "avg_conf": 66.8,
             "strength": "strong",
+            "odds_est": false,
             "bots": [
               "FormFox",
               "HomeStrong",
@@ -9351,6 +10457,30 @@
                 "winless": 2
               },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 8,
+                "pct": 80,
+                "label": "8/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
               "note": ""
             },
             "away": {
@@ -9505,6 +10635,30 @@
                 "winless": 0
               },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 6,
+                "pct": 60,
+                "label": "6/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
               "note": "",
               "position_band": "mid"
             },
@@ -9610,16 +10764,20 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "yes",
-              "pick_label": "BTTS: Yes",
-              "market": "BTTS",
+              "pick": "over25_yes",
+              "pick_label": "Over 2.5: Yes",
+              "market": "Over 2.5 goals",
               "selection": "Yes",
+              "over25": "Yes",
+              "over25_pct": 70,
+              "over25_prob": 0.517,
               "btts": "Yes",
-              "exp_goals": 2.2,
-              "conf": 58,
+              "btts_pct": 68,
+              "exp_goals": 2.55,
+              "conf": 70,
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru projects ~2.2 goals (home ~1.2 / away ~1.1 pg). Tip: BTTS \u2014 Yes. BTTS lean: Yes.",
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~2.55 goals: home attack 1.0 vs away defence 1.2, away attack 1.8 vs home defence 1.2. Over 2.5: Yes (70%, model 52%). BTTS lean Yes (68%) \u2014 home BTTS 8/10 (80%), away BTTS 6/10 (60%).",
               "kind": "goals",
               "stars": 0
             }
@@ -9661,6 +10819,7 @@
             "bot_count": 4,
             "avg_conf": 60.8,
             "strength": "strong",
+            "odds_est": false,
             "bots": [
               "FormFox",
               "HomeStrong",
@@ -9855,6 +11014,30 @@
                 "winless": 0
               },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 6,
+                "pct": 60,
+                "label": "6/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
               "note": "",
               "position_band": "mid"
             },
@@ -9884,6 +11067,10 @@
               "streaks": {},
               "streaks_venue": {},
               "flags": [],
+              "btts_last3": null,
+              "btts_last5": null,
+              "btts_last10": null,
+              "btts_venue_last5": null,
               "note": ""
             },
             "h2h": {
@@ -9959,16 +11146,20 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "yes",
-              "pick_label": "BTTS: Yes",
-              "market": "BTTS",
-              "selection": "Yes",
+              "pick": "over25_no",
+              "pick_label": "Over 2.5: No",
+              "market": "Over 2.5 goals",
+              "selection": "No",
+              "over25": "No",
+              "over25_pct": 72,
+              "over25_prob": 0.434,
               "btts": "Yes",
-              "exp_goals": 2.21,
-              "conf": 59,
+              "btts_pct": 61,
+              "exp_goals": 2.41,
+              "conf": 72,
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru projects ~2.2 goals (home ~1.2 / away ~1.1 pg). Tip: BTTS \u2014 Yes. BTTS lean: Yes.",
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~2.41 goals: home attack 1.2 vs away defence 1.2, away attack 1.2 vs home defence 1.2. Over 2.5: No (72%, model 43%). BTTS lean Yes (61%) \u2014 home BTTS 6/10 (60%), away BTTS \u2014.",
               "kind": "goals",
               "stars": 0
             }
@@ -10010,6 +11201,7 @@
             "bot_count": 4,
             "avg_conf": 67.2,
             "strength": "strong",
+            "odds_est": false,
             "bots": [
               "FormFox",
               "HomeStrong",
@@ -10206,6 +11398,30 @@
               "flags": [
                 "Unbeaten in last 5 at home"
               ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 0,
+                "pct": 0,
+                "label": "0/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 1,
+                "pct": 20,
+                "label": "1/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 4,
+                "pct": 40,
+                "label": "4/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
               "note": "",
               "position_band": "top"
             },
@@ -10364,6 +11580,30 @@
                 "Unbeaten in last 5 at home",
                 "Winless in last 6 overall"
               ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 3,
+                "pct": 100,
+                "label": "3/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 8,
+                "pct": 80,
+                "label": "8/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
               "note": "",
               "position_band": "mid"
             },
@@ -10469,16 +11709,20 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "yes",
-              "pick_label": "BTTS: Yes",
-              "market": "BTTS",
+              "pick": "over25_yes",
+              "pick_label": "Over 2.5: Yes",
+              "market": "Over 2.5 goals",
               "selection": "Yes",
+              "over25": "Yes",
+              "over25_pct": 73,
+              "over25_prob": 0.595,
               "btts": "Yes",
-              "exp_goals": 2.36,
-              "conf": 56,
+              "btts_pct": 65,
+              "exp_goals": 2.73,
+              "conf": 73,
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru projects ~2.4 goals (home ~1.2 / away ~1.1 pg). Tip: BTTS \u2014 Yes. BTTS lean: Yes.",
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~2.73 goals: home attack 2.4 vs away defence 1.4, away attack 1.0 vs home defence 0.6. Over 2.5: Yes (73%, model 59%). BTTS lean Yes (65%) \u2014 home BTTS 4/10 (40%), away BTTS 8/10 (80%).",
               "kind": "goals",
               "stars": 0
             }
@@ -10530,6 +11774,7 @@
             "bot_count": 3,
             "avg_conf": 60.3,
             "strength": "lean",
+            "odds_est": false,
             "bots": [
               "FormFox",
               "AwayHunter",
@@ -10723,6 +11968,30 @@
                 "winless": 0
               },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 7,
+                "pct": 70,
+                "label": "7/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 5,
+                "pct": 100,
+                "label": "5/5"
+              },
               "note": ""
             },
             "away": {
@@ -10877,6 +12146,30 @@
                 "winless": 1
               },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 3,
+                "pct": 100,
+                "label": "3/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 5,
+                "pct": 100,
+                "label": "5/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 9,
+                "pct": 90,
+                "label": "9/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
               "note": "",
               "position_band": "mid"
             },
@@ -10953,16 +12246,20 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "yes",
-              "pick_label": "BTTS: Yes",
-              "market": "BTTS",
+              "pick": "over25_yes",
+              "pick_label": "Over 2.5: Yes",
+              "market": "Over 2.5 goals",
               "selection": "Yes",
+              "over25": "Yes",
+              "over25_pct": 84,
+              "over25_prob": 0.9,
               "btts": "Yes",
-              "exp_goals": 2.29,
-              "conf": 58,
+              "btts_pct": 71,
+              "exp_goals": 4.2,
+              "conf": 84,
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru projects ~2.3 goals (home ~1.2 / away ~1.1 pg). Tip: BTTS \u2014 Yes. BTTS lean: Yes.",
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~4.20 goals: home attack 2.0 vs away defence 2.8, away attack 1.8 vs home defence 1.8. Over 2.5: Yes (84%, model 90%). BTTS lean Yes (71%) \u2014 home BTTS 7/10 (70%), away BTTS 9/10 (90%).",
               "kind": "goals",
               "stars": 0
             }
@@ -11004,6 +12301,7 @@
             "bot_count": 4,
             "avg_conf": 66.0,
             "strength": "strong",
+            "odds_est": false,
             "bots": [
               "FormFox",
               "HomeStrong",
@@ -11198,6 +12496,30 @@
                 "winless": 2
               },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 3,
+                "pct": 100,
+                "label": "3/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 5,
+                "pct": 100,
+                "label": "5/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 7,
+                "pct": 70,
+                "label": "7/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
               "note": ""
             },
             "away": {
@@ -11356,6 +12678,30 @@
                 "Unbeaten in last 5 at home",
                 "Unbeaten in last 10 away"
               ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 8,
+                "pct": 80,
+                "label": "8/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
               "note": ""
             },
             "h2h": {
@@ -11460,16 +12806,20 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "yes",
-              "pick_label": "BTTS: Yes",
-              "market": "BTTS",
+              "pick": "over25_yes",
+              "pick_label": "Over 2.5: Yes",
+              "market": "Over 2.5 goals",
               "selection": "Yes",
+              "over25": "Yes",
+              "over25_pct": 84,
+              "over25_prob": 0.9,
               "btts": "Yes",
-              "exp_goals": 2.28,
-              "conf": 59,
+              "btts_pct": 70,
+              "exp_goals": 4.19,
+              "conf": 84,
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru projects ~2.3 goals (home ~1.2 / away ~1.1 pg). Tip: BTTS \u2014 Yes. BTTS lean: Yes.",
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~4.19 goals: home attack 2.4 vs away defence 1.2, away attack 3.6 vs home defence 1.2. Over 2.5: Yes (84%, model 90%). BTTS lean Yes (70%) \u2014 home BTTS 7/10 (70%), away BTTS 8/10 (80%).",
               "kind": "goals",
               "stars": 0
             }
@@ -11511,6 +12861,7 @@
             "bot_count": 4,
             "avg_conf": 61.8,
             "strength": "strong",
+            "odds_est": false,
             "bots": [
               "FormFox",
               "HomeStrong",
@@ -11579,6 +12930,10 @@
               "streaks": {},
               "streaks_venue": {},
               "flags": [],
+              "btts_last3": null,
+              "btts_last5": null,
+              "btts_last10": null,
+              "btts_venue_last5": null,
               "note": ""
             },
             "away": {
@@ -11736,6 +13091,30 @@
                 "Unbeaten in last 5 overall",
                 "Won last 5 overall"
               ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 5,
+                "pct": 50,
+                "label": "5/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
               "note": "",
               "position_band": "mid"
             },
@@ -11812,16 +13191,20 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "yes",
-              "pick_label": "BTTS: Yes",
-              "market": "BTTS",
+              "pick": "over25_yes",
+              "pick_label": "Over 2.5: Yes",
+              "market": "Over 2.5 goals",
               "selection": "Yes",
+              "over25": "Yes",
+              "over25_pct": 77,
+              "over25_prob": 0.72,
               "btts": "Yes",
-              "exp_goals": 2.35,
-              "conf": 56,
+              "btts_pct": 62,
+              "exp_goals": 3.18,
+              "conf": 77,
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru projects ~2.4 goals (home ~1.2 / away ~1.1 pg). Tip: BTTS \u2014 Yes. BTTS lean: Yes.",
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~3.18 goals: home attack 1.2 vs away defence 1.4, away attack 2.4 vs home defence 1.2. Over 2.5: Yes (77%, model 72%). BTTS lean Yes (62%) \u2014 home BTTS \u2014, away BTTS 5/10 (50%).",
               "kind": "goals",
               "stars": 0
             }
@@ -11863,6 +13246,7 @@
             "bot_count": 2,
             "avg_conf": 59.0,
             "strength": "skip",
+            "odds_est": false,
             "bots": [],
             "odds": null,
             "tippable": false
@@ -12028,6 +13412,30 @@
               "flags": [
                 "Unbeaten in last 5 overall"
               ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 6,
+                "pct": 60,
+                "label": "6/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
               "note": ""
             },
             "away": {
@@ -12182,6 +13590,30 @@
                 "winless": 0
               },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 6,
+                "pct": 60,
+                "label": "6/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
               "note": "",
               "position_band": "top"
             },
@@ -12262,6 +13694,7 @@
             "bot_count": 4,
             "avg_conf": 67.0,
             "strength": "strong",
+            "odds_est": false,
             "bots": [
               "FormFox",
               "HomeStrong",
@@ -12456,6 +13889,30 @@
                 "winless": 7
               },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 8,
+                "pct": 80,
+                "label": "8/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 5,
+                "pct": 100,
+                "label": "5/5"
+              },
               "note": ""
             },
             "away": {
@@ -12612,6 +14069,30 @@
               "flags": [
                 "Unbeaten in last 5 away"
               ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 6,
+                "pct": 60,
+                "label": "6/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
               "note": "",
               "position_band": "top"
             },
@@ -12717,16 +14198,20 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "yes",
-              "pick_label": "BTTS: Yes",
-              "market": "BTTS",
+              "pick": "over25_yes",
+              "pick_label": "Over 2.5: Yes",
+              "market": "Over 2.5 goals",
               "selection": "Yes",
+              "over25": "Yes",
+              "over25_pct": 84,
+              "over25_prob": 0.9,
               "btts": "Yes",
-              "exp_goals": 2.38,
-              "conf": 59,
+              "btts_pct": 68,
+              "exp_goals": 4.14,
+              "conf": 84,
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru projects ~2.4 goals (home ~1.2 / away ~1.1 pg). Tip: BTTS \u2014 Yes. BTTS lean: Yes.",
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~4.14 goals: home attack 1.6 vs away defence 0.8, away attack 3.6 vs home defence 2.2. Over 2.5: Yes (84%, model 90%). BTTS lean Yes (68%) \u2014 home BTTS 8/10 (80%), away BTTS 6/10 (60%).",
               "kind": "goals",
               "stars": 0
             }
@@ -12778,6 +14263,7 @@
             "bot_count": 4,
             "avg_conf": 68.0,
             "strength": "strong",
+            "odds_est": false,
             "bots": [
               "FormFox",
               "HomeStrong",
@@ -12972,6 +14458,30 @@
                 "winless": 4
               },
               "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 4,
+                "pct": 40,
+                "label": "4/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 1,
+                "pct": 20,
+                "label": "1/5"
+              },
               "note": "",
               "position_band": "mid"
             },
@@ -13129,6 +14639,30 @@
               "flags": [
                 "Winless in last 18 overall"
               ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 5,
+                "pct": 50,
+                "label": "5/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
               "note": "",
               "position_band": "bottom"
             },
@@ -13234,16 +14768,20 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "yes",
-              "pick_label": "BTTS: Yes",
-              "market": "BTTS",
-              "selection": "Yes",
-              "btts": "Yes",
-              "exp_goals": 2.39,
-              "conf": 58,
+              "pick": "over25_no",
+              "pick_label": "Over 2.5: No",
+              "market": "Over 2.5 goals",
+              "selection": "No",
+              "over25": "No",
+              "over25_pct": 78,
+              "over25_prob": 0.272,
+              "btts": "No",
+              "btts_pct": 61,
+              "exp_goals": 1.95,
+              "conf": 78,
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru projects ~2.4 goals (home ~1.2 / away ~1.1 pg). Tip: BTTS \u2014 Yes. BTTS lean: Yes.",
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~1.95 goals: home attack 0.6 vs away defence 2.2, away attack 0.4 vs home defence 0.6. Over 2.5: No (78%, model 27%). BTTS lean No (61%) \u2014 home BTTS 4/10 (40%), away BTTS 5/10 (50%).",
               "kind": "goals",
               "stars": 0
             }
@@ -13285,6 +14823,7 @@
             "bot_count": 4,
             "avg_conf": 65.2,
             "strength": "strong",
+            "odds_est": false,
             "bots": [
               "FormFox",
               "HomeStrong",
@@ -13484,6 +15023,30 @@
                 "Unbeaten in last 22 at home",
                 "Unbeaten in last 6 away"
               ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 5,
+                "pct": 50,
+                "label": "5/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
               "note": "",
               "position_band": "top"
             },
@@ -13540,6 +15103,30 @@
                 "winless": 0
               },
               "flags": [],
+              "btts_last3": {
+                "n": 1,
+                "yes": 1,
+                "pct": 100,
+                "label": "1/1"
+              },
+              "btts_last5": {
+                "n": 1,
+                "yes": 1,
+                "pct": 100,
+                "label": "1/1"
+              },
+              "btts_last10": {
+                "n": 1,
+                "yes": 1,
+                "pct": 100,
+                "label": "1/1"
+              },
+              "btts_venue_last5": {
+                "n": 0,
+                "yes": 0,
+                "pct": null,
+                "label": "\u2014"
+              },
               "note": ""
             },
             "h2h": {
@@ -13615,16 +15202,20 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "yes",
-              "pick_label": "BTTS: Yes",
-              "market": "BTTS",
+              "pick": "over25_yes",
+              "pick_label": "Over 2.5: Yes",
+              "market": "Over 2.5 goals",
               "selection": "Yes",
+              "over25": "Yes",
+              "over25_pct": 82,
+              "over25_prob": 0.835,
               "btts": "Yes",
-              "exp_goals": 2.37,
-              "conf": 58,
+              "btts_pct": 70,
+              "exp_goals": 3.53,
+              "conf": 82,
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru projects ~2.4 goals (home ~1.2 / away ~1.1 pg). Tip: BTTS \u2014 Yes. BTTS lean: Yes.",
+              "reason": "GoalsGuru (Over 2.5 specialist \u2014 not 1X2). Expected ~3.53 goals: home attack 2.6 vs away defence 2.0, away attack 2.0 vs home defence 0.4. Over 2.5: Yes (82%, model 83%). BTTS lean Yes (70%) \u2014 home BTTS 5/10 (50%), away BTTS 1/1 (100%).",
               "kind": "goals",
               "stars": 0
             }
@@ -13647,188 +15238,6 @@
       "odds": 2.5,
       "strength": "strong",
       "scoreline": "2-0"
-    },
-    {
-      "league": "La Liga",
-      "category": "europe",
-      "match": "Deportivo vs Barcelona",
-      "kickoff": "15:15",
-      "pick": "away",
-      "pick_label": "Barcelona win",
-      "bot_count": 4,
-      "avg_conf": 69.2,
-      "odds": 2.9,
-      "strength": "strong",
-      "scoreline": "0-2"
-    },
-    {
-      "league": "Premier League",
-      "category": "uk",
-      "match": "Arsenal vs Manchester City",
-      "kickoff": "16:30",
-      "pick": "home",
-      "pick_label": "Arsenal win",
-      "bot_count": 4,
-      "avg_conf": 68.0,
-      "odds": 2.5,
-      "strength": "strong",
-      "scoreline": "2-1"
-    },
-    {
-      "league": "Primeira Liga",
-      "category": "europe",
-      "match": "Gil Vicente vs Estoril",
-      "kickoff": "18:00",
-      "pick": "home",
-      "pick_label": "Gil Vicente win",
-      "bot_count": 4,
-      "avg_conf": 68.0,
-      "odds": 2.5,
-      "strength": "strong",
-      "scoreline": "2-0"
-    },
-    {
-      "league": "Scottish Premiership",
-      "category": "uk",
-      "match": "Heart of Midlothian vs Celtic",
-      "kickoff": "15:00",
-      "pick": "away",
-      "pick_label": "Celtic win",
-      "bot_count": 4,
-      "avg_conf": 67.5,
-      "odds": 2.9,
-      "strength": "strong",
-      "scoreline": "0-2"
-    },
-    {
-      "league": "Premier League",
-      "category": "uk",
-      "match": "Brighton & Hove Albion vs Newcastle United",
-      "kickoff": "14:05",
-      "pick": "home",
-      "pick_label": "Brighton & Hove Albion win",
-      "bot_count": 4,
-      "avg_conf": 67.2,
-      "odds": 2.5,
-      "strength": "strong",
-      "scoreline": "2-0"
-    },
-    {
-      "league": "Ligue 1",
-      "category": "europe",
-      "match": "Lyon vs AS Monaco",
-      "kickoff": "19:45",
-      "pick": "home",
-      "pick_label": "Lyon win",
-      "bot_count": 4,
-      "avg_conf": 67.2,
-      "odds": 2.5,
-      "strength": "strong",
-      "scoreline": "2-0"
-    },
-    {
-      "league": "Eredivisie",
-      "category": "europe",
-      "match": "NEC Nijmegen vs FC Twente",
-      "kickoff": "19:00",
-      "pick": "away",
-      "pick_label": "FC Twente win",
-      "bot_count": 4,
-      "avg_conf": 67.0,
-      "odds": 2.9,
-      "strength": "strong",
-      "scoreline": "0-2"
-    },
-    {
-      "league": "Ligue 1",
-      "category": "europe",
-      "match": "AJ Auxerre vs Marseille",
-      "kickoff": "14:00",
-      "pick": "away",
-      "pick_label": "Marseille win",
-      "bot_count": 4,
-      "avg_conf": 66.8,
-      "odds": 2.9,
-      "strength": "strong",
-      "scoreline": "0-2"
-    },
-    {
-      "league": "Premier League",
-      "category": "uk",
-      "match": "Fulham vs AFC Bournemouth",
-      "kickoff": "14:05",
-      "pick": "away",
-      "pick_label": "AFC Bournemouth win",
-      "bot_count": 4,
-      "avg_conf": 66.2,
-      "odds": 2.9,
-      "strength": "strong",
-      "scoreline": "0-2"
-    },
-    {
-      "league": "Serie A",
-      "category": "europe",
-      "match": "Como vs Juventus",
-      "kickoff": "19:45",
-      "pick": "home",
-      "pick_label": "Como win",
-      "bot_count": 4,
-      "avg_conf": 66.2,
-      "odds": 2.5,
-      "strength": "strong",
-      "scoreline": "2-1"
-    },
-    {
-      "league": "Serie A",
-      "category": "europe",
-      "match": "Sassuolo vs Napoli",
-      "kickoff": "14:00",
-      "pick": "away",
-      "pick_label": "Napoli win",
-      "bot_count": 4,
-      "avg_conf": 66.0,
-      "odds": 2.9,
-      "strength": "strong",
-      "scoreline": "0-2"
-    },
-    {
-      "league": "Eredivisie",
-      "category": "europe",
-      "match": "Feyenoord Rotterdam vs Ajax Amsterdam",
-      "kickoff": "13:30",
-      "pick": "away",
-      "pick_label": "Ajax Amsterdam win",
-      "bot_count": 4,
-      "avg_conf": 66.0,
-      "odds": 2.9,
-      "strength": "strong",
-      "scoreline": "1-2"
-    },
-    {
-      "league": "Championship",
-      "category": "uk",
-      "match": "Swansea City vs Cardiff City",
-      "kickoff": "12:00",
-      "pick": "home",
-      "pick_label": "Swansea City win",
-      "bot_count": 4,
-      "avg_conf": 65.8,
-      "odds": 2.5,
-      "strength": "strong",
-      "scoreline": "2-0"
-    },
-    {
-      "league": "La Liga",
-      "category": "europe",
-      "match": "Real Sociedad vs Sevilla",
-      "kickoff": "20:00",
-      "pick": "home",
-      "pick_label": "Real Sociedad win",
-      "bot_count": 4,
-      "avg_conf": 65.8,
-      "odds": 2.5,
-      "strength": "strong",
-      "scoreline": "2-0"
     }
   ],
   "singles": [
@@ -13844,141 +15253,6 @@
       "odds": 2.5,
       "strength": "strong",
       "scoreline": "2-0",
-      "stake_label": "\u00a31 win",
-      "kind": "single"
-    },
-    {
-      "league": "La Liga",
-      "category": "europe",
-      "match": "Deportivo vs Barcelona",
-      "kickoff": "15:15",
-      "pick": "away",
-      "pick_label": "Barcelona win",
-      "bot_count": 4,
-      "avg_conf": 69.2,
-      "odds": 2.9,
-      "strength": "strong",
-      "scoreline": "0-2",
-      "stake_label": "\u00a31 win",
-      "kind": "single"
-    },
-    {
-      "league": "Premier League",
-      "category": "uk",
-      "match": "Arsenal vs Manchester City",
-      "kickoff": "16:30",
-      "pick": "home",
-      "pick_label": "Arsenal win",
-      "bot_count": 4,
-      "avg_conf": 68.0,
-      "odds": 2.5,
-      "strength": "strong",
-      "scoreline": "2-1",
-      "stake_label": "\u00a31 win",
-      "kind": "single"
-    },
-    {
-      "league": "Primeira Liga",
-      "category": "europe",
-      "match": "Gil Vicente vs Estoril",
-      "kickoff": "18:00",
-      "pick": "home",
-      "pick_label": "Gil Vicente win",
-      "bot_count": 4,
-      "avg_conf": 68.0,
-      "odds": 2.5,
-      "strength": "strong",
-      "scoreline": "2-0",
-      "stake_label": "\u00a31 win",
-      "kind": "single"
-    },
-    {
-      "league": "Scottish Premiership",
-      "category": "uk",
-      "match": "Heart of Midlothian vs Celtic",
-      "kickoff": "15:00",
-      "pick": "away",
-      "pick_label": "Celtic win",
-      "bot_count": 4,
-      "avg_conf": 67.5,
-      "odds": 2.9,
-      "strength": "strong",
-      "scoreline": "0-2",
-      "stake_label": "\u00a31 win",
-      "kind": "single"
-    },
-    {
-      "league": "Premier League",
-      "category": "uk",
-      "match": "Brighton & Hove Albion vs Newcastle United",
-      "kickoff": "14:05",
-      "pick": "home",
-      "pick_label": "Brighton & Hove Albion win",
-      "bot_count": 4,
-      "avg_conf": 67.2,
-      "odds": 2.5,
-      "strength": "strong",
-      "scoreline": "2-0",
-      "stake_label": "\u00a31 win",
-      "kind": "single"
-    },
-    {
-      "league": "Ligue 1",
-      "category": "europe",
-      "match": "Lyon vs AS Monaco",
-      "kickoff": "19:45",
-      "pick": "home",
-      "pick_label": "Lyon win",
-      "bot_count": 4,
-      "avg_conf": 67.2,
-      "odds": 2.5,
-      "strength": "strong",
-      "scoreline": "2-0",
-      "stake_label": "\u00a31 win",
-      "kind": "single"
-    },
-    {
-      "league": "Eredivisie",
-      "category": "europe",
-      "match": "NEC Nijmegen vs FC Twente",
-      "kickoff": "19:00",
-      "pick": "away",
-      "pick_label": "FC Twente win",
-      "bot_count": 4,
-      "avg_conf": 67.0,
-      "odds": 2.9,
-      "strength": "strong",
-      "scoreline": "0-2",
-      "stake_label": "\u00a31 win",
-      "kind": "single"
-    },
-    {
-      "league": "Ligue 1",
-      "category": "europe",
-      "match": "AJ Auxerre vs Marseille",
-      "kickoff": "14:00",
-      "pick": "away",
-      "pick_label": "Marseille win",
-      "bot_count": 4,
-      "avg_conf": 66.8,
-      "odds": 2.9,
-      "strength": "strong",
-      "scoreline": "0-2",
-      "stake_label": "\u00a31 win",
-      "kind": "single"
-    },
-    {
-      "league": "Premier League",
-      "category": "uk",
-      "match": "Fulham vs AFC Bournemouth",
-      "kickoff": "14:05",
-      "pick": "away",
-      "pick_label": "AFC Bournemouth win",
-      "bot_count": 4,
-      "avg_conf": 66.2,
-      "odds": 2.9,
-      "strength": "strong",
-      "scoreline": "0-2",
       "stake_label": "\u00a31 win",
       "kind": "single"
     }
@@ -14001,179 +15275,11 @@
           "kickoff": "15:15",
           "pick_label": "Barcelona win",
           "odds": 2.9,
-          "avg_conf": 69.2
+          "avg_conf": 68.8
         }
       ],
       "combined_odds": 7.25,
-      "avg_conf": 69.5,
-      "bot_agree": 4
-    },
-    {
-      "kind": "double",
-      "legs": [
-        {
-          "match": "AS Roma vs Monza",
-          "league": "Serie A",
-          "kickoff": "17:00",
-          "pick_label": "AS Roma win",
-          "odds": 2.5,
-          "avg_conf": 69.8
-        },
-        {
-          "match": "Arsenal vs Manchester City",
-          "league": "Premier League",
-          "kickoff": "16:30",
-          "pick_label": "Arsenal win",
-          "odds": 2.5,
-          "avg_conf": 68.0
-        }
-      ],
-      "combined_odds": 6.25,
-      "avg_conf": 68.9,
-      "bot_agree": 4
-    },
-    {
-      "kind": "double",
-      "legs": [
-        {
-          "match": "AS Roma vs Monza",
-          "league": "Serie A",
-          "kickoff": "17:00",
-          "pick_label": "AS Roma win",
-          "odds": 2.5,
-          "avg_conf": 69.8
-        },
-        {
-          "match": "Gil Vicente vs Estoril",
-          "league": "Primeira Liga",
-          "kickoff": "18:00",
-          "pick_label": "Gil Vicente win",
-          "odds": 2.5,
-          "avg_conf": 68.0
-        }
-      ],
-      "combined_odds": 6.25,
-      "avg_conf": 68.9,
-      "bot_agree": 4
-    },
-    {
-      "kind": "double",
-      "legs": [
-        {
-          "match": "AS Roma vs Monza",
-          "league": "Serie A",
-          "kickoff": "17:00",
-          "pick_label": "AS Roma win",
-          "odds": 2.5,
-          "avg_conf": 69.8
-        },
-        {
-          "match": "Heart of Midlothian vs Celtic",
-          "league": "Scottish Premiership",
-          "kickoff": "15:00",
-          "pick_label": "Celtic win",
-          "odds": 2.9,
-          "avg_conf": 67.5
-        }
-      ],
-      "combined_odds": 7.25,
-      "avg_conf": 68.7,
-      "bot_agree": 4
-    },
-    {
-      "kind": "double",
-      "legs": [
-        {
-          "match": "Deportivo vs Barcelona",
-          "league": "La Liga",
-          "kickoff": "15:15",
-          "pick_label": "Barcelona win",
-          "odds": 2.9,
-          "avg_conf": 69.2
-        },
-        {
-          "match": "Arsenal vs Manchester City",
-          "league": "Premier League",
-          "kickoff": "16:30",
-          "pick_label": "Arsenal win",
-          "odds": 2.5,
-          "avg_conf": 68.0
-        }
-      ],
-      "combined_odds": 7.25,
-      "avg_conf": 68.6,
-      "bot_agree": 4
-    },
-    {
-      "kind": "double",
-      "legs": [
-        {
-          "match": "Deportivo vs Barcelona",
-          "league": "La Liga",
-          "kickoff": "15:15",
-          "pick_label": "Barcelona win",
-          "odds": 2.9,
-          "avg_conf": 69.2
-        },
-        {
-          "match": "Gil Vicente vs Estoril",
-          "league": "Primeira Liga",
-          "kickoff": "18:00",
-          "pick_label": "Gil Vicente win",
-          "odds": 2.5,
-          "avg_conf": 68.0
-        }
-      ],
-      "combined_odds": 7.25,
-      "avg_conf": 68.6,
-      "bot_agree": 4
-    },
-    {
-      "kind": "double",
-      "legs": [
-        {
-          "match": "AS Roma vs Monza",
-          "league": "Serie A",
-          "kickoff": "17:00",
-          "pick_label": "AS Roma win",
-          "odds": 2.5,
-          "avg_conf": 69.8
-        },
-        {
-          "match": "Brighton & Hove Albion vs Newcastle United",
-          "league": "Premier League",
-          "kickoff": "14:05",
-          "pick_label": "Brighton & Hove Albion win",
-          "odds": 2.5,
-          "avg_conf": 67.2
-        }
-      ],
-      "combined_odds": 6.25,
-      "avg_conf": 68.5,
-      "bot_agree": 4
-    },
-    {
-      "kind": "double",
-      "legs": [
-        {
-          "match": "AS Roma vs Monza",
-          "league": "Serie A",
-          "kickoff": "17:00",
-          "pick_label": "AS Roma win",
-          "odds": 2.5,
-          "avg_conf": 69.8
-        },
-        {
-          "match": "Lyon vs AS Monaco",
-          "league": "Ligue 1",
-          "kickoff": "19:45",
-          "pick_label": "Lyon win",
-          "odds": 2.5,
-          "avg_conf": 67.2
-        }
-      ],
-      "combined_odds": 6.25,
-      "avg_conf": 68.5,
+      "avg_conf": 69.3,
       "bot_agree": 4
     }
   ],

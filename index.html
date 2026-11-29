@@ -497,18 +497,36 @@ function renderMatch(m) {
     if (s.position_label) {
       html += '<div class="row"><span>League pos (est.)</span><span>' + s.position_label + "</span></div>";
     }
+    // Streaks only (flags that repeat the same text are skipped)
     const streaks = s.streaks || {};
     const sv = s.streaks_venue || {};
-    if (streaks.unbeaten >= 5) html += '<div class="row"><span></span><span style="color:var(--gold2)">Unbeaten last ' + streaks.unbeaten + ' overall</span></div>';
-    if (streaks.wins >= 4) html += '<div class="row"><span></span><span style="color:var(--gold2)">Won last ' + streaks.wins + '</span></div>';
-    if (streaks.clean_sheets >= 3) html += '<div class="row"><span></span><span style="color:var(--gold2)">No goals conceded in last ' + streaks.clean_sheets + '</span></div>';
-    if (sv.unbeaten >= 5) html += '<div class="row"><span></span><span style="color:var(--gold2)">Unbeaten last ' + sv.unbeaten + (isHome ? ' at home' : ' away') + '</span></div>';
-    if (sv.clean_sheets >= 3) html += '<div class="row"><span></span><span style="color:var(--gold2)">' + sv.clean_sheets + ' CS in a row ' + (isHome ? 'home' : 'away') + '</span></div>';
-    if (streaks.winless >= 5) html += '<div class="row"><span></span><span style="color:#f87171">Winless last ' + streaks.winless + '</span></div>';
+    const seen = {};
+    function addFlag(txt, bad) {
+      if (!txt || seen[txt]) return;
+      seen[txt] = true;
+      html += '<div class="row"><span></span><span style="color:' + (bad ? '#f87171' : 'var(--gold2)') + '">' + txt + '</span></div>';
+    }
+    if (streaks.wins >= 4) addFlag('Won last ' + streaks.wins + ' overall');
+    if (streaks.unbeaten >= 5) addFlag('Unbeaten last ' + streaks.unbeaten + ' overall');
+    if (streaks.clean_sheets >= 3) addFlag('No goals conceded in last ' + streaks.clean_sheets);
+    if (sv.wins >= 4) addFlag('Won last ' + sv.wins + (isHome ? ' at home' : ' away'));
+    if (sv.unbeaten >= 5) addFlag('Unbeaten last ' + sv.unbeaten + (isHome ? ' at home' : ' away'));
+    if (sv.clean_sheets >= 3) addFlag(sv.clean_sheets + ' CS in a row ' + (isHome ? 'home' : 'away'));
+    if (streaks.winless >= 5) addFlag('Winless last ' + streaks.winless, true);
     (s.flags || []).forEach(f => {
-      if (f.indexOf("vs stronger") >= 0 || f.indexOf("vs weaker") >= 0 || f.indexOf("Unbeaten") >= 0 || f.indexOf("clean") >= 0 || f.indexOf("Won last") >= 0)
-        html += '<div class="row"><span></span><span style="color:var(--gold2)">' + f + "</span></div>";
+      // only strength-of-schedule style flags (avoid duplicating streak text)
+      if (f.indexOf('vs stronger') >= 0 || f.indexOf('vs weaker') >= 0) addFlag(f);
     });
+    // BTTS form
+    function bttsLab(obj) {
+      if (!obj || obj.pct == null) return null;
+      return (obj.label || (obj.yes + '/' + obj.n)) + ' (' + obj.pct + '%)';
+    }
+    const b3 = bttsLab(s.btts_last3), b5 = bttsLab(s.btts_last5), b10 = bttsLab(s.btts_last10);
+    const bv = bttsLab(s.btts_venue_last5);
+    if (b3) html += '<div class="row"><span>BTTS last 3</span><span>' + b3 + '</span></div>';
+    if (b10) html += '<div class="row"><span>BTTS last 10</span><span>' + b10 + '</span></div>';
+    if (bv) html += '<div class="row"><span>BTTS last 5 ' + (isHome ? 'home' : 'away') + '</span><span>' + bv + '</span></div>';
     html += formLines(s.venue_matches, isHome ? "Last 5 home detail" : "Last 5 away detail");
     html += formLines(s.overall3_matches, "Last 3 overall detail");
     if (s.note) html += '<div class="stat-note">' + s.note + "</div>";
@@ -570,20 +588,26 @@ function renderMatch(m) {
 }
 
 function renderLeaguesAll(data) {
-  // All leagues for tomorrow tab (not filtered by UK/Europe)
+  // Tomorrow tab: all leagues, Premier League first and open
   if (!data || !(data.leagues || []).length) {
-    return '<p class="empty">No fixtures loaded for this date.</p>';
+    return '<p class="empty">No tips file for tomorrow yet.<br>Upload tips-' + isoTomorrow() + '.json or run the morning workflow.</p>';
   }
-  let html = '<p class="hint">Tomorrow · ' + (data.date || "") + '</p>';
-  const leagues = (data.leagues || []).slice().sort((a, b) => (a.name || "").localeCompare(b.name || ""));
-  leagues.forEach(lg => {
+  let html = '<p class="hint">Tomorrow · ' + (data.date || isoTomorrow()) + ' · all leagues</p>';
+  const preferred = ["Premier League", "Championship", "League One", "League Two", "Scottish Premiership",
+    "La Liga", "Serie A", "Bundesliga", "Ligue 1", "Eredivisie", "Primeira Liga"];
+  const leagues = (data.leagues || []).slice().sort((a, b) => {
+    const ia = preferred.indexOf(a.name); const ib = preferred.indexOf(b.name);
+    return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
+  });
+  leagues.forEach((lg, idx) => {
     const tipped = lg.tipped_count != null ? lg.tipped_count : (lg.matches || []).filter(m => m.tippable !== false && (m.consensus || {}).pick).length;
     const total = (lg.matches || []).length;
-    html += '<div class="league">';
+    const open = (lg.name === "Premier League" || idx === 0) ? " open" : "";
+    html += '<div class="league' + open + '">';
     html += '<div class="league-head" onclick="this.parentElement.classList.toggle(\'open\')">';
     html += "<span>" + lg.name + "</span>";
     html += '<span class="count">' + tipped + " tipped · " + total + " games <span class=\"chev\">▶</span></span>";
-    html += "</div><div class=\"league-body\">";
+    html += '</div><div class="league-body">';
     (lg.matches || []).forEach(m => { html += renderMatch(m); });
     html += "</div></div>";
   });
@@ -819,7 +843,7 @@ function renderHotPicks(data) {
   const list = (data && data.hot_picks) || [];
   if (!list.length) return '<p class="empty">No hot picks today — bots were split or confidence was low.</p>';
   let html = '<div class="section-title">🔥 Hot picks of the day</div>';
-  html += '<p class="hint">Highest bot agreement + confidence · not advice</p>';
+  html += '<p class="hint">Best consensus tip of the day · not advice</p>';
   list.forEach((h, i) => {
     html += '<div class="pick-card' + (i === 0 ? ' hot' : '') + '">';
     if (i === 0) html += '<div class="meta" style="color:var(--gold)">Top hot pick</div>';
@@ -839,7 +863,7 @@ function renderSingles(data) {
   const list = (data && data.singles) || (data && data.hot_picks) || [];
   if (!list.length) return '<p class="empty">No singles selected for today.</p>';
   let html = '<div class="section-title">1️⃣ Singles of the day</div>';
-  html += '<p class="hint">Top consensus tips as £1 singles · not advice</p>';
+  html += '<p class="hint">Best single of the day · £1 stake · not advice</p>';
   list.forEach((h, i) => {
     html += '<div class="pick-card">';
     html += '<div class="meta">Single ' + (i + 1) + (h.stake_label ? " · " + h.stake_label : "") + '</div>';
@@ -857,7 +881,7 @@ function renderDoubles(data) {
   const list = (data && data.doubles) || [];
   if (!list.length) return '<p class="empty">No doubles built for today — need at least two strong consensus tips.</p>';
   let html = '<div class="section-title">2️⃣ Doubles of the day</div>';
-  html += '<p class="hint">Two consensus legs combined · not advice</p>';
+  html += '<p class="hint">Best double of the day · two legs · not advice</p>';
   list.forEach((d, i) => {
     html += '<div class="pick-card">';
     html += '<div class="meta">Double ' + (i + 1) + ' · avg conf ' + (d.avg_conf || "") + '%</div>';
@@ -903,9 +927,8 @@ function render() {
   hint.style.display = "";
   if (currentTab === "tomorrow") {
     if (!tomorrowData || !(tomorrowData.leagues || []).length) {
-      el.innerHTML = '<p class="empty">No tips for tomorrow yet.<br>Morning workflow writes tips when fixtures appear.</p>';
+      el.innerHTML = '<p class="empty">No tips for tomorrow (tips-' + isoTomorrow() + '.json).<br>That file must be on GitHub Pages next to index.html.<br>UK tab only shows <b>today</b> — use the Tomorrow tab for Sunday Premier League.</p>';
     } else {
-      // Show all regions for tomorrow (same accordion layout)
       el.innerHTML = renderLeaguesAll(tomorrowData);
     }
     return;

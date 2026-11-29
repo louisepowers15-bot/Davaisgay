@@ -115,6 +115,9 @@ ALIASES = {
     "forest green rovers": "forest green",
     "kidderminster harriers": "kidderminster",
     "boston united": "boston",
+    "deportivo": "deportivo la coruna",
+    "deportivo la coruña": "deportivo la coruna",
+    "rc deportivo": "deportivo la coruna",
     "malaga": "malaga",
     "málaga": "malaga",
     "atletico madrid": "ath madrid",
@@ -522,6 +525,18 @@ def head_to_head(matches: list, team_a: str, team_b: str, limit: int = 6) -> dic
 
 
 
+
+def btts_rate(rows: list, n: int | None = None) -> dict:
+    """Both teams scored rate in last n results (team POV rows with gf/ga)."""
+    use = rows[:n] if n else rows
+    if not use:
+        return {"n": 0, "yes": 0, "pct": None, "label": "—"}
+    yes = sum(1 for r in use if int(r.get("gf") or 0) > 0 and int(r.get("ga") or 0) > 0)
+    n_ = len(use)
+    pct = round(100.0 * yes / n_, 0)
+    return {"n": n_, "yes": yes, "pct": int(pct), "label": f"{yes}/{n_}"}
+
+
 def streak_stats(rows: list) -> dict:
     """
     Current streaks from newest result first.
@@ -647,6 +662,11 @@ def team_form_pack(matches: list, team: str) -> dict:
     streaks = streak_stats(all_rows)
     streaks_home = streak_stats(home_rows)
     streaks_away = streak_stats(away_rows)
+    btts_last3 = btts_rate(all_rows, 3)
+    btts_last5 = btts_rate(all_rows, 5)
+    btts_last10 = btts_rate(all_rows, 10)
+    btts_home_last5 = btts_rate(home_rows, 5)
+    btts_away_last5 = btts_rate(away_rows, 5)
 
     # Highlight flags for notable runs (not full-season averages)
     flags = []
@@ -685,6 +705,11 @@ def team_form_pack(matches: list, team: str) -> dict:
         "streaks": streaks,
         "streaks_home": streaks_home,
         "streaks_away": streaks_away,
+        "btts_last3": btts_last3,
+        "btts_last5": btts_last5,
+        "btts_last10": btts_last10,
+        "btts_home_last5": btts_home_last5,
+        "btts_away_last5": btts_away_last5,
         "flags": flags,
         "played": len(all_rows),
         # season totals kept only for win% context elsewhere, not primary goals display

@@ -155,7 +155,7 @@ def american_to_decimal(a) -> float | None:
 def normalise_odds(odds: dict | None) -> dict:
     """Return decimal 1X2 odds dict with sensible fallbacks."""
     if not odds:
-        return {"home": 2.5, "draw": 3.3, "away": 2.9}
+        return {"home": 2.5, "draw": 3.3, "away": 2.9, "_est": True}
     out = {}
     for k in ("home", "draw", "away"):
         v = odds.get(k)
@@ -315,44 +315,92 @@ def score_match_sides(match: dict, hist_matches: list | None = None) -> dict:
 
 
 def goals_tip(match: dict, factors: dict, rng: random.Random) -> dict:
-    """5th bot GoalsGuru: total goals / BTTS only — not part of 1X2 consensus."""
-    home_rate = float(factors.get("home_goals_pg") or 0) or 1.2
-    away_rate = float(factors.get("away_goals_pg") or 0) or 1.1
-    hf, af = factors.get("home_form") or {}, factors.get("away_form") or {}
-    if not factors.get("home_goals_pg") and isinstance(hf, dict):
-        home_rate = 1.0 + 0.35 * float(hf.get("win_pct") or 0.4)
-    if not factors.get("away_goals_pg") and isinstance(af, dict):
-        away_rate = 0.95 + 0.35 * float(af.get("win_pct") or 0.35)
-    exp = home_rate + away_rate + rng.uniform(-0.12, 0.12)
-    both = home_rate >= 1.0 and away_rate >= 0.9
-    btts = "Yes" if both else "No"
-    if exp >= 2.85:
-        market, selection = "Total goals", "Over 2.5"
-        conf = int(min(82, 55 + (exp - 2.5) * 18))
-    elif exp <= 2.05:
-        market, selection = "Total goals", "Under 2.5"
-        conf = int(min(80, 55 + (2.3 - exp) * 20))
+    """
+    GoalsGuru: Over 2.5 Yes/No + confidence from recent scored/conceded.
+    Never tips match result.
+    """
+    def side_gf_ga(hist: dict, venue: str) -> tuple[float, float, dict]:
+        if not hist:
+            return 1.25, 1.25, {}
+        key5 = "goals_home_last5" if venue == "H" else "goals_away_last5"
+        g5 = hist.get(key5) or hist.get("goals_last5") or {}
+        g3 = hist.get("goals_last3") or {}
+        btts = hist.get("btts_last10") or hist.get("btts_last5") or {}
+        # Prefer per-game fields when present
+        if g5.get("gf_pg") is not None:
+            return float(g5["gf_pg"]), float(g5.get("ga_pg") or 1.2), btts
+        n = g5.get("n") or g5.get("played") or 0
+        if n:
+            return float(g5.get("gf") or 0) / n, float(g5.get("ga") or 0) / n, btts
+        n3 = g3.get("n") or g3.get("played") or 0
+        if n3:
+            return float(g3.get("gf") or 0) / n3, float(g3.get("ga") or 0) / n3, btts
+        if g3.get("gf_pg") is not None:
+            return float(g3["gf_pg"]), float(g3.get("ga_pg") or 1.2), btts
+        return 1.25, 1.25, btts
+
+    hh, ah = factors.get("home_hist") or {}, factors.get("away_hist") or {}
+    h_gf, h_ga, h_btts = side_gf_ga(hh, "H")
+    a_gf, a_ga, a_btts = side_gf_ga(ah, "A")
+
+    # Expected goals in this match: attack vs opposition defence
+    exp = 0.5 * (h_gf + a_ga) + 0.5 * (a_gf + h_ga)
+    exp = max(1.3, min(4.5, exp + rng.uniform(-0.06, 0.06)))
+
+    btts_rates = []
+    for b in (h_btts, a_btts):
+        if isinstance(b, dict) and (b.get("n") or 0) > 0:
+            btts_rates.append(b["yes"] / b["n"])
+    btts_p = sum(btts_rates) / len(btts_rates) if btts_rates else 0.5
+    btts_p = 0.55 * btts_p + 0.45 * min(1.0, (h_gf / 1.35) * (a_gf / 1.35))
+
+    # P(over 2.5) — centre around 2.55 so open games tip Yes
+    over_p = 1.0 / (1.0 + pow(2.71828, -1.7 * (exp - 2.55)))
+    over_p = max(0.15, min(0.9, over_p + rng.uniform(-0.025, 0.025)))
+
+    if over_p >= 0.50:
+        selection = "Yes"
+        conf = int(round(50 + over_p * 38))
     else:
-        market, selection = ("BTTS", "Yes") if both else ("Total goals", "Over 1.5")
-        conf = 58 if both else 56
-    conf = max(50, min(84, conf + rng.randint(-2, 2)))
+        selection = "No"
+        conf = int(round(50 + (1 - over_p) * 38))
+    conf = max(50, min(86, conf))
+
+    btts_sel = "Yes" if btts_p >= 0.50 else "No"
+    btts_conf = int(round(50 + abs(btts_p - 0.5) * 55))
+    btts_conf = max(50, min(82, btts_conf))
+
+    def lab(b):
+        if isinstance(b, dict) and b.get("label"):
+            return f"{b['label']} ({b.get('pct')}%)" if b.get("pct") is not None else b["label"]
+        return "—"
+
+    reason = (
+        f"GoalsGuru (Over 2.5 specialist — not 1X2). "
+        f"Expected ~{exp:.2f} goals: home attack {h_gf:.1f} vs away defence {a_ga:.1f}, "
+        f"away attack {a_gf:.1f} vs home defence {h_ga:.1f}. "
+        f"Over 2.5: {selection} ({conf}%, model {over_p:.0%}). "
+        f"BTTS lean {btts_sel} ({btts_conf}%) — home BTTS {lab(h_btts)}, away BTTS {lab(a_btts)}."
+    )
     return {
         "bot": BOT_GOALS,
-        "pick": selection.lower().replace(" ", "_"),
-        "pick_label": f"{market}: {selection}",
-        "market": market,
+        "pick": f"over25_{selection.lower()}",
+        "pick_label": f"Over 2.5: {selection}",
+        "market": "Over 2.5 goals",
         "selection": selection,
-        "btts": btts,
+        "over25": selection,
+        "over25_pct": conf,
+        "over25_prob": round(over_p, 3),
+        "btts": btts_sel,
+        "btts_pct": btts_conf,
         "exp_goals": round(exp, 2),
         "conf": conf,
         "odds": None,
         "probs": {},
-        "reason": (
-            f"GoalsGuru projects ~{exp:.1f} goals (home ~{home_rate:.1f} / away ~{away_rate:.1f} pg). "
-            f"Tip: {market} — {selection}. BTTS lean: {btts}."
-        ),
+        "reason": reason,
         "kind": "goals",
     }
+
 
 
 def bot_pick(bot: str, match: dict, factors: dict, dec_odds: dict, rng: random.Random) -> dict:
@@ -656,6 +704,8 @@ def match_stats(match: dict, factors: dict) -> dict:
             "overall3_matches": [], "venue_matches": [],
             "position": None, "position_label": None,
             "streaks": {}, "streaks_venue": {}, "flags": [],
+            "btts_last3": None, "btts_last5": None, "btts_last10": None,
+            "btts_venue_last5": None,
             "note": "",
         }
         if not hist or hist.get("played", 0) <= 0:
@@ -680,6 +730,10 @@ def match_stats(match: dict, factors: dict) -> dict:
             "streaks": hist.get("streaks") or {},
             "streaks_venue": hist.get("streaks_home" if side == "home" else "streaks_away") or {},
             "flags": hist.get("flags") or [],
+            "btts_last3": hist.get("btts_last3"),
+            "btts_last5": hist.get("btts_last5"),
+            "btts_last10": hist.get("btts_last10"),
+            "btts_venue_last5": hist.get("btts_home_last5" if side == "home" else "btts_away_last5"),
         })
         # position from history if available
         if history_store and factors.get("_hist_matches") is not None:
@@ -753,12 +807,17 @@ def build_tips(d: date, fixtures: dict) -> dict:
             strength = "strong" if n >= 4 else ("solid" if n >= 4 else ("lean" if n >= 3 else "split"))
             # Skip forced tips: too tight / low agreement (same idea as horse "split")
             tippable = (n >= 3 and avg_conf >= 54 and strength != "split")
+            odds_raw = match.get("odds")
+            odds_est = not odds_raw or not any(
+                (odds_raw or {}).get(k) for k in ("home", "draw", "away")
+            ) if isinstance(odds_raw, dict) else not odds_raw
             consensus = {
                 "pick": top_pick if tippable else None,
                 "pick_label": outcome_label(top_pick, match) if tippable else "No tip — too tight",
                 "bot_count": n,
                 "avg_conf": round(avg_conf, 1),
                 "strength": strength if tippable else "skip",
+                "odds_est": bool(odds_est),
                 "bots": [t["bot"] for t in tips if t["pick"] == top_pick] if tippable else [],
                 "odds": dec.get(top_pick) if tippable else None,
                 "tippable": tippable,
@@ -813,54 +872,41 @@ def build_tips(d: date, fixtures: dict) -> dict:
                 "tipped_count": sum(1 for m in matches_out if m.get("tippable")),
             })
     hot.sort(key=lambda x: (-x["bot_count"], -x["avg_conf"]))
-    hot_sorted = hot[:15]
+    ranked = hot[:]  # full consensus list, already sorted best-first
 
-    # Singles of the day: top tipped matches by confidence (and bot agreement)
+    hot_picks = ranked[:1]
     singles = []
-    for h in hot_sorted:
-        odds = h.get("odds") or 0
-        singles.append({
-            **h,
-            "stake_label": "£1 win",
-            "kind": "single",
-        })
-    singles = singles[:10]
+    if ranked:
+        singles = [{**ranked[0], "stake_label": "£1 win", "kind": "single"}]
 
-    # Doubles: pair strong tips from different matches (prefer different leagues)
     doubles = []
-    for i in range(len(hot_sorted)):
-        for j in range(i + 1, len(hot_sorted)):
-            a, b = hot_sorted[i], hot_sorted[j]
-            if a.get("match") == b.get("match"):
-                continue
-            oa, ob = float(a.get("odds") or 0), float(b.get("odds") or 0)
-            if oa <= 1 or ob <= 1:
-                continue
-            combined = round(oa * ob, 2)
-            avg_conf = round((float(a.get("avg_conf") or 0) + float(b.get("avg_conf") or 0)) / 2, 1)
-            doubles.append({
-                "kind": "double",
-                "legs": [
-                    {"match": a["match"], "league": a.get("league"), "kickoff": a.get("kickoff"),
-                     "pick_label": a.get("pick_label"), "odds": a.get("odds"), "avg_conf": a.get("avg_conf")},
-                    {"match": b["match"], "league": b.get("league"), "kickoff": b.get("kickoff"),
-                     "pick_label": b.get("pick_label"), "odds": b.get("odds"), "avg_conf": b.get("avg_conf")},
-                ],
-                "combined_odds": combined,
-                "avg_conf": avg_conf,
-                "bot_agree": min(int(a.get("bot_count") or 0), int(b.get("bot_count") or 0)),
-            })
-    # Prefer higher combined confidence, then sensible combined odds
-    doubles.sort(key=lambda x: (-x["avg_conf"], -x["bot_agree"], x["combined_odds"]))
-    # de-dupe overlapping first legs-ish: take top 8 unique pair sets
-    doubles = doubles[:8]
+    if len(ranked) >= 2:
+        # best double = top two different matches by conf
+        a, b = ranked[0], ranked[1]
+        oa, ob = float(a.get("odds") or 0), float(b.get("odds") or 0)
+        if oa <= 1:
+            oa = 2.2
+        if ob <= 1:
+            ob = 2.2
+        doubles = [{
+            "kind": "double",
+            "legs": [
+                {"match": a["match"], "league": a.get("league"), "kickoff": a.get("kickoff"),
+                 "pick_label": a.get("pick_label"), "odds": a.get("odds") or oa, "avg_conf": a.get("avg_conf")},
+                {"match": b["match"], "league": b.get("league"), "kickoff": b.get("kickoff"),
+                 "pick_label": b.get("pick_label"), "odds": b.get("odds") or ob, "avg_conf": b.get("avg_conf")},
+            ],
+            "combined_odds": round(oa * ob, 2),
+            "avg_conf": round((float(a.get("avg_conf") or 0) + float(b.get("avg_conf") or 0)) / 2, 1),
+            "bot_agree": min(int(a.get("bot_count") or 0), int(b.get("bot_count") or 0)),
+        }]
 
     return {
         "date": d.isoformat(),
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "frozen": True,
         "leagues": leagues_out,
-        "hot_picks": hot_sorted,
+        "hot_picks": hot_picks,
         "singles": singles,
         "doubles": doubles,
         "meta": {
