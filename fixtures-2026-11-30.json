@@ -1,0 +1,212 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-29T14:29:17.477106+00:00",
+  "source": "espn_scoreboard",
+  "leagues": [
+    {
+      "name": "La Liga",
+      "code": "esp.1",
+      "region": "Europe",
+      "priority": 20,
+      "matches": [
+        {
+          "id": "401882792",
+          "league": "La Liga",
+          "league_code": "esp.1",
+          "region": "Europe",
+          "priority": 20,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-11-30T20:00Z",
+          "status": "pre",
+          "venue": "RCDE Stadium",
+          "home": {
+            "name": "Espanyol",
+            "short": "ESP",
+            "id": "88",
+            "record": "4-3-6",
+            "form": "WDWLL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Getafe",
+            "short": "GET",
+            "id": "2922",
+            "record": "3-3-7",
+            "form": "DLLLW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": null,
+            "draw": 220.0,
+            "away": null,
+            "raw": "ESP +100"
+          },
+          "name": "Espanyol vs Getafe"
+        }
+      ]
+    },
+    {
+      "name": "Serie A",
+      "code": "ita.1",
+      "region": "Europe",
+      "priority": 21,
+      "matches": [
+        {
+          "id": "401875095",
+          "league": "Serie A",
+          "league_code": "ita.1",
+          "region": "Europe",
+          "priority": 21,
+          "kickoff": "17:30",
+          "kickoff_iso": "2026-11-30T17:30Z",
+          "status": "pre",
+          "venue": "Via Del Mare",
+          "home": {
+            "name": "Lecce",
+            "short": "LEC",
+            "id": "113",
+            "record": "3-1-8",
+            "form": "LDLLL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Atalanta",
+            "short": "ATA",
+            "id": "105",
+            "record": "4-3-5",
+            "form": "WDWDL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": null,
+            "draw": 275.0,
+            "away": null,
+            "raw": "ATA -125"
+          },
+          "name": "Lecce vs Atalanta"
+        },
+        {
+          "id": "401875019",
+          "league": "Serie A",
+          "league_code": "ita.1",
+          "region": "Europe",
+          "priority": 21,
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-11-30T19:45Z",
+          "status": "pre",
+          "venue": "Unipol Domus",
+          "home": {
+            "name": "Cagliari",
+            "short": "CAG",
+            "id": "2925",
+            "record": "5-1-6",
+            "form": "LWLLL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "AC Milan",
+            "short": "MIL",
+            "id": "103",
+            "record": "8-3-1",
+            "form": "WWWLW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": null,
+            "draw": 275.0,
+            "away": null,
+            "raw": "MIL -145"
+          },
+          "name": "Cagliari vs AC Milan"
+        }
+      ]
+    },
+    {
+      "name": "Primeira Liga",
+      "code": "por.1",
+      "region": "Europe",
+      "priority": 25,
+      "matches": [
+        {
+          "id": "401885386",
+          "league": "Primeira Liga",
+          "league_code": "por.1",
+          "region": "Europe",
+          "priority": 25,
+          "kickoff": "20:15",
+          "kickoff_iso": "2026-11-30T20:15Z",
+          "status": "pre",
+          "venue": "Est\u00e1dio da Luz",
+          "home": {
+            "name": "Benfica",
+            "short": "SLB",
+            "id": "1929",
+            "record": "9-1-1",
+            "form": "LWWWW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "FC Famalicao",
+            "short": "FCF",
+            "id": "12698",
+            "record": "3-4-4",
+            "form": "WLWLL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": null,
+            "draw": 650.0,
+            "away": null,
+            "raw": "SLB -575"
+          },
+          "name": "Benfica vs FC Famalicao"
+        },
+        {
+          "id": "401885391",
+          "league": "Primeira Liga",
+          "league_code": "por.1",
+          "region": "Europe",
+          "priority": 25,
+          "kickoff": "20:15",
+          "kickoff_iso": "2026-11-30T20:15Z",
+          "status": "pre",
+          "venue": "Est\u00e1dio Municipal de Rio Maior",
+          "home": {
+            "name": "Casa Pia",
+            "short": "CPAC",
+            "id": "21581",
+            "record": "2-2-7",
+            "form": "DDLWW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Braga",
+            "short": "SCB",
+            "id": "2994",
+            "record": "5-2-4",
+            "form": "WWWDW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": null,
+            "draw": 330.0,
+            "away": null,
+            "raw": "SCB -220"
+          },
+          "name": "Casa Pia vs Braga"
+        }
+      ]
+    }
+  ],
+  "match_count": 5
+}

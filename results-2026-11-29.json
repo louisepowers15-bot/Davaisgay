@@ -1,8 +1,238 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-29T03:35:33.824516+00:00",
+  "generated_at": "2026-11-29T14:29:55.805888+00:00",
   "source": "espn_scoreboard",
-  "leagues": [],
-  "matches": [],
-  "match_count": 0
+  "leagues": [
+    {
+      "name": "Premier League",
+      "code": "eng.1",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401879229",
+          "league": "Premier League",
+          "league_code": "eng.1",
+          "region": "UK",
+          "kickoff": "12:00",
+          "kickoff_iso": "2026-11-29T12:00Z",
+          "home": {
+            "name": "Everton",
+            "id": "368",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Liverpool",
+            "id": "364",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 1,
+          "outcome": "draw",
+          "name": "Everton vs Liverpool",
+          "ft": "1-1"
+        }
+      ]
+    },
+    {
+      "name": "Championship",
+      "code": "eng.2",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401880128",
+          "league": "Championship",
+          "league_code": "eng.2",
+          "region": "UK",
+          "kickoff": "12:00",
+          "kickoff_iso": "2026-11-29T12:00Z",
+          "home": {
+            "name": "Swansea City",
+            "id": "318",
+            "score": 3,
+            "winner": true
+          },
+          "away": {
+            "name": "Cardiff City",
+            "id": "347",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 3,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "Swansea City vs Cardiff City",
+          "ft": "3-0"
+        }
+      ]
+    },
+    {
+      "name": "Serie A",
+      "code": "ita.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401875031",
+          "league": "Serie A",
+          "league_code": "ita.1",
+          "region": "Europe",
+          "kickoff": "11:30",
+          "kickoff_iso": "2026-11-29T11:30Z",
+          "home": {
+            "name": "Udinese",
+            "id": "118",
+            "score": 1,
+            "winner": true
+          },
+          "away": {
+            "name": "Fiorentina",
+            "id": "109",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "Udinese vs Fiorentina",
+          "ft": "1-0"
+        }
+      ]
+    },
+    {
+      "name": "Eredivisie",
+      "code": "ned.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401875538",
+          "league": "Eredivisie",
+          "league_code": "ned.1",
+          "region": "Europe",
+          "kickoff": "11:15",
+          "kickoff_iso": "2026-11-29T11:15Z",
+          "home": {
+            "name": "ADO Den Haag",
+            "id": "2726",
+            "score": 3,
+            "winner": false
+          },
+          "away": {
+            "name": "FC Utrecht",
+            "id": "153",
+            "score": 4,
+            "winner": true
+          },
+          "home_score": 3,
+          "away_score": 4,
+          "outcome": "away",
+          "name": "ADO Den Haag vs FC Utrecht",
+          "ft": "3-4"
+        }
+      ]
+    }
+  ],
+  "matches": [
+    {
+      "id": "401879229",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "region": "UK",
+      "kickoff": "12:00",
+      "kickoff_iso": "2026-11-29T12:00Z",
+      "home": {
+        "name": "Everton",
+        "id": "368",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Liverpool",
+        "id": "364",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 1,
+      "outcome": "draw",
+      "name": "Everton vs Liverpool",
+      "ft": "1-1"
+    },
+    {
+      "id": "401880128",
+      "league": "Championship",
+      "league_code": "eng.2",
+      "region": "UK",
+      "kickoff": "12:00",
+      "kickoff_iso": "2026-11-29T12:00Z",
+      "home": {
+        "name": "Swansea City",
+        "id": "318",
+        "score": 3,
+        "winner": true
+      },
+      "away": {
+        "name": "Cardiff City",
+        "id": "347",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 3,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "Swansea City vs Cardiff City",
+      "ft": "3-0"
+    },
+    {
+      "id": "401875031",
+      "league": "Serie A",
+      "league_code": "ita.1",
+      "region": "Europe",
+      "kickoff": "11:30",
+      "kickoff_iso": "2026-11-29T11:30Z",
+      "home": {
+        "name": "Udinese",
+        "id": "118",
+        "score": 1,
+        "winner": true
+      },
+      "away": {
+        "name": "Fiorentina",
+        "id": "109",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "Udinese vs Fiorentina",
+      "ft": "1-0"
+    },
+    {
+      "id": "401875538",
+      "league": "Eredivisie",
+      "league_code": "ned.1",
+      "region": "Europe",
+      "kickoff": "11:15",
+      "kickoff_iso": "2026-11-29T11:15Z",
+      "home": {
+        "name": "ADO Den Haag",
+        "id": "2726",
+        "score": 3,
+        "winner": false
+      },
+      "away": {
+        "name": "FC Utrecht",
+        "id": "153",
+        "score": 4,
+        "winner": true
+      },
+      "home_score": 3,
+      "away_score": 4,
+      "outcome": "away",
+      "name": "ADO Den Haag vs FC Utrecht",
+      "ft": "3-4"
+    }
+  ],
+  "match_count": 4
 }
