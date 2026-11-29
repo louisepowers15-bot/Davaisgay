@@ -246,6 +246,14 @@ def rebuild_leaderboard() -> dict:
     history = {b: [] for b in BOTS}
     history["Consensus"] = []
 
+    reset_from = None
+    try:
+        existing_lb = json.loads((ROOT / "leaderboard.json").read_text(encoding="utf-8"))
+        if existing_lb.get("reset_from"):
+            reset_from = existing_lb["reset_from"]
+    except Exception:
+        pass
+
     for path in sorted(ROOT.glob("settled-*.json")):
         try:
             data = json.loads(path.read_text(encoding="utf-8"))
