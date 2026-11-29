@@ -625,10 +625,20 @@ def reason_for(bot: str, match: dict, factors: dict, pick: str, conf: int, dec_o
 
 
 
-def bet_builder(match: dict, factors: dict, consensus_pick: str, dec_odds: dict, conf: float) -> dict:
-    """Richer builder legs from record proxies (honest about limited free data)."""
-    home, away = match["home"]["name"], match["away"]["name"]
-    hr, ar = factors["home_rec"], factors["away_rec"]
+def bet_builder(
+    match: dict,
+    factors: dict,
+    consensus_pick: str,
+    dec_odds: dict,
+    conf: float,
+    goals: dict | None = None,
+) -> dict:
+    """
+    Bet builder + scoreline aligned with GoalsGuru when present.
+    Total goals leg and scoreline must not contradict Over 2.5 Yes/No.
+    """
+    home = match["home"]["name"]
+    away = match["away"]["name"]
     legs = []
 
     if consensus_pick == "home":
@@ -638,65 +648,133 @@ def bet_builder(match: dict, factors: dict, consensus_pick: str, dec_odds: dict,
     else:
         legs.append({"market": "Match result", "selection": "Draw", "note": "Consensus 1X2"})
 
-    both_ok = factors["home_form"] >= 0.4 and factors["away_form"] >= 0.4
-    if both_ok:
-        legs.append({"market": "Both teams to score", "selection": "Yes", "note": "Both sides show enough attacking form proxy"})
-    else:
-        legs.append({"market": "Both teams to score", "selection": "No", "note": "One side looks weaker going forward"})
+    goals = goals or {}
+    over_sel = (goals.get("over25") or goals.get("selection") or "").title()  # Yes/No
+    exp = float(goals.get("exp_goals") or 0) or None
+    btts_sel = (goals.get("btts") or "").title()
+    over_p = float(goals.get("over25_prob") or 0) or None
 
-    if factors["home_form"] + factors["away_form"] >= 1.05:
-        legs.append({"market": "Total goals", "selection": "Over 2.5", "note": "Open-game lean from combined form"})
+    # BTTS from GoalsGuru when available
+    if btts_sel in ("Yes", "No"):
+        legs.append({
+            "market": "Both teams to score",
+            "selection": btts_sel,
+            "note": f"GoalsGuru lean ({goals.get('btts_pct', '')}%)",
+        })
     else:
-        legs.append({"market": "Total goals", "selection": "Under 2.5", "note": "Tighter total expected"})
+        both_ok = factors["home_form"] >= 0.4 and factors["away_form"] >= 0.4
+        legs.append({
+            "market": "Both teams to score",
+            "selection": "Yes" if both_ok else "No",
+            "note": "Form proxy",
+        })
+        btts_sel = "Yes" if both_ok else "No"
 
-    # Corners proxy: higher combined form → more corners
+    # Total goals MUST match GoalsGuru Over 2.5 call
+    if over_sel in ("Yes", "No"):
+        legs.append({
+            "market": "Total goals",
+            "selection": "Over 2.5" if over_sel == "Yes" else "Under 2.5",
+            "note": f"Aligned with GoalsGuru ({goals.get('over25_pct') or goals.get('conf')}%)",
+        })
+    else:
+        # fallback only if no goals bot
+        if factors["home_form"] + factors["away_form"] >= 1.05:
+            over_sel = "Yes"
+            legs.append({"market": "Total goals", "selection": "Over 2.5", "note": "Form proxy"})
+        else:
+            over_sel = "No"
+            legs.append({"market": "Total goals", "selection": "Under 2.5", "note": "Form proxy"})
+
+    # Corners / cards proxies (unchanged, soft)
     if factors["home_form"] + factors["away_form"] >= 1.0:
         legs.append({"market": "Total corners", "selection": "Over 9.5", "note": "Proxy only — free feed has no corner averages yet"})
     else:
         legs.append({"market": "Total corners", "selection": "Under 10.5", "note": "Proxy only — free feed has no corner averages yet"})
-
-    # Cards proxy: competitive tight games
     if abs(factors["home_form"] - factors["away_form"]) < 0.12:
         legs.append({"market": "Total cards", "selection": "Over 3.5", "note": "Even match often means more fouls/cards (proxy)"})
     else:
         legs.append({"market": "Total cards", "selection": "Under 4.5", "note": "One-sided lean may mean fewer cards (proxy)"})
 
-    # Scoreline suggestion — keep humble when quality is thin
+    # Scoreline consistent with 1X2 + Over/Under 2.5 + BTTS
     gap = factors["home_form"] - factors["away_form"]
-    if consensus_pick == "home":
-        if factors["home_form"] < 0.42:
-            scoreline = "1-0"
-        elif gap < 0.08:
-            scoreline = "1-1"  # not a thrashing
-        elif factors["away_form"] >= 0.45:
-            scoreline = "2-1"
-        else:
-            scoreline = "2-0"
-    elif consensus_pick == "away":
-        if factors["away_form"] < 0.42:
-            scoreline = "0-1"
-        elif gap > -0.08:
-            scoreline = "1-1"
-        elif factors["home_form"] >= 0.45:
-            scoreline = "1-2"
-        else:
-            scoreline = "0-2"
-    else:
-        scoreline = "1-1"
+    high = over_sel == "Yes"  # need 3+ goals
+    btts_yes = btts_sel == "Yes"
 
+    if consensus_pick == "draw":
+        if high and btts_yes:
+            scoreline = "2-2"
+        elif high:
+            scoreline = "2-1"  # still 3 goals, slight lean home in scoreline only as illustration
+        elif btts_yes:
+            scoreline = "1-1"
+        else:
+            scoreline = "0-0"
+    elif consensus_pick == "home":
+        if high and btts_yes:
+            scoreline = "2-1"
+        elif high and not btts_yes:
+            scoreline = "3-0" if gap >= 0.12 else "2-0"
+        elif not high and btts_yes:
+            scoreline = "1-1"  # 2 goals — under 2.5 still; prefer tight home lean via 1X2
+            # under 2.5 + BTTS yes max is 1-1
+        else:
+            scoreline = "1-0" if gap < 0.12 else "2-0"
+            # if 2-0 and under 2.5 required: 2 goals is under 2.5 OK
+            if high is False and scoreline == "2-0":
+                pass  # 2 goals = under 2.5
+    else:  # away
+        if high and btts_yes:
+            scoreline = "1-2"
+        elif high and not btts_yes:
+            scoreline = "0-3" if gap <= -0.12 else "0-2"
+            if scoreline == "0-2" and high:
+                scoreline = "0-3"  # need 3+ for over
+        elif not high and btts_yes:
+            scoreline = "1-1"
+        else:
+            scoreline = "0-1" if gap > -0.12 else "0-2"
+
+    # Final safety: force scoreline total to match over_sel
+    def goals_in(sl: str) -> int:
+        try:
+            a, b = sl.split("-")
+            return int(a) + int(b)
+        except Exception:
+            return 0
+
+    tg = goals_in(scoreline)
+    if over_sel == "Yes" and tg < 3:
+        # bump to 3+ preserving winner
+        if consensus_pick == "home":
+            scoreline = "2-1" if btts_yes else "3-0"
+        elif consensus_pick == "away":
+            scoreline = "1-2" if btts_yes else "0-3"
+        else:
+            scoreline = "2-2" if btts_yes else "2-1"
+    if over_sel == "No" and tg >= 3:
+        if consensus_pick == "home":
+            scoreline = "1-1" if btts_yes else "1-0"
+        elif consensus_pick == "away":
+            scoreline = "1-1" if btts_yes else "0-1"
+        else:
+            scoreline = "1-1" if btts_yes else "0-0"
+
+    safer = None
     if consensus_pick == "home":
         safer = f"{home} win or draw (1X)"
     elif consensus_pick == "away":
         safer = f"{away} win or draw (X2)"
     else:
-        safer = "Double chance 12 if you do not want the pure draw"
+        safer = "Draw or under 3.5 goals"
 
     return {
         "legs": legs,
         "scoreline": scoreline,
-        "safer_alternative": safer,
-        "disclaimer": "Corners/cards legs are proxies until richer stats are stored. Always check live prices. Not betting advice.",
+        "safer": safer,
+        "note": "Scoreline & totals aligned with GoalsGuru Over 2.5 when available. Corners/cards are proxies. Not betting advice.",
     }
+
 
 
 def match_stats(match: dict, factors: dict) -> dict:
@@ -845,7 +923,7 @@ def build_tips(d: date, fixtures: dict) -> dict:
                 "odds": dec.get(top_pick) if tippable else None,
                 "tippable": tippable,
             }
-            bb = bet_builder(match, factors, top_pick, dec, avg_conf) if tippable else {
+            bb = bet_builder(match, factors, top_pick, dec, avg_conf, goals=goals) if tippable else {
                 "legs": [],
                 "scoreline": None,
                 "safer_alternative": None,
