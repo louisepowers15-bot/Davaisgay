@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-29T13:59:38.820062+00:00",
+  "generated_at": "2026-11-29T14:02:33.708690+00:00",
   "frozen": true,
   "leagues": [
     {
@@ -15267,7 +15267,8 @@
           "kickoff": "17:00",
           "pick_label": "AS Roma win",
           "odds": 2.5,
-          "avg_conf": 69.8
+          "avg_conf": 69.8,
+          "bot_count": 4
         },
         {
           "match": "Deportivo vs Barcelona",
@@ -15275,7 +15276,8 @@
           "kickoff": "15:15",
           "pick_label": "Barcelona win",
           "odds": 2.9,
-          "avg_conf": 68.8
+          "avg_conf": 68.8,
+          "bot_count": 4
         }
       ],
       "combined_odds": 7.25,
@@ -15283,6 +15285,123 @@
       "bot_agree": 4
     }
   ],
+  "trebles": [
+    {
+      "kind": "treble",
+      "legs": [
+        {
+          "match": "AS Roma vs Monza",
+          "league": "Serie A",
+          "kickoff": "17:00",
+          "pick_label": "AS Roma win",
+          "odds": 2.5,
+          "avg_conf": 69.8,
+          "bot_count": 4
+        },
+        {
+          "match": "Arsenal vs Manchester City",
+          "league": "Premier League",
+          "kickoff": "16:30",
+          "pick_label": "Arsenal win",
+          "odds": 2.5,
+          "avg_conf": 68.0,
+          "bot_count": 4
+        },
+        {
+          "match": "Gil Vicente vs Estoril",
+          "league": "Primeira Liga",
+          "kickoff": "18:00",
+          "pick_label": "Gil Vicente win",
+          "odds": 2.5,
+          "avg_conf": 68.0,
+          "bot_count": 4
+        }
+      ],
+      "combined_odds": 15.62,
+      "avg_conf": 68.6,
+      "bot_agree": 4,
+      "note": "Does not use both legs from today's double"
+    }
+  ],
+  "multi": {
+    "single": {
+      "league": "Serie A",
+      "category": "europe",
+      "match": "AS Roma vs Monza",
+      "kickoff": "17:00",
+      "pick": "home",
+      "pick_label": "AS Roma win",
+      "bot_count": 4,
+      "avg_conf": 69.8,
+      "odds": 2.5,
+      "strength": "strong",
+      "scoreline": "2-0",
+      "stake_label": "\u00a31 win",
+      "kind": "single"
+    },
+    "double": {
+      "kind": "double",
+      "legs": [
+        {
+          "match": "AS Roma vs Monza",
+          "league": "Serie A",
+          "kickoff": "17:00",
+          "pick_label": "AS Roma win",
+          "odds": 2.5,
+          "avg_conf": 69.8,
+          "bot_count": 4
+        },
+        {
+          "match": "Deportivo vs Barcelona",
+          "league": "La Liga",
+          "kickoff": "15:15",
+          "pick_label": "Barcelona win",
+          "odds": 2.9,
+          "avg_conf": 68.8,
+          "bot_count": 4
+        }
+      ],
+      "combined_odds": 7.25,
+      "avg_conf": 69.3,
+      "bot_agree": 4
+    },
+    "treble": {
+      "kind": "treble",
+      "legs": [
+        {
+          "match": "AS Roma vs Monza",
+          "league": "Serie A",
+          "kickoff": "17:00",
+          "pick_label": "AS Roma win",
+          "odds": 2.5,
+          "avg_conf": 69.8,
+          "bot_count": 4
+        },
+        {
+          "match": "Arsenal vs Manchester City",
+          "league": "Premier League",
+          "kickoff": "16:30",
+          "pick_label": "Arsenal win",
+          "odds": 2.5,
+          "avg_conf": 68.0,
+          "bot_count": 4
+        },
+        {
+          "match": "Gil Vicente vs Estoril",
+          "league": "Primeira Liga",
+          "kickoff": "18:00",
+          "pick_label": "Gil Vicente win",
+          "odds": 2.5,
+          "avg_conf": 68.0,
+          "bot_count": 4
+        }
+      ],
+      "combined_odds": 15.62,
+      "avg_conf": 68.6,
+      "bot_agree": 4,
+      "note": "Does not use both legs from today's double"
+    }
+  },
   "meta": {
     "bots": [
       "FormFox",

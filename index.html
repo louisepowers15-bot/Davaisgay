@@ -357,8 +357,7 @@
       <button class="main-tab" data-tab="cups">🏆 Cups</button>
       <button class="main-tab" data-tab="uefa">⭐ UEFA</button>
       <button class="main-tab" data-tab="hot">🔥 Hot Pick</button>
-      <button class="main-tab" data-tab="singles">1️⃣ Singles</button>
-      <button class="main-tab" data-tab="doubles">2️⃣ Doubles</button>
+      <button class="main-tab" data-tab="accas">🎯 Single · Double · Treble</button>
       <button class="main-tab" data-tab="tomorrow">🌅 Tomorrow</button>
       <button class="main-tab" data-tab="leaderboard">🏅 Leaderboard</button>
     </div>
@@ -839,6 +838,54 @@ function renderLeaderboard(lb) {
 }
 
 
+
+function renderAccas(data) {
+  const multi = (data && data.multi) || {};
+  const single = multi.single || ((data && data.singles) || [])[0] || null;
+  const dbl = multi.double || ((data && data.doubles) || [])[0] || null;
+  const treble = multi.treble || ((data && data.trebles) || [])[0] || null;
+  if (!single && !dbl && !treble) {
+    return '<p class="empty">No single / double / treble for this date — need enough consensus tips.</p>';
+  }
+  let html = '<div class="section-title">🎯 Best single · double · treble</div>';
+  html += '<p class="hint">One of each · treble does not use both legs from the double · not advice</p>';
+
+  if (single) {
+    html += '<div class="pick-card hot">';
+    html += '<div class="meta">SINGLE · £1 win</div>';
+    html += '<div class="title">' + (single.kickoff || "") + " · " + (single.league || "") + '</div>';
+    html += '<div class="title" style="margin-top:0.15rem">' + (single.match || "") + '</div>';
+    html += '<div class="pick">' + (single.pick_label || "") + '</div>';
+    html += '<div class="meta">' + (single.bot_count || "") + ' bots · ' + (single.avg_conf || "") + '%</div>';
+    if (single.odds != null) html += '<div class="odds-pill">@ ' + single.odds + (single.odds_est ? ' est.' : '') + '</div>';
+    html += '</div>';
+  }
+
+  function renderMultiCard(title, bet) {
+    if (!bet) return '';
+    let h = '<div class="pick-card">';
+    h += '<div class="meta">' + title + (bet.avg_conf != null ? ' · avg conf ' + bet.avg_conf + '%' : '') + '</div>';
+    (bet.legs || []).forEach((leg, li) => {
+      h += '<div style="margin-top:0.45rem;padding-top:0.35rem;' + (li ? 'border-top:1px solid #222' : '') + '">';
+      h += '<div class="title">' + (leg.kickoff || "") + " · " + (leg.league || "") + '</div>';
+      h += '<div class="title">' + (leg.match || "") + '</div>';
+      h += '<div class="pick">' + (leg.pick_label || "") +
+        (leg.odds != null ? ' <span class="meta">@ ' + leg.odds + '</span>' : '') + '</div>';
+      h += '</div>';
+    });
+    if (bet.combined_odds != null) {
+      h += '<div class="odds-pill" style="margin-top:0.55rem">Combined @ ' + bet.combined_odds + '</div>';
+    }
+    if (bet.note) h += '<div class="meta" style="margin-top:0.35rem">' + bet.note + '</div>';
+    h += '</div>';
+    return h;
+  }
+
+  html += renderMultiCard('DOUBLE', dbl);
+  html += renderMultiCard('TREBLE', treble);
+  return html;
+}
+
 function renderHotPicks(data) {
   const list = (data && data.hot_picks) || [];
   if (!list.length) return '<p class="empty">No hot picks today — bots were split or confidence was low.</p>';
@@ -914,14 +961,9 @@ function render() {
     el.innerHTML = renderHotPicks(todayData);
     return;
   }
-  if (currentTab === "singles") {
+  if (currentTab === "accas") {
     hint.style.display = "none";
-    el.innerHTML = renderSingles(todayData);
-    return;
-  }
-  if (currentTab === "doubles") {
-    hint.style.display = "none";
-    el.innerHTML = renderDoubles(todayData);
+    el.innerHTML = renderAccas(todayData);
     return;
   }
   hint.style.display = "";

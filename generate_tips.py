@@ -872,34 +872,89 @@ def build_tips(d: date, fixtures: dict) -> dict:
                 "tipped_count": sum(1 for m in matches_out if m.get("tippable")),
             })
     hot.sort(key=lambda x: (-x["bot_count"], -x["avg_conf"]))
-    ranked = hot[:]  # full consensus list, already sorted best-first
+    ranked = hot[:]  # consensus list, best-first
+
+    def _leg(h, default_odds=2.2):
+        o = float(h.get("odds") or 0)
+        if o <= 1:
+            o = default_odds
+        return {
+            "match": h.get("match"),
+            "league": h.get("league"),
+            "kickoff": h.get("kickoff"),
+            "pick_label": h.get("pick_label"),
+            "odds": h.get("odds") or o,
+            "avg_conf": h.get("avg_conf"),
+            "bot_count": h.get("bot_count"),
+        }
+
+    def _combined(legs):
+        p = 1.0
+        for leg in legs:
+            o = float(leg.get("odds") or 0)
+            if o <= 1:
+                o = 2.2
+            p *= o
+        confs = [float(x.get("avg_conf") or 0) for x in legs]
+        return round(p, 2), round(sum(confs) / max(1, len(confs)), 1)
 
     hot_picks = ranked[:1]
-    singles = []
+
+    # --- 1 single, 1 double, 1 treble ---
+    singles, doubles, trebles = [], [], []
     if ranked:
         singles = [{**ranked[0], "stake_label": "£1 win", "kind": "single"}]
 
-    doubles = []
     if len(ranked) >= 2:
-        # best double = top two different matches by conf
         a, b = ranked[0], ranked[1]
-        oa, ob = float(a.get("odds") or 0), float(b.get("odds") or 0)
-        if oa <= 1:
-            oa = 2.2
-        if ob <= 1:
-            ob = 2.2
+        legs = [_leg(a), _leg(b)]
+        comb, avg_c = _combined(legs)
         doubles = [{
             "kind": "double",
-            "legs": [
-                {"match": a["match"], "league": a.get("league"), "kickoff": a.get("kickoff"),
-                 "pick_label": a.get("pick_label"), "odds": a.get("odds") or oa, "avg_conf": a.get("avg_conf")},
-                {"match": b["match"], "league": b.get("league"), "kickoff": b.get("kickoff"),
-                 "pick_label": b.get("pick_label"), "odds": b.get("odds") or ob, "avg_conf": b.get("avg_conf")},
-            ],
-            "combined_odds": round(oa * ob, 2),
-            "avg_conf": round((float(a.get("avg_conf") or 0) + float(b.get("avg_conf") or 0)) / 2, 1),
+            "legs": legs,
+            "combined_odds": comb,
+            "avg_conf": avg_c,
             "bot_agree": min(int(a.get("bot_count") or 0), int(b.get("bot_count") or 0)),
         }]
+        double_matches = {a.get("match"), b.get("match")}
+    else:
+        double_matches = set()
+
+    if len(ranked) >= 3:
+        # Treble: 3 legs that do NOT include both double legs.
+        # Prefer top tip + next two that aren't the double's second leg,
+        # or three legs avoiding the double pair entirely when possible.
+        treble_pick = None
+        # Strategy: take best available 3 where not both double matches appear
+        from itertools import combinations
+        for combo in combinations(ranked[:12], 3):
+            names = {x.get("match") for x in combo}
+            if double_matches and double_matches.issubset(names):
+                continue  # would reuse entire double
+            treble_pick = combo
+            break
+        if treble_pick is None and len(ranked) >= 3:
+            # fallback: top + 3rd + 4th (skip 2nd if that was double partner)
+            pool = [ranked[0]] + ranked[2:5]
+            if len(pool) >= 3:
+                treble_pick = tuple(pool[:3])
+        if treble_pick:
+            legs = [_leg(x) for x in treble_pick]
+            comb, avg_c = _combined(legs)
+            trebles = [{
+                "kind": "treble",
+                "legs": legs,
+                "combined_odds": comb,
+                "avg_conf": avg_c,
+                "bot_agree": min(int(x.get("bot_count") or 0) for x in treble_pick),
+                "note": "Does not use both legs from today's double",
+            }]
+
+    multi = {
+        "single": singles[0] if singles else None,
+        "double": doubles[0] if doubles else None,
+        "treble": trebles[0] if trebles else None,
+    }
 
     return {
         "date": d.isoformat(),
@@ -909,6 +964,8 @@ def build_tips(d: date, fixtures: dict) -> dict:
         "hot_picks": hot_picks,
         "singles": singles,
         "doubles": doubles,
+        "trebles": trebles,
+        "multi": multi,
         "meta": {
             "bots": BOT_NAMES,
             "freeze_policy": "first_write_wins",
