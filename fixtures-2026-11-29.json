@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-29T16:02:12.299263+00:00",
+  "generated_at": "2026-11-29T18:57:46.464448+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -110,14 +110,14 @@
           "priority": 1,
           "kickoff": "14:05",
           "kickoff_iso": "2026-11-29T14:05Z",
-          "status": "in",
+          "status": "post",
           "venue": "Craven Cottage",
           "home": {
             "name": "Fulham",
             "short": "FUL",
             "id": "370",
-            "record": "2-5-4",
-            "form": "DDDLW",
+            "record": "2-5-5",
+            "form": "LDDDL",
             "score": "1",
             "winner": false
           },
@@ -125,17 +125,12 @@
             "name": "AFC Bournemouth",
             "short": "BOU",
             "id": "349",
-            "record": "5-3-3",
+            "record": "6-3-3",
             "form": "WWWWW",
             "score": "2",
-            "winner": false
+            "winner": true
           },
-          "odds": {
-            "home": null,
-            "draw": 240.0,
-            "away": null,
-            "raw": "BOU +150"
-          },
+          "odds": null,
           "name": "Fulham vs AFC Bournemouth"
         },
         {
@@ -177,32 +172,27 @@
           "priority": 1,
           "kickoff": "16:30",
           "kickoff_iso": "2026-11-29T16:30Z",
-          "status": "pre",
+          "status": "post",
           "venue": "Emirates Stadium",
           "home": {
             "name": "Arsenal",
             "short": "ARS",
             "id": "359",
-            "record": "9-1-1",
-            "form": "DDWWW",
-            "score": "0",
+            "record": "9-2-1",
+            "form": "DDDWW",
+            "score": "2",
             "winner": false
           },
           "away": {
             "name": "Manchester City",
             "short": "MNC",
             "id": "382",
-            "record": "7-1-3",
-            "form": "DDLWL",
-            "score": "0",
+            "record": "7-2-3",
+            "form": "DDDLW",
+            "score": "2",
             "winner": false
           },
-          "odds": {
-            "home": null,
-            "draw": 270.0,
-            "away": null,
-            "raw": "ARS +105"
-          },
+          "odds": null,
           "name": "Arsenal vs Manchester City"
         }
       ]
@@ -260,32 +250,27 @@
           "priority": 9,
           "kickoff": "15:00",
           "kickoff_iso": "2026-11-29T15:00Z",
-          "status": "in",
+          "status": "post",
           "venue": "Tynecastle Park",
           "home": {
             "name": "Heart of Midlothian",
             "short": "HOM",
             "id": "262",
-            "record": "7-2-4",
-            "form": "LWLLL",
-            "score": "0",
-            "winner": false
+            "record": "8-2-4",
+            "form": "DLWLL",
+            "score": "3",
+            "winner": true
           },
           "away": {
             "name": "Celtic",
             "short": "CEL",
             "id": "256",
-            "record": "11-1-2",
-            "form": "DWWWL",
-            "score": "0",
+            "record": "11-1-3",
+            "form": "DWWWW",
+            "score": "1",
             "winner": false
           },
-          "odds": {
-            "home": null,
-            "draw": 295.0,
-            "away": null,
-            "raw": "CEL +100"
-          },
+          "odds": null,
           "name": "Heart of Midlothian vs Celtic"
         }
       ]
@@ -335,14 +320,14 @@
           "priority": 20,
           "kickoff": "15:15",
           "kickoff_iso": "2026-11-29T15:15Z",
-          "status": "in",
+          "status": "post",
           "venue": "Riazor",
           "home": {
             "name": "Deportivo",
             "short": "DEP",
             "id": "90",
-            "record": "3-6-4",
-            "form": "LDWWL",
+            "record": "3-6-5",
+            "form": "LLDWW",
             "score": "1",
             "winner": false
           },
@@ -350,17 +335,12 @@
             "name": "Barcelona",
             "short": "BAR",
             "id": "83",
-            "record": "12-0-1",
+            "record": "13-0-1",
             "form": "WWWWW",
-            "score": "2",
-            "winner": false
+            "score": "5",
+            "winner": true
           },
-          "odds": {
-            "home": null,
-            "draw": 600.0,
-            "away": null,
-            "raw": "BAR -425"
-          },
+          "odds": null,
           "name": "Deportivo vs Barcelona"
         },
         {
@@ -371,7 +351,7 @@
           "priority": 20,
           "kickoff": "17:30",
           "kickoff_iso": "2026-11-29T17:30Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Balaidos",
           "home": {
             "name": "Celta Vigo",
@@ -379,7 +359,7 @@
             "id": "85",
             "record": "2-7-4",
             "form": "LLWDL",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
@@ -388,14 +368,14 @@
             "id": "102",
             "record": "4-3-6",
             "form": "WLWLL",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "odds": {
             "home": null,
-            "draw": 245.0,
+            "draw": 240.0,
             "away": null,
-            "raw": "CEL +155"
+            "raw": "CEL +150"
           },
           "name": "Celta Vigo vs Villarreal"
         },
@@ -513,32 +493,27 @@
           "priority": 21,
           "kickoff": "17:00",
           "kickoff_iso": "2026-11-29T17:00Z",
-          "status": "pre",
+          "status": "post",
           "venue": "Olimpico",
           "home": {
             "name": "AS Roma",
             "short": "ROMA",
             "id": "104",
-            "record": "9-3-0",
-            "form": "DWWLW",
-            "score": "0",
-            "winner": false
+            "record": "10-3-0",
+            "form": "WDWWL",
+            "score": "4",
+            "winner": true
           },
           "away": {
             "name": "Monza",
             "short": "MON",
             "id": "4007",
-            "record": "3-1-8",
-            "form": "WLLLL",
+            "record": "3-1-9",
+            "form": "LWLLL",
             "score": "0",
             "winner": false
           },
-          "odds": {
-            "home": null,
-            "draw": 550.0,
-            "away": null,
-            "raw": "ROMA -450"
-          },
+          "odds": null,
           "name": "AS Roma vs Monza"
         },
         {
@@ -593,14 +568,14 @@
           "priority": 22,
           "kickoff": "14:30",
           "kickoff_iso": "2026-11-29T14:30Z",
-          "status": "in",
+          "status": "post",
           "venue": "Europa-Park Stadion",
           "home": {
             "name": "SC Freiburg",
             "short": "SCF",
             "id": "126",
-            "record": "7-1-2",
-            "form": "WWWWW",
+            "record": "7-2-2",
+            "form": "DWWWW",
             "score": "2",
             "winner": false
           },
@@ -608,17 +583,12 @@
             "name": "RB Leipzig",
             "short": "RBL",
             "id": "11420",
-            "record": "7-0-3",
-            "form": "DWWLW",
-            "score": "1",
+            "record": "7-1-3",
+            "form": "DWWWL",
+            "score": "2",
             "winner": false
           },
-          "odds": {
-            "home": null,
-            "draw": 250.0,
-            "away": null,
-            "raw": "SCF +150"
-          },
+          "odds": null,
           "name": "SC Freiburg vs RB Leipzig"
         },
         {
@@ -629,14 +599,14 @@
           "priority": 22,
           "kickoff": "16:30",
           "kickoff_iso": "2026-11-29T16:30Z",
-          "status": "pre",
+          "status": "post",
           "venue": "PreZero Arena",
           "home": {
             "name": "TSG Hoffenheim",
             "short": "TSG",
             "id": "7911",
-            "record": "4-0-6",
-            "form": "WLWDL",
+            "record": "4-0-7",
+            "form": "LWLWD",
             "score": "0",
             "winner": false
           },
@@ -644,17 +614,12 @@
             "name": "FC Augsburg",
             "short": "FCA",
             "id": "3841",
-            "record": "3-3-4",
-            "form": "WLLWD",
-            "score": "0",
-            "winner": false
+            "record": "4-3-4",
+            "form": "WWLLW",
+            "score": "4",
+            "winner": true
           },
-          "odds": {
-            "home": null,
-            "draw": 320.0,
-            "away": null,
-            "raw": "TSG -135"
-          },
+          "odds": null,
           "name": "TSG Hoffenheim vs FC Augsburg"
         },
         {
@@ -665,7 +630,7 @@
           "priority": 22,
           "kickoff": "18:30",
           "kickoff_iso": "2026-11-29T18:30Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Signal Iduna Park",
           "home": {
             "name": "Borussia Dortmund",
@@ -673,7 +638,7 @@
             "id": "124",
             "record": "7-3-0",
             "form": "DWWWD",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
@@ -740,32 +705,27 @@
           "priority": 23,
           "kickoff": "16:15",
           "kickoff_iso": "2026-11-29T16:15Z",
-          "status": "pre",
+          "status": "post",
           "venue": "Stadium Municipal de Toulouse",
           "home": {
             "name": "Toulouse",
             "short": "TOU",
             "id": "179",
-            "record": "3-5-3",
-            "form": "DWLDW",
-            "score": "0",
-            "winner": false
+            "record": "4-5-3",
+            "form": "WDWLD",
+            "score": "3",
+            "winner": true
           },
           "away": {
             "name": "Stade Rennais",
             "short": "REN",
             "id": "169",
-            "record": "5-2-4",
-            "form": "LDLDL",
-            "score": "0",
+            "record": "5-2-5",
+            "form": "LLDLD",
+            "score": "2",
             "winner": false
           },
-          "odds": {
-            "home": null,
-            "draw": 275.0,
-            "away": null,
-            "raw": "TOU +120"
-          },
+          "odds": null,
           "name": "Toulouse vs Stade Rennais"
         },
         {
@@ -798,9 +758,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 250.0,
+            "draw": 245.0,
             "away": null,
-            "raw": "LYON +130"
+            "raw": "LYON +125"
           },
           "name": "Lyon vs AS Monaco"
         }
@@ -913,32 +873,27 @@
           "priority": 24,
           "kickoff": "15:45",
           "kickoff_iso": "2026-11-29T15:45Z",
-          "status": "in",
+          "status": "post",
           "venue": "MAC\u00b3PARK Stadion",
           "home": {
             "name": "PEC Zwolle",
             "short": "PEC",
             "id": "2565",
-            "record": "4-3-6",
-            "form": "WDWLD",
-            "score": "0",
+            "record": "4-4-6",
+            "form": "DWDWL",
+            "score": "1",
             "winner": false
           },
           "away": {
             "name": "AZ Alkmaar",
             "short": "AZ",
             "id": "140",
-            "record": "8-2-3",
-            "form": "DWWLL",
-            "score": "0",
+            "record": "8-3-3",
+            "form": "DWWWL",
+            "score": "1",
             "winner": false
           },
-          "odds": {
-            "home": null,
-            "draw": 360.0,
-            "away": null,
-            "raw": "AZ -190"
-          },
+          "odds": null,
           "name": "PEC Zwolle vs AZ Alkmaar"
         },
         {
@@ -973,7 +928,7 @@
             "home": null,
             "draw": 310.0,
             "away": null,
-            "raw": "TWE -120"
+            "raw": "TWE -110"
           },
           "name": "NEC Nijmegen vs FC Twente"
         }
@@ -993,7 +948,7 @@
           "priority": 25,
           "kickoff": "18:00",
           "kickoff_iso": "2026-11-29T18:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Est\u00e1dio Cidade de Barcelos",
           "home": {
             "name": "Gil Vicente",
@@ -1001,7 +956,7 @@
             "id": "3699",
             "record": "5-3-3",
             "form": "WWDLW",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
@@ -1015,9 +970,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 280.0,
+            "draw": 275.0,
             "away": null,
-            "raw": "GVFC -135"
+            "raw": "GVFC -130"
           },
           "name": "Gil Vicente vs Estoril"
         },
@@ -1051,7 +1006,7 @@
           },
           "odds": {
             "home": null,
-            "draw": 240.0,
+            "draw": 235.0,
             "away": null,
             "raw": "FCP -110"
           },
