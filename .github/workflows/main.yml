@@ -2,11 +2,11 @@ name: Update football tips and results
 
 on:
   schedule:
-    # Morning: fixtures + first tips (frozen after write)
+    # Morning: fixtures + first tips (frozen after write) + upcoming cups
     - cron: "0 7 * * *"
     # Mid-morning: fixtures refresh only (tips untouched)
     - cron: "0 11 * * *"
-    # Evening: results + settle + leaderboard
+    # Evening: results + settle + leaderboard + archive old JSON
     - cron: "30 21 * * *"
     - cron: "0 23 * * *"
   workflow_dispatch:
@@ -29,7 +29,6 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
-    # Files live at repo root (same as horse tips) — do NOT set working-directory: football-bot
     steps:
       - uses: actions/checkout@v4
 
@@ -56,10 +55,9 @@ jobs:
             echo "mode=results" >> $GITHUB_OUTPUT
           fi
           echo "UTC: $(date -u)"
-          echo "Repo root contents:"
           ls -la
           test -f scrape_fixtures.py || test -f football-bot/scrape_fixtures.py || {
-            echo "ERROR: scrape_fixtures.py not found at repo root or in football-bot/"
+            echo "ERROR: scrape_fixtures.py not found"
             exit 1
           }
 
@@ -72,7 +70,7 @@ jobs:
             echo "workdir=." >> $GITHUB_OUTPUT
           fi
 
-      - name: Morning – fixtures + first tips
+      - name: Morning – fixtures + tips + upcoming cups
         if: steps.mode.outputs.mode == 'tips' || steps.mode.outputs.mode == 'both'
         working-directory: ${{ steps.dir.outputs.workdir }}
         run: |
@@ -80,6 +78,8 @@ jobs:
           python generate_tips.py --date today
           python scrape_fixtures.py --date tomorrow || true
           python generate_tips.py --date tomorrow || true
+          # Cups / UEFA schedule for the next ~3 weeks (tabs on the site)
+          python scrape_upcoming_cups.py || true
           test -f tips-$(date -u +%Y-%m-%d).json
 
       - name: Force regenerate tips
@@ -88,15 +88,19 @@ jobs:
         run: |
           python scrape_fixtures.py --date today
           python generate_tips.py --date today --force
+          python scrape_fixtures.py --date tomorrow || true
+          python generate_tips.py --date tomorrow --force || true
+          python scrape_upcoming_cups.py || true
 
       - name: Mid-morning – fixtures only
         if: steps.mode.outputs.mode == 'cards'
         working-directory: ${{ steps.dir.outputs.workdir }}
         run: |
           python scrape_fixtures.py --date today || true
+          python scrape_upcoming_cups.py || true
           echo "Fixtures refreshed; tips frozen"
 
-      - name: Evening – results, settle, leaderboard
+      - name: Evening – results, settle, archive old JSON
         if: steps.mode.outputs.mode == 'results' || steps.mode.outputs.mode == 'both'
         working-directory: ${{ steps.dir.outputs.workdir }}
         run: |
@@ -105,6 +109,9 @@ jobs:
           python scrape_results.py --date today || true
           python settle_tips.py --date today || true
           python history_store.py --rebuild || true
+          # Keep last 7 days of tips/fixtures/results/settled at root;
+          # older files move to history/archive/
+          python archive_old_json.py || true
           test -f leaderboard.json
           python - <<'PY'
           import json, pathlib
@@ -116,11 +123,16 @@ jobs:
         run: |
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git config user.name "github-actions[bot]"
-          # Stage from either layout
-          git add fixtures-*.json tips-*.json results-*.json settled-*.json leaderboard.json history/ 2>/dev/null || true
+          git add fixtures-*.json tips-*.json results-*.json settled-*.json \
+                  leaderboard.json upcoming-cups.json history/ \
+                  archive_old_json.py scrape_upcoming_cups.py 2>/dev/null || true
           git add football-bot/fixtures-*.json football-bot/tips-*.json \
                   football-bot/results-*.json football-bot/settled-*.json \
-                  football-bot/leaderboard.json football-bot/history/ 2>/dev/null || true
+                  football-bot/leaderboard.json football-bot/upcoming-cups.json \
+                  football-bot/history/ football-bot/archive_old_json.py \
+                  football-bot/scrape_upcoming_cups.py 2>/dev/null || true
+          # workflow file if updated at root
+          git add update-football.yml .github/workflows/update-football.yml 2>/dev/null || true
           if git diff --staged --quiet; then
             echo "No file changes"
             exit 0
