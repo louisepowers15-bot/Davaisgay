@@ -138,11 +138,10 @@ def norm(name: str) -> str:
     s = ALIASES.get(s, s)
     s = ALIASES.get(s, s)
     # Word-boundary strip of common noise tokens
+    # Do NOT strip united/city/town — Man United vs Man City must stay distinct
     noise_words = [
         "fc", "afc", "cf", "sc", "ssc", "ac", "as", "sv", "vfb", "vfl", "bsc",
-        "united", "utd", "city", "town", "rovers", "wanderers", "athletic",
-        "hotspur", "albion", "argyle", "county", "wednesday", "orient",
-        "alexandra", "stanley", "harriers", "north", "end",
+        "hotspur", "albion", "argyle", "alexandra", "stanley", "harriers",
     ]
     parts = re.split(r"[^a-z0-9]+", s)
     parts = [p for p in parts if p and p not in noise_words and p != "1"]
@@ -177,10 +176,10 @@ def resolve_team(matches: list, team: str) -> str:
         resolve_team._src = matches
     if nt in idx:
         return nt
-    # substring match either way
-    for k in idx:
-        if nt in k or k in nt:
-            return k
+    # Only allow careful prefix match when unique (never merge city/united)
+    candidates = [k for k in idx if k.startswith(nt + " ") or nt.startswith(k + " ")]
+    if len(candidates) == 1:
+        return candidates[0]
     return nt
 
 

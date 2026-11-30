@@ -337,111 +337,94 @@ def draw_miss_rate() -> float:
 
 def goals_tip(match: dict, factors: dict, rng: random.Random) -> dict:
     """
-    GoalsGuru: Over 2.5 Yes/No + confidence from recent scored/conceded.
-    Never tips match result.
+    GoalsGuru: total goals only (Over 1.5 / 2.5 / 3.5) with confidence.
+    Does not tip 1X2 or BTTS — bet builder must follow this for totals.
     """
-    def side_gf_ga(hist: dict, venue: str) -> tuple[float, float, dict]:
+    def side_gf_ga(hist: dict, venue: str) -> tuple[float, float]:
         if not hist:
-            return 1.25, 1.25, {}
+            return 1.25, 1.25
         key5 = "goals_home_last5" if venue == "H" else "goals_away_last5"
         g5 = hist.get(key5) or hist.get("goals_last5") or {}
         g3 = hist.get("goals_last3") or {}
-        btts = hist.get("btts_last10") or hist.get("btts_last5") or {}
-        # Prefer per-game fields when present
         if g5.get("gf_pg") is not None:
-            return float(g5["gf_pg"]), float(g5.get("ga_pg") or 1.2), btts
+            return float(g5["gf_pg"]), float(g5.get("ga_pg") or 1.2)
         n = g5.get("n") or g5.get("played") or 0
         if n:
-            return float(g5.get("gf") or 0) / n, float(g5.get("ga") or 0) / n, btts
+            return float(g5.get("gf") or 0) / n, float(g5.get("ga") or 0) / n
         n3 = g3.get("n") or g3.get("played") or 0
         if n3:
-            return float(g3.get("gf") or 0) / n3, float(g3.get("ga") or 0) / n3, btts
+            return float(g3.get("gf") or 0) / n3, float(g3.get("ga") or 0) / n3
         if g3.get("gf_pg") is not None:
-            return float(g3["gf_pg"]), float(g3.get("ga_pg") or 1.2), btts
-        return 1.25, 1.25, btts
+            return float(g3["gf_pg"]), float(g3.get("ga_pg") or 1.2)
+        return 1.25, 1.25
 
     hh, ah = factors.get("home_hist") or {}, factors.get("away_hist") or {}
-    h_gf, h_ga, h_btts = side_gf_ga(hh, "H")
-    a_gf, a_ga, a_btts = side_gf_ga(ah, "A")
-
-    # Expected goals in this match: attack vs opposition defence
-    exp = 0.5 * (h_gf + a_ga) + 0.5 * (a_gf + h_ga)
-    exp = max(1.3, min(4.5, exp + rng.uniform(-0.06, 0.06)))
-
-    btts_rates = []
-    for b in (h_btts, a_btts):
-        if isinstance(b, dict) and (b.get("n") or 0) > 0:
-            btts_rates.append(b["yes"] / b["n"])
-    btts_p = sum(btts_rates) / len(btts_rates) if btts_rates else 0.5
-    btts_p = 0.55 * btts_p + 0.45 * min(1.0, (h_gf / 1.35) * (a_gf / 1.35))
-
-    # P(over 2.5) — centre around 2.55 so open games tip Yes
-    over_p = 1.0 / (1.0 + pow(2.71828, -1.7 * (exp - 2.55)))
-    over_p = max(0.15, min(0.9, over_p + rng.uniform(-0.025, 0.025)))
-
-    if over_p >= 0.50:
-        selection = "Yes"
-        conf = int(round(50 + over_p * 38))
-    else:
-        selection = "No"
-        conf = int(round(50 + (1 - over_p) * 38))
-    conf = max(50, min(86, conf))
-
-    btts_sel = "Yes" if btts_p >= 0.50 else "No"
-    btts_conf = int(round(50 + abs(btts_p - 0.5) * 55))
-    btts_conf = max(50, min(82, btts_conf))
-
-    def lab(b):
-        if isinstance(b, dict) and b.get("label"):
-            return f"{b['label']} ({b.get('pct')}%)" if b.get("pct") is not None else b["label"]
-        return "—"
-
-    # Split expected goals by side for the tip card
-    exp_home = max(0.3, min(3.2, 0.55 * h_gf + 0.45 * a_ga))
-    exp_away = max(0.3, min(3.2, 0.55 * a_gf + 0.45 * h_ga))
-    exp = max(1.3, min(4.5, exp_home + exp_away))
-    # Recompute over_p from side split
-    over_p = 1.0 / (1.0 + pow(2.71828, -1.7 * (exp - 2.55)))
-    over_p = max(0.15, min(0.9, over_p))
-    if over_p >= 0.50:
-        selection = "Yes"
-        conf = int(round(50 + over_p * 38))
-    else:
-        selection = "No"
-        conf = int(round(50 + (1 - over_p) * 38))
-    conf = max(50, min(86, conf))
-
+    h_gf, h_ga = side_gf_ga(hh, "H")
+    a_gf, a_ga = side_gf_ga(ah, "A")
     home = (match.get("home") or {}).get("name") or "Home"
     away = (match.get("away") or {}).get("name") or "Away"
+
+    exp_home = max(0.25, min(3.2, 0.55 * h_gf + 0.45 * a_ga))
+    exp_away = max(0.25, min(3.2, 0.55 * a_gf + 0.45 * h_ga))
+    exp = max(1.2, min(4.5, exp_home + exp_away + rng.uniform(-0.05, 0.05)))
+
+    def p_over(line: float, mu: float) -> float:
+        # logistic around the line using expected goals
+        return max(0.08, min(0.92, 1.0 / (1.0 + pow(2.71828, -1.55 * (mu - line)))))
+
+    p15 = p_over(1.5, exp)
+    p25 = p_over(2.5, exp)
+    p35 = p_over(3.5, exp)
+
+    # Most likely market: the line with strongest lean (max distance from 50%)
+    candidates = [
+        ("Over 1.5", p15, int(round(50 + p15 * 40))),
+        ("Under 1.5", 1 - p15, int(round(50 + (1 - p15) * 40))),
+        ("Over 2.5", p25, int(round(50 + p25 * 40))),
+        ("Under 2.5", 1 - p25, int(round(50 + (1 - p25) * 40))),
+        ("Over 3.5", p35, int(round(50 + p35 * 40))),
+        ("Under 3.5", 1 - p35, int(round(50 + (1 - p35) * 40))),
+    ]
+    # Prefer the best conf among common lines; bias slightly to 2.5
+    best = max(candidates, key=lambda x: (x[2] + (3 if "2.5" in x[0] else 0), x[1]))
+    pick_label, pick_p, conf = best[0], best[1], max(52, min(88, best[2]))
+
+    over25 = "Yes" if p25 >= 0.5 else "No"
     reason = (
-        f"GoalsGuru looks only at goals (not 1X2). "
-        f"From recent scoring rates: {home} ~{exp_home:.1f} goals expected, "
-        f"{away} ~{exp_away:.1f} — combined ~{exp:.1f}. "
-        f"That points to Over 2.5: {selection} (confidence {conf}%). "
-        f"BTTS lean {btts_sel} ({btts_conf}%) using attack form and recent both-teams trends. "
-        f"Suggested goal shape ~{int(round(exp_home))}-{int(round(exp_away))} "
-        f"(model, not a fixed scoreline)."
+        f"GoalsGuru is total-goals only (not 1X2, not BTTS). "
+        f"From recent scoring: {home} ~{exp_home:.1f}, {away} ~{exp_away:.1f} "
+        f"(combined ~{exp:.1f}). "
+        f"Model: Over 1.5 {p15:.0%} · Over 2.5 {p25:.0%} · Over 3.5 {p35:.0%}. "
+        f"Best line: {pick_label} at {conf}% confidence. "
+        f"Suggested shape ~{int(round(exp_home))}-{int(round(exp_away))}."
     )
     return {
         "bot": BOT_GOALS,
-        "pick": f"over25_{selection.lower()}",
-        "pick_label": f"Goals ~{exp:.1f} ({home} {exp_home:.1f} – {away} {exp_away:.1f}) · O2.5 {selection}",
-        "market": "Match goals",
-        "selection": selection,
+        "pick": pick_label.lower().replace(" ", "_"),
+        "pick_label": f"{pick_label} ({conf}%) · μ~{exp:.1f}",
+        "market": "Total goals",
+        "selection": pick_label,
+        "conf": conf,
         "exp_goals": round(exp, 2),
         "exp_home": round(exp_home, 2),
         "exp_away": round(exp_away, 2),
-        "over25": selection,
-        "over25_pct": conf,
-        "over25_prob": round(over_p, 3),
-        "btts": btts_sel,
-        "btts_pct": btts_conf,
-        "exp_goals": round(exp, 2),
-        "conf": conf,
-        "odds": None,
-        "probs": {},
+        "over15_prob": round(p15, 3),
+        "over25_prob": round(p25, 3),
+        "over35_prob": round(p35, 3),
+        "over25": over25,
+        "over25_pct": int(round(50 + max(p25, 1 - p25) * 38)),
+        "lines": {
+            "over_1.5": {"p": round(p15, 3), "conf": int(round(50 + p15 * 40))},
+            "under_1.5": {"p": round(1 - p15, 3), "conf": int(round(50 + (1 - p15) * 40))},
+            "over_2.5": {"p": round(p25, 3), "conf": int(round(50 + p25 * 40))},
+            "under_2.5": {"p": round(1 - p25, 3), "conf": int(round(50 + (1 - p25) * 40))},
+            "over_3.5": {"p": round(p35, 3), "conf": int(round(50 + p35 * 40))},
+            "under_3.5": {"p": round(1 - p35, 3), "conf": int(round(50 + (1 - p35) * 40))},
+        },
         "reason": reason,
         "kind": "goals",
+        "odds": None,
+        "probs": {},
     }
 
 
@@ -688,46 +671,36 @@ def bet_builder(
     btts_sel = (goals.get("btts") or "").title()
     over_p = float(goals.get("over25_prob") or 0) or None
 
-    # BTTS from GoalsGuru when available
-    if btts_sel in ("Yes", "No"):
-        legs.append({
-            "market": "Both teams to score",
-            "selection": btts_sel,
-            "note": f"GoalsGuru lean ({goals.get('btts_pct', '')}%)",
-        })
-    else:
-        both_ok = factors["home_form"] >= 0.4 and factors["away_form"] >= 0.4
-        legs.append({
-            "market": "Both teams to score",
-            "selection": "Yes" if both_ok else "No",
-            "note": "Form proxy",
-        })
-        btts_sel = "Yes" if both_ok else "No"
-
-    # Total goals MUST match GoalsGuru Over 2.5 call
-    if over_sel in ("Yes", "No"):
+    # Total goals — only GoalsGuru (no BTTS leg; avoids contradictions)
+    if goals.get("selection") or goals.get("pick_label"):
+        sel = goals.get("selection") or goals.get("pick_label")
         exp = goals.get("exp_goals")
         exp_h = goals.get("exp_home")
         exp_a = goals.get("exp_away")
-        sel = "Over 2.5" if over_sel == "Yes" else "Under 2.5"
+        lines = goals.get("lines") or {}
+        note_bits = [f"GoalsGuru {goals.get('conf', '')}%"]
         if exp is not None:
-            sel = f"{sel} (model ~{exp:.1f} goals"
-            if exp_h is not None and exp_a is not None:
-                sel += f": home {exp_h:.1f}, away {exp_a:.1f}"
-            sel += ")"
+            note_bits.append(f"μ~{exp:.1f}")
+        if exp_h is not None and exp_a is not None:
+            note_bits.append(f"split {exp_h:.1f}-{exp_a:.1f}")
+        for key in ("over_1.5", "over_2.5", "over_3.5"):
+            if key in lines:
+                note_bits.append(f"{key.replace('_',' ')} {lines[key].get('p',0):.0%}")
         legs.append({
             "market": "Total goals",
-            "selection": sel,
-            "note": f"GoalsGuru ({goals.get('over25_pct') or goals.get('conf')}%)",
+            "selection": str(sel),
+            "note": " · ".join(note_bits),
         })
+        # keep over_sel for scoreline logic
+        over_sel = "Yes" if float(goals.get("over25_prob") or 0) >= 0.5 else "No"
     else:
-        # fallback only if no goals bot
         if factors["home_form"] + factors["away_form"] >= 1.05:
             over_sel = "Yes"
             legs.append({"market": "Total goals", "selection": "Over 2.5", "note": "Form proxy"})
         else:
             over_sel = "No"
             legs.append({"market": "Total goals", "selection": "Under 2.5", "note": "Form proxy"})
+    btts_sel = "Yes" if over_sel == "Yes" else "No"  # scoreline helper only, not a published leg
 
     # Corners / cards proxies (unchanged, soft)
     if factors["home_form"] + factors["away_form"] >= 1.0:
