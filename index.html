@@ -94,7 +94,7 @@
     }
     .league.open .chev { transform: rotate(90deg); }
     .league-body { display: none; border-top: 1px solid var(--border); }
-    .league.open .league-body { display: block; }
+    .league.open > .league-body { display: block; }
 
     /* Match row */
     .match {
@@ -133,7 +133,7 @@
       border: 1px solid var(--border);
       border-radius: 10px;
     }
-    .match.open .match-detail { display: block; }
+    .match.open > .match-detail { display: block; }
 
     .stats-grid {
       display: grid;
@@ -699,8 +699,15 @@ function renderWeekly() {
   const fixFiles = window.weekFixtureFiles || [];
   // Merge fixtures + tips by league → date → matches (prefer tipped version)
   const byLeague = {};
+  function regionForLeague(lgName, region) {
+    if ((TAB_ORDER.uk || []).includes(lgName)) return "UK";
+    if ((TAB_ORDER.europe || []).includes(lgName)) return "Europe";
+    return region || "";
+  }
   function ensure(lgName, region) {
-    if (!byLeague[lgName]) byLeague[lgName] = { name: lgName, region: region || "", dates: {} };
+    const r = regionForLeague(lgName, region);
+    if (!byLeague[lgName]) byLeague[lgName] = { name: lgName, region: r, dates: {} };
+    else if (r && !byLeague[lgName].region) byLeague[lgName].region = r;
     return byLeague[lgName];
   }
   function addMatch(lgName, region, date, match, fromTips) {
@@ -732,13 +739,22 @@ function renderWeekly() {
 
   function regionSection(title, regionTab) {
     const preferred = TAB_ORDER[regionTab] || [];
+    const ukNames = new Set(TAB_ORDER.uk || []);
+    const euNames = new Set(TAB_ORDER.europe || []);
     let list = Object.values(byLeague).filter(lg => {
-      // classify by preferred list or region field
-      if (preferred.includes(lg.name)) return true;
-      const r = (lg.region || "").toLowerCase();
-      if (regionTab === "uk") return r === "uk" || r === "united kingdom";
-      if (regionTab === "europe") return r === "europe" || r === "eu";
-      return false;
+      if (regionTab === "uk") {
+        if (ukNames.has(lg.name)) return true;
+        if (euNames.has(lg.name)) return false;
+        const r = (lg.region || "").toLowerCase();
+        return r === "uk" || r === "united kingdom";
+      }
+      if (regionTab === "europe") {
+        if (euNames.has(lg.name)) return true;
+        if (ukNames.has(lg.name)) return false;
+        const r = (lg.region || "").toLowerCase();
+        return r === "europe" || r === "eu";
+      }
+      return preferred.includes(lg.name);
     });
     // Also include preferred leagues only if they have games (no empty 0-game shells)
     list = list.filter(lg => {
@@ -784,8 +800,10 @@ function renderWeekly() {
   }
 
   const dates = weekDates();
+  const nFix = (window.weekFixtureFiles || []).length;
+  const nTip = (window.weekTipFiles || []).length;
   return '<p class="hint">Weekly · Saturday ' + dates[0] + ' → Friday ' + dates[6] +
-    ' · only leagues with fixtures · click region → league → game</p>' +
+    ' · loaded ' + nFix + ' fixture days / ' + nTip + ' tip days · click region → league → game</p>' +
     regionSection("🇬🇧 UK", "uk") + regionSection("🇪🇺 Europe", "europe");
 }
 
