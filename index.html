@@ -497,7 +497,7 @@ function renderMatch(m) {
   const predCls = tippable ? ("pred " + (strength === "strong" ? "strong" : "")) : "pred skip";
   const predText = tippable
     ? (cons.pick_label || "—") + (cons.odds != null ? "  ·  " + cons.odds : "")
-    : (cons.pick_label || "No tip — skipped");
+    : "No tip — too tight";
 
   let html = '<div class="match" onclick="toggleMatch(event, this)">';
   html += '<div class="match-row">';
@@ -508,54 +508,126 @@ function renderMatch(m) {
     html += '<span class="conf-mini">' + cons.avg_conf + "% · " + (cons.bot_count || 0) + " bots</span>";
   }
   html += "</div>";
-  html += '<div class="match-detail" onclick="event.stopPropagation()">';
 
-  // BOTS FIRST (bold) — horse-style tip list
-  const tips = m.tips || [];
-  if (tips.length) {
-    html += '<div class="bots-block">';
-    tips.forEach(t => {
+  // detail
+  html += '<div class="match-detail" onclick="event.stopPropagation()">';
+  if (m.venue) html += '<div style="color:var(--muted);font-size:0.8rem;margin-bottom:0.5rem">' + m.venue + "</div>";
+
+  // stats
+  const st = m.stats || {};
+  html += '<div class="stats-grid">';
+  function formLines(list, title) {
+    if (!list || !list.length) return "";
+    let h = '<div class="form-block"><div class="form-toggle" onclick="event.stopPropagation();this.nextElementSibling.classList.toggle(\'open\')">▶ ' + title + " (" + list.length + ")</div>";
+    h += '<div class="form-lines">';
+    list.forEach(r => {
+      h += '<div class="form-line">';
+      h += "<span>" + (r.date || "") + "</span>";
+      h += "<span>" + (r.venue || "") + "</span>";
+      h += "<span>" + (r.opponent || "") + "</span>";
+      h += "<span>" + (r.ft || "") + "</span>";
+      h += '<span class="res-' + (r.result || "") + '">' + (r.result || "") + "</span>";
+      if (r.opp_label) h += '<span class="tag">' + r.opp_label + "</span>";
+      if (r.red_cards) h += '<span class="tag">Red cards: ' + r.red_cards + "</span>";
+      if (r.penalties) h += '<span class="tag">Penalties: ' + r.penalties + "</span>";
+      h += "</div>";
+    });
+    h += "</div></div>";
+    return h;
+  }
+  ["home", "away"].forEach(side => {
+    const s = st[side] || {};
+    const isHome = side === "home";
+    html += '<div class="stat-card"><h4>' + (s.name || side) + (isHome ? " (home)" : " (away)") + "</h4>";
+    // Spec: L5 venue form+stats, L3 overall form+stats, season %, streaks
+    html += '<div class="row"><span>' + (s.venue_form_label || (isHome ? "Last 5 home" : "Last 5 away")) + '</span><span>' +
+      (s.venue_form_last5 || "—") + " (" + (s.venue_form_record || "—") + ")</span></div>";
+    if (s.venue_l5_gf != null) {
+      html += '<div class="row"><span>L5 scored / conc</span><span>' + s.venue_l5_gf + " / " + s.venue_l5_ga + "</span></div>";
+      html += '<div class="row"><span>L5 clean sheets</span><span>' + (s.venue_l5_cs != null ? s.venue_l5_cs : "—") + "</span></div>";
+    }
+    html += '<div class="row"><span>Last 3 overall</span><span>' + (s.overall_form_last3 || "—") +
+      " (" + (s.overall_form_last3_record || "—") + ")</span></div>";
+    if (s.l3_gf != null) {
+      html += '<div class="row"><span>L3 scored / conc</span><span>' + s.l3_gf + " / " + s.l3_ga + "</span></div>";
+      html += '<div class="row"><span>L3 clean sheets</span><span>' + (s.l3_cs != null ? s.l3_cs : "—") + "</span></div>";
+    }
+    html += '<div class="row"><span>Season W-D-L</span><span>' + (s.record || "—") + "</span></div>";
+    html += '<div class="row"><span>Season win %</span><span>' + (s.win_pct != null ? s.win_pct + "%" : "—") + "</span></div>";
+    if (s.position_label) {
+      html += '<div class="row"><span>League pos (est.)</span><span>' + s.position_label + "</span></div>";
+    }
+    const streaks = s.streaks || {};
+    const sv = s.streaks_venue || {};
+    if (streaks.unbeaten >= 5) html += '<div class="row"><span></span><span style="color:var(--gold2)">Unbeaten last ' + streaks.unbeaten + ' overall</span></div>';
+    if (streaks.wins >= 4) html += '<div class="row"><span></span><span style="color:var(--gold2)">Won last ' + streaks.wins + '</span></div>';
+    if (streaks.clean_sheets >= 3) html += '<div class="row"><span></span><span style="color:var(--gold2)">No goals conceded in last ' + streaks.clean_sheets + '</span></div>';
+    if (sv.unbeaten >= 5) html += '<div class="row"><span></span><span style="color:var(--gold2)">Unbeaten last ' + sv.unbeaten + (isHome ? ' at home' : ' away') + '</span></div>';
+    if (sv.clean_sheets >= 3) html += '<div class="row"><span></span><span style="color:var(--gold2)">' + sv.clean_sheets + ' CS in a row ' + (isHome ? 'home' : 'away') + '</span></div>';
+    if (streaks.winless >= 5) html += '<div class="row"><span></span><span style="color:#f87171">Winless last ' + streaks.winless + '</span></div>';
+    (s.flags || []).forEach(f => {
+      if (f.indexOf("vs stronger") >= 0 || f.indexOf("vs weaker") >= 0 || f.indexOf("Unbeaten") >= 0 || f.indexOf("clean") >= 0 || f.indexOf("Won last") >= 0)
+        html += '<div class="row"><span></span><span style="color:var(--gold2)">' + f + "</span></div>";
+    });
+    html += formLines(s.venue_matches, isHome ? "Last 5 home detail" : "Last 5 away detail");
+    html += formLines(s.overall3_matches, "Last 3 overall detail");
+    if (s.note) html += '<div class="stat-note">' + s.note + "</div>";
+    html += "</div>";
+  });
+  html += "</div>";
+
+  const h2h = (m.stats || {}).h2h || {};
+  if ((m.stats || {}).is_derby) {
+    html += '<div class="stat-note" style="color:var(--gold2)">⚠ Derby — higher variance; form treated cautiously.</div>';
+  }
+  if (h2h.n > 0 && (h2h.matches || []).length) {
+    html += '<div class="scoreline-box" style="margin-top:0.5rem"><div class="lbl">Head to head</div>';
+    html += '<div class="val" style="font-size:1rem">' + (h2h.chars || h2h.record || "") +
+      ' <span style="color:var(--muted);font-size:0.8rem;font-weight:500">(' + h2h.n + ' · home view W-D-L ' + (h2h.record || "") + ')</span></div>';
+    html += '<div class="form-lines open" style="margin-top:0.5rem">';
+    (h2h.matches || []).forEach(r => {
+      html += '<div class="form-line">';
+      html += "<span>" + (r.date || "") + "</span>";
+      html += "<span>" + (r.venue || "") + "</span>";
+      html += "<span>" + (r.home_name || r.opponent || "") + " " + (r.ft || "") + " " + (r.away_name || "") + "</span>";
+      html += "<span></span>";
+      html += '<span class="res-' + (r.result || "") + '">' + (r.result || "") + "</span>";
+      html += "</div>";
+    });
+    html += "</div></div>";
+  } else {
+    html += '<div class="stat-note" style="margin:0.35rem 0 0.65rem">No head-to-head in stored results yet.</div>';
+  }
+
+  if (tippable) {
+    const bb = m.bet_builder || {};
+    if (bb.scoreline) {
+      html += '<div class="scoreline-box"><div class="lbl">Suggested scoreline</div><div class="val">' + bb.scoreline + "</div></div>";
+    }
+    if (bb.legs && bb.legs.length) {
+      html += '<div class="builder"><h4>Bet builder</h4><ul>';
+      bb.legs.forEach(leg => {
+        html += "<li><b>" + leg.market + ":</b> " + leg.selection +
+          (leg.note ? ' <span style="color:var(--muted)">(' + leg.note + ")</span>" : "") + "</li>";
+      });
+      html += "</ul>";
+      if (bb.safer_alternative) html += '<div style="color:var(--muted);font-size:0.82rem">Safer: ' + bb.safer_alternative + "</div>";
+      if (bb.disclaimer) html += '<div class="disc">' + bb.disclaimer + "</div>";
+      html += "</div>";
+    }
+    (m.tips || []).forEach(t => {
       html += '<div class="bot-tip" onclick="this.classList.toggle(\'open\')">';
       html += '<span class="bot-name">' + t.bot + "</span> · " + (t.pick_label || t.pick) +
         " · " + (t.conf || "") + "%";
-      if (t.odds != null) html += " · " + t.odds;
-      html += '<div class="reason">' + (t.reason || "No reasoning.") + "</div></div>";
+      html += '<div class="reason">' + (t.reason || "") + "</div></div>";
     });
-    html += "</div>";
-  } else if (!tippable) {
-    html += '<p style="color:var(--skip);font-size:0.88rem;margin:0.4rem 0">' +
-      (cons.pick_label || "Bots skipped this game — not confident enough or price too short for a single.") +
-      "</p>";
-  }
-
-  // Scoreline smaller UNDER bots
-  const bb = m.bet_builder || {};
-  if (bb.suggested_scoreline || bb.scoreline) {
-    const sc = bb.suggested_scoreline || bb.scoreline;
-    html += '<div class="scoreline-mini">Suggested scoreline · <strong>' + sc + "</strong>";
-    if (bb.goals_note) html += '<div style="margin-top:0.2rem">' + bb.goals_note + "</div>";
-    html += "</div>";
-  }
-
-  // Compact builder under that
-  if (tippable && bb && (bb.legs || bb.items)) {
-    const legs = bb.legs || bb.items || [];
-    if (legs.length) {
-      html += '<div class="bet-builder" style="font-size:0.82rem;opacity:0.95">';
-      html += '<div style="color:var(--gold-dim);font-size:0.72rem;margin-bottom:0.25rem">BET BUILDER</div>';
-      legs.forEach(leg => {
-        const lab = typeof leg === "string" ? leg : ((leg.market ? leg.market + ": " : "") + (leg.selection || leg.pick || leg.label || ""));
-        if (lab) html += "<div>• " + lab + "</div>";
-      });
-      if (bb.safer_alternative) html += '<div style="color:var(--muted)">Safer: ' + bb.safer_alternative + "</div>";
-      html += "</div>";
-    }
+  } else {
+    html += '<p style="color:var(--skip);font-size:0.88rem">Bots are split or confidence is too low — no forced tip on this game.</p>';
   }
 
   html += "</div></div>";
   return html;
 }
-
 
 
 function weekDates() {
