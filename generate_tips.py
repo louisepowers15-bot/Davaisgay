@@ -425,8 +425,8 @@ def goals_tip(match: dict, factors: dict, rng: random.Random) -> dict:
     return {
         "bot": BOT_GOALS,
         "pick": f"over25_{selection.lower()}",
-        "pick_label": f"Over 2.5: {selection}",
-        "market": "Over 2.5 goals",
+        "pick_label": f"Goals ~{exp:.1f} ({home} {exp_home:.1f} – {away} {exp_away:.1f}) · O2.5 {selection}",
+        "market": "Match goals",
         "selection": selection,
         "exp_goals": round(exp, 2),
         "exp_home": round(exp_home, 2),
@@ -706,10 +706,19 @@ def bet_builder(
 
     # Total goals MUST match GoalsGuru Over 2.5 call
     if over_sel in ("Yes", "No"):
+        exp = goals.get("exp_goals")
+        exp_h = goals.get("exp_home")
+        exp_a = goals.get("exp_away")
+        sel = "Over 2.5" if over_sel == "Yes" else "Under 2.5"
+        if exp is not None:
+            sel = f"{sel} (model ~{exp:.1f} goals"
+            if exp_h is not None and exp_a is not None:
+                sel += f": home {exp_h:.1f}, away {exp_a:.1f}"
+            sel += ")"
         legs.append({
             "market": "Total goals",
-            "selection": "Over 2.5" if over_sel == "Yes" else "Under 2.5",
-            "note": f"Aligned with GoalsGuru ({goals.get('over25_pct') or goals.get('conf')}%)",
+            "selection": sel,
+            "note": f"GoalsGuru ({goals.get('over25_pct') or goals.get('conf')}%)",
         })
     else:
         # fallback only if no goals bot
@@ -803,7 +812,7 @@ def bet_builder(
         safer = "Draw or under 3.5 goals"
 
     return {
-        "legs": legs,
+        "legs": legs + ([{"market": "Scoreline", "selection": scoreline, "note": "Model scoreline"}] if scoreline else []),
         "scoreline": scoreline,
         "safer": safer,
         "note": "Scoreline & totals aligned with GoalsGuru Over 2.5 when available. Corners/cards are proxies. Not betting advice.",

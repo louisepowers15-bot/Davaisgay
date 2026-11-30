@@ -419,8 +419,8 @@
 
 <script>
 const TAB_ORDER = {
-  uk: ["Premier League", "Championship", "League One", "League Two", "National League", "Scottish Premiership", "Scottish Championship", "Scottish League One", "Scottish League Two", "League of Ireland Premier"],
-  europe: ["La Liga", "La Liga 2", "Serie A", "Serie B", "Bundesliga", "2. Bundesliga", "Ligue 1", "Ligue 2", "Eredivisie", "Primeira Liga", "Belgian Pro League", "Super Lig", "Austrian Bundesliga", "Super League Greece", "Danish Superliga", "Eliteserien", "Allsvenskan", "Swiss Super League", "Russian Premier League"],
+  uk: ["Premier League", "Championship", "League One", "League Two", "National League", "Scottish Premiership", "Scottish Championship"],
+  europe: ["La Liga", "Serie A", "Bundesliga", "Ligue 1", "Eredivisie", "Primeira Liga"],
   cups: ["FA Cup", "EFL Cup", "EFL Trophy", "Scottish League Cup", "Copa del Rey", "Coppa Italia", "DFB-Pokal", "Coupe de France"],
   uefa: ["Champions League", "Europa League", "Conference League"],
   international: [],
@@ -499,7 +499,7 @@ function renderMatch(m) {
     html += '<span class="conf-mini">' + cons.avg_conf + "% · " + (cons.bot_count || 0) + " bots</span>";
   }
   html += "</div>";
-  html += '<div class="match-detail" onclick="event.stopPropagation()">';
+  html += '<div class="match-body" onclick="event.stopPropagation()">';
 
   // BOTS FIRST (bold) — horse-style tip list
   const tips = m.tips || [];
@@ -535,7 +535,7 @@ function renderMatch(m) {
       html += '<div class="bet-builder" style="font-size:0.82rem;opacity:0.95">';
       html += '<div style="color:var(--gold-dim);font-size:0.72rem;margin-bottom:0.25rem">BET BUILDER</div>';
       legs.forEach(leg => {
-        const lab = typeof leg === "string" ? leg : ((leg.label || leg.market || "") + (leg.pick ? (": " + leg.pick) : ""));
+        const lab = typeof leg === "string" ? leg : ((leg.market ? leg.market + ": " : "") + (leg.selection || leg.pick || leg.label || ""));
         if (lab) html += "<div>• " + lab + "</div>";
       });
       if (bb.safer_alternative) html += '<div style="color:var(--muted)">Safer: ' + bb.safer_alternative + "</div>";
