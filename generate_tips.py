@@ -396,12 +396,31 @@ def goals_tip(match: dict, factors: dict, rng: random.Random) -> dict:
             return f"{b['label']} ({b.get('pct')}%)" if b.get("pct") is not None else b["label"]
         return "—"
 
+    # Split expected goals by side for the tip card
+    exp_home = max(0.3, min(3.2, 0.55 * h_gf + 0.45 * a_ga))
+    exp_away = max(0.3, min(3.2, 0.55 * a_gf + 0.45 * h_ga))
+    exp = max(1.3, min(4.5, exp_home + exp_away))
+    # Recompute over_p from side split
+    over_p = 1.0 / (1.0 + pow(2.71828, -1.7 * (exp - 2.55)))
+    over_p = max(0.15, min(0.9, over_p))
+    if over_p >= 0.50:
+        selection = "Yes"
+        conf = int(round(50 + over_p * 38))
+    else:
+        selection = "No"
+        conf = int(round(50 + (1 - over_p) * 38))
+    conf = max(50, min(86, conf))
+
+    home = (match.get("home") or {}).get("name") or "Home"
+    away = (match.get("away") or {}).get("name") or "Away"
     reason = (
-        f"GoalsGuru (Over 2.5 specialist — not 1X2). "
-        f"Expected ~{exp:.2f} goals: home attack {h_gf:.1f} vs away defence {a_ga:.1f}, "
-        f"away attack {a_gf:.1f} vs home defence {h_ga:.1f}. "
-        f"Over 2.5: {selection} ({conf}%, model {over_p:.0%}). "
-        f"BTTS lean {btts_sel} ({btts_conf}%) — home BTTS {lab(h_btts)}, away BTTS {lab(a_btts)}."
+        f"GoalsGuru looks only at goals (not 1X2). "
+        f"From recent scoring rates: {home} ~{exp_home:.1f} goals expected, "
+        f"{away} ~{exp_away:.1f} — combined ~{exp:.1f}. "
+        f"That points to Over 2.5: {selection} (confidence {conf}%). "
+        f"BTTS lean {btts_sel} ({btts_conf}%) using attack form and recent both-teams trends. "
+        f"Suggested goal shape ~{int(round(exp_home))}-{int(round(exp_away))} "
+        f"(model, not a fixed scoreline)."
     )
     return {
         "bot": BOT_GOALS,
@@ -409,6 +428,9 @@ def goals_tip(match: dict, factors: dict, rng: random.Random) -> dict:
         "pick_label": f"Over 2.5: {selection}",
         "market": "Over 2.5 goals",
         "selection": selection,
+        "exp_goals": round(exp, 2),
+        "exp_home": round(exp_home, 2),
+        "exp_away": round(exp_away, 2),
         "over25": selection,
         "over25_pct": conf,
         "over25_prob": round(over_p, 3),
@@ -564,10 +586,22 @@ def reason_for(bot: str, match: dict, factors: dict, pick: str, conf: int, dec_o
     sentences = []
 
     openers = {
-        "FormFox": f"FormFox (form/season) leans {outcome_label(pick, match)} in {home} vs {away}.",
-        "HomeStrong": f"HomeStrong (home specialist) backs {outcome_label(pick, match)}.",
-        "AwayHunter": f"AwayHunter (away specialist) lands on {outcome_label(pick, match)}.",
-        "TrendSpotter": f"TrendSpotter (momentum/value) selects {outcome_label(pick, match)}.",
+        "FormFox": (
+            f"FormFox starts from season quality and last-5 shape, not the market. "
+            f"Here that process lands on {outcome_label(pick, match)}."
+        ),
+        "HomeStrong": (
+            f"HomeStrong only leans into home advantage when the numbers support it at {home}. "
+            f"Selection: {outcome_label(pick, match)}."
+        ),
+        "AwayHunter": (
+            f"AwayHunter asks whether {away} travel with enough away-form punch. "
+            f"Selection: {outcome_label(pick, match)}."
+        ),
+        "TrendSpotter": (
+            f"TrendSpotter weighs momentum and whether the price still has value. "
+            f"Selection: {outcome_label(pick, match)}."
+        ),
     }
     sentences.append(openers.get(bot, f"Selection: {outcome_label(pick, match)}."))
 
@@ -905,16 +939,26 @@ def build_tips(d: date, fixtures: dict) -> dict:
             counts = Counter(t["pick"] for t in tips_1x2)
             top_pick, n = counts.most_common(1)[0]
             avg_conf = sum(t["conf"] for t in tips_1x2 if t["pick"] == top_pick) / max(1, n)
-            strength = "strong" if n >= 4 else ("solid" if n >= 4 else ("lean" if n >= 3 else "split"))
-            # Skip forced tips: too tight / low agreement (same idea as horse "split")
-            tippable = (n >= 3 and avg_conf >= 54 and strength != "split")
+            strength = "strong" if n >= 4 else ("solid" if n >= 3 and avg_conf >= 62 else ("lean" if n >= 3 else "split"))
+            # Horse-style selectivity: skip thin edges / short prices as singles
+            top_odds = float(dec.get(top_pick) or 99)
+            skip_reason = None
+            if n < 3 or strength == "split":
+                skip_reason = "bots split — no forced tip"
+            elif avg_conf < 58:
+                skip_reason = "confidence too low — skip"
+            elif top_odds < 1.45 and top_pick != "draw":
+                skip_reason = "price too short for a single (acca only territory)"
+            elif top_odds < 1.55 and avg_conf < 68 and top_pick != "draw":
+                skip_reason = "short price needs higher confidence"
+            tippable = skip_reason is None
             odds_raw = match.get("odds")
             odds_est = not odds_raw or not any(
                 (odds_raw or {}).get(k) for k in ("home", "draw", "away")
             ) if isinstance(odds_raw, dict) else not odds_raw
             consensus = {
                 "pick": top_pick if tippable else None,
-                "pick_label": outcome_label(top_pick, match) if tippable else "No tip — too tight",
+                "pick_label": outcome_label(top_pick, match) if tippable else (skip_reason or "No tip — too tight"),
                 "bot_count": n,
                 "avg_conf": round(avg_conf, 1),
                 "strength": strength if tippable else "skip",
