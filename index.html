@@ -135,12 +135,6 @@
     }
     .match.open .match-detail { display: block; }
 
-    .match-body { display: none; }
-    .match.open .match-body { display: block; }
-    /* Only the header row is visible until the match is clicked */
-    .match > .match-row { cursor: pointer; }
-
-
     .stats-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -425,8 +419,17 @@
 
 <script>
 const TAB_ORDER = {
-  uk: ["Premier League", "Championship", "League One", "League Two", "National League", "Scottish Premiership", "Scottish Championship"],
-  europe: ["La Liga", "Serie A", "Bundesliga", "Ligue 1", "Eredivisie", "Primeira Liga"],
+  uk: [
+    "Premier League", "Championship", "League One", "League Two", "National League",
+    "Scottish Premiership", "Scottish Championship", "Scottish League One", "Scottish League Two",
+    "League of Ireland Premier"
+  ],
+  europe: [
+    "La Liga", "La Liga 2", "Serie A", "Serie B", "Bundesliga", "2. Bundesliga",
+    "Ligue 1", "Ligue 2", "Eredivisie", "Primeira Liga", "Belgian Pro League",
+    "Super Lig", "Austrian Bundesliga", "Super League Greece", "Danish Superliga",
+    "Eliteserien", "Allsvenskan", "Swiss Super League", "Russian Premier League"
+  ],
   cups: ["FA Cup", "EFL Cup", "EFL Trophy", "Scottish League Cup", "Copa del Rey", "Coppa Italia", "DFB-Pokal", "Coupe de France"],
   uefa: ["Champions League", "Europa League", "Conference League"],
   international: [],
@@ -642,11 +645,14 @@ function renderWeekly() {
       });
     });
     let list = Object.values(byLeague);
+    preferred.forEach(name => {
+      if (!list.some(l => l.name === name)) list.push({ name: name, dates: {} });
+    });
     list.sort((a, b) => {
       const ia = preferred.indexOf(a.name), ib = preferred.indexOf(b.name);
       return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
     });
-    let html = '<div class="league" style="margin-bottom:0.9rem">';
+    let html = '<div class="league open" style="margin-bottom:0.9rem">';
     html += '<div class="league-head" onclick="this.parentElement.classList.toggle(\'open\')">';
     html += '<span>' + title + '</span>';
     html += '<span class="count">' + list.length + ' leagues <span class="chev">▶</span></span></div>';
@@ -659,7 +665,8 @@ function renderWeekly() {
         total++;
         if (m.tippable !== false && (m.consensus || {}).pick) tipped++;
       }));
-      html += '<div class="league">';
+      const open = (lg.name === "Premier League" || lg.name === "La Liga") ? " open" : "";
+      html += '<div class="league' + open + '">';
       html += '<div class="league-head" onclick="event.stopPropagation();this.parentElement.classList.toggle(\'open\')">';
       html += '<span>' + lg.name + '</span>';
       html += '<span class="count">' + tipped + ' tipped · ' + total + ' games <span class="chev">▶</span></span></div>';
@@ -692,7 +699,8 @@ function renderLeaguesAll(data) {
   leagues.forEach((lg, idx) => {
     const tipped = lg.tipped_count != null ? lg.tipped_count : (lg.matches || []).filter(m => m.tippable !== false && (m.consensus || {}).pick).length;
     const total = (lg.matches || []).length;
-    html += '<div class="league">';
+    const open = (lg.name === "Premier League" || idx === 0) ? " open" : "";
+    html += '<div class="league' + open + '">';
     html += '<div class="league-head" onclick="this.parentElement.classList.toggle(\'open\')">';
     html += "<span>" + lg.name + "</span>";
     html += '<span class="count">' + tipped + " tipped · " + total + " games <span class=\"chev\">▶</span></span>";
@@ -705,16 +713,17 @@ function renderLeaguesAll(data) {
 
 function renderLeagues(data, tab) {
   let leagues = leaguesForTab(data, tab);
-  // UK: always show full league list (empty days still appear as dropdowns)
-  if (tab === "uk") {
+  // Always show full league list for UK & Europe (empty = 0 games shell)
+  if (tab === "uk" || tab === "europe") {
+    const order = TAB_ORDER[tab] || [];
     const have = new Set(leagues.map(l => l.name));
-    (TAB_ORDER.uk || []).forEach(name => {
+    order.forEach(name => {
       if (!have.has(name)) {
-        leagues.push({ name: name, category: "uk", matches: [], tipped_count: 0 });
+        leagues.push({ name: name, category: tab, matches: [], tipped_count: 0 });
       }
     });
     leagues.sort((a, b) => {
-      const ia = TAB_ORDER.uk.indexOf(a.name), ib = TAB_ORDER.uk.indexOf(b.name);
+      const ia = order.indexOf(a.name), ib = order.indexOf(b.name);
       return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
     });
   }
