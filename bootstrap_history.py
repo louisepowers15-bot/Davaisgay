@@ -15,14 +15,22 @@ LEAGUES = {
     "E1": ("Championship", "eng.2"),
     "E2": ("League One", "eng.3"),
     "E3": ("League Two", "eng.4"),
+    "EC": ("National League", "eng.5"),
     "SC0": ("Scottish Premiership", "sco.1"),
+    "SC1": ("Scottish Championship", "sco.2"),
     "SP1": ("La Liga", "esp.1"),
+    "SP2": ("La Liga 2", "esp.2"),
     "I1": ("Serie A", "ita.1"),
+    "I2": ("Serie B", "ita.2"),
     "D1": ("Bundesliga", "ger.1"),
+    "D2": ("2. Bundesliga", "ger.2"),
     "F1": ("Ligue 1", "fra.1"),
+    "F2": ("Ligue 2", "fra.2"),
     "N1": ("Eredivisie", "ned.1"),
     "P1": ("Primeira Liga", "por.1"),
-    "EC": ("National League", "eng.5"),
+    "B1": ("Belgian Pro League", "bel.1"),
+    "T1": ("Super Lig", "tur.1"),
+    "G1": ("Super League Greece", "gre.1"),
 }
 SEASONS = ["2627", "2526"]
 
