@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-29T16:02:18.176508+00:00",
+  "generated_at": "2026-11-30T19:23:44.189804+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -39,11 +39,50 @@
           },
           "odds": {
             "home": null,
-            "draw": 220.0,
+            "draw": 210.0,
             "away": null,
-            "raw": "ESP +100"
+            "raw": "ESP +110"
           },
           "name": "Espanyol vs Getafe"
+        }
+      ]
+    },
+    {
+      "name": "La Liga 2",
+      "code": "esp.2",
+      "region": "Europe",
+      "priority": 21,
+      "matches": [
+        {
+          "id": "401883303",
+          "league": "La Liga 2",
+          "league_code": "esp.2",
+          "region": "Europe",
+          "priority": 21,
+          "kickoff": "19:30",
+          "kickoff_iso": "2026-11-30T19:30Z",
+          "status": "pre",
+          "venue": "Estadio Carlos Tartiere",
+          "home": {
+            "name": "Real Oviedo",
+            "short": "OVI",
+            "id": "92",
+            "record": "6-3-6",
+            "form": "LLWLL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "RC Celta Fortuna",
+            "short": "CEL",
+            "id": "131858",
+            "record": "3-5-7",
+            "form": "DLLDL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": null,
+          "name": "Real Oviedo vs RC Celta Fortuna"
         }
       ]
     },
@@ -51,17 +90,17 @@
       "name": "Serie A",
       "code": "ita.1",
       "region": "Europe",
-      "priority": 21,
+      "priority": 22,
       "matches": [
         {
           "id": "401875095",
           "league": "Serie A",
           "league_code": "ita.1",
           "region": "Europe",
-          "priority": 21,
+          "priority": 22,
           "kickoff": "17:30",
           "kickoff_iso": "2026-11-30T17:30Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Via Del Mare",
           "home": {
             "name": "Lecce",
@@ -69,7 +108,7 @@
             "id": "113",
             "record": "3-1-8",
             "form": "LDLLL",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
@@ -78,14 +117,14 @@
             "id": "105",
             "record": "4-3-5",
             "form": "WDWDL",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "odds": {
             "home": null,
-            "draw": 275.0,
+            "draw": 295.0,
             "away": null,
-            "raw": "ATA -125"
+            "raw": "ATA -140"
           },
           "name": "Lecce vs Atalanta"
         },
@@ -94,7 +133,7 @@
           "league": "Serie A",
           "league_code": "ita.1",
           "region": "Europe",
-          "priority": 21,
+          "priority": 22,
           "kickoff": "19:45",
           "kickoff_iso": "2026-11-30T19:45Z",
           "status": "pre",
@@ -119,7 +158,7 @@
           },
           "odds": {
             "home": null,
-            "draw": 275.0,
+            "draw": 260.0,
             "away": null,
             "raw": "MIL -145"
           },
@@ -128,17 +167,61 @@
       ]
     },
     {
+      "name": "Serie B",
+      "code": "ita.2",
+      "region": "Europe",
+      "priority": 23,
+      "matches": [
+        {
+          "id": "401899526",
+          "league": "Serie B",
+          "league_code": "ita.2",
+          "region": "Europe",
+          "priority": 23,
+          "kickoff": "19:30",
+          "kickoff_iso": "2026-11-30T19:30Z",
+          "status": "pre",
+          "venue": "Stadio Nicola Ceravolo",
+          "home": {
+            "name": "Catanzaro",
+            "short": "CAT",
+            "id": "3257",
+            "record": "3-3-7",
+            "form": "DWLDD",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "US Avellino",
+            "short": "AVE",
+            "id": "4055",
+            "record": "6-4-3",
+            "form": "DWDWD",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": null,
+            "draw": 215.0,
+            "away": null,
+            "raw": "AVE +160"
+          },
+          "name": "Catanzaro vs US Avellino"
+        }
+      ]
+    },
+    {
       "name": "Primeira Liga",
       "code": "por.1",
       "region": "Europe",
-      "priority": 25,
+      "priority": 29,
       "matches": [
         {
           "id": "401885386",
           "league": "Primeira Liga",
           "league_code": "por.1",
           "region": "Europe",
-          "priority": 25,
+          "priority": 29,
           "kickoff": "20:15",
           "kickoff_iso": "2026-11-30T20:15Z",
           "status": "pre",
@@ -163,9 +246,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 650.0,
+            "draw": 700.0,
             "away": null,
-            "raw": "SLB -575"
+            "raw": "SLB -650"
           },
           "name": "Benfica vs FC Famalicao"
         },
@@ -174,7 +257,7 @@
           "league": "Primeira Liga",
           "league_code": "por.1",
           "region": "Europe",
-          "priority": 25,
+          "priority": 29,
           "kickoff": "20:15",
           "kickoff_iso": "2026-11-30T20:15Z",
           "status": "pre",
@@ -201,12 +284,214 @@
             "home": null,
             "draw": 330.0,
             "away": null,
-            "raw": "SCB -220"
+            "raw": "SCB -215"
           },
           "name": "Casa Pia vs Braga"
         }
       ]
+    },
+    {
+      "name": "Super Lig",
+      "code": "tur.1",
+      "region": "Europe",
+      "priority": 31,
+      "matches": [
+        {
+          "id": "401888239",
+          "league": "Super Lig",
+          "league_code": "tur.1",
+          "region": "Europe",
+          "priority": 31,
+          "kickoff": "16:00",
+          "kickoff_iso": "2026-11-30T16:00Z",
+          "status": "post",
+          "venue": "G\u00f6ztepe G\u00fcrsel Aksel Stadi",
+          "home": {
+            "name": "Goztepe",
+            "short": "GOZ",
+            "id": "789",
+            "record": "5-3-5",
+            "form": "LWLWW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Trabzonspor",
+            "short": "TRAB",
+            "id": "997",
+            "record": "10-1-2",
+            "form": "WWWWL",
+            "score": "1",
+            "winner": true
+          },
+          "odds": null,
+          "name": "Goztepe vs Trabzonspor"
+        },
+        {
+          "id": "401888237",
+          "league": "Super Lig",
+          "league_code": "tur.1",
+          "region": "Europe",
+          "priority": 31,
+          "kickoff": "18:00",
+          "kickoff_iso": "2026-11-30T18:00Z",
+          "status": "in",
+          "venue": "Vodafone Park",
+          "home": {
+            "name": "Besiktas",
+            "short": "BES",
+            "id": "1895",
+            "record": "8-1-3",
+            "form": "DWWLD",
+            "score": "1",
+            "winner": false
+          },
+          "away": {
+            "name": "Galatasaray",
+            "short": "GAL",
+            "id": "432",
+            "record": "10-1-1",
+            "form": "WWWWW",
+            "score": "1",
+            "winner": false
+          },
+          "odds": {
+            "home": null,
+            "draw": 270.0,
+            "away": null,
+            "raw": "BES +100"
+          },
+          "name": "Besiktas vs Galatasaray"
+        }
+      ]
+    },
+    {
+      "name": "Danish Superliga",
+      "code": "den.1",
+      "region": "Europe",
+      "priority": 34,
+      "matches": [
+        {
+          "id": "401874578",
+          "league": "Danish Superliga",
+          "league_code": "den.1",
+          "region": "Europe",
+          "priority": 34,
+          "kickoff": "18:00",
+          "kickoff_iso": "2026-11-30T18:00Z",
+          "status": "in",
+          "venue": "Nature Energy Park",
+          "home": {
+            "name": "Odense Boldklub",
+            "short": "OBK",
+            "id": "11550",
+            "record": "5-5-5",
+            "form": "WLWDW",
+            "score": "2",
+            "winner": false
+          },
+          "away": {
+            "name": "FC Nordsj\u00e6lland",
+            "short": "FCN",
+            "id": "3101",
+            "record": "7-5-3",
+            "form": "WWWLL",
+            "score": "1",
+            "winner": false
+          },
+          "odds": {
+            "home": null,
+            "draw": 300.0,
+            "away": null,
+            "raw": "FCN -120"
+          },
+          "name": "Odense Boldklub vs FC Nordsj\u00e6lland"
+        }
+      ]
+    },
+    {
+      "name": "Eliteserien",
+      "code": "nor.1",
+      "region": "Europe",
+      "priority": 35,
+      "matches": [
+        {
+          "id": "401843496",
+          "league": "Eliteserien",
+          "league_code": "nor.1",
+          "region": "Europe",
+          "priority": 35,
+          "kickoff": "18:00",
+          "kickoff_iso": "2026-11-30T18:00Z",
+          "status": "in",
+          "venue": "Arasen Stadion",
+          "home": {
+            "name": "Lillestrom",
+            "short": "LSK",
+            "id": "987",
+            "record": "15-3-9",
+            "form": "DWWLW",
+            "score": "1",
+            "winner": false
+          },
+          "away": {
+            "name": "Hamarkameratene",
+            "short": "HAM",
+            "id": "21380",
+            "record": "8-7-12",
+            "form": "DWDLL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": null,
+            "draw": 330.0,
+            "away": null,
+            "raw": "LSK -140"
+          },
+          "name": "Lillestrom vs Hamarkameratene"
+        }
+      ]
+    },
+    {
+      "name": "Russian Premier League",
+      "code": "rus.1",
+      "region": "Europe",
+      "priority": 38,
+      "matches": [
+        {
+          "id": "401879792",
+          "league": "Russian Premier League",
+          "league_code": "rus.1",
+          "region": "Europe",
+          "priority": 38,
+          "kickoff": "16:30",
+          "kickoff_iso": "2026-11-30T16:30Z",
+          "status": "post",
+          "venue": "Stadion Fakel",
+          "home": {
+            "name": "Fakel Voronezh",
+            "short": "VOR",
+            "id": "21539",
+            "record": "2-4-10",
+            "form": "DWLLL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Spartak Moscow",
+            "short": "SPM",
+            "id": "1941",
+            "record": "9-4-3",
+            "form": "DDWWL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": null,
+          "name": "Fakel Voronezh vs Spartak Moscow"
+        }
+      ]
     }
   ],
-  "match_count": 5
+  "match_count": 12
 }
