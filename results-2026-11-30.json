@@ -1,8 +1,83 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T19:25:06.344029+00:00",
+  "generated_at": "2026-11-30T19:50:36.294729+00:00",
   "source": "espn_scoreboard",
-  "leagues": [],
-  "matches": [],
-  "match_count": 0
+  "leagues": [
+    {
+      "name": "Serie A",
+      "code": "ita.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401875095",
+          "league": "Serie A",
+          "league_code": "ita.1",
+          "region": "Europe",
+          "kickoff": "17:30",
+          "kickoff_iso": "2026-11-30T17:30Z",
+          "home": {
+            "name": "Lecce",
+            "id": "113",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Atalanta",
+            "id": "105",
+            "score": 2,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 2,
+          "outcome": "away",
+          "name": "Lecce vs Atalanta",
+          "ft": "1-2",
+          "yellow_home": 3,
+          "yellow_away": 1,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 13,
+          "fouls_away": 10,
+          "corners_home": 10,
+          "corners_away": 2
+        }
+      ]
+    }
+  ],
+  "matches": [
+    {
+      "id": "401875095",
+      "league": "Serie A",
+      "league_code": "ita.1",
+      "region": "Europe",
+      "kickoff": "17:30",
+      "kickoff_iso": "2026-11-30T17:30Z",
+      "home": {
+        "name": "Lecce",
+        "id": "113",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Atalanta",
+        "id": "105",
+        "score": 2,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 2,
+      "outcome": "away",
+      "name": "Lecce vs Atalanta",
+      "ft": "1-2",
+      "yellow_home": 3,
+      "yellow_away": 1,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 13,
+      "fouls_away": 10,
+      "corners_home": 10,
+      "corners_away": 2
+    }
+  ],
+  "match_count": 1
 }

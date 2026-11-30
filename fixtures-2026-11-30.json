@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T19:23:44.189804+00:00",
+  "generated_at": "2026-11-30T19:49:16.791483+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -61,7 +61,7 @@
           "priority": 21,
           "kickoff": "19:30",
           "kickoff_iso": "2026-11-30T19:30Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Estadio Carlos Tartiere",
           "home": {
             "name": "Real Oviedo",
@@ -81,7 +81,12 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": null,
+            "draw": null,
+            "away": null,
+            "raw": ""
+          },
           "name": "Real Oviedo vs RC Celta Fortuna"
         }
       ]
@@ -100,14 +105,14 @@
           "priority": 22,
           "kickoff": "17:30",
           "kickoff_iso": "2026-11-30T17:30Z",
-          "status": "in",
+          "status": "post",
           "venue": "Via Del Mare",
           "home": {
             "name": "Lecce",
             "short": "LEC",
             "id": "113",
-            "record": "3-1-8",
-            "form": "LDLLL",
+            "record": "3-1-9",
+            "form": "LLDLL",
             "score": "1",
             "winner": false
           },
@@ -115,17 +120,12 @@
             "name": "Atalanta",
             "short": "ATA",
             "id": "105",
-            "record": "4-3-5",
-            "form": "WDWDL",
+            "record": "5-3-5",
+            "form": "WWDWD",
             "score": "2",
-            "winner": false
+            "winner": true
           },
-          "odds": {
-            "home": null,
-            "draw": 295.0,
-            "away": null,
-            "raw": "ATA -140"
-          },
+          "odds": null,
           "name": "Lecce vs Atalanta"
         },
         {
@@ -136,7 +136,7 @@
           "priority": 22,
           "kickoff": "19:45",
           "kickoff_iso": "2026-11-30T19:45Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Unipol Domus",
           "home": {
             "name": "Cagliari",
@@ -158,7 +158,7 @@
           },
           "odds": {
             "home": null,
-            "draw": 260.0,
+            "draw": 265.0,
             "away": null,
             "raw": "MIL -145"
           },
@@ -180,7 +180,7 @@
           "priority": 23,
           "kickoff": "19:30",
           "kickoff_iso": "2026-11-30T19:30Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Stadio Nicola Ceravolo",
           "home": {
             "name": "Catanzaro",
@@ -431,7 +431,7 @@
             "id": "987",
             "record": "15-3-9",
             "form": "DWWLW",
-            "score": "1",
+            "score": "2",
             "winner": false
           },
           "away": {

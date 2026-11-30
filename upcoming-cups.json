@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T19:24:56.557846+00:00",
+  "generated_at": "2026-11-30T19:50:26.047178+00:00",
   "from": "2026-11-30",
   "to": "2026-12-20",
   "competitions": {
@@ -1572,8 +1572,617 @@
       "name": "Coupe de France",
       "region": "Europe",
       "group": "Europe",
-      "matches": [],
-      "count": 0
+      "matches": [
+        {
+          "id": "401937569",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Bayonne"
+          },
+          "away": {
+            "name": "Angers"
+          },
+          "name": "Bayonne vs Angers",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937570",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Bressuire"
+          },
+          "away": {
+            "name": "Anglet Genets"
+          },
+          "name": "Bressuire vs Anglet Genets",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937566",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Castanet"
+          },
+          "away": {
+            "name": "Marseille"
+          },
+          "name": "Castanet vs Marseille",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937572",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Chateaubriant"
+          },
+          "away": {
+            "name": "Brest"
+          },
+          "name": "Chateaubriant vs Brest",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937571",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Clermont Foot"
+          },
+          "away": {
+            "name": "Red Star FC 93"
+          },
+          "name": "Clermont Foot vs Red Star FC 93",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937594",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "ES Thaon"
+          },
+          "away": {
+            "name": "US Quevilly"
+          },
+          "name": "ES Thaon vs US Quevilly",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937595",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "FC Chambly"
+          },
+          "away": {
+            "name": "Epinal"
+          },
+          "name": "FC Chambly vs Epinal",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937578",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "FC Fleury 91"
+          },
+          "away": {
+            "name": "Concarneau"
+          },
+          "name": "FC Fleury 91 vs Concarneau",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937575",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "FC Limonest"
+          },
+          "away": {
+            "name": "Annecy"
+          },
+          "name": "FC Limonest vs Annecy",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937561",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "La Tamponnaise"
+          },
+          "away": {
+            "name": "Montpellier"
+          },
+          "name": "La Tamponnaise vs Montpellier",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937576",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Lannion"
+          },
+          "away": {
+            "name": "Le Mans"
+          },
+          "name": "Lannion vs Le Mans",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937598",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Les Ulis"
+          },
+          "away": {
+            "name": "St-Ouen L'Aumone"
+          },
+          "name": "Les Ulis vs St-Ouen L'Aumone",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937584",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Lyon"
+          },
+          "away": {
+            "name": "AS Nancy Lorraine"
+          },
+          "name": "Lyon vs AS Nancy Lorraine",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937565",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Nice"
+          },
+          "away": {
+            "name": "Toulouse"
+          },
+          "name": "Nice vs Toulouse",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937562",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Nimes"
+          },
+          "away": {
+            "name": "AS Cannes"
+          },
+          "name": "Nimes vs AS Cannes",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937581",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Oberlauterbach"
+          },
+          "away": {
+            "name": "Strasbourg"
+          },
+          "name": "Oberlauterbach vs Strasbourg",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937599",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Paris FC"
+          },
+          "away": {
+            "name": "Sochaux"
+          },
+          "name": "Paris FC vs Sochaux",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937583",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Pays de Saint-Omer"
+          },
+          "away": {
+            "name": "Racing Besancon"
+          },
+          "name": "Pays de Saint-Omer vs Racing Besancon",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937563",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Pontarlier"
+          },
+          "away": {
+            "name": "Saint-\u00c9tienne"
+          },
+          "name": "Pontarlier vs Saint-\u00c9tienne",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937582",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Racing Club de France"
+          },
+          "away": {
+            "name": "Le Havre AC"
+          },
+          "name": "Racing Club de France vs Le Havre AC",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937580",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Reipertswiller"
+          },
+          "away": {
+            "name": "Lens"
+          },
+          "name": "Reipertswiller vs Lens",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937573",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Riviera"
+          },
+          "away": {
+            "name": "AS Monaco"
+          },
+          "name": "Riviera vs AS Monaco",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937568",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Sabl\u00e9 FC"
+          },
+          "away": {
+            "name": "Stade Rennais"
+          },
+          "name": "Sabl\u00e9 FC vs Stade Rennais",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937577",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Saint-Pierre Milizac"
+          },
+          "away": {
+            "name": "Paris Saint-Germain"
+          },
+          "name": "Saint-Pierre Milizac vs Paris Saint-Germain",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937567",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Saint-Pryv\u00e9 Saint Hilaire"
+          },
+          "away": {
+            "name": "Orl\u00e9ans"
+          },
+          "name": "Saint-Pryv\u00e9 Saint Hilaire vs Orl\u00e9ans",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937560",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "St Paul en Jarez"
+          },
+          "away": {
+            "name": "Troyes"
+          },
+          "name": "St Paul en Jarez vs Troyes",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937579",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Stade Bordelais"
+          },
+          "away": {
+            "name": "Lorient"
+          },
+          "name": "Stade Bordelais vs Lorient",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937597",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Stade de Reims"
+          },
+          "away": {
+            "name": "Rouen"
+          },
+          "name": "Stade de Reims vs Rouen",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937564",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Union Cosnoise"
+          },
+          "away": {
+            "name": "AJ Auxerre"
+          },
+          "name": "Union Cosnoise vs AJ Auxerre",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937574",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "US Marseille Endoume"
+          },
+          "away": {
+            "name": "Bourg-Peronnas"
+          },
+          "name": "US Marseille Endoume vs Bourg-Peronnas",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937596",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Valenciennes"
+          },
+          "away": {
+            "name": "Lille"
+          },
+          "name": "Valenciennes vs Lille",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937593",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Versailles 78"
+          },
+          "away": {
+            "name": "Nantes"
+          },
+          "name": "Versailles 78 vs Nantes",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        }
+      ],
+      "count": 32
     },
     "Champions League": {
       "code": "uefa.champions",
@@ -4541,8 +5150,617 @@
       "name": "Coupe de France",
       "region": "Europe",
       "group": "Europe",
-      "matches": [],
-      "count": 0
+      "matches": [
+        {
+          "id": "401937569",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Bayonne"
+          },
+          "away": {
+            "name": "Angers"
+          },
+          "name": "Bayonne vs Angers",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937570",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Bressuire"
+          },
+          "away": {
+            "name": "Anglet Genets"
+          },
+          "name": "Bressuire vs Anglet Genets",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937566",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Castanet"
+          },
+          "away": {
+            "name": "Marseille"
+          },
+          "name": "Castanet vs Marseille",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937572",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Chateaubriant"
+          },
+          "away": {
+            "name": "Brest"
+          },
+          "name": "Chateaubriant vs Brest",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937571",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Clermont Foot"
+          },
+          "away": {
+            "name": "Red Star FC 93"
+          },
+          "name": "Clermont Foot vs Red Star FC 93",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937594",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "ES Thaon"
+          },
+          "away": {
+            "name": "US Quevilly"
+          },
+          "name": "ES Thaon vs US Quevilly",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937595",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "FC Chambly"
+          },
+          "away": {
+            "name": "Epinal"
+          },
+          "name": "FC Chambly vs Epinal",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937578",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "FC Fleury 91"
+          },
+          "away": {
+            "name": "Concarneau"
+          },
+          "name": "FC Fleury 91 vs Concarneau",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937575",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "FC Limonest"
+          },
+          "away": {
+            "name": "Annecy"
+          },
+          "name": "FC Limonest vs Annecy",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937561",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "La Tamponnaise"
+          },
+          "away": {
+            "name": "Montpellier"
+          },
+          "name": "La Tamponnaise vs Montpellier",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937576",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Lannion"
+          },
+          "away": {
+            "name": "Le Mans"
+          },
+          "name": "Lannion vs Le Mans",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937598",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Les Ulis"
+          },
+          "away": {
+            "name": "St-Ouen L'Aumone"
+          },
+          "name": "Les Ulis vs St-Ouen L'Aumone",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937584",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Lyon"
+          },
+          "away": {
+            "name": "AS Nancy Lorraine"
+          },
+          "name": "Lyon vs AS Nancy Lorraine",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937565",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Nice"
+          },
+          "away": {
+            "name": "Toulouse"
+          },
+          "name": "Nice vs Toulouse",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937562",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Nimes"
+          },
+          "away": {
+            "name": "AS Cannes"
+          },
+          "name": "Nimes vs AS Cannes",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937581",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Oberlauterbach"
+          },
+          "away": {
+            "name": "Strasbourg"
+          },
+          "name": "Oberlauterbach vs Strasbourg",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937599",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Paris FC"
+          },
+          "away": {
+            "name": "Sochaux"
+          },
+          "name": "Paris FC vs Sochaux",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937583",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Pays de Saint-Omer"
+          },
+          "away": {
+            "name": "Racing Besancon"
+          },
+          "name": "Pays de Saint-Omer vs Racing Besancon",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937563",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Pontarlier"
+          },
+          "away": {
+            "name": "Saint-\u00c9tienne"
+          },
+          "name": "Pontarlier vs Saint-\u00c9tienne",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937582",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Racing Club de France"
+          },
+          "away": {
+            "name": "Le Havre AC"
+          },
+          "name": "Racing Club de France vs Le Havre AC",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937580",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Reipertswiller"
+          },
+          "away": {
+            "name": "Lens"
+          },
+          "name": "Reipertswiller vs Lens",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937573",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Riviera"
+          },
+          "away": {
+            "name": "AS Monaco"
+          },
+          "name": "Riviera vs AS Monaco",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937568",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Sabl\u00e9 FC"
+          },
+          "away": {
+            "name": "Stade Rennais"
+          },
+          "name": "Sabl\u00e9 FC vs Stade Rennais",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937577",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Saint-Pierre Milizac"
+          },
+          "away": {
+            "name": "Paris Saint-Germain"
+          },
+          "name": "Saint-Pierre Milizac vs Paris Saint-Germain",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937567",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Saint-Pryv\u00e9 Saint Hilaire"
+          },
+          "away": {
+            "name": "Orl\u00e9ans"
+          },
+          "name": "Saint-Pryv\u00e9 Saint Hilaire vs Orl\u00e9ans",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937560",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "St Paul en Jarez"
+          },
+          "away": {
+            "name": "Troyes"
+          },
+          "name": "St Paul en Jarez vs Troyes",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937579",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Stade Bordelais"
+          },
+          "away": {
+            "name": "Lorient"
+          },
+          "name": "Stade Bordelais vs Lorient",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937597",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Stade de Reims"
+          },
+          "away": {
+            "name": "Rouen"
+          },
+          "name": "Stade de Reims vs Rouen",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937564",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Union Cosnoise"
+          },
+          "away": {
+            "name": "AJ Auxerre"
+          },
+          "name": "Union Cosnoise vs AJ Auxerre",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937574",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "US Marseille Endoume"
+          },
+          "away": {
+            "name": "Bourg-Peronnas"
+          },
+          "name": "US Marseille Endoume vs Bourg-Peronnas",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937596",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Valenciennes"
+          },
+          "away": {
+            "name": "Lille"
+          },
+          "name": "Valenciennes vs Lille",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937593",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Versailles 78"
+          },
+          "away": {
+            "name": "Nantes"
+          },
+          "name": "Versailles 78 vs Nantes",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        }
+      ],
+      "count": 32
     }
   ],
   "uefa": [

@@ -1,79 +1,91 @@
 {
-  "updated_at": "2026-11-30T19:25:06.420262+00:00",
-  "last_settled": "2026-11-29",
+  "updated_at": "2026-11-30T19:50:36.357007+00:00",
+  "last_settled": "2026-11-30",
   "stake_unit": 1.0,
   "bots": {
     "FormFox": {
-      "tips": 146,
-      "wins": 62,
-      "stake": 146.0,
-      "returns": 173.39999999999998,
-      "odds_sum": 420.9500000000001,
-      "win_pct": 42.5,
-      "roi": 18.8,
+      "tips": 147,
+      "wins": 63,
+      "stake": 147.0,
+      "returns": 176.29999999999998,
+      "odds_sum": 423.8500000000001,
+      "win_pct": 42.9,
+      "roi": 19.9,
       "avg_odds": 2.88,
-      "pnl": 27.4
+      "pnl": 29.3
     },
     "HomeStrong": {
-      "tips": 146,
-      "wins": 66,
-      "stake": 146.0,
-      "returns": 175.8,
-      "odds_sum": 394.55000000000007,
-      "win_pct": 45.2,
-      "roi": 20.4,
+      "tips": 147,
+      "wins": 67,
+      "stake": 147.0,
+      "returns": 178.70000000000002,
+      "odds_sum": 397.45000000000005,
+      "win_pct": 45.6,
+      "roi": 21.6,
       "avg_odds": 2.7,
-      "pnl": 29.8
+      "pnl": 31.7
     },
     "AwayHunter": {
-      "tips": 146,
-      "wins": 58,
-      "stake": 146.0,
-      "returns": 168.2,
-      "odds_sum": 429.10000000000014,
-      "win_pct": 39.7,
-      "roi": 15.2,
+      "tips": 147,
+      "wins": 59,
+      "stake": 147.0,
+      "returns": 171.1,
+      "odds_sum": 432.0000000000001,
+      "win_pct": 40.1,
+      "roi": 16.4,
       "avg_odds": 2.94,
-      "pnl": 22.2
+      "pnl": 24.1
     },
     "TrendSpotter": {
-      "tips": 100,
-      "wins": 40,
-      "stake": 100.0,
-      "returns": 112.79999999999998,
-      "odds_sum": 287.1500000000001,
-      "win_pct": 40.0,
-      "roi": 12.8,
+      "tips": 101,
+      "wins": 41,
+      "stake": 101.0,
+      "returns": 115.69999999999999,
+      "odds_sum": 290.05000000000007,
+      "win_pct": 40.6,
+      "roi": 14.6,
       "avg_odds": 2.87,
-      "pnl": 12.8
+      "pnl": 14.7
     },
     "GoalsGuru": {
-      "tips": 29,
-      "wins": 14,
-      "stake": 29.0,
-      "returns": 25.900000000000006,
-      "odds_sum": 53.65000000000003,
-      "win_pct": 48.3,
-      "roi": -10.7,
+      "tips": 30,
+      "wins": 15,
+      "stake": 30.0,
+      "returns": 27.750000000000007,
+      "odds_sum": 55.50000000000003,
+      "win_pct": 50.0,
+      "roi": -7.5,
       "avg_odds": 1.85,
-      "pnl": -3.1
+      "pnl": -2.25
     }
   },
   "consensus": {
-    "tips": 146,
-    "wins": 48,
-    "stake": 146.0,
-    "returns": 137.6,
+    "tips": 147,
+    "wins": 49,
+    "stake": 147.0,
+    "returns": 140.5,
     "odds_sum": 0.0,
-    "win_pct": 32.9,
-    "roi": -5.8,
+    "win_pct": 33.3,
+    "roi": -4.4,
     "avg_odds": 0.0,
-    "pnl": -8.4
+    "pnl": -6.5
   },
   "best_roi": "HomeStrong",
   "best_strike": "GoalsGuru",
   "history": {
     "FormFox": [
+      {
+        "date": "2026-11-30",
+        "match": "Lecce vs Atalanta",
+        "league": "Serie A",
+        "pick": "Atalanta win",
+        "odds": 2.9,
+        "conf": 64,
+        "outcome": "away",
+        "ft": "1-2",
+        "won": true,
+        "pnl": 1.9
+      },
       {
         "date": "2026-11-29",
         "match": "FC Porto vs Sporting CP",
@@ -541,21 +553,21 @@
         "ft": "2-1",
         "won": false,
         "pnl": -1.0
-      },
-      {
-        "date": "2026-11-28",
-        "match": "Le Havre AC vs Strasbourg",
-        "league": "Ligue 1",
-        "pick": "Strasbourg win",
-        "odds": 2.9,
-        "conf": 59,
-        "outcome": "away",
-        "ft": "1-3",
-        "won": true,
-        "pnl": 1.9
       }
     ],
     "HomeStrong": [
+      {
+        "date": "2026-11-30",
+        "match": "Lecce vs Atalanta",
+        "league": "Serie A",
+        "pick": "Atalanta win",
+        "odds": 2.9,
+        "conf": 63,
+        "outcome": "away",
+        "ft": "1-2",
+        "won": true,
+        "pnl": 1.9
+      },
       {
         "date": "2026-11-29",
         "match": "FC Porto vs Sporting CP",
@@ -1023,21 +1035,21 @@
         "ft": "2-1",
         "won": false,
         "pnl": -1.0
-      },
-      {
-        "date": "2026-11-28",
-        "match": "Le Havre AC vs Strasbourg",
-        "league": "Ligue 1",
-        "pick": "Strasbourg win",
-        "odds": 2.9,
-        "conf": 59,
-        "outcome": "away",
-        "ft": "1-3",
-        "won": true,
-        "pnl": 1.9
       }
     ],
     "AwayHunter": [
+      {
+        "date": "2026-11-30",
+        "match": "Lecce vs Atalanta",
+        "league": "Serie A",
+        "pick": "Atalanta win",
+        "odds": 2.9,
+        "conf": 65,
+        "outcome": "away",
+        "ft": "1-2",
+        "won": true,
+        "pnl": 1.9
+      },
       {
         "date": "2026-11-29",
         "match": "FC Porto vs Sporting CP",
@@ -1505,21 +1517,21 @@
         "ft": "2-1",
         "won": false,
         "pnl": -1.0
-      },
-      {
-        "date": "2026-11-28",
-        "match": "Le Havre AC vs Strasbourg",
-        "league": "Ligue 1",
-        "pick": "Strasbourg win",
-        "odds": 2.9,
-        "conf": 61,
-        "outcome": "away",
-        "ft": "1-3",
-        "won": true,
-        "pnl": 1.9
       }
     ],
     "TrendSpotter": [
+      {
+        "date": "2026-11-30",
+        "match": "Lecce vs Atalanta",
+        "league": "Serie A",
+        "pick": "Atalanta win",
+        "odds": 2.9,
+        "conf": 63,
+        "outcome": "away",
+        "ft": "1-2",
+        "won": true,
+        "pnl": 1.9
+      },
       {
         "date": "2026-11-29",
         "match": "FC Porto vs Sporting CP",
@@ -1987,21 +1999,21 @@
         "ft": "2-1",
         "won": false,
         "pnl": -1.0
-      },
-      {
-        "date": "2026-11-28",
-        "match": "Le Havre AC vs Strasbourg",
-        "league": "Ligue 1",
-        "pick": "Strasbourg win",
-        "odds": 2.9,
-        "conf": 59,
-        "outcome": "away",
-        "ft": "1-3",
-        "won": true,
-        "pnl": 1.9
       }
     ],
     "GoalsGuru": [
+      {
+        "date": "2026-11-30",
+        "match": "Lecce vs Atalanta",
+        "league": "Serie A",
+        "pick": "Over 2.5: Yes",
+        "odds": 1.85,
+        "conf": 79,
+        "outcome": "FT 1-2 (3 goals)",
+        "ft": "1-2",
+        "won": true,
+        "pnl": 0.85
+      },
       {
         "date": "2026-11-29",
         "match": "FC Porto vs Sporting CP",

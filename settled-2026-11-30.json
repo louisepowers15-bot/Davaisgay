@@ -1,0 +1,121 @@
+{
+  "date": "2026-11-30",
+  "settled_at": "2026-11-30T19:50:36.347805+00:00",
+  "tips": [
+    {
+      "bot": "FormFox",
+      "match": "Lecce vs Atalanta",
+      "league": "Serie A",
+      "pick": "away",
+      "pick_label": "Atalanta win",
+      "odds": 2.9,
+      "conf": 64,
+      "outcome": "away",
+      "ft": "1-2",
+      "won": true,
+      "return": 2.9,
+      "kind": "1x2"
+    },
+    {
+      "bot": "HomeStrong",
+      "match": "Lecce vs Atalanta",
+      "league": "Serie A",
+      "pick": "away",
+      "pick_label": "Atalanta win",
+      "odds": 2.9,
+      "conf": 63,
+      "outcome": "away",
+      "ft": "1-2",
+      "won": true,
+      "return": 2.9,
+      "kind": "1x2"
+    },
+    {
+      "bot": "AwayHunter",
+      "match": "Lecce vs Atalanta",
+      "league": "Serie A",
+      "pick": "away",
+      "pick_label": "Atalanta win",
+      "odds": 2.9,
+      "conf": 65,
+      "outcome": "away",
+      "ft": "1-2",
+      "won": true,
+      "return": 2.9,
+      "kind": "1x2"
+    },
+    {
+      "bot": "TrendSpotter",
+      "match": "Lecce vs Atalanta",
+      "league": "Serie A",
+      "pick": "away",
+      "pick_label": "Atalanta win",
+      "odds": 2.9,
+      "conf": 63,
+      "outcome": "away",
+      "ft": "1-2",
+      "won": true,
+      "return": 2.9,
+      "kind": "1x2"
+    },
+    {
+      "bot": "GoalsGuru",
+      "match": "Lecce vs Atalanta",
+      "league": "Serie A",
+      "pick": "over25_yes",
+      "pick_label": "Over 2.5: Yes",
+      "odds": 1.85,
+      "conf": 79,
+      "outcome": "FT 1-2 (3 goals)",
+      "ft": "1-2",
+      "total_goals": 3,
+      "won": true,
+      "return": 1.85,
+      "kind": "goals"
+    }
+  ],
+  "bots": {
+    "FormFox": {
+      "tips": 1,
+      "wins": 1,
+      "stake": 1.0,
+      "returns": 2.9,
+      "odds_sum": 2.9
+    },
+    "HomeStrong": {
+      "tips": 1,
+      "wins": 1,
+      "stake": 1.0,
+      "returns": 2.9,
+      "odds_sum": 2.9
+    },
+    "AwayHunter": {
+      "tips": 1,
+      "wins": 1,
+      "stake": 1.0,
+      "returns": 2.9,
+      "odds_sum": 2.9
+    },
+    "TrendSpotter": {
+      "tips": 1,
+      "wins": 1,
+      "stake": 1.0,
+      "returns": 2.9,
+      "odds_sum": 2.9
+    },
+    "GoalsGuru": {
+      "tips": 1,
+      "wins": 1,
+      "stake": 1.0,
+      "returns": 1.85,
+      "odds_sum": 1.85
+    }
+  },
+  "consensus": {
+    "tips": 1,
+    "wins": 1,
+    "stake": 1.0,
+    "returns": 2.9
+  },
+  "n_settled": 5
+}
