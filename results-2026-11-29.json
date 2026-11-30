@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "generated_at": "2026-11-29T14:29:55.805888+00:00",
+  "generated_at": "2026-11-30T02:53:43.160889+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -32,6 +32,131 @@
           "outcome": "draw",
           "name": "Everton vs Liverpool",
           "ft": "1-1"
+        },
+        {
+          "id": "401879231",
+          "league": "Premier League",
+          "league_code": "eng.1",
+          "region": "UK",
+          "kickoff": "14:05",
+          "kickoff_iso": "2026-11-29T14:05Z",
+          "home": {
+            "name": "Brighton & Hove Albion",
+            "id": "331",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "Newcastle United",
+            "id": "361",
+            "score": 1,
+            "winner": true
+          },
+          "home_score": 0,
+          "away_score": 1,
+          "outcome": "away",
+          "name": "Brighton & Hove Albion vs Newcastle United",
+          "ft": "0-1"
+        },
+        {
+          "id": "401879230",
+          "league": "Premier League",
+          "league_code": "eng.1",
+          "region": "UK",
+          "kickoff": "14:05",
+          "kickoff_iso": "2026-11-29T14:05Z",
+          "home": {
+            "name": "Crystal Palace",
+            "id": "384",
+            "score": 2,
+            "winner": false
+          },
+          "away": {
+            "name": "Hull City",
+            "id": "306",
+            "score": 3,
+            "winner": true
+          },
+          "home_score": 2,
+          "away_score": 3,
+          "outcome": "away",
+          "name": "Crystal Palace vs Hull City",
+          "ft": "2-3"
+        },
+        {
+          "id": "401879228",
+          "league": "Premier League",
+          "league_code": "eng.1",
+          "region": "UK",
+          "kickoff": "14:05",
+          "kickoff_iso": "2026-11-29T14:05Z",
+          "home": {
+            "name": "Fulham",
+            "id": "370",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "AFC Bournemouth",
+            "id": "349",
+            "score": 2,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 2,
+          "outcome": "away",
+          "name": "Fulham vs AFC Bournemouth",
+          "ft": "1-2"
+        },
+        {
+          "id": "401879224",
+          "league": "Premier League",
+          "league_code": "eng.1",
+          "region": "UK",
+          "kickoff": "14:05",
+          "kickoff_iso": "2026-11-29T14:05Z",
+          "home": {
+            "name": "Sunderland",
+            "id": "366",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "Tottenham Hotspur",
+            "id": "367",
+            "score": 2,
+            "winner": true
+          },
+          "home_score": 0,
+          "away_score": 2,
+          "outcome": "away",
+          "name": "Sunderland vs Tottenham Hotspur",
+          "ft": "0-2"
+        },
+        {
+          "id": "401878753",
+          "league": "Premier League",
+          "league_code": "eng.1",
+          "region": "UK",
+          "kickoff": "16:30",
+          "kickoff_iso": "2026-11-29T16:30Z",
+          "home": {
+            "name": "Arsenal",
+            "id": "359",
+            "score": 2,
+            "winner": false
+          },
+          "away": {
+            "name": "Manchester City",
+            "id": "382",
+            "score": 2,
+            "winner": false
+          },
+          "home_score": 2,
+          "away_score": 2,
+          "outcome": "draw",
+          "name": "Arsenal vs Manchester City",
+          "ft": "2-2"
         }
       ]
     },
@@ -68,6 +193,145 @@
       ]
     },
     {
+      "name": "Scottish Premiership",
+      "code": "sco.1",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401878330",
+          "league": "Scottish Premiership",
+          "league_code": "sco.1",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-29T15:00Z",
+          "home": {
+            "name": "Heart of Midlothian",
+            "id": "262",
+            "score": 3,
+            "winner": true
+          },
+          "away": {
+            "name": "Celtic",
+            "id": "256",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 3,
+          "away_score": 1,
+          "outcome": "home",
+          "name": "Heart of Midlothian vs Celtic",
+          "ft": "3-1"
+        }
+      ]
+    },
+    {
+      "name": "La Liga",
+      "code": "esp.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401882787",
+          "league": "La Liga",
+          "league_code": "esp.1",
+          "region": "Europe",
+          "kickoff": "13:00",
+          "kickoff_iso": "2026-11-29T13:00Z",
+          "home": {
+            "name": "Valencia",
+            "id": "94",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Osasuna",
+            "id": "97",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 1,
+          "outcome": "draw",
+          "name": "Valencia vs Osasuna",
+          "ft": "1-1"
+        },
+        {
+          "id": "401882794",
+          "league": "La Liga",
+          "league_code": "esp.1",
+          "region": "Europe",
+          "kickoff": "15:15",
+          "kickoff_iso": "2026-11-29T15:15Z",
+          "home": {
+            "name": "Deportivo",
+            "id": "90",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Barcelona",
+            "id": "83",
+            "score": 5,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 5,
+          "outcome": "away",
+          "name": "Deportivo vs Barcelona",
+          "ft": "1-5"
+        },
+        {
+          "id": "401882795",
+          "league": "La Liga",
+          "league_code": "esp.1",
+          "region": "Europe",
+          "kickoff": "17:30",
+          "kickoff_iso": "2026-11-29T17:30Z",
+          "home": {
+            "name": "Celta Vigo",
+            "id": "85",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Villarreal",
+            "id": "102",
+            "score": 2,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 2,
+          "outcome": "away",
+          "name": "Celta Vigo vs Villarreal",
+          "ft": "1-2"
+        },
+        {
+          "id": "401882788",
+          "league": "La Liga",
+          "league_code": "esp.1",
+          "region": "Europe",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-11-29T20:00Z",
+          "home": {
+            "name": "Real Sociedad",
+            "id": "89",
+            "score": 2,
+            "winner": false
+          },
+          "away": {
+            "name": "Sevilla",
+            "id": "243",
+            "score": 4,
+            "winner": true
+          },
+          "home_score": 2,
+          "away_score": 4,
+          "outcome": "away",
+          "name": "Real Sociedad vs Sevilla",
+          "ft": "2-4"
+        }
+      ]
+    },
+    {
       "name": "Serie A",
       "code": "ita.1",
       "region": "Europe",
@@ -96,6 +360,245 @@
           "outcome": "home",
           "name": "Udinese vs Fiorentina",
           "ft": "1-0"
+        },
+        {
+          "id": "401874992",
+          "league": "Serie A",
+          "league_code": "ita.1",
+          "region": "Europe",
+          "kickoff": "14:00",
+          "kickoff_iso": "2026-11-29T14:00Z",
+          "home": {
+            "name": "Sassuolo",
+            "id": "3997",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "Napoli",
+            "id": "114",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 0,
+          "away_score": 0,
+          "outcome": "draw",
+          "name": "Sassuolo vs Napoli",
+          "ft": "0-0"
+        },
+        {
+          "id": "401874769",
+          "league": "Serie A",
+          "league_code": "ita.1",
+          "region": "Europe",
+          "kickoff": "17:00",
+          "kickoff_iso": "2026-11-29T17:00Z",
+          "home": {
+            "name": "AS Roma",
+            "id": "104",
+            "score": 4,
+            "winner": true
+          },
+          "away": {
+            "name": "Monza",
+            "id": "4007",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 4,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "AS Roma vs Monza",
+          "ft": "4-0"
+        },
+        {
+          "id": "401874994",
+          "league": "Serie A",
+          "league_code": "ita.1",
+          "region": "Europe",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-11-29T19:45Z",
+          "home": {
+            "name": "Como",
+            "id": "2572",
+            "score": 3,
+            "winner": true
+          },
+          "away": {
+            "name": "Juventus",
+            "id": "111",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 3,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "Como vs Juventus",
+          "ft": "3-0"
+        }
+      ]
+    },
+    {
+      "name": "Bundesliga",
+      "code": "ger.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401884724",
+          "league": "Bundesliga",
+          "league_code": "ger.1",
+          "region": "Europe",
+          "kickoff": "14:30",
+          "kickoff_iso": "2026-11-29T14:30Z",
+          "home": {
+            "name": "SC Freiburg",
+            "id": "126",
+            "score": 2,
+            "winner": false
+          },
+          "away": {
+            "name": "RB Leipzig",
+            "id": "11420",
+            "score": 2,
+            "winner": false
+          },
+          "home_score": 2,
+          "away_score": 2,
+          "outcome": "draw",
+          "name": "SC Freiburg vs RB Leipzig",
+          "ft": "2-2"
+        },
+        {
+          "id": "401884725",
+          "league": "Bundesliga",
+          "league_code": "ger.1",
+          "region": "Europe",
+          "kickoff": "16:30",
+          "kickoff_iso": "2026-11-29T16:30Z",
+          "home": {
+            "name": "TSG Hoffenheim",
+            "id": "7911",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "FC Augsburg",
+            "id": "3841",
+            "score": 4,
+            "winner": true
+          },
+          "home_score": 0,
+          "away_score": 4,
+          "outcome": "away",
+          "name": "TSG Hoffenheim vs FC Augsburg",
+          "ft": "0-4"
+        },
+        {
+          "id": "401884727",
+          "league": "Bundesliga",
+          "league_code": "ger.1",
+          "region": "Europe",
+          "kickoff": "18:30",
+          "kickoff_iso": "2026-11-29T18:30Z",
+          "home": {
+            "name": "Borussia Dortmund",
+            "id": "124",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Bayer Leverkusen",
+            "id": "131",
+            "score": 2,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 2,
+          "outcome": "away",
+          "name": "Borussia Dortmund vs Bayer Leverkusen",
+          "ft": "1-2"
+        }
+      ]
+    },
+    {
+      "name": "Ligue 1",
+      "code": "fra.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401876393",
+          "league": "Ligue 1",
+          "league_code": "fra.1",
+          "region": "Europe",
+          "kickoff": "14:00",
+          "kickoff_iso": "2026-11-29T14:00Z",
+          "home": {
+            "name": "AJ Auxerre",
+            "id": "172",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "Marseille",
+            "id": "176",
+            "score": 2,
+            "winner": true
+          },
+          "home_score": 0,
+          "away_score": 2,
+          "outcome": "away",
+          "name": "AJ Auxerre vs Marseille",
+          "ft": "0-2"
+        },
+        {
+          "id": "401876386",
+          "league": "Ligue 1",
+          "league_code": "fra.1",
+          "region": "Europe",
+          "kickoff": "16:15",
+          "kickoff_iso": "2026-11-29T16:15Z",
+          "home": {
+            "name": "Toulouse",
+            "id": "179",
+            "score": 3,
+            "winner": true
+          },
+          "away": {
+            "name": "Stade Rennais",
+            "id": "169",
+            "score": 2,
+            "winner": false
+          },
+          "home_score": 3,
+          "away_score": 2,
+          "outcome": "home",
+          "name": "Toulouse vs Stade Rennais",
+          "ft": "3-2"
+        },
+        {
+          "id": "401876389",
+          "league": "Ligue 1",
+          "league_code": "fra.1",
+          "region": "Europe",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-11-29T19:45Z",
+          "home": {
+            "name": "Lyon",
+            "id": "167",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "AS Monaco",
+            "id": "174",
+            "score": 3,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 3,
+          "outcome": "away",
+          "name": "Lyon vs AS Monaco",
+          "ft": "1-3"
         }
       ]
     },
@@ -128,6 +631,163 @@
           "outcome": "away",
           "name": "ADO Den Haag vs FC Utrecht",
           "ft": "3-4"
+        },
+        {
+          "id": "401875535",
+          "league": "Eredivisie",
+          "league_code": "ned.1",
+          "region": "Europe",
+          "kickoff": "13:30",
+          "kickoff_iso": "2026-11-29T13:30Z",
+          "home": {
+            "name": "Feyenoord Rotterdam",
+            "id": "142",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Ajax Amsterdam",
+            "id": "139",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 1,
+          "outcome": "draw",
+          "name": "Feyenoord Rotterdam vs Ajax Amsterdam",
+          "ft": "1-1"
+        },
+        {
+          "id": "401875534",
+          "league": "Eredivisie",
+          "league_code": "ned.1",
+          "region": "Europe",
+          "kickoff": "13:30",
+          "kickoff_iso": "2026-11-29T13:30Z",
+          "home": {
+            "name": "Fortuna Sittard",
+            "id": "143",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Heerenveen",
+            "id": "146",
+            "score": 2,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 2,
+          "outcome": "away",
+          "name": "Fortuna Sittard vs Heerenveen",
+          "ft": "1-2"
+        },
+        {
+          "id": "401875532",
+          "league": "Eredivisie",
+          "league_code": "ned.1",
+          "region": "Europe",
+          "kickoff": "15:45",
+          "kickoff_iso": "2026-11-29T15:45Z",
+          "home": {
+            "name": "PEC Zwolle",
+            "id": "2565",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "AZ Alkmaar",
+            "id": "140",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 1,
+          "outcome": "draw",
+          "name": "PEC Zwolle vs AZ Alkmaar",
+          "ft": "1-1"
+        },
+        {
+          "id": "401875533",
+          "league": "Eredivisie",
+          "league_code": "ned.1",
+          "region": "Europe",
+          "kickoff": "19:00",
+          "kickoff_iso": "2026-11-29T19:00Z",
+          "home": {
+            "name": "NEC Nijmegen",
+            "id": "147",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "FC Twente",
+            "id": "152",
+            "score": 1,
+            "winner": true
+          },
+          "home_score": 0,
+          "away_score": 1,
+          "outcome": "away",
+          "name": "NEC Nijmegen vs FC Twente",
+          "ft": "0-1"
+        }
+      ]
+    },
+    {
+      "name": "Primeira Liga",
+      "code": "por.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401885390",
+          "league": "Primeira Liga",
+          "league_code": "por.1",
+          "region": "Europe",
+          "kickoff": "18:00",
+          "kickoff_iso": "2026-11-29T18:00Z",
+          "home": {
+            "name": "Gil Vicente",
+            "id": "3699",
+            "score": 4,
+            "winner": true
+          },
+          "away": {
+            "name": "Estoril",
+            "id": "12216",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 4,
+          "away_score": 1,
+          "outcome": "home",
+          "name": "Gil Vicente vs Estoril",
+          "ft": "4-1"
+        },
+        {
+          "id": "401885387",
+          "league": "Primeira Liga",
+          "league_code": "por.1",
+          "region": "Europe",
+          "kickoff": "20:30",
+          "kickoff_iso": "2026-11-29T20:30Z",
+          "home": {
+            "name": "FC Porto",
+            "id": "437",
+            "score": 2,
+            "winner": true
+          },
+          "away": {
+            "name": "Sporting CP",
+            "id": "2250",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 2,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "FC Porto vs Sporting CP",
+          "ft": "2-0"
         }
       ]
     }
@@ -159,6 +819,131 @@
       "ft": "1-1"
     },
     {
+      "id": "401879231",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "region": "UK",
+      "kickoff": "14:05",
+      "kickoff_iso": "2026-11-29T14:05Z",
+      "home": {
+        "name": "Brighton & Hove Albion",
+        "id": "331",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Newcastle United",
+        "id": "361",
+        "score": 1,
+        "winner": true
+      },
+      "home_score": 0,
+      "away_score": 1,
+      "outcome": "away",
+      "name": "Brighton & Hove Albion vs Newcastle United",
+      "ft": "0-1"
+    },
+    {
+      "id": "401879230",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "region": "UK",
+      "kickoff": "14:05",
+      "kickoff_iso": "2026-11-29T14:05Z",
+      "home": {
+        "name": "Crystal Palace",
+        "id": "384",
+        "score": 2,
+        "winner": false
+      },
+      "away": {
+        "name": "Hull City",
+        "id": "306",
+        "score": 3,
+        "winner": true
+      },
+      "home_score": 2,
+      "away_score": 3,
+      "outcome": "away",
+      "name": "Crystal Palace vs Hull City",
+      "ft": "2-3"
+    },
+    {
+      "id": "401879228",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "region": "UK",
+      "kickoff": "14:05",
+      "kickoff_iso": "2026-11-29T14:05Z",
+      "home": {
+        "name": "Fulham",
+        "id": "370",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "AFC Bournemouth",
+        "id": "349",
+        "score": 2,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 2,
+      "outcome": "away",
+      "name": "Fulham vs AFC Bournemouth",
+      "ft": "1-2"
+    },
+    {
+      "id": "401879224",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "region": "UK",
+      "kickoff": "14:05",
+      "kickoff_iso": "2026-11-29T14:05Z",
+      "home": {
+        "name": "Sunderland",
+        "id": "366",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Tottenham Hotspur",
+        "id": "367",
+        "score": 2,
+        "winner": true
+      },
+      "home_score": 0,
+      "away_score": 2,
+      "outcome": "away",
+      "name": "Sunderland vs Tottenham Hotspur",
+      "ft": "0-2"
+    },
+    {
+      "id": "401878753",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "region": "UK",
+      "kickoff": "16:30",
+      "kickoff_iso": "2026-11-29T16:30Z",
+      "home": {
+        "name": "Arsenal",
+        "id": "359",
+        "score": 2,
+        "winner": false
+      },
+      "away": {
+        "name": "Manchester City",
+        "id": "382",
+        "score": 2,
+        "winner": false
+      },
+      "home_score": 2,
+      "away_score": 2,
+      "outcome": "draw",
+      "name": "Arsenal vs Manchester City",
+      "ft": "2-2"
+    },
+    {
       "id": "401880128",
       "league": "Championship",
       "league_code": "eng.2",
@@ -182,6 +967,131 @@
       "outcome": "home",
       "name": "Swansea City vs Cardiff City",
       "ft": "3-0"
+    },
+    {
+      "id": "401878330",
+      "league": "Scottish Premiership",
+      "league_code": "sco.1",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-29T15:00Z",
+      "home": {
+        "name": "Heart of Midlothian",
+        "id": "262",
+        "score": 3,
+        "winner": true
+      },
+      "away": {
+        "name": "Celtic",
+        "id": "256",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 3,
+      "away_score": 1,
+      "outcome": "home",
+      "name": "Heart of Midlothian vs Celtic",
+      "ft": "3-1"
+    },
+    {
+      "id": "401882787",
+      "league": "La Liga",
+      "league_code": "esp.1",
+      "region": "Europe",
+      "kickoff": "13:00",
+      "kickoff_iso": "2026-11-29T13:00Z",
+      "home": {
+        "name": "Valencia",
+        "id": "94",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Osasuna",
+        "id": "97",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 1,
+      "outcome": "draw",
+      "name": "Valencia vs Osasuna",
+      "ft": "1-1"
+    },
+    {
+      "id": "401882794",
+      "league": "La Liga",
+      "league_code": "esp.1",
+      "region": "Europe",
+      "kickoff": "15:15",
+      "kickoff_iso": "2026-11-29T15:15Z",
+      "home": {
+        "name": "Deportivo",
+        "id": "90",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Barcelona",
+        "id": "83",
+        "score": 5,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 5,
+      "outcome": "away",
+      "name": "Deportivo vs Barcelona",
+      "ft": "1-5"
+    },
+    {
+      "id": "401882795",
+      "league": "La Liga",
+      "league_code": "esp.1",
+      "region": "Europe",
+      "kickoff": "17:30",
+      "kickoff_iso": "2026-11-29T17:30Z",
+      "home": {
+        "name": "Celta Vigo",
+        "id": "85",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Villarreal",
+        "id": "102",
+        "score": 2,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 2,
+      "outcome": "away",
+      "name": "Celta Vigo vs Villarreal",
+      "ft": "1-2"
+    },
+    {
+      "id": "401882788",
+      "league": "La Liga",
+      "league_code": "esp.1",
+      "region": "Europe",
+      "kickoff": "20:00",
+      "kickoff_iso": "2026-11-29T20:00Z",
+      "home": {
+        "name": "Real Sociedad",
+        "id": "89",
+        "score": 2,
+        "winner": false
+      },
+      "away": {
+        "name": "Sevilla",
+        "id": "243",
+        "score": 4,
+        "winner": true
+      },
+      "home_score": 2,
+      "away_score": 4,
+      "outcome": "away",
+      "name": "Real Sociedad vs Sevilla",
+      "ft": "2-4"
     },
     {
       "id": "401875031",
@@ -209,6 +1119,231 @@
       "ft": "1-0"
     },
     {
+      "id": "401874992",
+      "league": "Serie A",
+      "league_code": "ita.1",
+      "region": "Europe",
+      "kickoff": "14:00",
+      "kickoff_iso": "2026-11-29T14:00Z",
+      "home": {
+        "name": "Sassuolo",
+        "id": "3997",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Napoli",
+        "id": "114",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 0,
+      "away_score": 0,
+      "outcome": "draw",
+      "name": "Sassuolo vs Napoli",
+      "ft": "0-0"
+    },
+    {
+      "id": "401874769",
+      "league": "Serie A",
+      "league_code": "ita.1",
+      "region": "Europe",
+      "kickoff": "17:00",
+      "kickoff_iso": "2026-11-29T17:00Z",
+      "home": {
+        "name": "AS Roma",
+        "id": "104",
+        "score": 4,
+        "winner": true
+      },
+      "away": {
+        "name": "Monza",
+        "id": "4007",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 4,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "AS Roma vs Monza",
+      "ft": "4-0"
+    },
+    {
+      "id": "401874994",
+      "league": "Serie A",
+      "league_code": "ita.1",
+      "region": "Europe",
+      "kickoff": "19:45",
+      "kickoff_iso": "2026-11-29T19:45Z",
+      "home": {
+        "name": "Como",
+        "id": "2572",
+        "score": 3,
+        "winner": true
+      },
+      "away": {
+        "name": "Juventus",
+        "id": "111",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 3,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "Como vs Juventus",
+      "ft": "3-0"
+    },
+    {
+      "id": "401884724",
+      "league": "Bundesliga",
+      "league_code": "ger.1",
+      "region": "Europe",
+      "kickoff": "14:30",
+      "kickoff_iso": "2026-11-29T14:30Z",
+      "home": {
+        "name": "SC Freiburg",
+        "id": "126",
+        "score": 2,
+        "winner": false
+      },
+      "away": {
+        "name": "RB Leipzig",
+        "id": "11420",
+        "score": 2,
+        "winner": false
+      },
+      "home_score": 2,
+      "away_score": 2,
+      "outcome": "draw",
+      "name": "SC Freiburg vs RB Leipzig",
+      "ft": "2-2"
+    },
+    {
+      "id": "401884725",
+      "league": "Bundesliga",
+      "league_code": "ger.1",
+      "region": "Europe",
+      "kickoff": "16:30",
+      "kickoff_iso": "2026-11-29T16:30Z",
+      "home": {
+        "name": "TSG Hoffenheim",
+        "id": "7911",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "FC Augsburg",
+        "id": "3841",
+        "score": 4,
+        "winner": true
+      },
+      "home_score": 0,
+      "away_score": 4,
+      "outcome": "away",
+      "name": "TSG Hoffenheim vs FC Augsburg",
+      "ft": "0-4"
+    },
+    {
+      "id": "401884727",
+      "league": "Bundesliga",
+      "league_code": "ger.1",
+      "region": "Europe",
+      "kickoff": "18:30",
+      "kickoff_iso": "2026-11-29T18:30Z",
+      "home": {
+        "name": "Borussia Dortmund",
+        "id": "124",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Bayer Leverkusen",
+        "id": "131",
+        "score": 2,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 2,
+      "outcome": "away",
+      "name": "Borussia Dortmund vs Bayer Leverkusen",
+      "ft": "1-2"
+    },
+    {
+      "id": "401876393",
+      "league": "Ligue 1",
+      "league_code": "fra.1",
+      "region": "Europe",
+      "kickoff": "14:00",
+      "kickoff_iso": "2026-11-29T14:00Z",
+      "home": {
+        "name": "AJ Auxerre",
+        "id": "172",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Marseille",
+        "id": "176",
+        "score": 2,
+        "winner": true
+      },
+      "home_score": 0,
+      "away_score": 2,
+      "outcome": "away",
+      "name": "AJ Auxerre vs Marseille",
+      "ft": "0-2"
+    },
+    {
+      "id": "401876386",
+      "league": "Ligue 1",
+      "league_code": "fra.1",
+      "region": "Europe",
+      "kickoff": "16:15",
+      "kickoff_iso": "2026-11-29T16:15Z",
+      "home": {
+        "name": "Toulouse",
+        "id": "179",
+        "score": 3,
+        "winner": true
+      },
+      "away": {
+        "name": "Stade Rennais",
+        "id": "169",
+        "score": 2,
+        "winner": false
+      },
+      "home_score": 3,
+      "away_score": 2,
+      "outcome": "home",
+      "name": "Toulouse vs Stade Rennais",
+      "ft": "3-2"
+    },
+    {
+      "id": "401876389",
+      "league": "Ligue 1",
+      "league_code": "fra.1",
+      "region": "Europe",
+      "kickoff": "19:45",
+      "kickoff_iso": "2026-11-29T19:45Z",
+      "home": {
+        "name": "Lyon",
+        "id": "167",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "AS Monaco",
+        "id": "174",
+        "score": 3,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 3,
+      "outcome": "away",
+      "name": "Lyon vs AS Monaco",
+      "ft": "1-3"
+    },
+    {
       "id": "401875538",
       "league": "Eredivisie",
       "league_code": "ned.1",
@@ -232,7 +1367,157 @@
       "outcome": "away",
       "name": "ADO Den Haag vs FC Utrecht",
       "ft": "3-4"
+    },
+    {
+      "id": "401875535",
+      "league": "Eredivisie",
+      "league_code": "ned.1",
+      "region": "Europe",
+      "kickoff": "13:30",
+      "kickoff_iso": "2026-11-29T13:30Z",
+      "home": {
+        "name": "Feyenoord Rotterdam",
+        "id": "142",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Ajax Amsterdam",
+        "id": "139",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 1,
+      "outcome": "draw",
+      "name": "Feyenoord Rotterdam vs Ajax Amsterdam",
+      "ft": "1-1"
+    },
+    {
+      "id": "401875534",
+      "league": "Eredivisie",
+      "league_code": "ned.1",
+      "region": "Europe",
+      "kickoff": "13:30",
+      "kickoff_iso": "2026-11-29T13:30Z",
+      "home": {
+        "name": "Fortuna Sittard",
+        "id": "143",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Heerenveen",
+        "id": "146",
+        "score": 2,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 2,
+      "outcome": "away",
+      "name": "Fortuna Sittard vs Heerenveen",
+      "ft": "1-2"
+    },
+    {
+      "id": "401875532",
+      "league": "Eredivisie",
+      "league_code": "ned.1",
+      "region": "Europe",
+      "kickoff": "15:45",
+      "kickoff_iso": "2026-11-29T15:45Z",
+      "home": {
+        "name": "PEC Zwolle",
+        "id": "2565",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "AZ Alkmaar",
+        "id": "140",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 1,
+      "outcome": "draw",
+      "name": "PEC Zwolle vs AZ Alkmaar",
+      "ft": "1-1"
+    },
+    {
+      "id": "401875533",
+      "league": "Eredivisie",
+      "league_code": "ned.1",
+      "region": "Europe",
+      "kickoff": "19:00",
+      "kickoff_iso": "2026-11-29T19:00Z",
+      "home": {
+        "name": "NEC Nijmegen",
+        "id": "147",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "FC Twente",
+        "id": "152",
+        "score": 1,
+        "winner": true
+      },
+      "home_score": 0,
+      "away_score": 1,
+      "outcome": "away",
+      "name": "NEC Nijmegen vs FC Twente",
+      "ft": "0-1"
+    },
+    {
+      "id": "401885390",
+      "league": "Primeira Liga",
+      "league_code": "por.1",
+      "region": "Europe",
+      "kickoff": "18:00",
+      "kickoff_iso": "2026-11-29T18:00Z",
+      "home": {
+        "name": "Gil Vicente",
+        "id": "3699",
+        "score": 4,
+        "winner": true
+      },
+      "away": {
+        "name": "Estoril",
+        "id": "12216",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 4,
+      "away_score": 1,
+      "outcome": "home",
+      "name": "Gil Vicente vs Estoril",
+      "ft": "4-1"
+    },
+    {
+      "id": "401885387",
+      "league": "Primeira Liga",
+      "league_code": "por.1",
+      "region": "Europe",
+      "kickoff": "20:30",
+      "kickoff_iso": "2026-11-29T20:30Z",
+      "home": {
+        "name": "FC Porto",
+        "id": "437",
+        "score": 2,
+        "winner": true
+      },
+      "away": {
+        "name": "Sporting CP",
+        "id": "2250",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 2,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "FC Porto vs Sporting CP",
+      "ft": "2-0"
     }
   ],
-  "match_count": 4
+  "match_count": 29
 }
