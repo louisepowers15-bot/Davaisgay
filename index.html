@@ -135,6 +135,12 @@
     }
     .match.open .match-detail { display: block; }
 
+    .match-body { display: none; }
+    .match.open .match-body { display: block; }
+    /* Only the header row is visible until the match is clicked */
+    .match > .match-row { cursor: pointer; }
+
+
     .stats-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -499,7 +505,7 @@ function renderMatch(m) {
     html += '<span class="conf-mini">' + cons.avg_conf + "% · " + (cons.bot_count || 0) + " bots</span>";
   }
   html += "</div>";
-  html += '<div class="match-body" onclick="event.stopPropagation()">';
+  html += '<div class="match-detail" onclick="event.stopPropagation()">';
 
   // BOTS FIRST (bold) — horse-style tip list
   const tips = m.tips || [];
@@ -640,7 +646,7 @@ function renderWeekly() {
       const ia = preferred.indexOf(a.name), ib = preferred.indexOf(b.name);
       return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
     });
-    let html = '<div class="league open" style="margin-bottom:0.9rem">';
+    let html = '<div class="league" style="margin-bottom:0.9rem">';
     html += '<div class="league-head" onclick="this.parentElement.classList.toggle(\'open\')">';
     html += '<span>' + title + '</span>';
     html += '<span class="count">' + list.length + ' leagues <span class="chev">▶</span></span></div>';
@@ -653,8 +659,7 @@ function renderWeekly() {
         total++;
         if (m.tippable !== false && (m.consensus || {}).pick) tipped++;
       }));
-      const open = (lg.name === "Premier League" || lg.name === "La Liga") ? " open" : "";
-      html += '<div class="league' + open + '">';
+      html += '<div class="league">';
       html += '<div class="league-head" onclick="event.stopPropagation();this.parentElement.classList.toggle(\'open\')">';
       html += '<span>' + lg.name + '</span>';
       html += '<span class="count">' + tipped + ' tipped · ' + total + ' games <span class="chev">▶</span></span></div>';
@@ -687,8 +692,7 @@ function renderLeaguesAll(data) {
   leagues.forEach((lg, idx) => {
     const tipped = lg.tipped_count != null ? lg.tipped_count : (lg.matches || []).filter(m => m.tippable !== false && (m.consensus || {}).pick).length;
     const total = (lg.matches || []).length;
-    const open = (lg.name === "Premier League" || idx === 0) ? " open" : "";
-    html += '<div class="league' + open + '">';
+    html += '<div class="league">';
     html += '<div class="league-head" onclick="this.parentElement.classList.toggle(\'open\')">';
     html += "<span>" + lg.name + "</span>";
     html += '<span class="count">' + tipped + " tipped · " + total + " games <span class=\"chev\">▶</span></span>";
