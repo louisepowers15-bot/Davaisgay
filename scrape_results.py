@@ -57,6 +57,81 @@ def fetch_json(url: str) -> dict:
         return json.loads(resp.read().decode("utf-8", "ignore"))
 
 
+
+def fetch_match_cards(league_code: str, event_id: str) -> dict:
+    """Pull yellow/red/fouls from ESPN game summary boxscore."""
+    url = (
+        f"https://site.api.espn.com/apis/site/v2/sports/soccer/"
+        f"{league_code}/summary?event={event_id}"
+    )
+    try:
+        data = fetch_json(url)
+    except Exception:
+        return {}
+    out = {
+        "yellow_home": None, "yellow_away": None,
+        "red_home": None, "red_away": None,
+        "fouls_home": None, "fouls_away": None,
+        "corners_home": None, "corners_away": None,
+    }
+    teams = ((data.get("boxscore") or {}).get("teams") or [])
+    if len(teams) < 2:
+        return out
+
+    def side_of(t):
+        # ESPN boxscore teams order is not always home first — use homeAway if present
+        ha = (t.get("homeAway") or "").lower()
+        if ha in ("home", "away"):
+            return ha
+        return None
+
+    # Fallback: competitors from header
+    home_id = away_id = None
+    try:
+        comps = ((data.get("header") or {}).get("competitions") or [{}])[0].get("competitors") or []
+        for c in comps:
+            tid = str((c.get("team") or {}).get("id") or "")
+            if (c.get("homeAway") or "").lower() == "home":
+                home_id = tid
+            elif (c.get("homeAway") or "").lower() == "away":
+                away_id = tid
+    except Exception:
+        pass
+
+    def read_stats(t):
+        stats = {}
+        for s in t.get("statistics") or []:
+            name = (s.get("name") or "").strip()
+            try:
+                val = int(float(str(s.get("displayValue") or s.get("value") or 0)))
+            except (TypeError, ValueError):
+                val = None
+            stats[name] = val
+        return stats
+
+    for t in teams:
+        tid = str((t.get("team") or {}).get("id") or "")
+        side = side_of(t)
+        if not side:
+            if home_id and tid == home_id:
+                side = "home"
+            elif away_id and tid == away_id:
+                side = "away"
+        if not side:
+            continue
+        st = read_stats(t)
+        prefix = "home" if side == "home" else "away"
+        if st.get("yellowCards") is not None:
+            out[f"yellow_{prefix}"] = st["yellowCards"]
+        if st.get("redCards") is not None:
+            out[f"red_{prefix}"] = st["redCards"]
+        if st.get("foulsCommitted") is not None:
+            out[f"fouls_{prefix}"] = st["foulsCommitted"]
+        if st.get("wonCorners") is not None:
+            out[f"corners_{prefix}"] = st["wonCorners"]
+    return out
+
+
 def parse_result(ev: dict, league_meta: dict) -> dict | None:
     comps = ev.get("competitions") or []
     if not comps:
@@ -140,6 +215,20 @@ def scrape_day(d: date) -> dict:
         for ev in data.get("events") or []:
             m = parse_result(ev, meta)
             if m:
+                try:
+                    cards = fetch_match_cards(meta["code"], m.get("id") or "")
+                    m.update({
+                        "yellow_home": cards.get("yellow_home"),
+                        "yellow_away": cards.get("yellow_away"),
+                        "red_home": cards.get("red_home"),
+                        "red_away": cards.get("red_away"),
+                        "fouls_home": cards.get("fouls_home"),
+                        "fouls_away": cards.get("fouls_away"),
+                        "corners_home": cards.get("corners_home"),
+                        "corners_away": cards.get("corners_away"),
+                    })
+                except Exception as e:
+                    print(f"  cards skip {m.get('id')}: {e}", flush=True)
                 league_matches.append(m)
                 matches.append(m)
         if league_matches:

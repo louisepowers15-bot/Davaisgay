@@ -265,14 +265,17 @@ def ingest_results_file(path: Path, matches: list) -> int:
             "away_score": as_,
             "ft": f"{hs}-{as_}",
             "outcome": outcome,
-            # placeholders for richer feeds
-            "red_cards_home": None,
-            "red_cards_away": None,
-            "penalties": None,
-            "corners_home": None,
-            "corners_away": None,
-            "shots_home": None,
-            "shots_away": None,
+            "red_cards_home": m.get("red_home"),
+            "red_cards_away": m.get("red_away"),
+            "yellow_cards_home": m.get("yellow_home"),
+            "yellow_cards_away": m.get("yellow_away"),
+            "fouls_home": m.get("fouls_home"),
+            "fouls_away": m.get("fouls_away"),
+            "penalties": m.get("penalties"),
+            "corners_home": m.get("corners_home"),
+            "corners_away": m.get("corners_away"),
+            "shots_home": m.get("shots_home"),
+            "shots_away": m.get("shots_away"),
         }
         matches.append(entry)
         existing.add(entry["id"])
@@ -326,6 +329,8 @@ def team_results(matches: list, team: str) -> list:
             "result": res,
             "league": m.get("league") or "",
             "red_cards": m.get("red_cards_home") if venue == "H" else m.get("red_cards_away"),
+            "yellow_cards": m.get("yellow_cards_home") if venue == "H" else m.get("yellow_cards_away"),
+            "fouls": m.get("fouls_home") if venue == "H" else m.get("fouls_away"),
             "penalties": m.get("penalties"),
         })
     out.sort(key=lambda x: x.get("date") or "", reverse=True)
@@ -526,6 +531,17 @@ def head_to_head(matches: list, team_a: str, team_b: str, limit: int = 6) -> dic
 
 
 
+
+def yellow_avg(rows: list, n: int = 5) -> dict:
+    """Average yellow cards per game over last n team-POV rows."""
+    use = [r for r in (rows or [])[:n] if r.get("yellow_cards") is not None]
+    if not use:
+        return {"n": 0, "avg": None, "total": 0, "label": "—"}
+    total = sum(int(r.get("yellow_cards") or 0) for r in use)
+    avg = round(total / len(use), 2)
+    return {"n": len(use), "avg": avg, "total": total, "label": f"{avg:.1f}/game ({len(use)})"}
+
+
 def btts_rate(rows: list, n: int | None = None) -> dict:
     """Both teams scored rate in last n results (team POV rows with gf/ga)."""
     use = rows[:n] if n else rows
@@ -667,6 +683,10 @@ def team_form_pack(matches: list, team: str) -> dict:
     btts_last10 = btts_rate(all_rows, 10)
     btts_home_last5 = btts_rate(home_rows, 5)
     btts_away_last5 = btts_rate(away_rows, 5)
+    yellow_last5 = yellow_avg(all_rows, 5)
+    yellow_home_last5 = yellow_avg(home_rows, 5)
+    yellow_away_last5 = yellow_avg(away_rows, 5)
+    fouls_last5 = yellow_avg([{**r, "yellow_cards": r.get("fouls")} for r in all_rows], 5)  # reuse helper on fouls
 
     # Highlight flags for notable runs (not full-season averages)
     flags = []
@@ -688,6 +708,8 @@ def team_form_pack(matches: list, team: str) -> dict:
         flags.append(f"{streaks_away['clean_sheets']} away clean sheets in a row")
     if streaks["winless"] >= 5:
         flags.append(f"Winless in last {streaks['winless']} overall")
+    if yellow_last5.get("avg") is not None and yellow_last5["avg"] >= 2.5:
+        flags.append(f"High cards — ~{yellow_last5['avg']:.1f} yellows/game last {yellow_last5['n']}")
 
     return {
         "overall": overall,
@@ -710,6 +732,10 @@ def team_form_pack(matches: list, team: str) -> dict:
         "btts_last10": btts_last10,
         "btts_home_last5": btts_home_last5,
         "btts_away_last5": btts_away_last5,
+        "yellow_last5": yellow_last5,
+        "yellow_home_last5": yellow_home_last5,
+        "yellow_away_last5": yellow_away_last5,
+        "fouls_last5": fouls_last5,
         "flags": flags,
         "played": len(all_rows),
         # season totals kept only for win% context elsewhere, not primary goals display

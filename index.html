@@ -512,6 +512,12 @@ function renderMatch(m) {
   // detail
   html += '<div class="match-detail" onclick="event.stopPropagation()">';
   if (m.venue) html += '<div style="color:var(--muted);font-size:0.8rem;margin-bottom:0.5rem">' + m.venue + "</div>";
+  const cardFlags = (m.stats && m.stats.card_flags) || [];
+  if (m.is_derby || cardFlags.length) {
+    html += '<div style="margin:0.35rem 0;padding:0.45rem 0.6rem;border:1px solid #a16207;background:#1a1205;border-radius:8px;color:#fbbf24;font-size:0.82rem;font-weight:600">';
+    html += (m.is_derby ? "DERBY · " : "") + cardFlags.join(" · ");
+    html += "</div>";
+  }
 
   // stats
   const st = m.stats || {};
@@ -554,6 +560,12 @@ function renderMatch(m) {
     }
     html += '<div class="row"><span>Season W-D-L</span><span>' + (s.record || "—") + "</span></div>";
     html += '<div class="row"><span>Season win %</span><span>' + (s.win_pct != null ? s.win_pct + "%" : "—") + "</span></div>";
+    if (s.yellow_l5_avg != null) {
+      html += '<div class="row"><span>Yellows L5 avg</span><span>' + s.yellow_l5_avg + "/game</span></div>";
+    }
+    if (s.yellow_venue_l5_avg != null) {
+      html += '<div class="row"><span>Yellows L5 (venue)</span><span>' + s.yellow_venue_l5_avg + "/game</span></div>";
+    }
     if (s.position_label) {
       html += '<div class="row"><span>League pos (est.)</span><span>' + s.position_label + "</span></div>";
     }

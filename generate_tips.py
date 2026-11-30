@@ -734,10 +734,34 @@ def bet_builder(
         legs.append({"market": "Total corners", "selection": "Over 9.5", "note": "Proxy only — free feed has no corner averages yet"})
     else:
         legs.append({"market": "Total corners", "selection": "Under 10.5", "note": "Proxy only — free feed has no corner averages yet"})
-    if abs(factors["home_form"] - factors["away_form"]) < 0.12:
-        legs.append({"market": "Total cards", "selection": "Over 3.5", "note": "Even match often means more fouls/cards (proxy)"})
+    # Cards: yellow averages + derby/tight uplift
+    yh = (factors.get("yellow_home_avg") or 0) or 0
+    ya = (factors.get("yellow_away_avg") or 0) or 0
+    base_yc = yh + ya
+    card_note_bits = []
+    if yh or ya:
+        card_note_bits.append(f"L5 yellow avg H {yh:.1f} + A {ya:.1f} = {base_yc:.1f}")
+    uplift = 0.0
+    if factors.get("is_derby"):
+        uplift += 1.0
+        card_note_bits.append("DERBY — expect extra bookings")
+    gap = abs(factors.get("home_form", 0.5) - factors.get("away_form", 0.5))
+    if gap < 0.10:
+        uplift += 0.6
+        card_note_bits.append("tight game — more fouls/cards likely")
+    proj = base_yc + uplift if base_yc else (3.5 + uplift)
+    if proj >= 4.0 or factors.get("is_derby") or gap < 0.10:
+        legs.append({
+            "market": "Total cards",
+            "selection": "Over 3.5" if proj < 4.8 else "Over 4.5",
+            "note": "; ".join(card_note_bits) or "Card model",
+        })
     else:
-        legs.append({"market": "Total cards", "selection": "Under 4.5", "note": "One-sided lean may mean fewer cards (proxy)"})
+        legs.append({
+            "market": "Total cards",
+            "selection": "Under 4.5",
+            "note": "; ".join(card_note_bits) or "Lower card profile",
+        })
 
     # Scoreline consistent with 1X2 + Over/Under 2.5 + BTTS
     gap = factors["home_form"] - factors["away_form"]
@@ -850,6 +874,8 @@ def match_stats(match: dict, factors: dict) -> dict:
             "streaks": {}, "streaks_venue": {}, "flags": [],
             "btts_last3": None, "btts_last5": None, "btts_last10": None,
             "btts_venue_last5": None,
+            "yellow_l5_avg": None,
+            "yellow_venue_l5_avg": None,
             "note": "",
         }
         if not hist or hist.get("played", 0) <= 0:
@@ -878,6 +904,8 @@ def match_stats(match: dict, factors: dict) -> dict:
             "btts_last5": hist.get("btts_last5"),
             "btts_last10": hist.get("btts_last10"),
             "btts_venue_last5": hist.get("btts_home_last5" if side == "home" else "btts_away_last5"),
+            "yellow_l5_avg": (hist.get("yellow_last5") or {}).get("avg"),
+            "yellow_venue_l5_avg": (hist.get("yellow_home_last5" if side == "home" else "yellow_away_last5") or {}).get("avg"),
         })
         # position from history if available
         if history_store and factors.get("_hist_matches") is not None:
@@ -905,6 +933,14 @@ def match_stats(match: dict, factors: dict) -> dict:
             "matches": h2h.get("matches") or [],
         },
         "is_derby": bool(factors.get("is_derby")),
+        "card_flags": (
+            (["DERBY — expect more cards"] if factors.get("is_derby") else [])
+            + ([f"Home ~{(factors.get('yellow_home_avg') or factors.get('yellow_home_overall') or 0):.1f} yellows/game L5"]
+               if (factors.get("yellow_home_avg") or factors.get("yellow_home_overall")) else [])
+            + ([f"Away ~{(factors.get('yellow_away_avg') or factors.get('yellow_away_overall') or 0):.1f} yellows/game L5"]
+               if (factors.get("yellow_away_avg") or factors.get("yellow_away_overall")) else [])
+            + (["Tight matchup — cards often rise"] if abs(factors.get("home_form",0.5)-factors.get("away_form",0.5)) < 0.10 else [])
+        ),
     }
 
 
