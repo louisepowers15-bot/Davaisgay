@@ -631,16 +631,16 @@ function renderMatch(m) {
 
 
 function weekDates() {
-  // Mon–Sun of current week (local)
+  // Saturday → Friday (football "week")
   const now = new Date();
-  const day = now.getDay(); // 0 Sun
-  const mondayOffset = day === 0 ? -6 : 1 - day;
-  const mon = new Date(now);
-  mon.setDate(now.getDate() + mondayOffset);
+  const day = now.getDay(); // 0 Sun … 6 Sat
+  const satOffset = day === 6 ? 0 : -(day + 1); // back to last Saturday
+  const sat = new Date(now);
+  sat.setDate(now.getDate() + satOffset);
   const dates = [];
   for (let i = 0; i < 7; i++) {
-    const d = new Date(mon);
-    d.setDate(mon.getDate() + i);
+    const d = new Date(sat);
+    d.setDate(sat.getDate() + i);
     dates.push(localISO(d));
   }
   return dates;
@@ -675,20 +675,6 @@ function buildWeeklyBundle(files, regionTab) {
 }
 
 
-function weekDates() {
-  const now = new Date();
-  const day = now.getDay();
-  const mondayOffset = day === 0 ? -6 : 1 - day;
-  const mon = new Date(now);
-  mon.setDate(now.getDate() + mondayOffset);
-  const dates = [];
-  for (let i = 0; i < 7; i++) {
-    const d = new Date(mon);
-    d.setDate(mon.getDate() + i);
-    dates.push(localISO(d));
-  }
-  return dates;
-}
 function formatDateLabel(iso) {
   try {
     return new Date(iso + "T12:00:00").toLocaleDateString("en-GB", {
@@ -697,64 +683,100 @@ function formatDateLabel(iso) {
   } catch (e) { return iso; }
 }
 function renderWeekly() {
-  const files = window.weekTipFiles || [];
-  if (!files.length) {
-    return '<p class="empty">No weekly tips loaded yet.<br>Need tips-YYYY-MM-DD.json files for this week.</p>';
+  const tipFiles = window.weekTipFiles || [];
+  const fixFiles = window.weekFixtureFiles || [];
+  // Merge fixtures + tips by league → date → matches (prefer tipped version)
+  const byLeague = {};
+  function ensure(lgName, region) {
+    if (!byLeague[lgName]) byLeague[lgName] = { name: lgName, region: region || "", dates: {} };
+    return byLeague[lgName];
   }
+  function addMatch(lgName, region, date, match, fromTips) {
+    const lg = ensure(lgName, region);
+    if (!lg.dates[date]) lg.dates[date] = {};
+    const id = match.id || (match.name + "|" + (match.kickoff || ""));
+    const prev = lg.dates[date][id];
+    if (!prev || (fromTips && !(prev._fromTips))) {
+      const copy = Object.assign({}, match, { _fromTips: !!fromTips });
+      lg.dates[date][id] = copy;
+    }
+  }
+  fixFiles.forEach(data => {
+    if (!data) return;
+    const ds = data.date || "";
+    (data.leagues || []).forEach(lg => {
+      const region = lg.region || lg.category || "";
+      (lg.matches || []).forEach(m => addMatch(lg.name, region, ds, m, false));
+    });
+  });
+  tipFiles.forEach(data => {
+    if (!data) return;
+    const ds = data.date || "";
+    (data.leagues || []).forEach(lg => {
+      const region = lg.region || lg.category || "";
+      (lg.matches || []).forEach(m => addMatch(lg.name, region, ds, m, true));
+    });
+  });
+
   function regionSection(title, regionTab) {
     const preferred = TAB_ORDER[regionTab] || [];
-    const byLeague = {};
-    files.forEach(data => {
-      if (!data) return;
-      const ds = data.date || "";
-      leaguesForTab(data, regionTab).forEach(lg => {
-        if (!byLeague[lg.name]) byLeague[lg.name] = { name: lg.name, dates: {} };
-        (lg.matches || []).forEach(m => {
-          const d = ds || m.date || "";
-          if (!byLeague[lg.name].dates[d]) byLeague[lg.name].dates[d] = [];
-          byLeague[lg.name].dates[d].push(m);
-        });
-      });
+    let list = Object.values(byLeague).filter(lg => {
+      // classify by preferred list or region field
+      if (preferred.includes(lg.name)) return true;
+      const r = (lg.region || "").toLowerCase();
+      if (regionTab === "uk") return r === "uk" || r === "united kingdom";
+      if (regionTab === "europe") return r === "europe" || r === "eu";
+      return false;
     });
-    let list = Object.values(byLeague);
-    preferred.forEach(name => {
-      if (!list.some(l => l.name === name)) list.push({ name: name, dates: {} });
+    // Also include preferred leagues only if they have games (no empty 0-game shells)
+    list = list.filter(lg => {
+      let n = 0;
+      Object.values(lg.dates).forEach(bucket => { n += Object.keys(bucket).length; });
+      return n > 0;
     });
     list.sort((a, b) => {
       const ia = preferred.indexOf(a.name), ib = preferred.indexOf(b.name);
       return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
     });
-    let html = '<div class="league open" style="margin-bottom:0.9rem">';
+
+    let html = '<div class="league" style="margin-bottom:0.9rem">';
     html += '<div class="league-head" onclick="this.parentElement.classList.toggle(\'open\')">';
     html += '<span>' + title + '</span>';
-    html += '<span class="count">' + list.length + ' leagues <span class="chev">▶</span></span></div>';
+    html += '<span class="count">' + list.length + ' leagues with games <span class="chev">▶</span></span></div>';
     html += '<div class="league-body">';
-    if (!list.length) html += '<p class="empty" style="padding:0.75rem">No games this week in this region yet.</p>';
+    if (!list.length) {
+      html += '<p class="empty" style="padding:0.75rem">No games in this region for Sat–Fri yet. Morning workflow scrapes the week of fixtures.</p>';
+    }
     list.forEach(lg => {
       const dates = Object.keys(lg.dates).sort();
       let tipped = 0, total = 0;
-      dates.forEach(d => (lg.dates[d] || []).forEach(m => {
-        total++;
-        if (m.tippable !== false && (m.consensus || {}).pick) tipped++;
-      }));
-      const open = (lg.name === "Premier League" || lg.name === "La Liga") ? " open" : "";
-      html += '<div class="league' + open + '">';
+      dates.forEach(d => {
+        Object.values(lg.dates[d]).forEach(m => {
+          total++;
+          if (m.tippable !== false && (m.consensus || {}).pick) tipped++;
+        });
+      });
+      html += '<div class="league">';
       html += '<div class="league-head" onclick="event.stopPropagation();this.parentElement.classList.toggle(\'open\')">';
       html += '<span>' + lg.name + '</span>';
       html += '<span class="count">' + tipped + ' tipped · ' + total + ' games <span class="chev">▶</span></span></div>';
       html += '<div class="league-body">';
       dates.forEach(d => {
         html += '<div class="date-group">' + formatDateLabel(d) + '</div>';
-        (lg.dates[d] || []).forEach(m => { html += renderMatch(m); });
+        Object.values(lg.dates[d]).forEach(m => { html += renderMatch(m); });
       });
       html += '</div></div>';
     });
     html += '</div></div>';
     return html;
   }
-  return '<p class="hint">Weekly overview · fold UK / Europe · then league · matches by date</p>' +
+
+  const dates = weekDates();
+  return '<p class="hint">Weekly · Saturday ' + dates[0] + ' → Friday ' + dates[6] +
+    ' · only leagues with fixtures · click region → league → game</p>' +
     regionSection("🇬🇧 UK", "uk") + regionSection("🇪🇺 Europe", "europe");
 }
+
 
 function renderLeaguesAll(data) {
   // Tomorrow tab: all leagues, Premier League first and open
@@ -1259,6 +1281,8 @@ document.getElementById("main-tabs").addEventListener("click", e => {
     const wdates = weekDates();
     const weekFiles = await Promise.all(wdates.map(d => loadJSON("tips-" + d + ".json")));
     window.weekTipFiles = weekFiles.filter(Boolean);
+    const weekFix = await Promise.all(wdates.map(d => loadJSON("fixtures-" + d + ".json")));
+    window.weekFixtureFiles = weekFix.filter(Boolean);
     if ((!todayData || !(todayData.leagues || []).length) && window.weekTipFiles.length) {
       todayData = window.weekTipFiles.find(f => f && (f.leagues || []).length) || todayData;
     }
