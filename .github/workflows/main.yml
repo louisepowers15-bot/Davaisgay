@@ -110,7 +110,6 @@ jobs:
               subprocess.call([sys.executable, "scrape_fixtures.py", "--date", d])
           PY
 
-      - name:
       - name: Evening – results, settle, archive old JSON
         if: steps.mode.outputs.mode == 'results' || steps.mode.outputs.mode == 'both'
         working-directory: ${{ steps.dir.outputs.workdir }}
