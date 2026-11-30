@@ -74,11 +74,17 @@ jobs:
         if: steps.mode.outputs.mode == 'tips' || steps.mode.outputs.mode == 'both'
         working-directory: ${{ steps.dir.outputs.workdir }}
         run: |
-          python scrape_fixtures.py --date today
-          python generate_tips.py --date today
-          python scrape_fixtures.py --date tomorrow || true
-          python generate_tips.py --date tomorrow || true
-          # Cups / UEFA schedule for the next ~3 weeks (tabs on the site)
+          # Full football week of fixtures + tips (for Weekly tab)
+          python3 - <<'PY'
+          from datetime import date, timedelta
+          import subprocess, sys
+          start = date.today()
+          for i in range(0, 7):
+              d = (start + timedelta(days=i)).isoformat()
+              print("===", d, "===")
+              subprocess.call([sys.executable, "scrape_fixtures.py", "--date", d])
+              subprocess.call([sys.executable, "generate_tips.py", "--date", d])
+          PY
           python scrape_upcoming_cups.py || true
           test -f tips-$(date -u +%Y-%m-%d).json
 
@@ -96,10 +102,15 @@ jobs:
         if: steps.mode.outputs.mode == 'cards'
         working-directory: ${{ steps.dir.outputs.workdir }}
         run: |
-          python scrape_fixtures.py --date today || true
-          python scrape_upcoming_cups.py || true
-          echo "Fixtures refreshed; tips frozen"
+          python3 - <<'PY'
+          from datetime import date, timedelta
+          import subprocess, sys
+          for i in range(0, 7):
+              d = (date.today() + timedelta(days=i)).isoformat()
+              subprocess.call([sys.executable, "scrape_fixtures.py", "--date", d])
+          PY
 
+      - name:
       - name: Evening – results, settle, archive old JSON
         if: steps.mode.outputs.mode == 'results' || steps.mode.outputs.mode == 'both'
         working-directory: ${{ steps.dir.outputs.workdir }}
