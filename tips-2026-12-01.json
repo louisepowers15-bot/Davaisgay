@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-11-30T19:23:52.818108+00:00",
+  "generated_at": "2026-11-30T20:02:23.010207+00:00",
   "frozen": true,
   "leagues": [
     {
@@ -64,14 +64,9 @@
                 "note": "Consensus 1X2"
               },
               {
-                "market": "Both teams to score",
-                "selection": "No",
-                "note": "GoalsGuru lean (62%)"
-              },
-              {
                 "market": "Total goals",
-                "selection": "Over 2.5 (model ~3.4 goals: home 0.9, away 2.5)",
-                "note": "GoalsGuru (80%)"
+                "selection": "Over 1.5",
+                "note": "GoalsGuru 87% \u00b7 \u03bc~3.4 \u00b7 split 0.9-2.5 \u00b7 over 1.5 92% \u00b7 over 2.5 80% \u00b7 over 3.5 46%"
               },
               {
                 "market": "Total corners",
@@ -85,11 +80,11 @@
               },
               {
                 "market": "Scoreline",
-                "selection": "2-1",
+                "selection": "2-2",
                 "note": "Model scoreline"
               }
             ],
-            "scoreline": "2-1",
+            "scoreline": "2-2",
             "safer": "Draw or under 3.5 goals",
             "note": "Scoreline & totals aligned with GoalsGuru Over 2.5 when available. Corners/cards are proxies. Not betting advice."
           },
@@ -132,8 +127,8 @@
                 }
               ],
               "venue_matches": [],
-              "position": 15,
-              "position_label": "15/19",
+              "position": 16,
+              "position_label": "16/20",
               "streaks": {
                 "unbeaten": 0,
                 "wins": 0,
@@ -176,7 +171,7 @@
               "yellow_l5_avg": null,
               "yellow_venue_l5_avg": null,
               "note": "",
-              "position_band": "mid"
+              "position_band": "bottom"
             },
             "away": {
               "name": "Ipswich Town",
@@ -216,8 +211,8 @@
                 }
               ],
               "venue_matches": [],
-              "position": 9,
-              "position_label": "9/19",
+              "position": 8,
+              "position_label": "8/20",
               "streaks": {
                 "unbeaten": 1,
                 "wins": 0,
@@ -338,23 +333,49 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "over25_yes",
-              "pick_label": "Goals ~3.4 (Coventry City 0.9 \u2013 Ipswich Town 2.5) \u00b7 O2.5 Yes",
-              "market": "Match goals",
-              "selection": "Yes",
-              "exp_goals": 3.35,
+              "pick": "over_1.5",
+              "pick_label": "Over 1.5 (87%) \u00b7 \u03bc~3.4",
+              "market": "Total goals",
+              "selection": "Over 1.5",
+              "conf": 87,
+              "exp_goals": 3.4,
               "exp_home": 0.9,
               "exp_away": 2.45,
+              "over15_prob": 0.92,
+              "over25_prob": 0.801,
+              "over35_prob": 0.461,
               "over25": "Yes",
               "over25_pct": 80,
-              "over25_prob": 0.796,
-              "btts": "No",
-              "btts_pct": 62,
-              "conf": 80,
+              "lines": {
+                "over_1.5": {
+                  "p": 0.92,
+                  "conf": 87
+                },
+                "under_1.5": {
+                  "p": 0.08,
+                  "conf": 53
+                },
+                "over_2.5": {
+                  "p": 0.801,
+                  "conf": 82
+                },
+                "under_2.5": {
+                  "p": 0.199,
+                  "conf": 58
+                },
+                "over_3.5": {
+                  "p": 0.461,
+                  "conf": 68
+                },
+                "under_3.5": {
+                  "p": 0.539,
+                  "conf": 72
+                }
+              },
+              "reason": "GoalsGuru is total-goals only (not 1X2, not BTTS). From recent scoring: Coventry City ~0.9, Ipswich Town ~2.5 (combined ~3.4). Model: Over 1.5 92% \u00b7 Over 2.5 80% \u00b7 Over 3.5 46%. Best line: Over 1.5 at 87% confidence. Suggested shape ~1-2.",
+              "kind": "goals",
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru looks only at goals (not 1X2). From recent scoring rates: Coventry City ~0.9 goals expected, Ipswich Town ~2.5 \u2014 combined ~3.4. That points to Over 2.5: Yes (confidence 80%). BTTS lean No (62%) using attack form and recent both-teams trends. Suggested goal shape ~1-2 (model, not a fixed scoreline).",
-              "kind": "goals",
               "stars": 0
             }
           ]
@@ -423,14 +444,9 @@
                 "note": "Consensus 1X2"
               },
               {
-                "market": "Both teams to score",
-                "selection": "Yes",
-                "note": "GoalsGuru lean (78%)"
-              },
-              {
                 "market": "Total goals",
-                "selection": "Over 2.5 (model ~3.0 goals: home 2.0, away 1.0)",
-                "note": "GoalsGuru (76%)"
+                "selection": "Over 1.5",
+                "note": "GoalsGuru 86% \u00b7 \u03bc~3.0 \u00b7 split 2.0-1.0 \u00b7 over 1.5 91% \u00b7 over 2.5 68% \u00b7 over 3.5 31%"
               },
               {
                 "market": "Total corners",
@@ -655,7 +671,7 @@
               "conf": 69,
               "odds": 2.5,
               "probs": {
-                "home": 0.558,
+                "home": 0.559,
                 "draw": 0.202,
                 "away": 0.24
               },
@@ -685,7 +701,7 @@
               "conf": 68,
               "odds": 2.5,
               "probs": {
-                "home": 0.532,
+                "home": 0.533,
                 "draw": 0.22,
                 "away": 0.247
               },
@@ -695,23 +711,49 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "over25_yes",
-              "pick_label": "Goals ~3.0 (Leyton Orient 2.0 \u2013 Peterborough United 1.0) \u00b7 O2.5 Yes",
-              "market": "Match goals",
-              "selection": "Yes",
-              "exp_goals": 3.0,
+              "pick": "over_1.5",
+              "pick_label": "Over 1.5 (86%) \u00b7 \u03bc~3.0",
+              "market": "Total goals",
+              "selection": "Over 1.5",
+              "conf": 86,
+              "exp_goals": 2.98,
               "exp_home": 2.0,
               "exp_away": 1.0,
+              "over15_prob": 0.908,
+              "over25_prob": 0.677,
+              "over35_prob": 0.308,
               "over25": "Yes",
               "over25_pct": 76,
-              "over25_prob": 0.682,
-              "btts": "Yes",
-              "btts_pct": 78,
-              "conf": 76,
+              "lines": {
+                "over_1.5": {
+                  "p": 0.908,
+                  "conf": 86
+                },
+                "under_1.5": {
+                  "p": 0.092,
+                  "conf": 54
+                },
+                "over_2.5": {
+                  "p": 0.677,
+                  "conf": 77
+                },
+                "under_2.5": {
+                  "p": 0.323,
+                  "conf": 63
+                },
+                "over_3.5": {
+                  "p": 0.308,
+                  "conf": 62
+                },
+                "under_3.5": {
+                  "p": 0.692,
+                  "conf": 78
+                }
+              },
+              "reason": "GoalsGuru is total-goals only (not 1X2, not BTTS). From recent scoring: Leyton Orient ~2.0, Peterborough United ~1.0 (combined ~3.0). Model: Over 1.5 91% \u00b7 Over 2.5 68% \u00b7 Over 3.5 31%. Best line: Over 1.5 at 86% confidence. Suggested shape ~2-1.",
+              "kind": "goals",
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru looks only at goals (not 1X2). From recent scoring rates: Leyton Orient ~2.0 goals expected, Peterborough United ~1.0 \u2014 combined ~3.0. That points to Over 2.5: Yes (confidence 76%). BTTS lean Yes (78%) using attack form and recent both-teams trends. Suggested goal shape ~2-1 (model, not a fixed scoreline).",
-              "kind": "goals",
               "stars": 0
             }
           ]
@@ -743,7 +785,7 @@
           },
           "odds": {
             "home": 2.5,
-            "draw": 3.8,
+            "draw": 3.85,
             "away": 2.9
           },
           "consensus": {
@@ -770,14 +812,9 @@
                 "note": "Consensus 1X2"
               },
               {
-                "market": "Both teams to score",
-                "selection": "No",
-                "note": "GoalsGuru lean (62%)"
-              },
-              {
                 "market": "Total goals",
-                "selection": "Over 2.5 (model ~2.9 goals: home 0.9, away 2.0)",
-                "note": "GoalsGuru (74%)"
+                "selection": "Over 1.5",
+                "note": "GoalsGuru 86% \u00b7 \u03bc~2.9 \u00b7 split 0.9-2.0 \u00b7 over 1.5 89% \u00b7 over 2.5 64% \u00b7 over 3.5 28%"
               },
               {
                 "market": "Total corners",
@@ -791,11 +828,11 @@
               },
               {
                 "market": "Scoreline",
-                "selection": "0-3",
+                "selection": "1-2",
                 "note": "Model scoreline"
               }
             ],
-            "scoreline": "0-3",
+            "scoreline": "1-2",
             "safer": "Wycombe Wanderers win or draw (X2)",
             "note": "Scoreline & totals aligned with GoalsGuru Over 2.5 when available. Corners/cards are proxies. Not betting advice."
           },
@@ -1042,23 +1079,49 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "over25_yes",
-              "pick_label": "Goals ~2.9 (Barnsley 0.9 \u2013 Wycombe Wanderers 2.0) \u00b7 O2.5 Yes",
-              "market": "Match goals",
-              "selection": "Yes",
-              "exp_goals": 2.9,
+              "pick": "over_1.5",
+              "pick_label": "Over 1.5 (86%) \u00b7 \u03bc~2.9",
+              "market": "Total goals",
+              "selection": "Over 1.5",
+              "conf": 86,
+              "exp_goals": 2.87,
               "exp_home": 0.9,
               "exp_away": 2.0,
+              "over15_prob": 0.894,
+              "over25_prob": 0.641,
+              "over35_prob": 0.275,
               "over25": "Yes",
               "over25_pct": 74,
-              "over25_prob": 0.645,
-              "btts": "No",
-              "btts_pct": 62,
-              "conf": 74,
+              "lines": {
+                "over_1.5": {
+                  "p": 0.894,
+                  "conf": 86
+                },
+                "under_1.5": {
+                  "p": 0.106,
+                  "conf": 54
+                },
+                "over_2.5": {
+                  "p": 0.641,
+                  "conf": 76
+                },
+                "under_2.5": {
+                  "p": 0.359,
+                  "conf": 64
+                },
+                "over_3.5": {
+                  "p": 0.275,
+                  "conf": 61
+                },
+                "under_3.5": {
+                  "p": 0.725,
+                  "conf": 79
+                }
+              },
+              "reason": "GoalsGuru is total-goals only (not 1X2, not BTTS). From recent scoring: Barnsley ~0.9, Wycombe Wanderers ~2.0 (combined ~2.9). Model: Over 1.5 89% \u00b7 Over 2.5 64% \u00b7 Over 3.5 28%. Best line: Over 1.5 at 86% confidence. Suggested shape ~1-2.",
+              "kind": "goals",
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru looks only at goals (not 1X2). From recent scoring rates: Barnsley ~0.9 goals expected, Wycombe Wanderers ~2.0 \u2014 combined ~2.9. That points to Over 2.5: Yes (confidence 74%). BTTS lean No (62%) using attack form and recent both-teams trends. Suggested goal shape ~1-2 (model, not a fixed scoreline).",
-              "kind": "goals",
               "stars": 0
             }
           ]
@@ -1090,7 +1153,7 @@
           },
           "odds": {
             "home": 2.5,
-            "draw": 4.4,
+            "draw": 4.5,
             "away": 2.9
           },
           "consensus": {
@@ -1117,14 +1180,9 @@
                 "note": "Consensus 1X2"
               },
               {
-                "market": "Both teams to score",
-                "selection": "No",
-                "note": "GoalsGuru lean (62%)"
-              },
-              {
                 "market": "Total goals",
-                "selection": "Under 2.5 (model ~2.0 goals: home 0.9, away 1.1)",
-                "note": "GoalsGuru (77%)"
+                "selection": "Under 3.5",
+                "note": "GoalsGuru 87% \u00b7 \u03bc~2.0 \u00b7 split 0.9-1.1 \u00b7 over 1.5 68% \u00b7 over 2.5 31% \u00b7 over 3.5 9%"
               },
               {
                 "market": "Total corners",
@@ -1336,7 +1394,7 @@
               "probs": {
                 "home": 0.28,
                 "draw": 0.232,
-                "away": 0.488
+                "away": 0.489
               },
               "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Luton Town win. Blackpool last 5 overall: DDLLW (1-2-2 in that run). Luton Town last 5 overall: DWWWD (3-2-0, unbeaten). Blackpool season record is 3-5-8 (wins-draws-losses overall), 19% wins, 0.88 pts/game. Luton Town season record is 8-4-4 (W-D-L overall), 50% wins, 1.75 pts/game. Recent form edges toward Luton Town away from home (price about 2.90). Confidence 65%.",
               "kind": "1x2",
@@ -1366,7 +1424,7 @@
               "probs": {
                 "home": 0.241,
                 "draw": 0.229,
-                "away": 0.529
+                "away": 0.53
               },
               "reason": "AwayHunter asks whether Luton Town travel with enough away-form punch. Selection: Luton Town win. Blackpool last 5 overall: DDLLW (1-2-2 in that run). Luton Town last 5 overall: DWWWD (3-2-0, unbeaten). Blackpool season record is 3-5-8 (wins-draws-losses overall), 19% wins, 0.88 pts/game. Luton Town season record is 8-4-4 (W-D-L overall), 50% wins, 1.75 pts/game. Recent form edges toward Luton Town away from home (price about 2.90). Confidence 67%.",
               "kind": "1x2",
@@ -1380,7 +1438,7 @@
               "odds": 2.9,
               "probs": {
                 "home": 0.279,
-                "draw": 0.244,
+                "draw": 0.245,
                 "away": 0.476
               },
               "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Luton Town win. Blackpool last 5 overall: DDLLW (1-2-2 in that run). Luton Town last 5 overall: DWWWD (3-2-0, unbeaten). Blackpool season record is 3-5-8 (wins-draws-losses overall), 19% wins, 0.88 pts/game. Luton Town season record is 8-4-4 (W-D-L overall), 50% wins, 1.75 pts/game. Recent form edges toward Luton Town away from home (price about 2.90). Confidence 65%.",
@@ -1389,23 +1447,49 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "over25_no",
-              "pick_label": "Goals ~2.0 (Blackpool 0.9 \u2013 Luton Town 1.1) \u00b7 O2.5 No",
-              "market": "Match goals",
-              "selection": "No",
-              "exp_goals": 2.0,
+              "pick": "under_3.5",
+              "pick_label": "Under 3.5 (87%) \u00b7 \u03bc~2.0",
+              "market": "Total goals",
+              "selection": "Under 3.5",
+              "conf": 87,
+              "exp_goals": 1.97,
               "exp_home": 0.9,
               "exp_away": 1.1,
+              "over15_prob": 0.675,
+              "over25_prob": 0.306,
+              "over35_prob": 0.086,
               "over25": "No",
-              "over25_pct": 77,
-              "over25_prob": 0.282,
-              "btts": "No",
-              "btts_pct": 62,
-              "conf": 77,
+              "over25_pct": 76,
+              "lines": {
+                "over_1.5": {
+                  "p": 0.675,
+                  "conf": 77
+                },
+                "under_1.5": {
+                  "p": 0.325,
+                  "conf": 63
+                },
+                "over_2.5": {
+                  "p": 0.306,
+                  "conf": 62
+                },
+                "under_2.5": {
+                  "p": 0.694,
+                  "conf": 78
+                },
+                "over_3.5": {
+                  "p": 0.086,
+                  "conf": 53
+                },
+                "under_3.5": {
+                  "p": 0.914,
+                  "conf": 87
+                }
+              },
+              "reason": "GoalsGuru is total-goals only (not 1X2, not BTTS). From recent scoring: Blackpool ~0.9, Luton Town ~1.1 (combined ~2.0). Model: Over 1.5 68% \u00b7 Over 2.5 31% \u00b7 Over 3.5 9%. Best line: Under 3.5 at 87% confidence. Suggested shape ~1-1.",
+              "kind": "goals",
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru looks only at goals (not 1X2). From recent scoring rates: Blackpool ~0.9 goals expected, Luton Town ~1.1 \u2014 combined ~2.0. That points to Over 2.5: No (confidence 77%). BTTS lean No (62%) using attack form and recent both-teams trends. Suggested goal shape ~1-1 (model, not a fixed scoreline).",
-              "kind": "goals",
               "stars": 0
             }
           ]
@@ -1437,7 +1521,7 @@
           },
           "odds": {
             "home": 2.5,
-            "draw": 3.65,
+            "draw": 3.7,
             "away": 2.9
           },
           "consensus": {
@@ -1453,7 +1537,7 @@
               "AwayHunter",
               "TrendSpotter"
             ],
-            "odds": 3.65,
+            "odds": 3.7,
             "tippable": true
           },
           "bet_builder": {
@@ -1464,14 +1548,9 @@
                 "note": "Consensus 1X2"
               },
               {
-                "market": "Both teams to score",
-                "selection": "No",
-                "note": "GoalsGuru lean (62%)"
-              },
-              {
                 "market": "Total goals",
-                "selection": "Under 2.5 (model ~2.0 goals: home 1.1, away 0.9)",
-                "note": "GoalsGuru (77%)"
+                "selection": "Under 3.5",
+                "note": "GoalsGuru 86% \u00b7 \u03bc~2.0 \u00b7 split 1.1-0.9 \u00b7 over 1.5 69% \u00b7 over 2.5 32% \u00b7 over 3.5 9%"
               },
               {
                 "market": "Total corners",
@@ -1681,13 +1760,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 63,
-              "odds": 3.65,
+              "odds": 3.7,
               "probs": {
-                "home": 0.296,
+                "home": 0.297,
                 "draw": 0.434,
-                "away": 0.269
+                "away": 0.27
               },
-              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. Bradford City last 5 overall: DWDWW (3-2-0 in that run, unbeaten). Milton Keynes Dons last 5 overall: DDWWW (3-2-0, unbeaten). Bradford City season record is 7-6-3 (wins-draws-losses overall), 44% wins, 1.69 pts/game. Milton Keynes Dons season record is 5-8-3 (W-D-L overall), 31% wins, 1.44 pts/game. Last-5 form is close (gap +0.06), so the draw at about 3.65 is preferred over forcing a side. Confidence 63%.",
+              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. Bradford City last 5 overall: DWDWW (3-2-0 in that run, unbeaten). Milton Keynes Dons last 5 overall: DDWWW (3-2-0, unbeaten). Bradford City season record is 7-6-3 (wins-draws-losses overall), 44% wins, 1.69 pts/game. Milton Keynes Dons season record is 5-8-3 (W-D-L overall), 31% wins, 1.44 pts/game. Last-5 form is close (gap +0.06), so the draw at about 3.70 is preferred over forcing a side. Confidence 63%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -1696,13 +1775,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 60,
-              "odds": 3.65,
+              "odds": 3.7,
               "probs": {
                 "home": 0.347,
-                "draw": 0.379,
+                "draw": 0.378,
                 "away": 0.274
               },
-              "reason": "HomeStrong only leans into home advantage when the numbers support it at Bradford City. Selection: Draw. Bradford City last 5 overall: DWDWW (3-2-0 in that run, unbeaten). Milton Keynes Dons last 5 overall: DDWWW (3-2-0, unbeaten). Bradford City season record is 7-6-3 (wins-draws-losses overall), 44% wins, 1.69 pts/game. Milton Keynes Dons season record is 5-8-3 (W-D-L overall), 31% wins, 1.44 pts/game. Last-5 form is close (gap +0.06), so the draw at about 3.65 is preferred over forcing a side. Confidence 60%.",
+              "reason": "HomeStrong only leans into home advantage when the numbers support it at Bradford City. Selection: Draw. Bradford City last 5 overall: DWDWW (3-2-0 in that run, unbeaten). Milton Keynes Dons last 5 overall: DDWWW (3-2-0, unbeaten). Bradford City season record is 7-6-3 (wins-draws-losses overall), 44% wins, 1.69 pts/game. Milton Keynes Dons season record is 5-8-3 (W-D-L overall), 31% wins, 1.44 pts/game. Last-5 form is close (gap +0.06), so the draw at about 3.70 is preferred over forcing a side. Confidence 60%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -1711,13 +1790,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 62,
-              "odds": 3.65,
+              "odds": 3.7,
               "probs": {
                 "home": 0.28,
                 "draw": 0.409,
                 "away": 0.311
               },
-              "reason": "AwayHunter asks whether Milton Keynes Dons travel with enough away-form punch. Selection: Draw. Bradford City last 5 overall: DWDWW (3-2-0 in that run, unbeaten). Milton Keynes Dons last 5 overall: DDWWW (3-2-0, unbeaten). Bradford City season record is 7-6-3 (wins-draws-losses overall), 44% wins, 1.69 pts/game. Milton Keynes Dons season record is 5-8-3 (W-D-L overall), 31% wins, 1.44 pts/game. Last-5 form is close (gap +0.06), so the draw at about 3.65 is preferred over forcing a side. Confidence 62%.",
+              "reason": "AwayHunter asks whether Milton Keynes Dons travel with enough away-form punch. Selection: Draw. Bradford City last 5 overall: DWDWW (3-2-0 in that run, unbeaten). Milton Keynes Dons last 5 overall: DDWWW (3-2-0, unbeaten). Bradford City season record is 7-6-3 (wins-draws-losses overall), 44% wins, 1.69 pts/game. Milton Keynes Dons season record is 5-8-3 (W-D-L overall), 31% wins, 1.44 pts/game. Last-5 form is close (gap +0.06), so the draw at about 3.70 is preferred over forcing a side. Confidence 62%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -1726,35 +1805,61 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 63,
-              "odds": 3.65,
+              "odds": 3.7,
               "probs": {
                 "home": 0.291,
                 "draw": 0.447,
                 "away": 0.262
               },
-              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. Bradford City last 5 overall: DWDWW (3-2-0 in that run, unbeaten). Milton Keynes Dons last 5 overall: DDWWW (3-2-0, unbeaten). Bradford City season record is 7-6-3 (wins-draws-losses overall), 44% wins, 1.69 pts/game. Milton Keynes Dons season record is 5-8-3 (W-D-L overall), 31% wins, 1.44 pts/game. Last-5 form is close (gap +0.06), so the draw at about 3.65 is preferred over forcing a side. Confidence 63%.",
+              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. Bradford City last 5 overall: DWDWW (3-2-0 in that run, unbeaten). Milton Keynes Dons last 5 overall: DDWWW (3-2-0, unbeaten). Bradford City season record is 7-6-3 (wins-draws-losses overall), 44% wins, 1.69 pts/game. Milton Keynes Dons season record is 5-8-3 (W-D-L overall), 31% wins, 1.44 pts/game. Last-5 form is close (gap +0.06), so the draw at about 3.70 is preferred over forcing a side. Confidence 63%.",
               "kind": "1x2",
               "stars": 4
             },
             {
               "bot": "GoalsGuru",
-              "pick": "over25_no",
-              "pick_label": "Goals ~2.0 (Bradford City 1.1 \u2013 Milton Keynes Dons 0.9) \u00b7 O2.5 No",
-              "market": "Match goals",
-              "selection": "No",
-              "exp_goals": 2.0,
+              "pick": "under_3.5",
+              "pick_label": "Under 3.5 (86%) \u00b7 \u03bc~2.0",
+              "market": "Total goals",
+              "selection": "Under 3.5",
+              "conf": 86,
+              "exp_goals": 2.01,
               "exp_home": 1.1,
               "exp_away": 0.9,
+              "over15_prob": 0.688,
+              "over25_prob": 0.319,
+              "over35_prob": 0.091,
               "over25": "No",
-              "over25_pct": 77,
-              "over25_prob": 0.282,
-              "btts": "No",
-              "btts_pct": 62,
-              "conf": 77,
+              "over25_pct": 76,
+              "lines": {
+                "over_1.5": {
+                  "p": 0.688,
+                  "conf": 78
+                },
+                "under_1.5": {
+                  "p": 0.312,
+                  "conf": 62
+                },
+                "over_2.5": {
+                  "p": 0.319,
+                  "conf": 63
+                },
+                "under_2.5": {
+                  "p": 0.681,
+                  "conf": 77
+                },
+                "over_3.5": {
+                  "p": 0.091,
+                  "conf": 54
+                },
+                "under_3.5": {
+                  "p": 0.909,
+                  "conf": 86
+                }
+              },
+              "reason": "GoalsGuru is total-goals only (not 1X2, not BTTS). From recent scoring: Bradford City ~1.1, Milton Keynes Dons ~0.9 (combined ~2.0). Model: Over 1.5 69% \u00b7 Over 2.5 32% \u00b7 Over 3.5 9%. Best line: Under 3.5 at 86% confidence. Suggested shape ~1-1.",
+              "kind": "goals",
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru looks only at goals (not 1X2). From recent scoring rates: Bradford City ~1.1 goals expected, Milton Keynes Dons ~0.9 \u2014 combined ~2.0. That points to Over 2.5: No (confidence 77%). BTTS lean No (62%) using attack form and recent both-teams trends. Suggested goal shape ~1-1 (model, not a fixed scoreline).",
-              "kind": "goals",
               "stars": 0
             }
           ]
@@ -1813,14 +1918,9 @@
                 "note": "Consensus 1X2"
               },
               {
-                "market": "Both teams to score",
-                "selection": "Yes",
-                "note": "GoalsGuru lean (62%)"
-              },
-              {
                 "market": "Total goals",
-                "selection": "Over 2.5 (model ~2.6 goals: home 2.1, away 0.6)",
-                "note": "GoalsGuru (71%)"
+                "selection": "Over 1.5",
+                "note": "GoalsGuru 85% \u00b7 \u03bc~2.7 \u00b7 split 2.1-0.6 \u00b7 over 1.5 86% \u00b7 over 2.5 57% \u00b7 over 3.5 22%"
               },
               {
                 "market": "Total corners",
@@ -2061,7 +2161,7 @@
               "odds": 2.9,
               "probs": {
                 "home": 0.249,
-                "draw": 0.256,
+                "draw": 0.255,
                 "away": 0.495
               },
               "reason": "AwayHunter asks whether Wigan Athletic travel with enough away-form punch. Selection: Wigan Athletic win. Burton Albion last 5 overall: DLLLW (1-1-3 in that run). Wigan Athletic last 5 overall: DWWWW (4-1-0, unbeaten). Burton Albion season record is 5-5-7 (wins-draws-losses overall), 29% wins, 1.18 pts/game. Wigan Athletic season record is 5-3-9 (W-D-L overall), 29% wins, 1.06 pts/game. Recent form edges toward Wigan Athletic away from home (price about 2.90). Confidence 66%.",
@@ -2085,23 +2185,49 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "over25_yes",
-              "pick_label": "Goals ~2.7 (Burton Albion 2.1 \u2013 Wigan Athletic 0.6) \u00b7 O2.5 Yes",
-              "market": "Match goals",
-              "selection": "Yes",
-              "exp_goals": 2.65,
+              "pick": "over_1.5",
+              "pick_label": "Over 1.5 (85%) \u00b7 \u03bc~2.7",
+              "market": "Total goals",
+              "selection": "Over 1.5",
+              "conf": 85,
+              "exp_goals": 2.69,
               "exp_home": 2.1,
               "exp_away": 0.55,
+              "over15_prob": 0.864,
+              "over25_prob": 0.574,
+              "over35_prob": 0.223,
               "over25": "Yes",
-              "over25_pct": 71,
-              "over25_prob": 0.542,
-              "btts": "Yes",
-              "btts_pct": 62,
-              "conf": 71,
+              "over25_pct": 72,
+              "lines": {
+                "over_1.5": {
+                  "p": 0.864,
+                  "conf": 85
+                },
+                "under_1.5": {
+                  "p": 0.136,
+                  "conf": 55
+                },
+                "over_2.5": {
+                  "p": 0.574,
+                  "conf": 73
+                },
+                "under_2.5": {
+                  "p": 0.426,
+                  "conf": 67
+                },
+                "over_3.5": {
+                  "p": 0.223,
+                  "conf": 59
+                },
+                "under_3.5": {
+                  "p": 0.777,
+                  "conf": 81
+                }
+              },
+              "reason": "GoalsGuru is total-goals only (not 1X2, not BTTS). From recent scoring: Burton Albion ~2.1, Wigan Athletic ~0.6 (combined ~2.7). Model: Over 1.5 86% \u00b7 Over 2.5 57% \u00b7 Over 3.5 22%. Best line: Over 1.5 at 85% confidence. Suggested shape ~2-1.",
+              "kind": "goals",
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru looks only at goals (not 1X2). From recent scoring rates: Burton Albion ~2.1 goals expected, Wigan Athletic ~0.6 \u2014 combined ~2.7. That points to Over 2.5: Yes (confidence 71%). BTTS lean Yes (62%) using attack form and recent both-teams trends. Suggested goal shape ~2-1 (model, not a fixed scoreline).",
-              "kind": "goals",
               "stars": 0
             }
           ]
@@ -2133,7 +2259,7 @@
           },
           "odds": {
             "home": 2.5,
-            "draw": 3.7,
+            "draw": 3.75,
             "away": 2.9
           },
           "consensus": {
@@ -2148,7 +2274,7 @@
               "HomeStrong",
               "TrendSpotter"
             ],
-            "odds": 3.7,
+            "odds": 3.75,
             "tippable": true
           },
           "bet_builder": {
@@ -2159,14 +2285,9 @@
                 "note": "Consensus 1X2"
               },
               {
-                "market": "Both teams to score",
-                "selection": "Yes",
-                "note": "GoalsGuru lean (62%)"
-              },
-              {
                 "market": "Total goals",
-                "selection": "Under 2.5 (model ~2.1 goals: home 1.1, away 1.0)",
-                "note": "GoalsGuru (76%)"
+                "selection": "Under 3.5",
+                "note": "GoalsGuru 86% \u00b7 \u03bc~2.1 \u00b7 split 1.1-1.0 \u00b7 over 1.5 72% \u00b7 over 2.5 35% \u00b7 over 3.5 10%"
               },
               {
                 "market": "Total corners",
@@ -2180,11 +2301,11 @@
               },
               {
                 "market": "Scoreline",
-                "selection": "1-1",
+                "selection": "0-0",
                 "note": "Model scoreline"
               }
             ],
-            "scoreline": "1-1",
+            "scoreline": "0-0",
             "safer": "Draw or under 3.5 goals",
             "note": "Scoreline & totals aligned with GoalsGuru Over 2.5 when available. Corners/cards are proxies. Not betting advice."
           },
@@ -2374,13 +2495,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 60,
-              "odds": 3.7,
+              "odds": 3.75,
               "probs": {
                 "home": 0.305,
                 "draw": 0.366,
                 "away": 0.329
               },
-              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. Cambridge United last 5 overall: WLLWL (2-0-3 in that run). Leicester City last 5 overall: DDWWW (3-2-0, unbeaten). Cambridge United season record is 6-6-4 (wins-draws-losses overall), 38% wins, 1.50 pts/game. Leicester City season record is 7-5-4 (W-D-L overall), 44% wins, 1.62 pts/game. Last-5 form is close (gap -0.13), so the draw at about 3.70 is preferred over forcing a side. Confidence 60%.",
+              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. Cambridge United last 5 overall: WLLWL (2-0-3 in that run). Leicester City last 5 overall: DDWWW (3-2-0, unbeaten). Cambridge United season record is 6-6-4 (wins-draws-losses overall), 38% wins, 1.50 pts/game. Leicester City season record is 7-5-4 (W-D-L overall), 44% wins, 1.62 pts/game. Last-5 form is close (gap -0.13), so the draw at about 3.75 is preferred over forcing a side. Confidence 60%.",
               "kind": "1x2",
               "stars": 3
             },
@@ -2389,13 +2510,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 59,
-              "odds": 3.7,
+              "odds": 3.75,
               "probs": {
                 "home": 0.298,
                 "draw": 0.361,
-                "away": 0.341
+                "away": 0.342
               },
-              "reason": "HomeStrong only leans into home advantage when the numbers support it at Cambridge United. Selection: Draw. Cambridge United last 5 overall: WLLWL (2-0-3 in that run). Leicester City last 5 overall: DDWWW (3-2-0, unbeaten). Cambridge United season record is 6-6-4 (wins-draws-losses overall), 38% wins, 1.50 pts/game. Leicester City season record is 7-5-4 (W-D-L overall), 44% wins, 1.62 pts/game. Last-5 form is close (gap -0.13), so the draw at about 3.70 is preferred over forcing a side. Confidence 59%.",
+              "reason": "HomeStrong only leans into home advantage when the numbers support it at Cambridge United. Selection: Draw. Cambridge United last 5 overall: WLLWL (2-0-3 in that run). Leicester City last 5 overall: DDWWW (3-2-0, unbeaten). Cambridge United season record is 6-6-4 (wins-draws-losses overall), 38% wins, 1.50 pts/game. Leicester City season record is 7-5-4 (W-D-L overall), 44% wins, 1.62 pts/game. Last-5 form is close (gap -0.13), so the draw at about 3.75 is preferred over forcing a side. Confidence 59%.",
               "kind": "1x2",
               "stars": 3
             },
@@ -2408,7 +2529,7 @@
               "probs": {
                 "home": 0.274,
                 "draw": 0.344,
-                "away": 0.382
+                "away": 0.383
               },
               "reason": "AwayHunter asks whether Leicester City travel with enough away-form punch. Selection: Leicester City win. Cambridge United last 5 overall: WLLWL (2-0-3 in that run). Leicester City last 5 overall: DDWWW (3-2-0, unbeaten). Cambridge United season record is 6-6-4 (wins-draws-losses overall), 38% wins, 1.50 pts/game. Leicester City season record is 7-5-4 (W-D-L overall), 44% wins, 1.62 pts/game. Recent form edges toward Leicester City away from home (price about 2.90). Confidence 60%.",
               "kind": "1x2",
@@ -2419,35 +2540,61 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 60,
-              "odds": 3.7,
+              "odds": 3.75,
               "probs": {
                 "home": 0.3,
                 "draw": 0.377,
                 "away": 0.323
               },
-              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. Cambridge United last 5 overall: WLLWL (2-0-3 in that run). Leicester City last 5 overall: DDWWW (3-2-0, unbeaten). Cambridge United season record is 6-6-4 (wins-draws-losses overall), 38% wins, 1.50 pts/game. Leicester City season record is 7-5-4 (W-D-L overall), 44% wins, 1.62 pts/game. Last-5 form is close (gap -0.13), so the draw at about 3.70 is preferred over forcing a side. Confidence 60%.",
+              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. Cambridge United last 5 overall: WLLWL (2-0-3 in that run). Leicester City last 5 overall: DDWWW (3-2-0, unbeaten). Cambridge United season record is 6-6-4 (wins-draws-losses overall), 38% wins, 1.50 pts/game. Leicester City season record is 7-5-4 (W-D-L overall), 44% wins, 1.62 pts/game. Last-5 form is close (gap -0.13), so the draw at about 3.75 is preferred over forcing a side. Confidence 60%.",
               "kind": "1x2",
               "stars": 3
             },
             {
               "bot": "GoalsGuru",
-              "pick": "over25_no",
-              "pick_label": "Goals ~2.1 (Cambridge United 1.1 \u2013 Leicester City 1.0) \u00b7 O2.5 No",
-              "market": "Match goals",
-              "selection": "No",
-              "exp_goals": 2.1,
+              "pick": "under_3.5",
+              "pick_label": "Under 3.5 (86%) \u00b7 \u03bc~2.1",
+              "market": "Total goals",
+              "selection": "Under 3.5",
+              "conf": 86,
+              "exp_goals": 2.09,
               "exp_home": 1.1,
               "exp_away": 1.0,
+              "over15_prob": 0.715,
+              "over25_prob": 0.347,
+              "over35_prob": 0.101,
               "over25": "No",
-              "over25_pct": 76,
-              "over25_prob": 0.318,
-              "btts": "Yes",
-              "btts_pct": 62,
-              "conf": 76,
+              "over25_pct": 75,
+              "lines": {
+                "over_1.5": {
+                  "p": 0.715,
+                  "conf": 79
+                },
+                "under_1.5": {
+                  "p": 0.285,
+                  "conf": 61
+                },
+                "over_2.5": {
+                  "p": 0.347,
+                  "conf": 64
+                },
+                "under_2.5": {
+                  "p": 0.653,
+                  "conf": 76
+                },
+                "over_3.5": {
+                  "p": 0.101,
+                  "conf": 54
+                },
+                "under_3.5": {
+                  "p": 0.899,
+                  "conf": 86
+                }
+              },
+              "reason": "GoalsGuru is total-goals only (not 1X2, not BTTS). From recent scoring: Cambridge United ~1.1, Leicester City ~1.0 (combined ~2.1). Model: Over 1.5 71% \u00b7 Over 2.5 35% \u00b7 Over 3.5 10%. Best line: Under 3.5 at 86% confidence. Suggested shape ~1-1.",
+              "kind": "goals",
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru looks only at goals (not 1X2). From recent scoring rates: Cambridge United ~1.1 goals expected, Leicester City ~1.0 \u2014 combined ~2.1. That points to Over 2.5: No (confidence 76%). BTTS lean Yes (62%) using attack form and recent both-teams trends. Suggested goal shape ~1-1 (model, not a fixed scoreline).",
-              "kind": "goals",
               "stars": 0
             }
           ]
@@ -2479,7 +2626,7 @@
           },
           "odds": {
             "home": 2.5,
-            "draw": 4.3,
+            "draw": 4.4,
             "away": 2.9
           },
           "consensus": {
@@ -2495,7 +2642,7 @@
               "AwayHunter",
               "TrendSpotter"
             ],
-            "odds": 4.3,
+            "odds": 4.4,
             "tippable": true
           },
           "bet_builder": {
@@ -2506,14 +2653,9 @@
                 "note": "Consensus 1X2"
               },
               {
-                "market": "Both teams to score",
-                "selection": "No",
-                "note": "GoalsGuru lean (62%)"
-              },
-              {
                 "market": "Total goals",
-                "selection": "Over 2.5 (model ~2.5 goals: home 1.6, away 0.9)",
-                "note": "GoalsGuru (69%)"
+                "selection": "Over 1.5",
+                "note": "GoalsGuru 84% \u00b7 \u03bc~2.6 \u00b7 split 1.6-0.9 \u00b7 over 1.5 84% \u00b7 over 2.5 53% \u00b7 over 3.5 20%"
               },
               {
                 "market": "Total corners",
@@ -2527,11 +2669,11 @@
               },
               {
                 "market": "Scoreline",
-                "selection": "2-1",
+                "selection": "2-2",
                 "note": "Model scoreline"
               }
             ],
-            "scoreline": "2-1",
+            "scoreline": "2-2",
             "safer": "Draw or under 3.5 goals",
             "note": "Scoreline & totals aligned with GoalsGuru Over 2.5 when available. Corners/cards are proxies. Not betting advice."
           },
@@ -2723,13 +2865,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 64,
-              "odds": 4.3,
+              "odds": 4.4,
               "probs": {
                 "home": 0.275,
                 "draw": 0.452,
                 "away": 0.273
               },
-              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. Huddersfield Town last 5 overall: DLWLD (1-2-2 in that run). Stevenage last 5 overall: DDWWW (3-2-0, unbeaten). Huddersfield Town season record is 9-5-2 (wins-draws-losses overall), 56% wins, 2.00 pts/game. Stevenage season record is 5-6-4 (W-D-L overall), 33% wins, 1.40 pts/game. Last-5 form is close (gap -0.05), so the draw at about 4.30 is preferred over forcing a side. Confidence 64%.",
+              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. Huddersfield Town last 5 overall: DLWLD (1-2-2 in that run). Stevenage last 5 overall: DDWWW (3-2-0, unbeaten). Huddersfield Town season record is 9-5-2 (wins-draws-losses overall), 56% wins, 2.00 pts/game. Stevenage season record is 5-6-4 (W-D-L overall), 33% wins, 1.40 pts/game. Last-5 form is close (gap -0.05), so the draw at about 4.40 is preferred over forcing a side. Confidence 64%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -2738,13 +2880,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 63,
-              "odds": 4.3,
+              "odds": 4.4,
               "probs": {
                 "home": 0.266,
                 "draw": 0.442,
                 "away": 0.293
               },
-              "reason": "HomeStrong only leans into home advantage when the numbers support it at Huddersfield Town. Selection: Draw. Huddersfield Town last 5 overall: DLWLD (1-2-2 in that run). Stevenage last 5 overall: DDWWW (3-2-0, unbeaten). Huddersfield Town season record is 9-5-2 (wins-draws-losses overall), 56% wins, 2.00 pts/game. Stevenage season record is 5-6-4 (W-D-L overall), 33% wins, 1.40 pts/game. Last-5 form is close (gap -0.05), so the draw at about 4.30 is preferred over forcing a side. Confidence 63%.",
+              "reason": "HomeStrong only leans into home advantage when the numbers support it at Huddersfield Town. Selection: Draw. Huddersfield Town last 5 overall: DLWLD (1-2-2 in that run). Stevenage last 5 overall: DDWWW (3-2-0, unbeaten). Huddersfield Town season record is 9-5-2 (wins-draws-losses overall), 56% wins, 2.00 pts/game. Stevenage season record is 5-6-4 (W-D-L overall), 33% wins, 1.40 pts/game. Last-5 form is close (gap -0.05), so the draw at about 4.40 is preferred over forcing a side. Confidence 63%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -2753,13 +2895,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 62,
-              "odds": 4.3,
+              "odds": 4.4,
               "probs": {
                 "home": 0.258,
                 "draw": 0.422,
-                "away": 0.319
+                "away": 0.32
               },
-              "reason": "AwayHunter asks whether Stevenage travel with enough away-form punch. Selection: Draw. Huddersfield Town last 5 overall: DLWLD (1-2-2 in that run). Stevenage last 5 overall: DDWWW (3-2-0, unbeaten). Huddersfield Town season record is 9-5-2 (wins-draws-losses overall), 56% wins, 2.00 pts/game. Stevenage season record is 5-6-4 (W-D-L overall), 33% wins, 1.40 pts/game. Last-5 form is close (gap -0.05), so the draw at about 4.30 is preferred over forcing a side. Confidence 62%.",
+              "reason": "AwayHunter asks whether Stevenage travel with enough away-form punch. Selection: Draw. Huddersfield Town last 5 overall: DLWLD (1-2-2 in that run). Stevenage last 5 overall: DDWWW (3-2-0, unbeaten). Huddersfield Town season record is 9-5-2 (wins-draws-losses overall), 56% wins, 2.00 pts/game. Stevenage season record is 5-6-4 (W-D-L overall), 33% wins, 1.40 pts/game. Last-5 form is close (gap -0.05), so the draw at about 4.40 is preferred over forcing a side. Confidence 62%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -2768,35 +2910,61 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 65,
-              "odds": 4.3,
+              "odds": 4.4,
               "probs": {
                 "home": 0.263,
                 "draw": 0.478,
                 "away": 0.259
               },
-              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. Huddersfield Town last 5 overall: DLWLD (1-2-2 in that run). Stevenage last 5 overall: DDWWW (3-2-0, unbeaten). Huddersfield Town season record is 9-5-2 (wins-draws-losses overall), 56% wins, 2.00 pts/game. Stevenage season record is 5-6-4 (W-D-L overall), 33% wins, 1.40 pts/game. Last-5 form is close (gap -0.05), so the draw at about 4.30 is preferred over forcing a side. Confidence 65%.",
+              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. Huddersfield Town last 5 overall: DLWLD (1-2-2 in that run). Stevenage last 5 overall: DDWWW (3-2-0, unbeaten). Huddersfield Town season record is 9-5-2 (wins-draws-losses overall), 56% wins, 2.00 pts/game. Stevenage season record is 5-6-4 (W-D-L overall), 33% wins, 1.40 pts/game. Last-5 form is close (gap -0.05), so the draw at about 4.40 is preferred over forcing a side. Confidence 65%.",
               "kind": "1x2",
               "stars": 4
             },
             {
               "bot": "GoalsGuru",
-              "pick": "over25_yes",
-              "pick_label": "Goals ~2.6 (Huddersfield Town 1.7 \u2013 Stevenage 0.9) \u00b7 O2.5 Yes",
-              "market": "Match goals",
-              "selection": "Yes",
-              "exp_goals": 2.55,
+              "pick": "over_1.5",
+              "pick_label": "Over 1.5 (84%) \u00b7 \u03bc~2.6",
+              "market": "Total goals",
+              "selection": "Over 1.5",
+              "conf": 84,
+              "exp_goals": 2.59,
               "exp_home": 1.65,
               "exp_away": 0.9,
+              "over15_prob": 0.843,
+              "over25_prob": 0.533,
+              "over35_prob": 0.195,
               "over25": "Yes",
-              "over25_pct": 69,
-              "over25_prob": 0.5,
-              "btts": "No",
-              "btts_pct": 62,
-              "conf": 69,
+              "over25_pct": 70,
+              "lines": {
+                "over_1.5": {
+                  "p": 0.843,
+                  "conf": 84
+                },
+                "under_1.5": {
+                  "p": 0.157,
+                  "conf": 56
+                },
+                "over_2.5": {
+                  "p": 0.533,
+                  "conf": 71
+                },
+                "under_2.5": {
+                  "p": 0.467,
+                  "conf": 69
+                },
+                "over_3.5": {
+                  "p": 0.195,
+                  "conf": 58
+                },
+                "under_3.5": {
+                  "p": 0.805,
+                  "conf": 82
+                }
+              },
+              "reason": "GoalsGuru is total-goals only (not 1X2, not BTTS). From recent scoring: Huddersfield Town ~1.7, Stevenage ~0.9 (combined ~2.6). Model: Over 1.5 84% \u00b7 Over 2.5 53% \u00b7 Over 3.5 20%. Best line: Over 1.5 at 84% confidence. Suggested shape ~2-1.",
+              "kind": "goals",
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru looks only at goals (not 1X2). From recent scoring rates: Huddersfield Town ~1.7 goals expected, Stevenage ~0.9 \u2014 combined ~2.6. That points to Over 2.5: Yes (confidence 69%). BTTS lean No (62%) using attack form and recent both-teams trends. Suggested goal shape ~2-1 (model, not a fixed scoreline).",
-              "kind": "goals",
               "stars": 0
             }
           ]
@@ -2828,7 +2996,7 @@
           },
           "odds": {
             "home": 2.5,
-            "draw": 3.85,
+            "draw": 3.9,
             "away": 2.9
           },
           "consensus": {
@@ -2855,14 +3023,9 @@
                 "note": "Consensus 1X2"
               },
               {
-                "market": "Both teams to score",
-                "selection": "No",
-                "note": "GoalsGuru lean (62%)"
-              },
-              {
                 "market": "Total goals",
-                "selection": "Under 2.5 (model ~1.9 goals: home 0.9, away 1.0)",
-                "note": "GoalsGuru (79%)"
+                "selection": "Under 3.5",
+                "note": "GoalsGuru 87% \u00b7 \u03bc~1.9 \u00b7 split 0.9-1.0 \u00b7 over 1.5 64% \u00b7 over 2.5 27% \u00b7 over 3.5 8%"
               },
               {
                 "market": "Total corners",
@@ -3127,23 +3290,49 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "over25_no",
-              "pick_label": "Goals ~1.9 (Mansfield Town 0.9 \u2013 Stockport County 1.0) \u00b7 O2.5 No",
-              "market": "Match goals",
-              "selection": "No",
-              "exp_goals": 1.9,
+              "pick": "under_3.5",
+              "pick_label": "Under 3.5 (87%) \u00b7 \u03bc~1.9",
+              "market": "Total goals",
+              "selection": "Under 3.5",
+              "conf": 87,
+              "exp_goals": 1.86,
               "exp_home": 0.9,
               "exp_away": 1.0,
+              "over15_prob": 0.636,
+              "over25_prob": 0.271,
+              "over35_prob": 0.08,
               "over25": "No",
-              "over25_pct": 79,
-              "over25_prob": 0.249,
-              "btts": "No",
-              "btts_pct": 62,
-              "conf": 79,
+              "over25_pct": 78,
+              "lines": {
+                "over_1.5": {
+                  "p": 0.636,
+                  "conf": 75
+                },
+                "under_1.5": {
+                  "p": 0.364,
+                  "conf": 65
+                },
+                "over_2.5": {
+                  "p": 0.271,
+                  "conf": 61
+                },
+                "under_2.5": {
+                  "p": 0.729,
+                  "conf": 79
+                },
+                "over_3.5": {
+                  "p": 0.08,
+                  "conf": 53
+                },
+                "under_3.5": {
+                  "p": 0.92,
+                  "conf": 87
+                }
+              },
+              "reason": "GoalsGuru is total-goals only (not 1X2, not BTTS). From recent scoring: Mansfield Town ~0.9, Stockport County ~1.0 (combined ~1.9). Model: Over 1.5 64% \u00b7 Over 2.5 27% \u00b7 Over 3.5 8%. Best line: Under 3.5 at 87% confidence. Suggested shape ~1-1.",
+              "kind": "goals",
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru looks only at goals (not 1X2). From recent scoring rates: Mansfield Town ~0.9 goals expected, Stockport County ~1.0 \u2014 combined ~1.9. That points to Over 2.5: No (confidence 79%). BTTS lean No (62%) using attack form and recent both-teams trends. Suggested goal shape ~1-1 (model, not a fixed scoreline).",
-              "kind": "goals",
               "stars": 0
             }
           ]
@@ -3175,7 +3364,7 @@
           },
           "odds": {
             "home": 2.5,
-            "draw": 3.9,
+            "draw": 3.95,
             "away": 2.9
           },
           "consensus": {
@@ -3191,7 +3380,7 @@
               "AwayHunter",
               "TrendSpotter"
             ],
-            "odds": 3.9,
+            "odds": 3.95,
             "tippable": true
           },
           "bet_builder": {
@@ -3202,14 +3391,9 @@
                 "note": "Consensus 1X2"
               },
               {
-                "market": "Both teams to score",
-                "selection": "No",
-                "note": "GoalsGuru lean (78%)"
-              },
-              {
                 "market": "Total goals",
-                "selection": "Under 2.5 (model ~1.4 goals: home 0.3, away 1.1)",
-                "note": "GoalsGuru (82%)"
+                "selection": "Under 2.5",
+                "note": "GoalsGuru 85% \u00b7 \u03bc~1.3 \u00b7 split 0.2-1.1 \u00b7 over 1.5 42% \u00b7 over 2.5 14% \u00b7 over 3.5 8%"
               },
               {
                 "market": "Total corners",
@@ -3419,13 +3603,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 61,
-              "odds": 3.9,
+              "odds": 3.95,
               "probs": {
                 "home": 0.319,
                 "draw": 0.403,
                 "away": 0.278
               },
-              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. Notts County last 5 overall: DLWWW (3-1-1 in that run). AFC Wimbledon last 5 overall: DLWLL (1-1-3). Notts County season record is 3-6-5 (wins-draws-losses overall), 21% wins, 1.07 pts/game. AFC Wimbledon season record is 5-4-7 (W-D-L overall), 31% wins, 1.19 pts/game. Last-5 form is close (gap +0.08), so the draw at about 3.90 is preferred over forcing a side. Confidence 61%.",
+              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. Notts County last 5 overall: DLWWW (3-1-1 in that run). AFC Wimbledon last 5 overall: DLWLL (1-1-3). Notts County season record is 3-6-5 (wins-draws-losses overall), 21% wins, 1.07 pts/game. AFC Wimbledon season record is 5-4-7 (W-D-L overall), 31% wins, 1.19 pts/game. Last-5 form is close (gap +0.08), so the draw at about 3.95 is preferred over forcing a side. Confidence 61%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -3434,13 +3618,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 60,
-              "odds": 3.9,
+              "odds": 3.95,
               "probs": {
                 "home": 0.369,
                 "draw": 0.37,
                 "away": 0.262
               },
-              "reason": "HomeStrong only leans into home advantage when the numbers support it at Notts County. Selection: Draw. Notts County last 5 overall: DLWWW (3-1-1 in that run). AFC Wimbledon last 5 overall: DLWLL (1-1-3). Notts County season record is 3-6-5 (wins-draws-losses overall), 21% wins, 1.07 pts/game. AFC Wimbledon season record is 5-4-7 (W-D-L overall), 31% wins, 1.19 pts/game. Last-5 form is close (gap +0.08), so the draw at about 3.90 is preferred over forcing a side. Confidence 60%.",
+              "reason": "HomeStrong only leans into home advantage when the numbers support it at Notts County. Selection: Draw. Notts County last 5 overall: DLWWW (3-1-1 in that run). AFC Wimbledon last 5 overall: DLWLL (1-1-3). Notts County season record is 3-6-5 (wins-draws-losses overall), 21% wins, 1.07 pts/game. AFC Wimbledon season record is 5-4-7 (W-D-L overall), 31% wins, 1.19 pts/game. Last-5 form is close (gap +0.08), so the draw at about 3.95 is preferred over forcing a side. Confidence 60%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -3449,13 +3633,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 61,
-              "odds": 3.9,
+              "odds": 3.95,
               "probs": {
                 "home": 0.298,
-                "draw": 0.391,
+                "draw": 0.39,
                 "away": 0.312
               },
-              "reason": "AwayHunter asks whether AFC Wimbledon travel with enough away-form punch. Selection: Draw. Notts County last 5 overall: DLWWW (3-1-1 in that run). AFC Wimbledon last 5 overall: DLWLL (1-1-3). Notts County season record is 3-6-5 (wins-draws-losses overall), 21% wins, 1.07 pts/game. AFC Wimbledon season record is 5-4-7 (W-D-L overall), 31% wins, 1.19 pts/game. Last-5 form is close (gap +0.08), so the draw at about 3.90 is preferred over forcing a side. Confidence 61%.",
+              "reason": "AwayHunter asks whether AFC Wimbledon travel with enough away-form punch. Selection: Draw. Notts County last 5 overall: DLWWW (3-1-1 in that run). AFC Wimbledon last 5 overall: DLWLL (1-1-3). Notts County season record is 3-6-5 (wins-draws-losses overall), 21% wins, 1.07 pts/game. AFC Wimbledon season record is 5-4-7 (W-D-L overall), 31% wins, 1.19 pts/game. Last-5 form is close (gap +0.08), so the draw at about 3.95 is preferred over forcing a side. Confidence 61%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -3464,35 +3648,61 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 62,
-              "odds": 3.9,
+              "odds": 3.95,
               "probs": {
-                "home": 0.308,
+                "home": 0.307,
                 "draw": 0.422,
                 "away": 0.27
               },
-              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. Notts County last 5 overall: DLWWW (3-1-1 in that run). AFC Wimbledon last 5 overall: DLWLL (1-1-3). Notts County season record is 3-6-5 (wins-draws-losses overall), 21% wins, 1.07 pts/game. AFC Wimbledon season record is 5-4-7 (W-D-L overall), 31% wins, 1.19 pts/game. Last-5 form is close (gap +0.08), so the draw at about 3.90 is preferred over forcing a side. Confidence 62%.",
+              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. Notts County last 5 overall: DLWWW (3-1-1 in that run). AFC Wimbledon last 5 overall: DLWLL (1-1-3). Notts County season record is 3-6-5 (wins-draws-losses overall), 21% wins, 1.07 pts/game. AFC Wimbledon season record is 5-4-7 (W-D-L overall), 31% wins, 1.19 pts/game. Last-5 form is close (gap +0.08), so the draw at about 3.95 is preferred over forcing a side. Confidence 62%.",
               "kind": "1x2",
               "stars": 4
             },
             {
               "bot": "GoalsGuru",
-              "pick": "over25_no",
-              "pick_label": "Goals ~1.4 (Notts County 0.3 \u2013 AFC Wimbledon 1.1) \u00b7 O2.5 No",
-              "market": "Match goals",
-              "selection": "No",
-              "exp_goals": 1.4,
-              "exp_home": 0.3,
+              "pick": "under_2.5",
+              "pick_label": "Under 2.5 (85%) \u00b7 \u03bc~1.3",
+              "market": "Total goals",
+              "selection": "Under 2.5",
+              "conf": 85,
+              "exp_goals": 1.3,
+              "exp_home": 0.25,
               "exp_away": 1.1,
+              "over15_prob": 0.424,
+              "over25_prob": 0.135,
+              "over35_prob": 0.08,
               "over25": "No",
-              "over25_pct": 82,
-              "over25_prob": 0.15,
-              "btts": "No",
-              "btts_pct": 78,
-              "conf": 82,
+              "over25_pct": 83,
+              "lines": {
+                "over_1.5": {
+                  "p": 0.424,
+                  "conf": 67
+                },
+                "under_1.5": {
+                  "p": 0.576,
+                  "conf": 73
+                },
+                "over_2.5": {
+                  "p": 0.135,
+                  "conf": 55
+                },
+                "under_2.5": {
+                  "p": 0.865,
+                  "conf": 85
+                },
+                "over_3.5": {
+                  "p": 0.08,
+                  "conf": 53
+                },
+                "under_3.5": {
+                  "p": 0.92,
+                  "conf": 87
+                }
+              },
+              "reason": "GoalsGuru is total-goals only (not 1X2, not BTTS). From recent scoring: Notts County ~0.2, AFC Wimbledon ~1.1 (combined ~1.3). Model: Over 1.5 42% \u00b7 Over 2.5 14% \u00b7 Over 3.5 8%. Best line: Under 2.5 at 85% confidence. Suggested shape ~0-1.",
+              "kind": "goals",
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru looks only at goals (not 1X2). From recent scoring rates: Notts County ~0.3 goals expected, AFC Wimbledon ~1.1 \u2014 combined ~1.4. That points to Over 2.5: No (confidence 82%). BTTS lean No (78%) using attack form and recent both-teams trends. Suggested goal shape ~0-1 (model, not a fixed scoreline).",
-              "kind": "goals",
               "stars": 0
             }
           ]
@@ -3524,7 +3734,7 @@
           },
           "odds": {
             "home": 2.5,
-            "draw": 3.6,
+            "draw": 3.65,
             "away": 2.9
           },
           "consensus": {
@@ -3539,7 +3749,7 @@
               "AwayHunter",
               "TrendSpotter"
             ],
-            "odds": 3.6,
+            "odds": 3.65,
             "tippable": true
           },
           "bet_builder": {
@@ -3550,14 +3760,9 @@
                 "note": "Consensus 1X2"
               },
               {
-                "market": "Both teams to score",
-                "selection": "Yes",
-                "note": "GoalsGuru lean (78%)"
-              },
-              {
                 "market": "Total goals",
-                "selection": "Over 2.5 (model ~4.3 goals: home 2.9, away 1.4)",
-                "note": "GoalsGuru (84%)"
+                "selection": "Over 2.5",
+                "note": "GoalsGuru 87% \u00b7 \u03bc~4.3 \u00b7 split 2.9-1.4 \u00b7 over 1.5 92% \u00b7 over 2.5 92% \u00b7 over 3.5 78%"
               },
               {
                 "market": "Total corners",
@@ -3765,13 +3970,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 60,
-              "odds": 3.6,
+              "odds": 3.65,
               "probs": {
                 "home": 0.34,
                 "draw": 0.365,
                 "away": 0.296
               },
-              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. Oxford United last 5 overall: DWWWL (3-1-1 in that run). Sheffield Wednesday last 5 overall: DDWWL (2-2-1). Oxford United season record is 8-6-1 (wins-draws-losses overall), 53% wins, 2.00 pts/game. Sheffield Wednesday season record is 7-6-4 (W-D-L overall), 41% wins, 1.59 pts/game. Last-5 form is close (gap +0.10), so the draw at about 3.60 is preferred over forcing a side. Confidence 60%.",
+              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. Oxford United last 5 overall: DWWWL (3-1-1 in that run). Sheffield Wednesday last 5 overall: DDWWL (2-2-1). Oxford United season record is 8-6-1 (wins-draws-losses overall), 53% wins, 2.00 pts/game. Sheffield Wednesday season record is 7-6-4 (W-D-L overall), 41% wins, 1.59 pts/game. Last-5 form is close (gap +0.10), so the draw at about 3.65 is preferred over forcing a side. Confidence 60%.",
               "kind": "1x2",
               "stars": 3
             },
@@ -3783,7 +3988,7 @@
               "odds": 2.5,
               "probs": {
                 "home": 0.387,
-                "draw": 0.328,
+                "draw": 0.327,
                 "away": 0.286
               },
               "reason": "HomeStrong only leans into home advantage when the numbers support it at Oxford United. Selection: Oxford United win. Oxford United last 5 overall: DWWWL (3-1-1 in that run). Sheffield Wednesday last 5 overall: DDWWL (2-2-1). Oxford United season record is 8-6-1 (wins-draws-losses overall), 53% wins, 2.00 pts/game. Sheffield Wednesday season record is 7-6-4 (W-D-L overall), 41% wins, 1.59 pts/game. Recent form edges toward Oxford United in League One (price about 2.50). Confidence 61%.",
@@ -3795,13 +4000,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 59,
-              "odds": 3.6,
+              "odds": 3.65,
               "probs": {
                 "home": 0.315,
                 "draw": 0.354,
                 "away": 0.332
               },
-              "reason": "AwayHunter asks whether Sheffield Wednesday travel with enough away-form punch. Selection: Draw. Oxford United last 5 overall: DWWWL (3-1-1 in that run). Sheffield Wednesday last 5 overall: DDWWL (2-2-1). Oxford United season record is 8-6-1 (wins-draws-losses overall), 53% wins, 2.00 pts/game. Sheffield Wednesday season record is 7-6-4 (W-D-L overall), 41% wins, 1.59 pts/game. Last-5 form is close (gap +0.10), so the draw at about 3.60 is preferred over forcing a side. Confidence 59%.",
+              "reason": "AwayHunter asks whether Sheffield Wednesday travel with enough away-form punch. Selection: Draw. Oxford United last 5 overall: DWWWL (3-1-1 in that run). Sheffield Wednesday last 5 overall: DDWWL (2-2-1). Oxford United season record is 8-6-1 (wins-draws-losses overall), 53% wins, 2.00 pts/game. Sheffield Wednesday season record is 7-6-4 (W-D-L overall), 41% wins, 1.59 pts/game. Last-5 form is close (gap +0.10), so the draw at about 3.65 is preferred over forcing a side. Confidence 59%.",
               "kind": "1x2",
               "stars": 3
             },
@@ -3810,35 +4015,61 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 60,
-              "odds": 3.6,
+              "odds": 3.65,
               "probs": {
                 "home": 0.337,
                 "draw": 0.369,
                 "away": 0.294
               },
-              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. Oxford United last 5 overall: DWWWL (3-1-1 in that run). Sheffield Wednesday last 5 overall: DDWWL (2-2-1). Oxford United season record is 8-6-1 (wins-draws-losses overall), 53% wins, 2.00 pts/game. Sheffield Wednesday season record is 7-6-4 (W-D-L overall), 41% wins, 1.59 pts/game. Last-5 form is close (gap +0.10), so the draw at about 3.60 is preferred over forcing a side. Confidence 60%.",
+              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. Oxford United last 5 overall: DWWWL (3-1-1 in that run). Sheffield Wednesday last 5 overall: DDWWL (2-2-1). Oxford United season record is 8-6-1 (wins-draws-losses overall), 53% wins, 2.00 pts/game. Sheffield Wednesday season record is 7-6-4 (W-D-L overall), 41% wins, 1.59 pts/game. Last-5 form is close (gap +0.10), so the draw at about 3.65 is preferred over forcing a side. Confidence 60%.",
               "kind": "1x2",
               "stars": 3
             },
             {
               "bot": "GoalsGuru",
-              "pick": "over25_yes",
-              "pick_label": "Goals ~4.4 (Oxford United 2.9 \u2013 Sheffield Wednesday 1.5) \u00b7 O2.5 Yes",
-              "market": "Match goals",
-              "selection": "Yes",
-              "exp_goals": 4.35,
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 (87%) \u00b7 \u03bc~4.3",
+              "market": "Total goals",
+              "selection": "Over 2.5",
+              "conf": 87,
+              "exp_goals": 4.34,
               "exp_home": 2.9,
               "exp_away": 1.45,
+              "over15_prob": 0.92,
+              "over25_prob": 0.92,
+              "over35_prob": 0.785,
               "over25": "Yes",
-              "over25_pct": 84,
-              "over25_prob": 0.9,
-              "btts": "Yes",
-              "btts_pct": 78,
-              "conf": 84,
+              "over25_pct": 85,
+              "lines": {
+                "over_1.5": {
+                  "p": 0.92,
+                  "conf": 87
+                },
+                "under_1.5": {
+                  "p": 0.08,
+                  "conf": 53
+                },
+                "over_2.5": {
+                  "p": 0.92,
+                  "conf": 87
+                },
+                "under_2.5": {
+                  "p": 0.08,
+                  "conf": 53
+                },
+                "over_3.5": {
+                  "p": 0.785,
+                  "conf": 81
+                },
+                "under_3.5": {
+                  "p": 0.215,
+                  "conf": 59
+                }
+              },
+              "reason": "GoalsGuru is total-goals only (not 1X2, not BTTS). From recent scoring: Oxford United ~2.9, Sheffield Wednesday ~1.5 (combined ~4.3). Model: Over 1.5 92% \u00b7 Over 2.5 92% \u00b7 Over 3.5 79%. Best line: Over 2.5 at 87% confidence. Suggested shape ~3-1.",
+              "kind": "goals",
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru looks only at goals (not 1X2). From recent scoring rates: Oxford United ~2.9 goals expected, Sheffield Wednesday ~1.5 \u2014 combined ~4.4. That points to Over 2.5: Yes (confidence 84%). BTTS lean Yes (78%) using attack form and recent both-teams trends. Suggested goal shape ~3-1 (model, not a fixed scoreline).",
-              "kind": "goals",
               "stars": 0
             }
           ]
@@ -3870,7 +4101,7 @@
           },
           "odds": {
             "home": 2.5,
-            "draw": 4.8,
+            "draw": 4.9,
             "away": 2.9
           },
           "consensus": {
@@ -3886,7 +4117,7 @@
               "AwayHunter",
               "TrendSpotter"
             ],
-            "odds": 4.8,
+            "odds": 4.9,
             "tippable": true
           },
           "bet_builder": {
@@ -3897,14 +4128,9 @@
                 "note": "Consensus 1X2"
               },
               {
-                "market": "Both teams to score",
-                "selection": "No",
-                "note": "GoalsGuru lean (62%)"
-              },
-              {
                 "market": "Total goals",
-                "selection": "Under 2.5 (model ~2.4 goals: home 1.9, away 0.5)",
-                "note": "GoalsGuru (72%)"
+                "selection": "Under 3.5",
+                "note": "GoalsGuru 84% \u00b7 \u03bc~2.4 \u00b7 split 1.9-0.5 \u00b7 over 1.5 79% \u00b7 over 2.5 44% \u00b7 over 3.5 14%"
               },
               {
                 "market": "Total corners",
@@ -4114,13 +4340,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 61,
-              "odds": 4.8,
+              "odds": 4.9,
               "probs": {
                 "home": 0.313,
                 "draw": 0.405,
                 "away": 0.282
               },
-              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. Plymouth Argyle last 5 overall: DLLWW (2-1-2 in that run). Bromley last 5 overall: DDWLL (1-2-2). Plymouth Argyle season record is 7-3-7 (wins-draws-losses overall), 41% wins, 1.41 pts/game. Bromley season record is 3-4-9 (W-D-L overall), 19% wins, 0.81 pts/game. Last-5 form is close (gap +0.08), so the draw at about 4.80 is preferred over forcing a side. Confidence 61%.",
+              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. Plymouth Argyle last 5 overall: DLLWW (2-1-2 in that run). Bromley last 5 overall: DDWLL (1-2-2). Plymouth Argyle season record is 7-3-7 (wins-draws-losses overall), 41% wins, 1.41 pts/game. Bromley season record is 3-4-9 (W-D-L overall), 19% wins, 0.81 pts/game. Last-5 form is close (gap +0.08), so the draw at about 4.90 is preferred over forcing a side. Confidence 61%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -4129,13 +4355,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 60,
-              "odds": 4.8,
+              "odds": 4.9,
               "probs": {
                 "home": 0.36,
                 "draw": 0.373,
                 "away": 0.267
               },
-              "reason": "HomeStrong only leans into home advantage when the numbers support it at Plymouth Argyle. Selection: Draw. Plymouth Argyle last 5 overall: DLLWW (2-1-2 in that run). Bromley last 5 overall: DDWLL (1-2-2). Plymouth Argyle season record is 7-3-7 (wins-draws-losses overall), 41% wins, 1.41 pts/game. Bromley season record is 3-4-9 (W-D-L overall), 19% wins, 0.81 pts/game. Last-5 form is close (gap +0.08), so the draw at about 4.80 is preferred over forcing a side. Confidence 60%.",
+              "reason": "HomeStrong only leans into home advantage when the numbers support it at Plymouth Argyle. Selection: Draw. Plymouth Argyle last 5 overall: DLLWW (2-1-2 in that run). Bromley last 5 overall: DDWLL (1-2-2). Plymouth Argyle season record is 7-3-7 (wins-draws-losses overall), 41% wins, 1.41 pts/game. Bromley season record is 3-4-9 (W-D-L overall), 19% wins, 0.81 pts/game. Last-5 form is close (gap +0.08), so the draw at about 4.90 is preferred over forcing a side. Confidence 60%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -4144,13 +4370,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 61,
-              "odds": 4.8,
+              "odds": 4.9,
               "probs": {
                 "home": 0.29,
-                "draw": 0.402,
+                "draw": 0.401,
                 "away": 0.309
               },
-              "reason": "AwayHunter asks whether Bromley travel with enough away-form punch. Selection: Draw. Plymouth Argyle last 5 overall: DLLWW (2-1-2 in that run). Bromley last 5 overall: DDWLL (1-2-2). Plymouth Argyle season record is 7-3-7 (wins-draws-losses overall), 41% wins, 1.41 pts/game. Bromley season record is 3-4-9 (W-D-L overall), 19% wins, 0.81 pts/game. Last-5 form is close (gap +0.08), so the draw at about 4.80 is preferred over forcing a side. Confidence 61%.",
+              "reason": "AwayHunter asks whether Bromley travel with enough away-form punch. Selection: Draw. Plymouth Argyle last 5 overall: DLLWW (2-1-2 in that run). Bromley last 5 overall: DDWLL (1-2-2). Plymouth Argyle season record is 7-3-7 (wins-draws-losses overall), 41% wins, 1.41 pts/game. Bromley season record is 3-4-9 (W-D-L overall), 19% wins, 0.81 pts/game. Last-5 form is close (gap +0.08), so the draw at about 4.90 is preferred over forcing a side. Confidence 61%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -4159,35 +4385,61 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 62,
-              "odds": 4.8,
+              "odds": 4.9,
               "probs": {
                 "home": 0.311,
                 "draw": 0.426,
                 "away": 0.263
               },
-              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. Plymouth Argyle last 5 overall: DLLWW (2-1-2 in that run). Bromley last 5 overall: DDWLL (1-2-2). Plymouth Argyle season record is 7-3-7 (wins-draws-losses overall), 41% wins, 1.41 pts/game. Bromley season record is 3-4-9 (W-D-L overall), 19% wins, 0.81 pts/game. Last-5 form is close (gap +0.08), so the draw at about 4.80 is preferred over forcing a side. Confidence 62%.",
+              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. Plymouth Argyle last 5 overall: DLLWW (2-1-2 in that run). Bromley last 5 overall: DDWLL (1-2-2). Plymouth Argyle season record is 7-3-7 (wins-draws-losses overall), 41% wins, 1.41 pts/game. Bromley season record is 3-4-9 (W-D-L overall), 19% wins, 0.81 pts/game. Last-5 form is close (gap +0.08), so the draw at about 4.90 is preferred over forcing a side. Confidence 62%.",
               "kind": "1x2",
               "stars": 4
             },
             {
               "bot": "GoalsGuru",
-              "pick": "over25_no",
-              "pick_label": "Goals ~2.4 (Plymouth Argyle 1.9 \u2013 Bromley 0.5) \u00b7 O2.5 No",
-              "market": "Match goals",
-              "selection": "No",
+              "pick": "under_3.5",
+              "pick_label": "Under 3.5 (84%) \u00b7 \u03bc~2.3",
+              "market": "Total goals",
+              "selection": "Under 3.5",
+              "conf": 84,
               "exp_goals": 2.35,
               "exp_home": 1.9,
               "exp_away": 0.45,
+              "over15_prob": 0.788,
+              "over25_prob": 0.441,
+              "over35_prob": 0.143,
               "over25": "No",
-              "over25_pct": 72,
-              "over25_prob": 0.416,
-              "btts": "No",
-              "btts_pct": 62,
-              "conf": 72,
+              "over25_pct": 71,
+              "lines": {
+                "over_1.5": {
+                  "p": 0.788,
+                  "conf": 82
+                },
+                "under_1.5": {
+                  "p": 0.212,
+                  "conf": 58
+                },
+                "over_2.5": {
+                  "p": 0.441,
+                  "conf": 68
+                },
+                "under_2.5": {
+                  "p": 0.559,
+                  "conf": 72
+                },
+                "over_3.5": {
+                  "p": 0.143,
+                  "conf": 56
+                },
+                "under_3.5": {
+                  "p": 0.857,
+                  "conf": 84
+                }
+              },
+              "reason": "GoalsGuru is total-goals only (not 1X2, not BTTS). From recent scoring: Plymouth Argyle ~1.9, Bromley ~0.5 (combined ~2.3). Model: Over 1.5 79% \u00b7 Over 2.5 44% \u00b7 Over 3.5 14%. Best line: Under 3.5 at 84% confidence. Suggested shape ~2-0.",
+              "kind": "goals",
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru looks only at goals (not 1X2). From recent scoring rates: Plymouth Argyle ~1.9 goals expected, Bromley ~0.5 \u2014 combined ~2.4. That points to Over 2.5: No (confidence 72%). BTTS lean No (62%) using attack form and recent both-teams trends. Suggested goal shape ~2-0 (model, not a fixed scoreline).",
-              "kind": "goals",
               "stars": 0
             }
           ]
@@ -4219,7 +4471,7 @@
           },
           "odds": {
             "home": 2.5,
-            "draw": 4.5,
+            "draw": 4.6,
             "away": 2.9
           },
           "consensus": {
@@ -4235,7 +4487,7 @@
               "AwayHunter",
               "TrendSpotter"
             ],
-            "odds": 4.5,
+            "odds": 4.6,
             "tippable": true
           },
           "bet_builder": {
@@ -4246,14 +4498,9 @@
                 "note": "Consensus 1X2"
               },
               {
-                "market": "Both teams to score",
-                "selection": "Yes",
-                "note": "GoalsGuru lean (78%)"
-              },
-              {
                 "market": "Total goals",
-                "selection": "Over 2.5 (model ~4.5 goals: home 3.2, away 1.6)",
-                "note": "GoalsGuru (84%)"
+                "selection": "Over 2.5",
+                "note": "GoalsGuru 87% \u00b7 \u03bc~4.5 \u00b7 split 3.2-1.6 \u00b7 over 1.5 92% \u00b7 over 2.5 92% \u00b7 over 3.5 82%"
               },
               {
                 "market": "Total corners",
@@ -4463,13 +4710,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 65,
-              "odds": 4.5,
+              "odds": 4.6,
               "probs": {
-                "home": 0.263,
+                "home": 0.264,
                 "draw": 0.485,
                 "away": 0.251
               },
-              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. Reading last 5 overall: DLLLW (1-1-3 in that run). Doncaster Rovers last 5 overall: DDLWL (1-2-2). Reading season record is 7-4-6 (wins-draws-losses overall), 41% wins, 1.47 pts/game. Doncaster Rovers season record is 3-4-8 (W-D-L overall), 20% wins, 0.87 pts/game. Last-5 form is close (gap +0.02), so the draw at about 4.50 is preferred over forcing a side. Confidence 65%.",
+              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. Reading last 5 overall: DLLLW (1-1-3 in that run). Doncaster Rovers last 5 overall: DDLWL (1-2-2). Reading season record is 7-4-6 (wins-draws-losses overall), 41% wins, 1.47 pts/game. Doncaster Rovers season record is 3-4-8 (W-D-L overall), 20% wins, 0.87 pts/game. Last-5 form is close (gap +0.02), so the draw at about 4.60 is preferred over forcing a side. Confidence 65%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -4478,13 +4725,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 63,
-              "odds": 4.5,
+              "odds": 4.6,
               "probs": {
                 "home": 0.313,
                 "draw": 0.431,
                 "away": 0.256
               },
-              "reason": "HomeStrong only leans into home advantage when the numbers support it at Reading. Selection: Draw. Reading last 5 overall: DLLLW (1-1-3 in that run). Doncaster Rovers last 5 overall: DDLWL (1-2-2). Reading season record is 7-4-6 (wins-draws-losses overall), 41% wins, 1.47 pts/game. Doncaster Rovers season record is 3-4-8 (W-D-L overall), 20% wins, 0.87 pts/game. Last-5 form is close (gap +0.02), so the draw at about 4.50 is preferred over forcing a side. Confidence 63%.",
+              "reason": "HomeStrong only leans into home advantage when the numbers support it at Reading. Selection: Draw. Reading last 5 overall: DLLLW (1-1-3 in that run). Doncaster Rovers last 5 overall: DDLWL (1-2-2). Reading season record is 7-4-6 (wins-draws-losses overall), 41% wins, 1.47 pts/game. Doncaster Rovers season record is 3-4-8 (W-D-L overall), 20% wins, 0.87 pts/game. Last-5 form is close (gap +0.02), so the draw at about 4.60 is preferred over forcing a side. Confidence 63%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -4493,13 +4740,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 64,
-              "odds": 4.5,
+              "odds": 4.6,
               "probs": {
-                "home": 0.255,
+                "home": 0.256,
                 "draw": 0.454,
                 "away": 0.29
               },
-              "reason": "AwayHunter asks whether Doncaster Rovers travel with enough away-form punch. Selection: Draw. Reading last 5 overall: DLLLW (1-1-3 in that run). Doncaster Rovers last 5 overall: DDLWL (1-2-2). Reading season record is 7-4-6 (wins-draws-losses overall), 41% wins, 1.47 pts/game. Doncaster Rovers season record is 3-4-8 (W-D-L overall), 20% wins, 0.87 pts/game. Last-5 form is close (gap +0.02), so the draw at about 4.50 is preferred over forcing a side. Confidence 64%.",
+              "reason": "AwayHunter asks whether Doncaster Rovers travel with enough away-form punch. Selection: Draw. Reading last 5 overall: DLLLW (1-1-3 in that run). Doncaster Rovers last 5 overall: DDLWL (1-2-2). Reading season record is 7-4-6 (wins-draws-losses overall), 41% wins, 1.47 pts/game. Doncaster Rovers season record is 3-4-8 (W-D-L overall), 20% wins, 0.87 pts/game. Last-5 form is close (gap +0.02), so the draw at about 4.60 is preferred over forcing a side. Confidence 64%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -4508,35 +4755,61 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 67,
-              "odds": 4.5,
+              "odds": 4.6,
               "probs": {
                 "home": 0.25,
                 "draw": 0.512,
                 "away": 0.238
               },
-              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. Reading last 5 overall: DLLLW (1-1-3 in that run). Doncaster Rovers last 5 overall: DDLWL (1-2-2). Reading season record is 7-4-6 (wins-draws-losses overall), 41% wins, 1.47 pts/game. Doncaster Rovers season record is 3-4-8 (W-D-L overall), 20% wins, 0.87 pts/game. Last-5 form is close (gap +0.02), so the draw at about 4.50 is preferred over forcing a side. Confidence 67%.",
+              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. Reading last 5 overall: DLLLW (1-1-3 in that run). Doncaster Rovers last 5 overall: DDLWL (1-2-2). Reading season record is 7-4-6 (wins-draws-losses overall), 41% wins, 1.47 pts/game. Doncaster Rovers season record is 3-4-8 (W-D-L overall), 20% wins, 0.87 pts/game. Last-5 form is close (gap +0.02), so the draw at about 4.60 is preferred over forcing a side. Confidence 67%.",
               "kind": "1x2",
               "stars": 4
             },
             {
               "bot": "GoalsGuru",
-              "pick": "over25_yes",
-              "pick_label": "Goals ~4.5 (Reading 3.2 \u2013 Doncaster Rovers 1.6) \u00b7 O2.5 Yes",
-              "market": "Match goals",
-              "selection": "Yes",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 (87%) \u00b7 \u03bc~4.5",
+              "market": "Total goals",
+              "selection": "Over 2.5",
+              "conf": 87,
               "exp_goals": 4.5,
               "exp_home": 3.2,
               "exp_away": 1.55,
+              "over15_prob": 0.92,
+              "over25_prob": 0.92,
+              "over35_prob": 0.825,
               "over25": "Yes",
-              "over25_pct": 84,
-              "over25_prob": 0.9,
-              "btts": "Yes",
-              "btts_pct": 78,
-              "conf": 84,
+              "over25_pct": 85,
+              "lines": {
+                "over_1.5": {
+                  "p": 0.92,
+                  "conf": 87
+                },
+                "under_1.5": {
+                  "p": 0.08,
+                  "conf": 53
+                },
+                "over_2.5": {
+                  "p": 0.92,
+                  "conf": 87
+                },
+                "under_2.5": {
+                  "p": 0.08,
+                  "conf": 53
+                },
+                "over_3.5": {
+                  "p": 0.825,
+                  "conf": 83
+                },
+                "under_3.5": {
+                  "p": 0.175,
+                  "conf": 57
+                }
+              },
+              "reason": "GoalsGuru is total-goals only (not 1X2, not BTTS). From recent scoring: Reading ~3.2, Doncaster Rovers ~1.6 (combined ~4.5). Model: Over 1.5 92% \u00b7 Over 2.5 92% \u00b7 Over 3.5 82%. Best line: Over 2.5 at 87% confidence. Suggested shape ~3-2.",
+              "kind": "goals",
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru looks only at goals (not 1X2). From recent scoring rates: Reading ~3.2 goals expected, Doncaster Rovers ~1.6 \u2014 combined ~4.5. That points to Over 2.5: Yes (confidence 84%). BTTS lean Yes (78%) using attack form and recent both-teams trends. Suggested goal shape ~3-2 (model, not a fixed scoreline).",
-              "kind": "goals",
               "stars": 0
             }
           ]
@@ -4578,7 +4851,7 @@
           },
           "odds": {
             "home": 2.5,
-            "draw": 3.5,
+            "draw": 3.55,
             "away": 2.9
           },
           "consensus": {
@@ -4594,7 +4867,7 @@
               "AwayHunter",
               "TrendSpotter"
             ],
-            "odds": 3.5,
+            "odds": 3.55,
             "tippable": true
           },
           "bet_builder": {
@@ -4605,14 +4878,9 @@
                 "note": "Consensus 1X2"
               },
               {
-                "market": "Both teams to score",
-                "selection": "Yes",
-                "note": "GoalsGuru lean (78%)"
-              },
-              {
                 "market": "Total goals",
-                "selection": "Over 2.5 (model ~3.5 goals: home 1.9, away 1.6)",
-                "note": "GoalsGuru (81%)"
+                "selection": "Over 1.5",
+                "note": "GoalsGuru 87% \u00b7 \u03bc~3.5 \u00b7 split 1.9-1.6 \u00b7 over 1.5 92% \u00b7 over 2.5 82% \u00b7 over 3.5 49%"
               },
               {
                 "market": "Total corners",
@@ -4822,13 +5090,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 65,
-              "odds": 3.5,
+              "odds": 3.55,
               "probs": {
                 "home": 0.258,
                 "draw": 0.476,
                 "away": 0.267
               },
-              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. Accrington Stanley last 5 overall: DDLWL (1-2-2 in that run). Crewe Alexandra last 5 overall: DDDLW (1-3-1). Accrington Stanley season record is 4-9-4 (wins-draws-losses overall), 24% wins, 1.24 pts/game. Crewe Alexandra season record is 5-9-3 (W-D-L overall), 29% wins, 1.41 pts/game. Last-5 form is close (gap -0.05), so the draw at about 3.50 is preferred over forcing a side. Confidence 65%.",
+              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. Accrington Stanley last 5 overall: DDLWL (1-2-2 in that run). Crewe Alexandra last 5 overall: DDDLW (1-3-1). Accrington Stanley season record is 4-9-4 (wins-draws-losses overall), 24% wins, 1.24 pts/game. Crewe Alexandra season record is 5-9-3 (W-D-L overall), 29% wins, 1.41 pts/game. Last-5 form is close (gap -0.05), so the draw at about 3.55 is preferred over forcing a side. Confidence 65%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -4837,13 +5105,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 62,
-              "odds": 3.5,
+              "odds": 3.55,
               "probs": {
                 "home": 0.315,
                 "draw": 0.413,
                 "away": 0.272
               },
-              "reason": "HomeStrong only leans into home advantage when the numbers support it at Accrington Stanley. Selection: Draw. Accrington Stanley last 5 overall: DDLWL (1-2-2 in that run). Crewe Alexandra last 5 overall: DDDLW (1-3-1). Accrington Stanley season record is 4-9-4 (wins-draws-losses overall), 24% wins, 1.24 pts/game. Crewe Alexandra season record is 5-9-3 (W-D-L overall), 29% wins, 1.41 pts/game. Last-5 form is close (gap -0.05), so the draw at about 3.50 is preferred over forcing a side. Confidence 62%.",
+              "reason": "HomeStrong only leans into home advantage when the numbers support it at Accrington Stanley. Selection: Draw. Accrington Stanley last 5 overall: DDLWL (1-2-2 in that run). Crewe Alexandra last 5 overall: DDDLW (1-3-1). Accrington Stanley season record is 4-9-4 (wins-draws-losses overall), 24% wins, 1.24 pts/game. Crewe Alexandra season record is 5-9-3 (W-D-L overall), 29% wins, 1.41 pts/game. Last-5 form is close (gap -0.05), so the draw at about 3.55 is preferred over forcing a side. Confidence 62%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -4852,13 +5120,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 64,
-              "odds": 3.5,
+              "odds": 3.55,
               "probs": {
                 "home": 0.239,
                 "draw": 0.453,
                 "away": 0.308
               },
-              "reason": "AwayHunter asks whether Crewe Alexandra travel with enough away-form punch. Selection: Draw. Accrington Stanley last 5 overall: DDLWL (1-2-2 in that run). Crewe Alexandra last 5 overall: DDDLW (1-3-1). Accrington Stanley season record is 4-9-4 (wins-draws-losses overall), 24% wins, 1.24 pts/game. Crewe Alexandra season record is 5-9-3 (W-D-L overall), 29% wins, 1.41 pts/game. Last-5 form is close (gap -0.05), so the draw at about 3.50 is preferred over forcing a side. Confidence 64%.",
+              "reason": "AwayHunter asks whether Crewe Alexandra travel with enough away-form punch. Selection: Draw. Accrington Stanley last 5 overall: DDLWL (1-2-2 in that run). Crewe Alexandra last 5 overall: DDDLW (1-3-1). Accrington Stanley season record is 4-9-4 (wins-draws-losses overall), 24% wins, 1.24 pts/game. Crewe Alexandra season record is 5-9-3 (W-D-L overall), 29% wins, 1.41 pts/game. Last-5 form is close (gap -0.05), so the draw at about 3.55 is preferred over forcing a side. Confidence 64%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -4867,35 +5135,61 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 66,
-              "odds": 3.5,
+              "odds": 3.55,
               "probs": {
                 "home": 0.26,
                 "draw": 0.497,
                 "away": 0.244
               },
-              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. Accrington Stanley last 5 overall: DDLWL (1-2-2 in that run). Crewe Alexandra last 5 overall: DDDLW (1-3-1). Accrington Stanley season record is 4-9-4 (wins-draws-losses overall), 24% wins, 1.24 pts/game. Crewe Alexandra season record is 5-9-3 (W-D-L overall), 29% wins, 1.41 pts/game. Last-5 form is close (gap -0.05), so the draw at about 3.50 is preferred over forcing a side. Confidence 66%.",
+              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. Accrington Stanley last 5 overall: DDLWL (1-2-2 in that run). Crewe Alexandra last 5 overall: DDDLW (1-3-1). Accrington Stanley season record is 4-9-4 (wins-draws-losses overall), 24% wins, 1.24 pts/game. Crewe Alexandra season record is 5-9-3 (W-D-L overall), 29% wins, 1.41 pts/game. Last-5 form is close (gap -0.05), so the draw at about 3.55 is preferred over forcing a side. Confidence 66%.",
               "kind": "1x2",
               "stars": 4
             },
             {
               "bot": "GoalsGuru",
-              "pick": "over25_yes",
-              "pick_label": "Goals ~3.5 (Accrington Stanley 1.9 \u2013 Crewe Alexandra 1.6) \u00b7 O2.5 Yes",
-              "market": "Match goals",
-              "selection": "Yes",
-              "exp_goals": 3.45,
+              "pick": "over_1.5",
+              "pick_label": "Over 1.5 (87%) \u00b7 \u03bc~3.5",
+              "market": "Total goals",
+              "selection": "Over 1.5",
+              "conf": 87,
+              "exp_goals": 3.47,
               "exp_home": 1.9,
               "exp_away": 1.55,
+              "over15_prob": 0.92,
+              "over25_prob": 0.819,
+              "over35_prob": 0.49,
               "over25": "Yes",
               "over25_pct": 81,
-              "over25_prob": 0.822,
-              "btts": "Yes",
-              "btts_pct": 78,
-              "conf": 81,
+              "lines": {
+                "over_1.5": {
+                  "p": 0.92,
+                  "conf": 87
+                },
+                "under_1.5": {
+                  "p": 0.08,
+                  "conf": 53
+                },
+                "over_2.5": {
+                  "p": 0.819,
+                  "conf": 83
+                },
+                "under_2.5": {
+                  "p": 0.181,
+                  "conf": 57
+                },
+                "over_3.5": {
+                  "p": 0.49,
+                  "conf": 70
+                },
+                "under_3.5": {
+                  "p": 0.51,
+                  "conf": 70
+                }
+              },
+              "reason": "GoalsGuru is total-goals only (not 1X2, not BTTS). From recent scoring: Accrington Stanley ~1.9, Crewe Alexandra ~1.6 (combined ~3.5). Model: Over 1.5 92% \u00b7 Over 2.5 82% \u00b7 Over 3.5 49%. Best line: Over 1.5 at 87% confidence. Suggested shape ~2-2.",
+              "kind": "goals",
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru looks only at goals (not 1X2). From recent scoring rates: Accrington Stanley ~1.9 goals expected, Crewe Alexandra ~1.6 \u2014 combined ~3.5. That points to Over 2.5: Yes (confidence 81%). BTTS lean Yes (78%) using attack form and recent both-teams trends. Suggested goal shape ~2-2 (model, not a fixed scoreline).",
-              "kind": "goals",
               "stars": 0
             }
           ]
@@ -4953,14 +5247,9 @@
                 "note": "Consensus 1X2"
               },
               {
-                "market": "Both teams to score",
-                "selection": "Yes",
-                "note": "GoalsGuru lean (62%)"
-              },
-              {
                 "market": "Total goals",
-                "selection": "Over 2.5 (model ~3.8 goals: home 0.6, away 3.2)",
-                "note": "GoalsGuru (84%)"
+                "selection": "Over 2.5",
+                "note": "GoalsGuru 85% \u00b7 \u03bc~3.7 \u00b7 split 0.6-3.2 \u00b7 over 1.5 92% \u00b7 over 2.5 87% \u00b7 over 3.5 58%"
               },
               {
                 "market": "Total corners",
@@ -5227,23 +5516,49 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "over25_yes",
-              "pick_label": "Goals ~3.8 (Barnet 0.6 \u2013 Rotherham United 3.2) \u00b7 O2.5 Yes",
-              "market": "Match goals",
-              "selection": "Yes",
-              "exp_goals": 3.75,
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 (85%) \u00b7 \u03bc~3.7",
+              "market": "Total goals",
+              "selection": "Over 2.5",
+              "conf": 85,
+              "exp_goals": 3.7,
               "exp_home": 0.55,
               "exp_away": 3.2,
+              "over15_prob": 0.92,
+              "over25_prob": 0.866,
+              "over35_prob": 0.579,
               "over25": "Yes",
-              "over25_pct": 84,
-              "over25_prob": 0.885,
-              "btts": "Yes",
-              "btts_pct": 62,
-              "conf": 84,
+              "over25_pct": 83,
+              "lines": {
+                "over_1.5": {
+                  "p": 0.92,
+                  "conf": 87
+                },
+                "under_1.5": {
+                  "p": 0.08,
+                  "conf": 53
+                },
+                "over_2.5": {
+                  "p": 0.866,
+                  "conf": 85
+                },
+                "under_2.5": {
+                  "p": 0.134,
+                  "conf": 55
+                },
+                "over_3.5": {
+                  "p": 0.579,
+                  "conf": 73
+                },
+                "under_3.5": {
+                  "p": 0.421,
+                  "conf": 67
+                }
+              },
+              "reason": "GoalsGuru is total-goals only (not 1X2, not BTTS). From recent scoring: Barnet ~0.6, Rotherham United ~3.2 (combined ~3.7). Model: Over 1.5 92% \u00b7 Over 2.5 87% \u00b7 Over 3.5 58%. Best line: Over 2.5 at 85% confidence. Suggested shape ~1-3.",
+              "kind": "goals",
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru looks only at goals (not 1X2). From recent scoring rates: Barnet ~0.6 goals expected, Rotherham United ~3.2 \u2014 combined ~3.8. That points to Over 2.5: Yes (confidence 84%). BTTS lean Yes (62%) using attack form and recent both-teams trends. Suggested goal shape ~1-3 (model, not a fixed scoreline).",
-              "kind": "goals",
               "stars": 0
             }
           ]
@@ -5275,7 +5590,7 @@
           },
           "odds": {
             "home": 2.5,
-            "draw": 3.55,
+            "draw": 3.6,
             "away": 2.9
           },
           "consensus": {
@@ -5291,7 +5606,7 @@
               "AwayHunter",
               "TrendSpotter"
             ],
-            "odds": 3.55,
+            "odds": 3.6,
             "tippable": true
           },
           "bet_builder": {
@@ -5302,14 +5617,9 @@
                 "note": "Consensus 1X2"
               },
               {
-                "market": "Both teams to score",
-                "selection": "Yes",
-                "note": "GoalsGuru lean (78%)"
-              },
-              {
                 "market": "Total goals",
-                "selection": "Over 2.5 (model ~3.6 goals: home 2.1, away 1.6)",
-                "note": "GoalsGuru (83%)"
+                "selection": "Over 1.5",
+                "note": "GoalsGuru 87% \u00b7 \u03bc~3.7 \u00b7 split 2.1-1.6 \u00b7 over 1.5 92% \u00b7 over 2.5 86% \u00b7 over 3.5 56%"
               },
               {
                 "market": "Total corners",
@@ -5519,13 +5829,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 64,
-              "odds": 3.55,
+              "odds": 3.6,
               "probs": {
                 "home": 0.283,
                 "draw": 0.466,
                 "away": 0.251
               },
-              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. Cheltenham Town last 5 overall: WLLLW (2-0-3 in that run). Rochdale last 5 overall: WLLWL (2-0-3). Cheltenham Town season record is 7-3-7 (wins-draws-losses overall), 41% wins, 1.41 pts/game. Rochdale season record is 5-3-9 (W-D-L overall), 29% wins, 1.06 pts/game. Last-5 form is close (gap +0.04), so the draw at about 3.55 is preferred over forcing a side. Confidence 64%.",
+              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. Cheltenham Town last 5 overall: WLLLW (2-0-3 in that run). Rochdale last 5 overall: WLLWL (2-0-3). Cheltenham Town season record is 7-3-7 (wins-draws-losses overall), 41% wins, 1.41 pts/game. Rochdale season record is 5-3-9 (W-D-L overall), 29% wins, 1.06 pts/game. Last-5 form is close (gap +0.04), so the draw at about 3.60 is preferred over forcing a side. Confidence 64%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -5534,13 +5844,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 62,
-              "odds": 3.55,
+              "odds": 3.6,
               "probs": {
                 "home": 0.327,
                 "draw": 0.418,
                 "away": 0.255
               },
-              "reason": "HomeStrong only leans into home advantage when the numbers support it at Cheltenham Town. Selection: Draw. Cheltenham Town last 5 overall: WLLLW (2-0-3 in that run). Rochdale last 5 overall: WLLWL (2-0-3). Cheltenham Town season record is 7-3-7 (wins-draws-losses overall), 41% wins, 1.41 pts/game. Rochdale season record is 5-3-9 (W-D-L overall), 29% wins, 1.06 pts/game. Last-5 form is close (gap +0.04), so the draw at about 3.55 is preferred over forcing a side. Confidence 62%.",
+              "reason": "HomeStrong only leans into home advantage when the numbers support it at Cheltenham Town. Selection: Draw. Cheltenham Town last 5 overall: WLLLW (2-0-3 in that run). Rochdale last 5 overall: WLLWL (2-0-3). Cheltenham Town season record is 7-3-7 (wins-draws-losses overall), 41% wins, 1.41 pts/game. Rochdale season record is 5-3-9 (W-D-L overall), 29% wins, 1.06 pts/game. Last-5 form is close (gap +0.04), so the draw at about 3.60 is preferred over forcing a side. Confidence 62%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -5549,13 +5859,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 63,
-              "odds": 3.55,
+              "odds": 3.6,
               "probs": {
                 "home": 0.266,
                 "draw": 0.438,
                 "away": 0.296
               },
-              "reason": "AwayHunter asks whether Rochdale travel with enough away-form punch. Selection: Draw. Cheltenham Town last 5 overall: WLLLW (2-0-3 in that run). Rochdale last 5 overall: WLLWL (2-0-3). Cheltenham Town season record is 7-3-7 (wins-draws-losses overall), 41% wins, 1.41 pts/game. Rochdale season record is 5-3-9 (W-D-L overall), 29% wins, 1.06 pts/game. Last-5 form is close (gap +0.04), so the draw at about 3.55 is preferred over forcing a side. Confidence 63%.",
+              "reason": "AwayHunter asks whether Rochdale travel with enough away-form punch. Selection: Draw. Cheltenham Town last 5 overall: WLLLW (2-0-3 in that run). Rochdale last 5 overall: WLLWL (2-0-3). Cheltenham Town season record is 7-3-7 (wins-draws-losses overall), 41% wins, 1.41 pts/game. Rochdale season record is 5-3-9 (W-D-L overall), 29% wins, 1.06 pts/game. Last-5 form is close (gap +0.04), so the draw at about 3.60 is preferred over forcing a side. Confidence 63%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -5564,35 +5874,61 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 66,
-              "odds": 3.55,
+              "odds": 3.6,
               "probs": {
                 "home": 0.262,
                 "draw": 0.49,
                 "away": 0.248
               },
-              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. Cheltenham Town last 5 overall: WLLLW (2-0-3 in that run). Rochdale last 5 overall: WLLWL (2-0-3). Cheltenham Town season record is 7-3-7 (wins-draws-losses overall), 41% wins, 1.41 pts/game. Rochdale season record is 5-3-9 (W-D-L overall), 29% wins, 1.06 pts/game. Last-5 form is close (gap +0.04), so the draw at about 3.55 is preferred over forcing a side. Confidence 66%.",
+              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. Cheltenham Town last 5 overall: WLLLW (2-0-3 in that run). Rochdale last 5 overall: WLLWL (2-0-3). Cheltenham Town season record is 7-3-7 (wins-draws-losses overall), 41% wins, 1.41 pts/game. Rochdale season record is 5-3-9 (W-D-L overall), 29% wins, 1.06 pts/game. Last-5 form is close (gap +0.04), so the draw at about 3.60 is preferred over forcing a side. Confidence 66%.",
               "kind": "1x2",
               "stars": 4
             },
             {
               "bot": "GoalsGuru",
-              "pick": "over25_yes",
-              "pick_label": "Goals ~3.7 (Cheltenham Town 2.1 \u2013 Rochdale 1.6) \u00b7 O2.5 Yes",
-              "market": "Match goals",
-              "selection": "Yes",
-              "exp_goals": 3.65,
+              "pick": "over_1.5",
+              "pick_label": "Over 1.5 (87%) \u00b7 \u03bc~3.7",
+              "market": "Total goals",
+              "selection": "Over 1.5",
+              "conf": 87,
+              "exp_goals": 3.66,
               "exp_home": 2.1,
               "exp_away": 1.55,
+              "over15_prob": 0.92,
+              "over25_prob": 0.857,
+              "over35_prob": 0.561,
               "over25": "Yes",
               "over25_pct": 83,
-              "over25_prob": 0.866,
-              "btts": "Yes",
-              "btts_pct": 78,
-              "conf": 83,
+              "lines": {
+                "over_1.5": {
+                  "p": 0.92,
+                  "conf": 87
+                },
+                "under_1.5": {
+                  "p": 0.08,
+                  "conf": 53
+                },
+                "over_2.5": {
+                  "p": 0.857,
+                  "conf": 84
+                },
+                "under_2.5": {
+                  "p": 0.143,
+                  "conf": 56
+                },
+                "over_3.5": {
+                  "p": 0.561,
+                  "conf": 72
+                },
+                "under_3.5": {
+                  "p": 0.439,
+                  "conf": 68
+                }
+              },
+              "reason": "GoalsGuru is total-goals only (not 1X2, not BTTS). From recent scoring: Cheltenham Town ~2.1, Rochdale ~1.6 (combined ~3.7). Model: Over 1.5 92% \u00b7 Over 2.5 86% \u00b7 Over 3.5 56%. Best line: Over 1.5 at 87% confidence. Suggested shape ~2-2.",
+              "kind": "goals",
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru looks only at goals (not 1X2). From recent scoring rates: Cheltenham Town ~2.1 goals expected, Rochdale ~1.6 \u2014 combined ~3.7. That points to Over 2.5: Yes (confidence 83%). BTTS lean Yes (78%) using attack form and recent both-teams trends. Suggested goal shape ~2-2 (model, not a fixed scoreline).",
-              "kind": "goals",
               "stars": 0
             }
           ]
@@ -5651,14 +5987,9 @@
                 "note": "Consensus 1X2"
               },
               {
-                "market": "Both teams to score",
-                "selection": "No",
-                "note": "GoalsGuru lean (78%)"
-              },
-              {
                 "market": "Total goals",
-                "selection": "Under 2.5 (model ~1.4 goals: home 1.1, away 0.3)",
-                "note": "GoalsGuru (82%)"
+                "selection": "Under 3.5",
+                "note": "GoalsGuru 87% \u00b7 \u03bc~1.4 \u00b7 split 1.1-0.2 \u00b7 over 1.5 44% \u00b7 over 2.5 14% \u00b7 over 3.5 8%"
               },
               {
                 "market": "Total corners",
@@ -5899,7 +6230,7 @@
               "odds": 2.5,
               "probs": {
                 "home": 0.398,
-                "draw": 0.295,
+                "draw": 0.294,
                 "away": 0.308
               },
               "reason": "AwayHunter asks whether Exeter City travel with enough away-form punch. Selection: Chesterfield win. Chesterfield last 5 overall: DWWWW (4-1-0 in that run, unbeaten). Exeter City last 5 overall: DDWWL (2-2-1). Chesterfield season record is 8-4-5 (wins-draws-losses overall), 47% wins, 1.65 pts/game. Exeter City season record is 6-6-5 (W-D-L overall), 35% wins, 1.41 pts/game. Recent form edges toward Chesterfield in League Two (price about 2.50). Confidence 61%.",
@@ -5923,23 +6254,49 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "over25_no",
-              "pick_label": "Goals ~1.4 (Chesterfield 1.1 \u2013 Exeter City 0.3) \u00b7 O2.5 No",
-              "market": "Match goals",
-              "selection": "No",
-              "exp_goals": 1.4,
+              "pick": "under_3.5",
+              "pick_label": "Under 3.5 (87%) \u00b7 \u03bc~1.4",
+              "market": "Total goals",
+              "selection": "Under 3.5",
+              "conf": 87,
+              "exp_goals": 1.35,
               "exp_home": 1.1,
-              "exp_away": 0.3,
+              "exp_away": 0.25,
+              "over15_prob": 0.443,
+              "over25_prob": 0.144,
+              "over35_prob": 0.08,
               "over25": "No",
-              "over25_pct": 82,
-              "over25_prob": 0.15,
-              "btts": "No",
-              "btts_pct": 78,
-              "conf": 82,
+              "over25_pct": 83,
+              "lines": {
+                "over_1.5": {
+                  "p": 0.443,
+                  "conf": 68
+                },
+                "under_1.5": {
+                  "p": 0.557,
+                  "conf": 72
+                },
+                "over_2.5": {
+                  "p": 0.144,
+                  "conf": 56
+                },
+                "under_2.5": {
+                  "p": 0.856,
+                  "conf": 84
+                },
+                "over_3.5": {
+                  "p": 0.08,
+                  "conf": 53
+                },
+                "under_3.5": {
+                  "p": 0.92,
+                  "conf": 87
+                }
+              },
+              "reason": "GoalsGuru is total-goals only (not 1X2, not BTTS). From recent scoring: Chesterfield ~1.1, Exeter City ~0.2 (combined ~1.4). Model: Over 1.5 44% \u00b7 Over 2.5 14% \u00b7 Over 3.5 8%. Best line: Under 3.5 at 87% confidence. Suggested shape ~1-0.",
+              "kind": "goals",
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru looks only at goals (not 1X2). From recent scoring rates: Chesterfield ~1.1 goals expected, Exeter City ~0.3 \u2014 combined ~1.4. That points to Over 2.5: No (confidence 82%). BTTS lean No (78%) using attack form and recent both-teams trends. Suggested goal shape ~1-0 (model, not a fixed scoreline).",
-              "kind": "goals",
               "stars": 0
             }
           ]
@@ -5971,7 +6328,7 @@
           },
           "odds": {
             "home": 2.5,
-            "draw": 3.45,
+            "draw": 3.5,
             "away": 2.9
           },
           "consensus": {
@@ -5998,14 +6355,9 @@
                 "note": "Consensus 1X2"
               },
               {
-                "market": "Both teams to score",
-                "selection": "No",
-                "note": "GoalsGuru lean (62%)"
-              },
-              {
                 "market": "Total goals",
-                "selection": "Over 2.5 (model ~2.5 goals: home 0.9, away 1.6)",
-                "note": "GoalsGuru (69%)"
+                "selection": "Over 1.5",
+                "note": "GoalsGuru 83% \u00b7 \u03bc~2.5 \u00b7 split 0.9-1.6 \u00b7 over 1.5 83% \u00b7 over 2.5 51% \u00b7 over 3.5 18%"
               },
               {
                 "market": "Total corners",
@@ -6019,11 +6371,11 @@
               },
               {
                 "market": "Scoreline",
-                "selection": "0-3",
+                "selection": "1-2",
                 "note": "Model scoreline"
               }
             ],
-            "scoreline": "0-3",
+            "scoreline": "1-2",
             "safer": "Port Vale win or draw (X2)",
             "note": "Scoreline & totals aligned with GoalsGuru Over 2.5 when available. Corners/cards are proxies. Not betting advice."
           },
@@ -6216,7 +6568,7 @@
               "odds": 2.9,
               "probs": {
                 "home": 0.276,
-                "draw": 0.268,
+                "draw": 0.267,
                 "away": 0.457
               },
               "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Port Vale win. Crawley Town last 5 overall: DDWLL (1-2-2 in that run). Port Vale last 5 overall: WDLWW (3-1-1). Crawley Town season record is 3-5-7 (wins-draws-losses overall), 20% wins, 0.93 pts/game. Port Vale season record is 6-4-6 (W-D-L overall), 38% wins, 1.38 pts/game. Recent form edges toward Port Vale away from home (price about 2.90). Confidence 64%.",
@@ -6270,23 +6622,49 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "over25_yes",
-              "pick_label": "Goals ~2.6 (Crawley Town 0.9 \u2013 Port Vale 1.7) \u00b7 O2.5 Yes",
-              "market": "Match goals",
-              "selection": "Yes",
-              "exp_goals": 2.55,
+              "pick": "over_1.5",
+              "pick_label": "Over 1.5 (83%) \u00b7 \u03bc~2.5",
+              "market": "Total goals",
+              "selection": "Over 1.5",
+              "conf": 83,
+              "exp_goals": 2.52,
               "exp_home": 0.9,
               "exp_away": 1.65,
+              "over15_prob": 0.83,
+              "over25_prob": 0.508,
+              "over35_prob": 0.18,
               "over25": "Yes",
               "over25_pct": 69,
-              "over25_prob": 0.5,
-              "btts": "No",
-              "btts_pct": 62,
-              "conf": 69,
+              "lines": {
+                "over_1.5": {
+                  "p": 0.83,
+                  "conf": 83
+                },
+                "under_1.5": {
+                  "p": 0.17,
+                  "conf": 57
+                },
+                "over_2.5": {
+                  "p": 0.508,
+                  "conf": 70
+                },
+                "under_2.5": {
+                  "p": 0.492,
+                  "conf": 70
+                },
+                "over_3.5": {
+                  "p": 0.18,
+                  "conf": 57
+                },
+                "under_3.5": {
+                  "p": 0.82,
+                  "conf": 83
+                }
+              },
+              "reason": "GoalsGuru is total-goals only (not 1X2, not BTTS). From recent scoring: Crawley Town ~0.9, Port Vale ~1.7 (combined ~2.5). Model: Over 1.5 83% \u00b7 Over 2.5 51% \u00b7 Over 3.5 18%. Best line: Over 1.5 at 83% confidence. Suggested shape ~1-2.",
+              "kind": "goals",
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru looks only at goals (not 1X2). From recent scoring rates: Crawley Town ~0.9 goals expected, Port Vale ~1.7 \u2014 combined ~2.6. That points to Over 2.5: Yes (confidence 69%). BTTS lean No (62%) using attack form and recent both-teams trends. Suggested goal shape ~1-2 (model, not a fixed scoreline).",
-              "kind": "goals",
               "stars": 0
             }
           ]
@@ -6318,7 +6696,7 @@
           },
           "odds": {
             "home": 2.5,
-            "draw": 3.6,
+            "draw": 3.65,
             "away": 2.9
           },
           "consensus": {
@@ -6345,14 +6723,9 @@
                 "note": "Consensus 1X2"
               },
               {
-                "market": "Both teams to score",
-                "selection": "No",
-                "note": "GoalsGuru lean (62%)"
-              },
-              {
                 "market": "Total goals",
-                "selection": "Under 2.5 (model ~2.5 goals: home 2.0, away 0.5)",
-                "note": "GoalsGuru (71%)"
+                "selection": "Under 3.5",
+                "note": "GoalsGuru 84% \u00b7 \u03bc~2.4 \u00b7 split 2.0-0.5 \u00b7 over 1.5 81% \u00b7 over 2.5 48% \u00b7 over 3.5 16%"
               },
               {
                 "market": "Total corners",
@@ -6564,7 +6937,7 @@
               "probs": {
                 "home": 0.481,
                 "draw": 0.266,
-                "away": 0.252
+                "away": 0.253
               },
               "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Gillingham win. Gillingham last 5 overall: WDLWL (2-1-2 in that run). Swindon Town last 5 overall: DLLLL (0-1-4). Gillingham season record is 6-6-5 (wins-draws-losses overall), 35% wins, 1.41 pts/game. Swindon Town season record is 5-4-8 (W-D-L overall), 29% wins, 1.12 pts/game. Recent form edges toward Gillingham in League Two (price about 2.50). Confidence 65%.",
               "kind": "1x2",
@@ -6609,7 +6982,7 @@
               "probs": {
                 "home": 0.454,
                 "draw": 0.299,
-                "away": 0.248
+                "away": 0.247
               },
               "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Gillingham win. Gillingham last 5 overall: WDLWL (2-1-2 in that run). Swindon Town last 5 overall: DLLLL (0-1-4). Gillingham season record is 6-6-5 (wins-draws-losses overall), 35% wins, 1.41 pts/game. Swindon Town season record is 5-4-8 (W-D-L overall), 29% wins, 1.12 pts/game. Recent form edges toward Gillingham in League Two (price about 2.50). Confidence 64%.",
               "kind": "1x2",
@@ -6617,23 +6990,49 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "over25_no",
-              "pick_label": "Goals ~2.5 (Gillingham 2.0 \u2013 Swindon Town 0.5) \u00b7 O2.5 No",
-              "market": "Match goals",
-              "selection": "No",
-              "exp_goals": 2.45,
+              "pick": "under_3.5",
+              "pick_label": "Under 3.5 (84%) \u00b7 \u03bc~2.4",
+              "market": "Total goals",
+              "selection": "Under 3.5",
+              "conf": 84,
+              "exp_goals": 2.44,
               "exp_home": 2.0,
               "exp_away": 0.45,
+              "over15_prob": 0.81,
+              "over25_prob": 0.475,
+              "over35_prob": 0.161,
               "over25": "No",
-              "over25_pct": 71,
-              "over25_prob": 0.458,
-              "btts": "No",
-              "btts_pct": 62,
-              "conf": 71,
+              "over25_pct": 70,
+              "lines": {
+                "over_1.5": {
+                  "p": 0.81,
+                  "conf": 82
+                },
+                "under_1.5": {
+                  "p": 0.19,
+                  "conf": 58
+                },
+                "over_2.5": {
+                  "p": 0.475,
+                  "conf": 69
+                },
+                "under_2.5": {
+                  "p": 0.525,
+                  "conf": 71
+                },
+                "over_3.5": {
+                  "p": 0.161,
+                  "conf": 56
+                },
+                "under_3.5": {
+                  "p": 0.839,
+                  "conf": 84
+                }
+              },
+              "reason": "GoalsGuru is total-goals only (not 1X2, not BTTS). From recent scoring: Gillingham ~2.0, Swindon Town ~0.5 (combined ~2.4). Model: Over 1.5 81% \u00b7 Over 2.5 48% \u00b7 Over 3.5 16%. Best line: Under 3.5 at 84% confidence. Suggested shape ~2-0.",
+              "kind": "goals",
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru looks only at goals (not 1X2). From recent scoring rates: Gillingham ~2.0 goals expected, Swindon Town ~0.5 \u2014 combined ~2.5. That points to Over 2.5: No (confidence 71%). BTTS lean No (62%) using attack form and recent both-teams trends. Suggested goal shape ~2-0 (model, not a fixed scoreline).",
-              "kind": "goals",
               "stars": 0
             }
           ]
@@ -6665,7 +7064,7 @@
           },
           "odds": {
             "home": 2.5,
-            "draw": 4.2,
+            "draw": 4.3,
             "away": 2.9
           },
           "consensus": {
@@ -6681,7 +7080,7 @@
               "AwayHunter",
               "TrendSpotter"
             ],
-            "odds": 4.2,
+            "odds": 4.3,
             "tippable": true
           },
           "bet_builder": {
@@ -6692,14 +7091,9 @@
                 "note": "Consensus 1X2"
               },
               {
-                "market": "Both teams to score",
-                "selection": "Yes",
-                "note": "GoalsGuru lean (78%)"
-              },
-              {
                 "market": "Total goals",
-                "selection": "Over 2.5 (model ~4.1 goals: home 2.1, away 2.0)",
-                "note": "GoalsGuru (84%)"
+                "selection": "Over 2.5",
+                "note": "GoalsGuru 87% \u00b7 \u03bc~4.1 \u00b7 split 2.1-2.0 \u00b7 over 1.5 92% \u00b7 over 2.5 92% \u00b7 over 3.5 73%"
               },
               {
                 "market": "Total corners",
@@ -6909,13 +7303,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 64,
-              "odds": 4.2,
+              "odds": 4.3,
               "probs": {
                 "home": 0.283,
                 "draw": 0.46,
                 "away": 0.257
               },
-              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. Grimsby Town last 5 overall: DDWLW (2-2-1 in that run). Colchester United last 5 overall: DLWWW (3-1-1). Grimsby Town season record is 7-6-4 (wins-draws-losses overall), 41% wins, 1.59 pts/game. Colchester United season record is 4-6-6 (W-D-L overall), 25% wins, 1.12 pts/game. Last-5 form is close (gap +0.04), so the draw at about 4.20 is preferred over forcing a side. Confidence 64%.",
+              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. Grimsby Town last 5 overall: DDWLW (2-2-1 in that run). Colchester United last 5 overall: DLWWW (3-1-1). Grimsby Town season record is 7-6-4 (wins-draws-losses overall), 41% wins, 1.59 pts/game. Colchester United season record is 4-6-6 (W-D-L overall), 25% wins, 1.12 pts/game. Last-5 form is close (gap +0.04), so the draw at about 4.30 is preferred over forcing a side. Confidence 64%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -6924,13 +7318,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 61,
-              "odds": 4.2,
+              "odds": 4.3,
               "probs": {
                 "home": 0.343,
-                "draw": 0.399,
+                "draw": 0.398,
                 "away": 0.259
               },
-              "reason": "HomeStrong only leans into home advantage when the numbers support it at Grimsby Town. Selection: Draw. Grimsby Town last 5 overall: DDWLW (2-2-1 in that run). Colchester United last 5 overall: DLWWW (3-1-1). Grimsby Town season record is 7-6-4 (wins-draws-losses overall), 41% wins, 1.59 pts/game. Colchester United season record is 4-6-6 (W-D-L overall), 25% wins, 1.12 pts/game. Last-5 form is close (gap +0.04), so the draw at about 4.20 is preferred over forcing a side. Confidence 61%.",
+              "reason": "HomeStrong only leans into home advantage when the numbers support it at Grimsby Town. Selection: Draw. Grimsby Town last 5 overall: DDWLW (2-2-1 in that run). Colchester United last 5 overall: DLWWW (3-1-1). Grimsby Town season record is 7-6-4 (wins-draws-losses overall), 41% wins, 1.59 pts/game. Colchester United season record is 4-6-6 (W-D-L overall), 25% wins, 1.12 pts/game. Last-5 form is close (gap +0.04), so the draw at about 4.30 is preferred over forcing a side. Confidence 61%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -6939,13 +7333,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 63,
-              "odds": 4.2,
+              "odds": 4.3,
               "probs": {
                 "home": 0.269,
                 "draw": 0.435,
                 "away": 0.296
               },
-              "reason": "AwayHunter asks whether Colchester United travel with enough away-form punch. Selection: Draw. Grimsby Town last 5 overall: DDWLW (2-2-1 in that run). Colchester United last 5 overall: DLWWW (3-1-1). Grimsby Town season record is 7-6-4 (wins-draws-losses overall), 41% wins, 1.59 pts/game. Colchester United season record is 4-6-6 (W-D-L overall), 25% wins, 1.12 pts/game. Last-5 form is close (gap +0.04), so the draw at about 4.20 is preferred over forcing a side. Confidence 63%.",
+              "reason": "AwayHunter asks whether Colchester United travel with enough away-form punch. Selection: Draw. Grimsby Town last 5 overall: DDWLW (2-2-1 in that run). Colchester United last 5 overall: DLWWW (3-1-1). Grimsby Town season record is 7-6-4 (wins-draws-losses overall), 41% wins, 1.59 pts/game. Colchester United season record is 4-6-6 (W-D-L overall), 25% wins, 1.12 pts/game. Last-5 form is close (gap +0.04), so the draw at about 4.30 is preferred over forcing a side. Confidence 63%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -6954,35 +7348,61 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 65,
-              "odds": 4.2,
+              "odds": 4.3,
               "probs": {
                 "home": 0.271,
                 "draw": 0.488,
-                "away": 0.241
+                "away": 0.24
               },
-              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. Grimsby Town last 5 overall: DDWLW (2-2-1 in that run). Colchester United last 5 overall: DLWWW (3-1-1). Grimsby Town season record is 7-6-4 (wins-draws-losses overall), 41% wins, 1.59 pts/game. Colchester United season record is 4-6-6 (W-D-L overall), 25% wins, 1.12 pts/game. Last-5 form is close (gap +0.04), so the draw at about 4.20 is preferred over forcing a side. Confidence 65%.",
+              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. Grimsby Town last 5 overall: DDWLW (2-2-1 in that run). Colchester United last 5 overall: DLWWW (3-1-1). Grimsby Town season record is 7-6-4 (wins-draws-losses overall), 41% wins, 1.59 pts/game. Colchester United season record is 4-6-6 (W-D-L overall), 25% wins, 1.12 pts/game. Last-5 form is close (gap +0.04), so the draw at about 4.30 is preferred over forcing a side. Confidence 65%.",
               "kind": "1x2",
               "stars": 4
             },
             {
               "bot": "GoalsGuru",
-              "pick": "over25_yes",
-              "pick_label": "Goals ~4.1 (Grimsby Town 2.1 \u2013 Colchester United 2.0) \u00b7 O2.5 Yes",
-              "market": "Match goals",
-              "selection": "Yes",
-              "exp_goals": 4.1,
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 (87%) \u00b7 \u03bc~4.1",
+              "market": "Total goals",
+              "selection": "Over 2.5",
+              "conf": 87,
+              "exp_goals": 4.14,
               "exp_home": 2.1,
               "exp_away": 2.0,
+              "over15_prob": 0.92,
+              "over25_prob": 0.92,
+              "over35_prob": 0.728,
               "over25": "Yes",
-              "over25_pct": 84,
-              "over25_prob": 0.9,
-              "btts": "Yes",
-              "btts_pct": 78,
-              "conf": 84,
+              "over25_pct": 85,
+              "lines": {
+                "over_1.5": {
+                  "p": 0.92,
+                  "conf": 87
+                },
+                "under_1.5": {
+                  "p": 0.08,
+                  "conf": 53
+                },
+                "over_2.5": {
+                  "p": 0.92,
+                  "conf": 87
+                },
+                "under_2.5": {
+                  "p": 0.08,
+                  "conf": 53
+                },
+                "over_3.5": {
+                  "p": 0.728,
+                  "conf": 79
+                },
+                "under_3.5": {
+                  "p": 0.272,
+                  "conf": 61
+                }
+              },
+              "reason": "GoalsGuru is total-goals only (not 1X2, not BTTS). From recent scoring: Grimsby Town ~2.1, Colchester United ~2.0 (combined ~4.1). Model: Over 1.5 92% \u00b7 Over 2.5 92% \u00b7 Over 3.5 73%. Best line: Over 2.5 at 87% confidence. Suggested shape ~2-2.",
+              "kind": "goals",
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru looks only at goals (not 1X2). From recent scoring rates: Grimsby Town ~2.1 goals expected, Colchester United ~2.0 \u2014 combined ~4.1. That points to Over 2.5: Yes (confidence 84%). BTTS lean Yes (78%) using attack form and recent both-teams trends. Suggested goal shape ~2-2 (model, not a fixed scoreline).",
-              "kind": "goals",
               "stars": 0
             }
           ]
@@ -7014,7 +7434,7 @@
           },
           "odds": {
             "home": 2.5,
-            "draw": 3.55,
+            "draw": 3.6,
             "away": 2.9
           },
           "consensus": {
@@ -7030,7 +7450,7 @@
               "AwayHunter",
               "TrendSpotter"
             ],
-            "odds": 3.55,
+            "odds": 3.6,
             "tippable": true
           },
           "bet_builder": {
@@ -7041,14 +7461,9 @@
                 "note": "Consensus 1X2"
               },
               {
-                "market": "Both teams to score",
-                "selection": "Yes",
-                "note": "GoalsGuru lean (62%)"
-              },
-              {
                 "market": "Total goals",
-                "selection": "Over 2.5 (model ~4.1 goals: home 1.1, away 3.0)",
-                "note": "GoalsGuru (84%)"
+                "selection": "Over 2.5",
+                "note": "GoalsGuru 87% \u00b7 \u03bc~4.1 \u00b7 split 1.1-3.0 \u00b7 over 1.5 92% \u00b7 over 2.5 92% \u00b7 over 3.5 72%"
               },
               {
                 "market": "Total corners",
@@ -7258,13 +7673,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 61,
-              "odds": 3.55,
+              "odds": 3.6,
               "probs": {
                 "home": 0.304,
                 "draw": 0.388,
                 "away": 0.308
               },
-              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. Newport County last 5 overall: LWDWL (2-1-2 in that run). Walsall last 5 overall: WDLLW (2-1-2). Newport County season record is 5-7-5 (wins-draws-losses overall), 29% wins, 1.29 pts/game. Walsall season record is 6-8-1 (W-D-L overall), 40% wins, 1.73 pts/game. Last-5 form is close (gap -0.08), so the draw at about 3.55 is preferred over forcing a side. Confidence 61%.",
+              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. Newport County last 5 overall: LWDWL (2-1-2 in that run). Walsall last 5 overall: WDLLW (2-1-2). Newport County season record is 5-7-5 (wins-draws-losses overall), 29% wins, 1.29 pts/game. Walsall season record is 6-8-1 (W-D-L overall), 40% wins, 1.73 pts/game. Last-5 form is close (gap -0.08), so the draw at about 3.60 is preferred over forcing a side. Confidence 61%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -7273,13 +7688,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 61,
-              "odds": 3.55,
+              "odds": 3.6,
               "probs": {
                 "home": 0.291,
                 "draw": 0.395,
                 "away": 0.315
               },
-              "reason": "HomeStrong only leans into home advantage when the numbers support it at Newport County. Selection: Draw. Newport County last 5 overall: LWDWL (2-1-2 in that run). Walsall last 5 overall: WDLLW (2-1-2). Newport County season record is 5-7-5 (wins-draws-losses overall), 29% wins, 1.29 pts/game. Walsall season record is 6-8-1 (W-D-L overall), 40% wins, 1.73 pts/game. Last-5 form is close (gap -0.08), so the draw at about 3.55 is preferred over forcing a side. Confidence 61%.",
+              "reason": "HomeStrong only leans into home advantage when the numbers support it at Newport County. Selection: Draw. Newport County last 5 overall: LWDWL (2-1-2 in that run). Walsall last 5 overall: WDLLW (2-1-2). Newport County season record is 5-7-5 (wins-draws-losses overall), 29% wins, 1.29 pts/game. Walsall season record is 6-8-1 (W-D-L overall), 40% wins, 1.73 pts/game. Last-5 form is close (gap -0.08), so the draw at about 3.60 is preferred over forcing a side. Confidence 61%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -7288,13 +7703,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 61,
-              "odds": 3.55,
+              "odds": 3.6,
               "probs": {
                 "home": 0.268,
                 "draw": 0.39,
                 "away": 0.342
               },
-              "reason": "AwayHunter asks whether Walsall travel with enough away-form punch. Selection: Draw. Newport County last 5 overall: LWDWL (2-1-2 in that run). Walsall last 5 overall: WDLLW (2-1-2). Newport County season record is 5-7-5 (wins-draws-losses overall), 29% wins, 1.29 pts/game. Walsall season record is 6-8-1 (W-D-L overall), 40% wins, 1.73 pts/game. Last-5 form is close (gap -0.08), so the draw at about 3.55 is preferred over forcing a side. Confidence 61%.",
+              "reason": "AwayHunter asks whether Walsall travel with enough away-form punch. Selection: Draw. Newport County last 5 overall: LWDWL (2-1-2 in that run). Walsall last 5 overall: WDLLW (2-1-2). Newport County season record is 5-7-5 (wins-draws-losses overall), 29% wins, 1.29 pts/game. Walsall season record is 6-8-1 (W-D-L overall), 40% wins, 1.73 pts/game. Last-5 form is close (gap -0.08), so the draw at about 3.60 is preferred over forcing a side. Confidence 61%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -7303,35 +7718,61 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 62,
-              "odds": 3.55,
+              "odds": 3.6,
               "probs": {
                 "home": 0.294,
-                "draw": 0.409,
+                "draw": 0.41,
                 "away": 0.297
               },
-              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. Newport County last 5 overall: LWDWL (2-1-2 in that run). Walsall last 5 overall: WDLLW (2-1-2). Newport County season record is 5-7-5 (wins-draws-losses overall), 29% wins, 1.29 pts/game. Walsall season record is 6-8-1 (W-D-L overall), 40% wins, 1.73 pts/game. Last-5 form is close (gap -0.08), so the draw at about 3.55 is preferred over forcing a side. Confidence 62%.",
+              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. Newport County last 5 overall: LWDWL (2-1-2 in that run). Walsall last 5 overall: WDLLW (2-1-2). Newport County season record is 5-7-5 (wins-draws-losses overall), 29% wins, 1.29 pts/game. Walsall season record is 6-8-1 (W-D-L overall), 40% wins, 1.73 pts/game. Last-5 form is close (gap -0.08), so the draw at about 3.60 is preferred over forcing a side. Confidence 62%.",
               "kind": "1x2",
               "stars": 4
             },
             {
               "bot": "GoalsGuru",
-              "pick": "over25_yes",
-              "pick_label": "Goals ~4.1 (Newport County 1.1 \u2013 Walsall 3.0) \u00b7 O2.5 Yes",
-              "market": "Match goals",
-              "selection": "Yes",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 (87%) \u00b7 \u03bc~4.1",
+              "market": "Total goals",
+              "selection": "Over 2.5",
+              "conf": 87,
               "exp_goals": 4.1,
               "exp_home": 1.1,
               "exp_away": 3.0,
+              "over15_prob": 0.92,
+              "over25_prob": 0.92,
+              "over35_prob": 0.716,
               "over25": "Yes",
-              "over25_pct": 84,
-              "over25_prob": 0.9,
-              "btts": "Yes",
-              "btts_pct": 62,
-              "conf": 84,
+              "over25_pct": 85,
+              "lines": {
+                "over_1.5": {
+                  "p": 0.92,
+                  "conf": 87
+                },
+                "under_1.5": {
+                  "p": 0.08,
+                  "conf": 53
+                },
+                "over_2.5": {
+                  "p": 0.92,
+                  "conf": 87
+                },
+                "under_2.5": {
+                  "p": 0.08,
+                  "conf": 53
+                },
+                "over_3.5": {
+                  "p": 0.716,
+                  "conf": 79
+                },
+                "under_3.5": {
+                  "p": 0.284,
+                  "conf": 61
+                }
+              },
+              "reason": "GoalsGuru is total-goals only (not 1X2, not BTTS). From recent scoring: Newport County ~1.1, Walsall ~3.0 (combined ~4.1). Model: Over 1.5 92% \u00b7 Over 2.5 92% \u00b7 Over 3.5 72%. Best line: Over 2.5 at 87% confidence. Suggested shape ~1-3.",
+              "kind": "goals",
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru looks only at goals (not 1X2). From recent scoring rates: Newport County ~1.1 goals expected, Walsall ~3.0 \u2014 combined ~4.1. That points to Over 2.5: Yes (confidence 84%). BTTS lean Yes (62%) using attack form and recent both-teams trends. Suggested goal shape ~1-3 (model, not a fixed scoreline).",
-              "kind": "goals",
               "stars": 0
             }
           ]
@@ -7363,7 +7804,7 @@
           },
           "odds": {
             "home": 2.5,
-            "draw": 3.25,
+            "draw": 3.3,
             "away": 2.9
           },
           "consensus": {
@@ -7390,14 +7831,9 @@
                 "note": "Consensus 1X2"
               },
               {
-                "market": "Both teams to score",
-                "selection": "No",
-                "note": "GoalsGuru lean (62%)"
-              },
-              {
                 "market": "Total goals",
-                "selection": "Over 2.5 (model ~2.6 goals: home 0.5, away 2.2)",
-                "note": "GoalsGuru (70%)"
+                "selection": "Over 1.5",
+                "note": "GoalsGuru 84% \u00b7 \u03bc~2.7 \u00b7 split 0.5-2.2 \u00b7 over 1.5 86% \u00b7 over 2.5 56% \u00b7 over 3.5 21%"
               },
               {
                 "market": "Total corners",
@@ -7411,11 +7847,11 @@
               },
               {
                 "market": "Scoreline",
-                "selection": "0-3",
+                "selection": "1-2",
                 "note": "Model scoreline"
               }
             ],
-            "scoreline": "0-3",
+            "scoreline": "1-2",
             "safer": "Fleetwood Town win or draw (X2)",
             "note": "Scoreline & totals aligned with GoalsGuru Over 2.5 when available. Corners/cards are proxies. Not betting advice."
           },
@@ -7669,7 +8105,7 @@
               "odds": 2.9,
               "probs": {
                 "home": 0.269,
-                "draw": 0.3,
+                "draw": 0.301,
                 "away": 0.431
               },
               "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Fleetwood Town win. Northampton Town last 5 overall: LDWDL (1-2-2 in that run). Fleetwood Town last 5 overall: DW (1-1-0, unbeaten). Northampton Town season record is 4-7-6 (wins-draws-losses overall), 24% wins, 1.12 pts/game. Fleetwood Town season record is 5-6-6 (W-D-L overall), 29% wins, 1.24 pts/game. Recent form edges toward Fleetwood Town away from home (price about 2.90). Confidence 63%.",
@@ -7678,23 +8114,49 @@
             },
             {
               "bot": "GoalsGuru",
-              "pick": "over25_yes",
-              "pick_label": "Goals ~2.6 (Northampton Town 0.5 \u2013 Fleetwood Town 2.2) \u00b7 O2.5 Yes",
-              "market": "Match goals",
-              "selection": "Yes",
-              "exp_goals": 2.63,
+              "pick": "over_1.5",
+              "pick_label": "Over 1.5 (84%) \u00b7 \u03bc~2.7",
+              "market": "Total goals",
+              "selection": "Over 1.5",
+              "conf": 84,
+              "exp_goals": 2.66,
               "exp_home": 0.45,
               "exp_away": 2.18,
+              "over15_prob": 0.857,
+              "over25_prob": 0.56,
+              "over35_prob": 0.213,
               "over25": "Yes",
-              "over25_pct": 70,
-              "over25_prob": 0.532,
-              "btts": "No",
-              "btts_pct": 62,
-              "conf": 70,
+              "over25_pct": 71,
+              "lines": {
+                "over_1.5": {
+                  "p": 0.857,
+                  "conf": 84
+                },
+                "under_1.5": {
+                  "p": 0.143,
+                  "conf": 56
+                },
+                "over_2.5": {
+                  "p": 0.56,
+                  "conf": 72
+                },
+                "under_2.5": {
+                  "p": 0.44,
+                  "conf": 68
+                },
+                "over_3.5": {
+                  "p": 0.213,
+                  "conf": 59
+                },
+                "under_3.5": {
+                  "p": 0.787,
+                  "conf": 81
+                }
+              },
+              "reason": "GoalsGuru is total-goals only (not 1X2, not BTTS). From recent scoring: Northampton Town ~0.5, Fleetwood Town ~2.2 (combined ~2.7). Model: Over 1.5 86% \u00b7 Over 2.5 56% \u00b7 Over 3.5 21%. Best line: Over 1.5 at 84% confidence. Suggested shape ~0-2.",
+              "kind": "goals",
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru looks only at goals (not 1X2). From recent scoring rates: Northampton Town ~0.5 goals expected, Fleetwood Town ~2.2 \u2014 combined ~2.6. That points to Over 2.5: Yes (confidence 70%). BTTS lean No (62%) using attack form and recent both-teams trends. Suggested goal shape ~0-2 (model, not a fixed scoreline).",
-              "kind": "goals",
               "stars": 0
             }
           ]
@@ -7726,14 +8188,14 @@
           },
           "odds": {
             "home": 2.5,
-            "draw": 3.45,
+            "draw": 3.5,
             "away": 2.9
           },
           "consensus": {
-            "pick": "draw",
-            "pick_label": "Draw",
+            "pick": "away",
+            "pick_label": "Bristol Rovers win",
             "bot_count": 4,
-            "avg_conf": 65.8,
+            "avg_conf": 62.8,
             "strength": "strong",
             "odds_est": false,
             "bots": [
@@ -7742,25 +8204,20 @@
               "AwayHunter",
               "TrendSpotter"
             ],
-            "odds": 3.45,
+            "odds": 2.9,
             "tippable": true
           },
           "bet_builder": {
             "legs": [
               {
                 "market": "Match result",
-                "selection": "Draw",
+                "selection": "Bristol Rovers to win",
                 "note": "Consensus 1X2"
               },
               {
-                "market": "Both teams to score",
-                "selection": "No",
-                "note": "GoalsGuru lean (70%)"
-              },
-              {
                 "market": "Total goals",
-                "selection": "Over 2.5 (model ~2.7 goals: home 0.5, away 2.2)",
-                "note": "GoalsGuru (71%)"
+                "selection": "Over 2.5",
+                "note": "GoalsGuru 87% \u00b7 \u03bc~4.2 \u00b7 split 1.4-2.8 \u00b7 over 1.5 92% \u00b7 over 2.5 92% \u00b7 over 3.5 74%"
               },
               {
                 "market": "Total corners",
@@ -7769,17 +8226,17 @@
               },
               {
                 "market": "Total cards",
-                "selection": "Over 3.5",
-                "note": "tight game \u2014 more fouls/cards likely"
+                "selection": "Under 4.5",
+                "note": "Lower card profile"
               },
               {
                 "market": "Scoreline",
-                "selection": "2-1",
+                "selection": "1-2",
                 "note": "Model scoreline"
               }
             ],
-            "scoreline": "2-1",
-            "safer": "Draw or under 3.5 goals",
+            "scoreline": "1-2",
+            "safer": "Bristol Rovers win or draw (X2)",
             "note": "Scoreline & totals aligned with GoalsGuru Over 2.5 when available. Corners/cards are proxies. Not betting advice."
           },
           "stats": {
@@ -7875,34 +8332,18 @@
               "draws": 1,
               "losses": 10,
               "win_pct": 35.3,
-              "overall_form_last3": "LL",
-              "overall_form_last3_record": "0-0-2",
-              "venue_form_last5": "L",
-              "venue_form_record": "0-0-1",
+              "overall_form_last3": "L",
+              "overall_form_last3_record": "0-0-1",
+              "venue_form_last5": "\u2014",
+              "venue_form_record": "0-0-0",
               "venue_form_label": "Last 5 away",
               "l3_gf": 1,
-              "l3_ga": 4,
+              "l3_ga": 3,
               "l3_cs": 0,
               "venue_l5_gf": 0,
-              "venue_l5_ga": 1,
+              "venue_l5_ga": 0,
               "venue_l5_cs": 0,
               "overall3_matches": [
-                {
-                  "date": "2026-11-28",
-                  "venue": "A",
-                  "opponent": "West Bromwich Albion",
-                  "gf": 0,
-                  "ga": 1,
-                  "ft": "0-1",
-                  "result": "L",
-                  "league": "Championship",
-                  "red_cards": null,
-                  "yellow_cards": null,
-                  "fouls": null,
-                  "penalties": null,
-                  "opp_strength": "",
-                  "opp_label": ""
-                },
                 {
                   "date": "2026-11-28",
                   "venue": "H",
@@ -7920,64 +8361,47 @@
                   "opp_label": ""
                 }
               ],
-              "venue_matches": [
-                {
-                  "date": "2026-11-28",
-                  "venue": "A",
-                  "opponent": "West Bromwich Albion",
-                  "gf": 0,
-                  "ga": 1,
-                  "ft": "0-1",
-                  "result": "L",
-                  "league": "Championship",
-                  "red_cards": null,
-                  "yellow_cards": null,
-                  "fouls": null,
-                  "penalties": null,
-                  "opp_strength": "",
-                  "opp_label": ""
-                }
-              ],
+              "venue_matches": [],
               "position": 24,
               "position_label": "24/24",
               "streaks": {
                 "unbeaten": 0,
                 "wins": 0,
                 "clean_sheets": 0,
-                "scoring": 0,
-                "winless": 2
+                "scoring": 1,
+                "winless": 1
               },
               "streaks_venue": {
                 "unbeaten": 0,
                 "wins": 0,
                 "clean_sheets": 0,
                 "scoring": 0,
-                "winless": 1
+                "winless": 0
               },
               "flags": [],
               "btts_last3": {
-                "n": 2,
+                "n": 1,
                 "yes": 1,
-                "pct": 50,
-                "label": "1/2"
+                "pct": 100,
+                "label": "1/1"
               },
               "btts_last5": {
-                "n": 2,
+                "n": 1,
                 "yes": 1,
-                "pct": 50,
-                "label": "1/2"
+                "pct": 100,
+                "label": "1/1"
               },
               "btts_last10": {
-                "n": 2,
+                "n": 1,
                 "yes": 1,
-                "pct": 50,
-                "label": "1/2"
+                "pct": 100,
+                "label": "1/1"
               },
               "btts_venue_last5": {
-                "n": 1,
+                "n": 0,
                 "yes": 0,
-                "pct": 0,
-                "label": "0/1"
+                "pct": null,
+                "label": "\u2014"
               },
               "yellow_l5_avg": null,
               "yellow_venue_l5_avg": null,
@@ -7992,91 +8416,115 @@
               "matches": []
             },
             "is_derby": false,
-            "card_flags": [
-              "Tight matchup \u2014 cards often rise"
-            ]
+            "card_flags": []
           },
           "tippable": true,
           "tips": [
             {
               "bot": "FormFox",
-              "pick": "draw",
-              "pick_label": "Draw",
-              "conf": 67,
-              "odds": 3.45,
+              "pick": "away",
+              "pick_label": "Bristol Rovers win",
+              "conf": 63,
+              "odds": 2.9,
               "probs": {
-                "home": 0.259,
-                "draw": 0.513,
-                "away": 0.228
+                "home": 0.287,
+                "draw": 0.284,
+                "away": 0.429
               },
-              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. Oldham Athletic last 5 overall: LDLLW (1-1-3 in that run). Bristol Rovers last 5 overall: LL (0-0-2). Oldham Athletic season record is 4-4-9 (wins-draws-losses overall), 24% wins, 0.94 pts/game. Bristol Rovers season record is 6-1-10 (W-D-L overall), 35% wins, 1.12 pts/game. Last-5 form is close (gap +0.00), so the draw at about 3.45 is preferred over forcing a side. Confidence 67%.",
+              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Bristol Rovers win. Oldham Athletic last 5 overall: LDLLW (1-1-3 in that run). Bristol Rovers last 5 overall: LWLWW (3-0-2). Oldham Athletic season record is 4-4-9 (wins-draws-losses overall), 24% wins, 0.94 pts/game. Bristol Rovers season record is 6-1-10 (W-D-L overall), 35% wins, 1.12 pts/game. Recent form edges toward Bristol Rovers away from home (price about 2.90). Confidence 63%.",
               "kind": "1x2",
               "stars": 4
             },
             {
               "bot": "HomeStrong",
-              "pick": "draw",
-              "pick_label": "Draw",
-              "conf": 64,
-              "odds": 3.45,
+              "pick": "away",
+              "pick_label": "Bristol Rovers win",
+              "conf": 62,
+              "odds": 2.9,
               "probs": {
-                "home": 0.305,
-                "draw": 0.451,
-                "away": 0.244
+                "home": 0.268,
+                "draw": 0.31,
+                "away": 0.423
               },
-              "reason": "HomeStrong only leans into home advantage when the numbers support it at Oldham Athletic. Selection: Draw. Oldham Athletic last 5 overall: LDLLW (1-1-3 in that run). Bristol Rovers last 5 overall: LL (0-0-2). Oldham Athletic season record is 4-4-9 (wins-draws-losses overall), 24% wins, 0.94 pts/game. Bristol Rovers season record is 6-1-10 (W-D-L overall), 35% wins, 1.12 pts/game. Last-5 form is close (gap +0.00), so the draw at about 3.45 is preferred over forcing a side. Confidence 64%.",
+              "reason": "HomeStrong only leans into home advantage when the numbers support it at Oldham Athletic. Selection: Bristol Rovers win. Oldham Athletic last 5 overall: LDLLW (1-1-3 in that run). Bristol Rovers last 5 overall: LWLWW (3-0-2). Oldham Athletic season record is 4-4-9 (wins-draws-losses overall), 24% wins, 0.94 pts/game. Bristol Rovers season record is 6-1-10 (W-D-L overall), 35% wins, 1.12 pts/game. Recent form edges toward Bristol Rovers away from home (price about 2.90). Confidence 62%.",
               "kind": "1x2",
               "stars": 4
             },
             {
               "bot": "AwayHunter",
-              "pick": "draw",
-              "pick_label": "Draw",
-              "conf": 65,
-              "odds": 3.45,
+              "pick": "away",
+              "pick_label": "Bristol Rovers win",
+              "conf": 64,
+              "odds": 2.9,
               "probs": {
-                "home": 0.236,
-                "draw": 0.481,
-                "away": 0.283
+                "home": 0.237,
+                "draw": 0.296,
+                "away": 0.467
               },
-              "reason": "AwayHunter asks whether Bristol Rovers travel with enough away-form punch. Selection: Draw. Oldham Athletic last 5 overall: LDLLW (1-1-3 in that run). Bristol Rovers last 5 overall: LL (0-0-2). Oldham Athletic season record is 4-4-9 (wins-draws-losses overall), 24% wins, 0.94 pts/game. Bristol Rovers season record is 6-1-10 (W-D-L overall), 35% wins, 1.12 pts/game. Last-5 form is close (gap +0.00), so the draw at about 3.45 is preferred over forcing a side. Confidence 65%.",
+              "reason": "AwayHunter asks whether Bristol Rovers travel with enough away-form punch. Selection: Bristol Rovers win. Oldham Athletic last 5 overall: LDLLW (1-1-3 in that run). Bristol Rovers last 5 overall: LWLWW (3-0-2). Oldham Athletic season record is 4-4-9 (wins-draws-losses overall), 24% wins, 0.94 pts/game. Bristol Rovers season record is 6-1-10 (W-D-L overall), 35% wins, 1.12 pts/game. Recent form edges toward Bristol Rovers away from home (price about 2.90). Confidence 64%.",
               "kind": "1x2",
               "stars": 4
             },
             {
               "bot": "TrendSpotter",
-              "pick": "draw",
-              "pick_label": "Draw",
-              "conf": 67,
-              "odds": 3.45,
+              "pick": "away",
+              "pick_label": "Bristol Rovers win",
+              "conf": 62,
+              "odds": 2.9,
               "probs": {
-                "home": 0.244,
-                "draw": 0.53,
-                "away": 0.225
+                "home": 0.275,
+                "draw": 0.314,
+                "away": 0.411
               },
-              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. Oldham Athletic last 5 overall: LDLLW (1-1-3 in that run). Bristol Rovers last 5 overall: LL (0-0-2). Oldham Athletic season record is 4-4-9 (wins-draws-losses overall), 24% wins, 0.94 pts/game. Bristol Rovers season record is 6-1-10 (W-D-L overall), 35% wins, 1.12 pts/game. Last-5 form is close (gap +0.00), so the draw at about 3.45 is preferred over forcing a side. Confidence 67%.",
+              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Bristol Rovers win. Oldham Athletic last 5 overall: LDLLW (1-1-3 in that run). Bristol Rovers last 5 overall: LWLWW (3-0-2). Oldham Athletic season record is 4-4-9 (wins-draws-losses overall), 24% wins, 0.94 pts/game. Bristol Rovers season record is 6-1-10 (W-D-L overall), 35% wins, 1.12 pts/game. Recent form edges toward Bristol Rovers away from home (price about 2.90). Confidence 62%.",
               "kind": "1x2",
               "stars": 4
             },
             {
               "bot": "GoalsGuru",
-              "pick": "over25_yes",
-              "pick_label": "Goals ~2.7 (Oldham Athletic 0.5 \u2013 Bristol Rovers 2.2) \u00b7 O2.5 Yes",
-              "market": "Match goals",
-              "selection": "Yes",
-              "exp_goals": 2.7,
-              "exp_home": 0.45,
-              "exp_away": 2.25,
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 (87%) \u00b7 \u03bc~4.2",
+              "market": "Total goals",
+              "selection": "Over 2.5",
+              "conf": 87,
+              "exp_goals": 4.17,
+              "exp_home": 1.35,
+              "exp_away": 2.8,
+              "over15_prob": 0.92,
+              "over25_prob": 0.92,
+              "over35_prob": 0.74,
               "over25": "Yes",
-              "over25_pct": 71,
-              "over25_prob": 0.563,
-              "btts": "No",
-              "btts_pct": 70,
-              "conf": 71,
+              "over25_pct": 85,
+              "lines": {
+                "over_1.5": {
+                  "p": 0.92,
+                  "conf": 87
+                },
+                "under_1.5": {
+                  "p": 0.08,
+                  "conf": 53
+                },
+                "over_2.5": {
+                  "p": 0.92,
+                  "conf": 87
+                },
+                "under_2.5": {
+                  "p": 0.08,
+                  "conf": 53
+                },
+                "over_3.5": {
+                  "p": 0.74,
+                  "conf": 80
+                },
+                "under_3.5": {
+                  "p": 0.26,
+                  "conf": 60
+                }
+              },
+              "reason": "GoalsGuru is total-goals only (not 1X2, not BTTS). From recent scoring: Oldham Athletic ~1.4, Bristol Rovers ~2.8 (combined ~4.2). Model: Over 1.5 92% \u00b7 Over 2.5 92% \u00b7 Over 3.5 74%. Best line: Over 2.5 at 87% confidence. Suggested shape ~1-3.",
+              "kind": "goals",
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru looks only at goals (not 1X2). From recent scoring rates: Oldham Athletic ~0.5 goals expected, Bristol Rovers ~2.2 \u2014 combined ~2.7. That points to Over 2.5: Yes (confidence 71%). BTTS lean No (70%) using attack form and recent both-teams trends. Suggested goal shape ~0-2 (model, not a fixed scoreline).",
-              "kind": "goals",
               "stars": 0
             }
           ]
@@ -8108,7 +8556,7 @@
           },
           "odds": {
             "home": 2.5,
-            "draw": 3.7,
+            "draw": 3.75,
             "away": 2.9
           },
           "consensus": {
@@ -8123,7 +8571,7 @@
               "AwayHunter",
               "TrendSpotter"
             ],
-            "odds": 3.7,
+            "odds": 3.75,
             "tippable": true
           },
           "bet_builder": {
@@ -8134,14 +8582,9 @@
                 "note": "Consensus 1X2"
               },
               {
-                "market": "Both teams to score",
-                "selection": "Yes",
-                "note": "GoalsGuru lean (66%)"
-              },
-              {
                 "market": "Total goals",
-                "selection": "Over 2.5 (model ~3.4 goals: home 1.9, away 1.4)",
-                "note": "GoalsGuru (80%)"
+                "selection": "Over 1.5",
+                "note": "GoalsGuru 87% \u00b7 \u03bc~3.3 \u00b7 split 1.9-1.4 \u00b7 over 1.5 92% \u00b7 over 2.5 79% \u00b7 over 3.5 44%"
               },
               {
                 "market": "Total corners",
@@ -8349,13 +8792,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 61,
-              "odds": 3.7,
+              "odds": 3.75,
               "probs": {
-                "home": 0.332,
+                "home": 0.333,
                 "draw": 0.392,
                 "away": 0.275
               },
-              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. York City last 5 overall: DDWLW (2-2-1 in that run). Shrewsbury Town last 5 overall: LLWWL (2-0-3). York City season record is 6-6-5 (wins-draws-losses overall), 35% wins, 1.41 pts/game. Shrewsbury Town season record is 6-3-8 (W-D-L overall), 35% wins, 1.24 pts/game. Last-5 form is close (gap +0.10), so the draw at about 3.70 is preferred over forcing a side. Confidence 61%.",
+              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. York City last 5 overall: DDWLW (2-2-1 in that run). Shrewsbury Town last 5 overall: LLWWL (2-0-3). York City season record is 6-6-5 (wins-draws-losses overall), 35% wins, 1.41 pts/game. Shrewsbury Town season record is 6-3-8 (W-D-L overall), 35% wins, 1.24 pts/game. Last-5 form is close (gap +0.10), so the draw at about 3.75 is preferred over forcing a side. Confidence 61%.",
               "kind": "1x2",
               "stars": 3
             },
@@ -8379,13 +8822,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 60,
-              "odds": 3.7,
+              "odds": 3.75,
               "probs": {
                 "home": 0.308,
                 "draw": 0.376,
                 "away": 0.315
               },
-              "reason": "AwayHunter asks whether Shrewsbury Town travel with enough away-form punch. Selection: Draw. York City last 5 overall: DDWLW (2-2-1 in that run). Shrewsbury Town last 5 overall: LLWWL (2-0-3). York City season record is 6-6-5 (wins-draws-losses overall), 35% wins, 1.41 pts/game. Shrewsbury Town season record is 6-3-8 (W-D-L overall), 35% wins, 1.24 pts/game. Last-5 form is close (gap +0.10), so the draw at about 3.70 is preferred over forcing a side. Confidence 60%.",
+              "reason": "AwayHunter asks whether Shrewsbury Town travel with enough away-form punch. Selection: Draw. York City last 5 overall: DDWLW (2-2-1 in that run). Shrewsbury Town last 5 overall: LLWWL (2-0-3). York City season record is 6-6-5 (wins-draws-losses overall), 35% wins, 1.41 pts/game. Shrewsbury Town season record is 6-3-8 (W-D-L overall), 35% wins, 1.24 pts/game. Last-5 form is close (gap +0.10), so the draw at about 3.75 is preferred over forcing a side. Confidence 60%.",
               "kind": "1x2",
               "stars": 3
             },
@@ -8394,35 +8837,61 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 61,
-              "odds": 3.7,
+              "odds": 3.75,
               "probs": {
                 "home": 0.326,
                 "draw": 0.401,
                 "away": 0.273
               },
-              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. York City last 5 overall: DDWLW (2-2-1 in that run). Shrewsbury Town last 5 overall: LLWWL (2-0-3). York City season record is 6-6-5 (wins-draws-losses overall), 35% wins, 1.41 pts/game. Shrewsbury Town season record is 6-3-8 (W-D-L overall), 35% wins, 1.24 pts/game. Last-5 form is close (gap +0.10), so the draw at about 3.70 is preferred over forcing a side. Confidence 61%.",
+              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. York City last 5 overall: DDWLW (2-2-1 in that run). Shrewsbury Town last 5 overall: LLWWL (2-0-3). York City season record is 6-6-5 (wins-draws-losses overall), 35% wins, 1.41 pts/game. Shrewsbury Town season record is 6-3-8 (W-D-L overall), 35% wins, 1.24 pts/game. Last-5 form is close (gap +0.10), so the draw at about 3.75 is preferred over forcing a side. Confidence 61%.",
               "kind": "1x2",
               "stars": 3
             },
             {
               "bot": "GoalsGuru",
-              "pick": "over25_yes",
-              "pick_label": "Goals ~3.4 (York City 1.9 \u2013 Shrewsbury Town 1.5) \u00b7 O2.5 Yes",
-              "market": "Match goals",
-              "selection": "Yes",
-              "exp_goals": 3.35,
+              "pick": "over_1.5",
+              "pick_label": "Over 1.5 (87%) \u00b7 \u03bc~3.3",
+              "market": "Total goals",
+              "selection": "Over 1.5",
+              "conf": 87,
+              "exp_goals": 3.34,
               "exp_home": 1.9,
               "exp_away": 1.45,
+              "over15_prob": 0.92,
+              "over25_prob": 0.786,
+              "over35_prob": 0.438,
               "over25": "Yes",
               "over25_pct": 80,
-              "over25_prob": 0.796,
-              "btts": "Yes",
-              "btts_pct": 66,
-              "conf": 80,
+              "lines": {
+                "over_1.5": {
+                  "p": 0.92,
+                  "conf": 87
+                },
+                "under_1.5": {
+                  "p": 0.08,
+                  "conf": 53
+                },
+                "over_2.5": {
+                  "p": 0.786,
+                  "conf": 81
+                },
+                "under_2.5": {
+                  "p": 0.214,
+                  "conf": 59
+                },
+                "over_3.5": {
+                  "p": 0.438,
+                  "conf": 68
+                },
+                "under_3.5": {
+                  "p": 0.562,
+                  "conf": 72
+                }
+              },
+              "reason": "GoalsGuru is total-goals only (not 1X2, not BTTS). From recent scoring: York City ~1.9, Shrewsbury Town ~1.5 (combined ~3.3). Model: Over 1.5 92% \u00b7 Over 2.5 79% \u00b7 Over 3.5 44%. Best line: Over 1.5 at 87% confidence. Suggested shape ~2-1.",
+              "kind": "goals",
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru looks only at goals (not 1X2). From recent scoring rates: York City ~1.9 goals expected, Shrewsbury Town ~1.5 \u2014 combined ~3.4. That points to Over 2.5: Yes (confidence 80%). BTTS lean Yes (66%) using attack form and recent both-teams trends. Suggested goal shape ~2-1 (model, not a fixed scoreline).",
-              "kind": "goals",
               "stars": 0
             }
           ]
@@ -8464,7 +8933,7 @@
           },
           "odds": {
             "home": 2.5,
-            "draw": 4.5,
+            "draw": 4.6,
             "away": 2.9
           },
           "consensus": {
@@ -8479,7 +8948,7 @@
               "AwayHunter",
               "TrendSpotter"
             ],
-            "odds": 4.5,
+            "odds": 4.6,
             "tippable": true
           },
           "bet_builder": {
@@ -8490,14 +8959,9 @@
                 "note": "Consensus 1X2"
               },
               {
-                "market": "Both teams to score",
-                "selection": "Yes",
-                "note": "GoalsGuru lean (59%)"
-              },
-              {
                 "market": "Total goals",
-                "selection": "Under 2.5 (model ~2.5 goals: home 1.2, away 1.2)",
-                "note": "GoalsGuru (70%)"
+                "selection": "Over 1.5",
+                "note": "GoalsGuru 83% \u00b7 \u03bc~2.5 \u00b7 split 1.2-1.2 \u00b7 over 1.5 83% \u00b7 over 2.5 50% \u00b7 over 3.5 18%"
               },
               {
                 "market": "Total corners",
@@ -8511,11 +8975,11 @@
               },
               {
                 "market": "Scoreline",
-                "selection": "1-1",
+                "selection": "2-2",
                 "note": "Model scoreline"
               }
             ],
-            "scoreline": "1-1",
+            "scoreline": "2-2",
             "safer": "Draw or under 3.5 goals",
             "note": "Scoreline & totals aligned with GoalsGuru Over 2.5 when available. Corners/cards are proxies. Not betting advice."
           },
@@ -8607,13 +9071,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 59,
-              "odds": 4.5,
+              "odds": 4.6,
               "probs": {
                 "home": 0.351,
                 "draw": 0.353,
                 "away": 0.296
               },
-              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. Dunfermline Athletic last 5 overall: WWDWW (4-1-0 in that run, unbeaten). Arbroath last 5 overall: WLWWW (4-0-1). Dunfermline Athletic season record is 6-7-1 (wins-draws-losses overall), 43% wins, 1.79 pts/game. Arbroath season record is 5-2-8 (W-D-L overall), 33% wins, 1.13 pts/game. Last-5 form is close (gap +0.10), so the draw at about 4.50 is preferred over forcing a side. Confidence 59%.",
+              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. Dunfermline Athletic last 5 overall: WWDWW (4-1-0 in that run, unbeaten). Arbroath last 5 overall: WLWWW (4-0-1). Dunfermline Athletic season record is 6-7-1 (wins-draws-losses overall), 43% wins, 1.79 pts/game. Arbroath season record is 5-2-8 (W-D-L overall), 33% wins, 1.13 pts/game. Last-5 form is close (gap +0.10), so the draw at about 4.60 is preferred over forcing a side. Confidence 59%.",
               "kind": "1x2",
               "stars": 3
             },
@@ -8625,7 +9089,7 @@
               "odds": 2.5,
               "probs": {
                 "home": 0.385,
-                "draw": 0.325,
+                "draw": 0.324,
                 "away": 0.29
               },
               "reason": "HomeStrong only leans into home advantage when the numbers support it at Dunfermline Athletic. Selection: Dunfermline Athletic win. Dunfermline Athletic last 5 overall: WWDWW (4-1-0 in that run, unbeaten). Arbroath last 5 overall: WLWWW (4-0-1). Dunfermline Athletic season record is 6-7-1 (wins-draws-losses overall), 43% wins, 1.79 pts/game. Arbroath season record is 5-2-8 (W-D-L overall), 33% wins, 1.13 pts/game. Recent form edges toward Dunfermline Athletic in Scottish Championship (price about 2.50). Confidence 60%.",
@@ -8637,13 +9101,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 59,
-              "odds": 4.5,
+              "odds": 4.6,
               "probs": {
-                "home": 0.317,
+                "home": 0.318,
                 "draw": 0.348,
                 "away": 0.334
               },
-              "reason": "AwayHunter asks whether Arbroath travel with enough away-form punch. Selection: Draw. Dunfermline Athletic last 5 overall: WWDWW (4-1-0 in that run, unbeaten). Arbroath last 5 overall: WLWWW (4-0-1). Dunfermline Athletic season record is 6-7-1 (wins-draws-losses overall), 43% wins, 1.79 pts/game. Arbroath season record is 5-2-8 (W-D-L overall), 33% wins, 1.13 pts/game. Last-5 form is close (gap +0.10), so the draw at about 4.50 is preferred over forcing a side. Confidence 59%.",
+              "reason": "AwayHunter asks whether Arbroath travel with enough away-form punch. Selection: Draw. Dunfermline Athletic last 5 overall: WWDWW (4-1-0 in that run, unbeaten). Arbroath last 5 overall: WLWWW (4-0-1). Dunfermline Athletic season record is 6-7-1 (wins-draws-losses overall), 43% wins, 1.79 pts/game. Arbroath season record is 5-2-8 (W-D-L overall), 33% wins, 1.13 pts/game. Last-5 form is close (gap +0.10), so the draw at about 4.60 is preferred over forcing a side. Confidence 59%.",
               "kind": "1x2",
               "stars": 3
             },
@@ -8652,35 +9116,61 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 60,
-              "odds": 4.5,
+              "odds": 4.6,
               "probs": {
                 "home": 0.332,
                 "draw": 0.376,
-                "away": 0.292
+                "away": 0.291
               },
-              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. Dunfermline Athletic last 5 overall: WWDWW (4-1-0 in that run, unbeaten). Arbroath last 5 overall: WLWWW (4-0-1). Dunfermline Athletic season record is 6-7-1 (wins-draws-losses overall), 43% wins, 1.79 pts/game. Arbroath season record is 5-2-8 (W-D-L overall), 33% wins, 1.13 pts/game. Last-5 form is close (gap +0.10), so the draw at about 4.50 is preferred over forcing a side. Confidence 60%.",
+              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. Dunfermline Athletic last 5 overall: WWDWW (4-1-0 in that run, unbeaten). Arbroath last 5 overall: WLWWW (4-0-1). Dunfermline Athletic season record is 6-7-1 (wins-draws-losses overall), 43% wins, 1.79 pts/game. Arbroath season record is 5-2-8 (W-D-L overall), 33% wins, 1.13 pts/game. Last-5 form is close (gap +0.10), so the draw at about 4.60 is preferred over forcing a side. Confidence 60%.",
               "kind": "1x2",
               "stars": 3
             },
             {
               "bot": "GoalsGuru",
-              "pick": "over25_no",
-              "pick_label": "Goals ~2.5 (Dunfermline Athletic 1.2 \u2013 Arbroath 1.2) \u00b7 O2.5 No",
-              "market": "Match goals",
-              "selection": "No",
+              "pick": "over_1.5",
+              "pick_label": "Over 1.5 (83%) \u00b7 \u03bc~2.5",
+              "market": "Total goals",
+              "selection": "Over 1.5",
+              "conf": 83,
               "exp_goals": 2.5,
               "exp_home": 1.25,
               "exp_away": 1.25,
-              "over25": "No",
-              "over25_pct": 70,
-              "over25_prob": 0.479,
-              "btts": "Yes",
-              "btts_pct": 59,
-              "conf": 70,
+              "over15_prob": 0.826,
+              "over25_prob": 0.501,
+              "over35_prob": 0.176,
+              "over25": "Yes",
+              "over25_pct": 69,
+              "lines": {
+                "over_1.5": {
+                  "p": 0.826,
+                  "conf": 83
+                },
+                "under_1.5": {
+                  "p": 0.174,
+                  "conf": 57
+                },
+                "over_2.5": {
+                  "p": 0.501,
+                  "conf": 70
+                },
+                "under_2.5": {
+                  "p": 0.499,
+                  "conf": 70
+                },
+                "over_3.5": {
+                  "p": 0.176,
+                  "conf": 57
+                },
+                "under_3.5": {
+                  "p": 0.824,
+                  "conf": 83
+                }
+              },
+              "reason": "GoalsGuru is total-goals only (not 1X2, not BTTS). From recent scoring: Dunfermline Athletic ~1.2, Arbroath ~1.2 (combined ~2.5). Model: Over 1.5 83% \u00b7 Over 2.5 50% \u00b7 Over 3.5 18%. Best line: Over 1.5 at 83% confidence. Suggested shape ~1-1.",
+              "kind": "goals",
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru looks only at goals (not 1X2). From recent scoring rates: Dunfermline Athletic ~1.2 goals expected, Arbroath ~1.2 \u2014 combined ~2.5. That points to Over 2.5: No (confidence 70%). BTTS lean Yes (59%) using attack form and recent both-teams trends. Suggested goal shape ~1-1 (model, not a fixed scoreline).",
-              "kind": "goals",
               "stars": 0
             }
           ]
@@ -8712,7 +9202,7 @@
           },
           "odds": {
             "home": 2.5,
-            "draw": 3.4,
+            "draw": 3.5,
             "away": 2.9
           },
           "consensus": {
@@ -8728,7 +9218,7 @@
               "AwayHunter",
               "TrendSpotter"
             ],
-            "odds": 3.4,
+            "odds": 3.5,
             "tippable": true
           },
           "bet_builder": {
@@ -8739,14 +9229,9 @@
                 "note": "Consensus 1X2"
               },
               {
-                "market": "Both teams to score",
-                "selection": "Yes",
-                "note": "GoalsGuru lean (59%)"
-              },
-              {
                 "market": "Total goals",
-                "selection": "Under 2.5 (model ~2.5 goals: home 1.2, away 1.2)",
-                "note": "GoalsGuru (70%)"
+                "selection": "Under 3.5",
+                "note": "GoalsGuru 83% \u00b7 \u03bc~2.5 \u00b7 split 1.2-1.2 \u00b7 over 1.5 82% \u00b7 over 2.5 49% \u00b7 over 3.5 17%"
               },
               {
                 "market": "Total corners",
@@ -8760,11 +9245,11 @@
               },
               {
                 "market": "Scoreline",
-                "selection": "1-1",
+                "selection": "0-0",
                 "note": "Model scoreline"
               }
             ],
-            "scoreline": "1-1",
+            "scoreline": "0-0",
             "safer": "Draw or under 3.5 goals",
             "note": "Scoreline & totals aligned with GoalsGuru Over 2.5 when available. Corners/cards are proxies. Not betting advice."
           },
@@ -8856,13 +9341,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 60,
-              "odds": 3.4,
+              "odds": 3.5,
               "probs": {
                 "home": 0.302,
                 "draw": 0.38,
                 "away": 0.318
               },
-              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. Greenock Morton last 5 overall: WLWLW (3-0-2 in that run). Ayr United last 5 overall: WWDWL (3-1-1). Greenock Morton season record is 4-1-9 (wins-draws-losses overall), 29% wins, 0.93 pts/game. Ayr United season record is 5-4-6 (W-D-L overall), 33% wins, 1.27 pts/game. Last-5 form is close (gap -0.09), so the draw at about 3.40 is preferred over forcing a side. Confidence 60%.",
+              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Draw. Greenock Morton last 5 overall: WLWLW (3-0-2 in that run). Ayr United last 5 overall: WWDWL (3-1-1). Greenock Morton season record is 4-1-9 (wins-draws-losses overall), 29% wins, 0.93 pts/game. Ayr United season record is 5-4-6 (W-D-L overall), 33% wins, 1.27 pts/game. Last-5 form is close (gap -0.09), so the draw at about 3.50 is preferred over forcing a side. Confidence 60%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -8871,13 +9356,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 61,
-              "odds": 3.4,
+              "odds": 3.5,
               "probs": {
                 "home": 0.283,
                 "draw": 0.392,
                 "away": 0.325
               },
-              "reason": "HomeStrong only leans into home advantage when the numbers support it at Greenock Morton. Selection: Draw. Greenock Morton last 5 overall: WLWLW (3-0-2 in that run). Ayr United last 5 overall: WWDWL (3-1-1). Greenock Morton season record is 4-1-9 (wins-draws-losses overall), 29% wins, 0.93 pts/game. Ayr United season record is 5-4-6 (W-D-L overall), 33% wins, 1.27 pts/game. Last-5 form is close (gap -0.09), so the draw at about 3.40 is preferred over forcing a side. Confidence 61%.",
+              "reason": "HomeStrong only leans into home advantage when the numbers support it at Greenock Morton. Selection: Draw. Greenock Morton last 5 overall: WLWLW (3-0-2 in that run). Ayr United last 5 overall: WWDWL (3-1-1). Greenock Morton season record is 4-1-9 (wins-draws-losses overall), 29% wins, 0.93 pts/game. Ayr United season record is 5-4-6 (W-D-L overall), 33% wins, 1.27 pts/game. Last-5 form is close (gap -0.09), so the draw at about 3.50 is preferred over forcing a side. Confidence 61%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -8886,13 +9371,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 60,
-              "odds": 3.4,
+              "odds": 3.5,
               "probs": {
                 "home": 0.267,
                 "draw": 0.378,
                 "away": 0.356
               },
-              "reason": "AwayHunter asks whether Ayr United travel with enough away-form punch. Selection: Draw. Greenock Morton last 5 overall: WLWLW (3-0-2 in that run). Ayr United last 5 overall: WWDWL (3-1-1). Greenock Morton season record is 4-1-9 (wins-draws-losses overall), 29% wins, 0.93 pts/game. Ayr United season record is 5-4-6 (W-D-L overall), 33% wins, 1.27 pts/game. Last-5 form is close (gap -0.09), so the draw at about 3.40 is preferred over forcing a side. Confidence 60%.",
+              "reason": "AwayHunter asks whether Ayr United travel with enough away-form punch. Selection: Draw. Greenock Morton last 5 overall: WLWLW (3-0-2 in that run). Ayr United last 5 overall: WWDWL (3-1-1). Greenock Morton season record is 4-1-9 (wins-draws-losses overall), 29% wins, 0.93 pts/game. Ayr United season record is 5-4-6 (W-D-L overall), 33% wins, 1.27 pts/game. Last-5 form is close (gap -0.09), so the draw at about 3.50 is preferred over forcing a side. Confidence 60%.",
               "kind": "1x2",
               "stars": 4
             },
@@ -8901,35 +9386,61 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 61,
-              "odds": 3.4,
+              "odds": 3.5,
               "probs": {
                 "home": 0.298,
                 "draw": 0.387,
                 "away": 0.315
               },
-              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. Greenock Morton last 5 overall: WLWLW (3-0-2 in that run). Ayr United last 5 overall: WWDWL (3-1-1). Greenock Morton season record is 4-1-9 (wins-draws-losses overall), 29% wins, 0.93 pts/game. Ayr United season record is 5-4-6 (W-D-L overall), 33% wins, 1.27 pts/game. Last-5 form is close (gap -0.09), so the draw at about 3.40 is preferred over forcing a side. Confidence 61%.",
+              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Draw. Greenock Morton last 5 overall: WLWLW (3-0-2 in that run). Ayr United last 5 overall: WWDWL (3-1-1). Greenock Morton season record is 4-1-9 (wins-draws-losses overall), 29% wins, 0.93 pts/game. Ayr United season record is 5-4-6 (W-D-L overall), 33% wins, 1.27 pts/game. Last-5 form is close (gap -0.09), so the draw at about 3.50 is preferred over forcing a side. Confidence 61%.",
               "kind": "1x2",
               "stars": 4
             },
             {
               "bot": "GoalsGuru",
-              "pick": "over25_no",
-              "pick_label": "Goals ~2.5 (Greenock Morton 1.2 \u2013 Ayr United 1.2) \u00b7 O2.5 No",
-              "market": "Match goals",
-              "selection": "No",
-              "exp_goals": 2.5,
+              "pick": "under_3.5",
+              "pick_label": "Under 3.5 (83%) \u00b7 \u03bc~2.5",
+              "market": "Total goals",
+              "selection": "Under 3.5",
+              "conf": 83,
+              "exp_goals": 2.48,
               "exp_home": 1.25,
               "exp_away": 1.25,
+              "over15_prob": 0.82,
+              "over25_prob": 0.491,
+              "over35_prob": 0.17,
               "over25": "No",
-              "over25_pct": 70,
-              "over25_prob": 0.479,
-              "btts": "Yes",
-              "btts_pct": 59,
-              "conf": 70,
+              "over25_pct": 69,
+              "lines": {
+                "over_1.5": {
+                  "p": 0.82,
+                  "conf": 83
+                },
+                "under_1.5": {
+                  "p": 0.18,
+                  "conf": 57
+                },
+                "over_2.5": {
+                  "p": 0.491,
+                  "conf": 70
+                },
+                "under_2.5": {
+                  "p": 0.509,
+                  "conf": 70
+                },
+                "over_3.5": {
+                  "p": 0.17,
+                  "conf": 57
+                },
+                "under_3.5": {
+                  "p": 0.83,
+                  "conf": 83
+                }
+              },
+              "reason": "GoalsGuru is total-goals only (not 1X2, not BTTS). From recent scoring: Greenock Morton ~1.2, Ayr United ~1.2 (combined ~2.5). Model: Over 1.5 82% \u00b7 Over 2.5 49% \u00b7 Over 3.5 17%. Best line: Under 3.5 at 83% confidence. Suggested shape ~1-1.",
+              "kind": "goals",
               "odds": null,
               "probs": {},
-              "reason": "GoalsGuru looks only at goals (not 1X2). From recent scoring rates: Greenock Morton ~1.2 goals expected, Ayr United ~1.2 \u2014 combined ~2.5. That points to Over 2.5: No (confidence 70%). BTTS lean Yes (59%) using attack form and recent both-teams trends. Suggested goal shape ~1-1 (model, not a fixed scoreline).",
-              "kind": "goals",
               "stars": 0
             }
           ]
@@ -8984,17 +9495,17 @@
           "bot_count": 4
         },
         {
-          "match": "Oldham Athletic vs Bristol Rovers",
-          "league": "League Two",
+          "match": "Blackpool vs Luton Town",
+          "league": "League One",
           "kickoff": "19:45",
-          "pick_label": "Draw",
-          "odds": 3.45,
-          "avg_conf": 65.8,
+          "pick_label": "Luton Town win",
+          "odds": 2.9,
+          "avg_conf": 65.5,
           "bot_count": 4
         }
       ],
-      "combined_odds": 8.62,
-      "avg_conf": 66.5,
+      "combined_odds": 7.25,
+      "avg_conf": 66.3,
       "bot_agree": 4
     }
   ],
@@ -9012,26 +9523,26 @@
           "bot_count": 4
         },
         {
-          "match": "Blackpool vs Luton Town",
-          "league": "League One",
-          "kickoff": "19:45",
-          "pick_label": "Luton Town win",
-          "odds": 2.9,
-          "avg_conf": 65.5,
-          "bot_count": 4
-        },
-        {
           "match": "Reading vs Doncaster Rovers",
           "league": "League One",
           "kickoff": "20:00",
           "pick_label": "Draw",
-          "odds": 4.5,
+          "odds": 4.6,
           "avg_conf": 64.8,
+          "bot_count": 4
+        },
+        {
+          "match": "Burton Albion vs Wigan Athletic",
+          "league": "League One",
+          "kickoff": "19:45",
+          "pick_label": "Wigan Athletic win",
+          "odds": 2.9,
+          "avg_conf": 64.5,
           "bot_count": 4
         }
       ],
-      "combined_odds": 32.62,
-      "avg_conf": 65.8,
+      "combined_odds": 33.35,
+      "avg_conf": 65.5,
       "bot_agree": 4,
       "note": "Does not use both legs from today's double"
     }
@@ -9065,17 +9576,17 @@
           "bot_count": 4
         },
         {
-          "match": "Oldham Athletic vs Bristol Rovers",
-          "league": "League Two",
+          "match": "Blackpool vs Luton Town",
+          "league": "League One",
           "kickoff": "19:45",
-          "pick_label": "Draw",
-          "odds": 3.45,
-          "avg_conf": 65.8,
+          "pick_label": "Luton Town win",
+          "odds": 2.9,
+          "avg_conf": 65.5,
           "bot_count": 4
         }
       ],
-      "combined_odds": 8.62,
-      "avg_conf": 66.5,
+      "combined_odds": 7.25,
+      "avg_conf": 66.3,
       "bot_agree": 4
     },
     "treble": {
@@ -9091,26 +9602,26 @@
           "bot_count": 4
         },
         {
-          "match": "Blackpool vs Luton Town",
-          "league": "League One",
-          "kickoff": "19:45",
-          "pick_label": "Luton Town win",
-          "odds": 2.9,
-          "avg_conf": 65.5,
-          "bot_count": 4
-        },
-        {
           "match": "Reading vs Doncaster Rovers",
           "league": "League One",
           "kickoff": "20:00",
           "pick_label": "Draw",
-          "odds": 4.5,
+          "odds": 4.6,
           "avg_conf": 64.8,
+          "bot_count": 4
+        },
+        {
+          "match": "Burton Albion vs Wigan Athletic",
+          "league": "League One",
+          "kickoff": "19:45",
+          "pick_label": "Wigan Athletic win",
+          "odds": 2.9,
+          "avg_conf": 64.5,
           "bot_count": 4
         }
       ],
-      "combined_odds": 32.62,
-      "avg_conf": 65.8,
+      "combined_odds": 33.35,
+      "avg_conf": 65.5,
       "bot_agree": 4,
       "note": "Does not use both legs from today's double"
     }
