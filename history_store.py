@@ -43,6 +43,44 @@ FD_COMPS = {
 
 # Common short names from football-data.co.uk → expand before norm
 ALIASES = {
+    "leeds united": "leeds",
+    "leeds": "leeds",
+    "man united": "manchester united",
+    "manchester utd": "manchester united",
+    "man utd": "manchester united",
+    "man city": "manchester city",
+    "nottingham forest": "nottm forest",
+    "nottm forest": "nottm forest",
+    "notts forest": "nottm forest",
+    "wolverhampton": "wolves",
+    "wolverhampton wanderers": "wolves",
+    "wolves": "wolves",
+    "tottenham hotspur": "tottenham",
+    "spurs": "tottenham",
+    "tottenham": "tottenham",
+    "brighton and hove albion": "brighton",
+    "brighton": "brighton",
+    "west ham united": "west ham",
+    "west ham": "west ham",
+    "newcastle united": "newcastle",
+    "newcastle": "newcastle",
+    "leicester city": "leicester",
+    "leicester": "leicester",
+    "norwich city": "norwich",
+    "norwich": "norwich",
+    "birmingham city": "birmingham",
+    "birmingham": "birmingham",
+    "stoke city": "stoke",
+    "stoke": "stoke",
+    "hull city": "hull",
+    "hull": "hull",
+    "cardiff city": "cardiff",
+    "swansea city": "swansea",
+    "ipswich town": "ipswich",
+    "ipswich": "ipswich",
+    "coventry city": "coventry",
+    "coventry": "coventry",
+
     "coventry city": "coventry",
     "coventry": "coventry",
     "ipswich town": "ipswich",
@@ -216,6 +254,35 @@ def load_matches() -> list:
                 if old.get("yellow_cards_home") is None and new.get("yellow_cards_home") is not None:
                     by_id[mid] = new
     merged = sorted(by_id.values(), key=lambda m: (m.get("date") or "", m.get("id") or ""))
+
+    # Deduplicate same fixture stored under different ids (ESPN + football-data)
+    def richness(m: dict) -> int:
+        score = 0
+        for k in ("yellow_cards_home", "red_cards_home", "corners_home", "shots_home"):
+            if m.get(k) is not None:
+                score += 1
+        if m.get("source") == "football-data.co.uk":
+            score += 1
+        if str(m.get("id") or "").startswith("fd:"):
+            score += 1
+        return score
+
+    by_fixture = {}
+    for m in merged:
+        day = m.get("date") or ""
+        hn, an = norm(m.get("home_name") or ""), norm(m.get("away_name") or "")
+        if not day or not hn or not an:
+            key = m.get("id") or id(m)
+        else:
+            key = (day, tuple(sorted([hn, an])))
+        prev = by_fixture.get(key)
+        if prev is None or richness(m) >= richness(prev):
+            by_fixture[key] = m
+    before = len(merged)
+    merged = sorted(by_fixture.values(), key=lambda m: (m.get("date") or "", m.get("id") or ""))
+    if before != len(merged):
+        print(f"history: deduped {before} → {len(merged)} fixtures")
+
     # Auto-heal: if history/matches.json is tiny but we merged a large set, write it back
     try:
         if len(merged) >= 500 and (not MATCHES_PATH.exists() or MATCHES_PATH.stat().st_size < 500_000):
@@ -367,7 +434,15 @@ def team_results(matches: list, team: str) -> list:
             "penalties": m.get("penalties"),
         })
     out.sort(key=lambda x: x.get("date") or "", reverse=True)
-    return out
+    # Drop ESPN + football-data duplicates of the same fixture
+    seen, uniq = set(), []
+    for r in out:
+        k = (r.get("date"), r.get("venue"), r.get("ft"))
+        if k in seen:
+            continue
+        seen.add(k)
+        uniq.append(r)
+    return uniq
 
 
 def form_slice(rows: list, n: int = 5) -> dict:
@@ -547,7 +622,16 @@ def head_to_head(matches: list, team_a: str, team_b: str, limit: int = 6) -> dic
             "score_away": m.get("away_score"),
         })
     rows.sort(key=lambda x: x.get("date") or "", reverse=True)
-    rows = rows[:limit]
+    # drop same-day duplicates (ESPN+CSV)
+    seen = set()
+    uniq = []
+    for r in rows:
+        k = (r.get("date"), r.get("venue"), r.get("ft"), norm(r.get("opponent") or ""))
+        if k in seen:
+            continue
+        seen.add(k)
+        uniq.append(r)
+    rows = uniq[:limit]
     wins = sum(1 for r in rows if r["result"] == "W")
     draws = sum(1 for r in rows if r["result"] == "D")
     losses = sum(1 for r in rows if r["result"] == "L")

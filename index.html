@@ -566,6 +566,21 @@ function renderMatch(m) {
     if (s.yellow_venue_l5_avg != null) {
       html += '<div class="row"><span>Yellows L5 (venue)</span><span>' + s.yellow_venue_l5_avg + "/game</span></div>";
     }
+    // BTTS rates from history
+    function bttsLabel(b) {
+      if (!b || b.n == null || b.n === 0) return null;
+      const pct = b.pct != null ? b.pct + "%" : "";
+      const lab = b.label || ((b.yes != null ? b.yes : "?") + "/" + b.n);
+      return lab + (pct ? " (" + pct + ")" : "");
+    }
+    const b5 = bttsLabel(s.btts_last5);
+    const b3 = bttsLabel(s.btts_last3);
+    const bv = bttsLabel(s.btts_venue_last5);
+    const b10 = bttsLabel(s.btts_last10);
+    if (b5) html += '<div class="row"><span>BTTS L5</span><span>' + b5 + "</span></div>";
+    if (bv) html += '<div class="row"><span>BTTS L5 (venue)</span><span>' + bv + "</span></div>";
+    if (b3) html += '<div class="row"><span>BTTS L3</span><span>' + b3 + "</span></div>";
+    if (b10) html += '<div class="row"><span>BTTS L10</span><span>' + b10 + "</span></div>";
     if (s.position_label) {
       html += '<div class="row"><span>League pos (est.)</span><span>' + s.position_label + "</span></div>";
     }
