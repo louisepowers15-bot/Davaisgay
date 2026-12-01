@@ -1,8 +1,48 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T19:50:36.294729+00:00",
+  "generated_at": "2026-12-01T10:05:54.099587+00:00",
   "source": "espn_scoreboard",
   "leagues": [
+    {
+      "name": "La Liga",
+      "code": "esp.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401882792",
+          "league": "La Liga",
+          "league_code": "esp.1",
+          "region": "Europe",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-11-30T20:00Z",
+          "home": {
+            "name": "Espanyol",
+            "id": "88",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "Getafe",
+            "id": "2922",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 0,
+          "away_score": 0,
+          "outcome": "draw",
+          "name": "Espanyol vs Getafe",
+          "ft": "0-0",
+          "yellow_home": 2,
+          "yellow_away": 3,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 12,
+          "fouls_away": 20,
+          "corners_home": 4,
+          "corners_away": 3
+        }
+      ]
+    },
     {
       "name": "Serie A",
       "code": "ita.1",
@@ -40,11 +80,150 @@
           "fouls_away": 10,
           "corners_home": 10,
           "corners_away": 2
+        },
+        {
+          "id": "401875019",
+          "league": "Serie A",
+          "league_code": "ita.1",
+          "region": "Europe",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-11-30T19:45Z",
+          "home": {
+            "name": "Cagliari",
+            "id": "2925",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "AC Milan",
+            "id": "103",
+            "score": 1,
+            "winner": true
+          },
+          "home_score": 0,
+          "away_score": 1,
+          "outcome": "away",
+          "name": "Cagliari vs AC Milan",
+          "ft": "0-1",
+          "yellow_home": 2,
+          "yellow_away": 1,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 9,
+          "fouls_away": 11,
+          "corners_home": 2,
+          "corners_away": 7
+        }
+      ]
+    },
+    {
+      "name": "Primeira Liga",
+      "code": "por.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401885386",
+          "league": "Primeira Liga",
+          "league_code": "por.1",
+          "region": "Europe",
+          "kickoff": "20:15",
+          "kickoff_iso": "2026-11-30T20:15Z",
+          "home": {
+            "name": "Benfica",
+            "id": "1929",
+            "score": 4,
+            "winner": true
+          },
+          "away": {
+            "name": "FC Famalicao",
+            "id": "12698",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 4,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "Benfica vs FC Famalicao",
+          "ft": "4-0",
+          "yellow_home": 0,
+          "yellow_away": 2,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 9,
+          "fouls_away": 12,
+          "corners_home": 9,
+          "corners_away": 3
+        },
+        {
+          "id": "401885391",
+          "league": "Primeira Liga",
+          "league_code": "por.1",
+          "region": "Europe",
+          "kickoff": "20:15",
+          "kickoff_iso": "2026-11-30T20:15Z",
+          "home": {
+            "name": "Casa Pia",
+            "id": "21581",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Braga",
+            "id": "2994",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 1,
+          "outcome": "draw",
+          "name": "Casa Pia vs Braga",
+          "ft": "1-1",
+          "yellow_home": 1,
+          "yellow_away": 0,
+          "red_home": 1,
+          "red_away": 1,
+          "fouls_home": 9,
+          "fouls_away": 14,
+          "corners_home": 2,
+          "corners_away": 12
         }
       ]
     }
   ],
   "matches": [
+    {
+      "id": "401882792",
+      "league": "La Liga",
+      "league_code": "esp.1",
+      "region": "Europe",
+      "kickoff": "20:00",
+      "kickoff_iso": "2026-11-30T20:00Z",
+      "home": {
+        "name": "Espanyol",
+        "id": "88",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Getafe",
+        "id": "2922",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 0,
+      "away_score": 0,
+      "outcome": "draw",
+      "name": "Espanyol vs Getafe",
+      "ft": "0-0",
+      "yellow_home": 2,
+      "yellow_away": 3,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 12,
+      "fouls_away": 20,
+      "corners_home": 4,
+      "corners_away": 3
+    },
     {
       "id": "401875095",
       "league": "Serie A",
@@ -77,7 +256,106 @@
       "fouls_away": 10,
       "corners_home": 10,
       "corners_away": 2
+    },
+    {
+      "id": "401875019",
+      "league": "Serie A",
+      "league_code": "ita.1",
+      "region": "Europe",
+      "kickoff": "19:45",
+      "kickoff_iso": "2026-11-30T19:45Z",
+      "home": {
+        "name": "Cagliari",
+        "id": "2925",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "AC Milan",
+        "id": "103",
+        "score": 1,
+        "winner": true
+      },
+      "home_score": 0,
+      "away_score": 1,
+      "outcome": "away",
+      "name": "Cagliari vs AC Milan",
+      "ft": "0-1",
+      "yellow_home": 2,
+      "yellow_away": 1,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 9,
+      "fouls_away": 11,
+      "corners_home": 2,
+      "corners_away": 7
+    },
+    {
+      "id": "401885386",
+      "league": "Primeira Liga",
+      "league_code": "por.1",
+      "region": "Europe",
+      "kickoff": "20:15",
+      "kickoff_iso": "2026-11-30T20:15Z",
+      "home": {
+        "name": "Benfica",
+        "id": "1929",
+        "score": 4,
+        "winner": true
+      },
+      "away": {
+        "name": "FC Famalicao",
+        "id": "12698",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 4,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "Benfica vs FC Famalicao",
+      "ft": "4-0",
+      "yellow_home": 0,
+      "yellow_away": 2,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 9,
+      "fouls_away": 12,
+      "corners_home": 9,
+      "corners_away": 3
+    },
+    {
+      "id": "401885391",
+      "league": "Primeira Liga",
+      "league_code": "por.1",
+      "region": "Europe",
+      "kickoff": "20:15",
+      "kickoff_iso": "2026-11-30T20:15Z",
+      "home": {
+        "name": "Casa Pia",
+        "id": "21581",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Braga",
+        "id": "2994",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 1,
+      "outcome": "draw",
+      "name": "Casa Pia vs Braga",
+      "ft": "1-1",
+      "yellow_home": 1,
+      "yellow_away": 0,
+      "red_home": 1,
+      "red_away": 1,
+      "fouls_home": 9,
+      "fouls_away": 14,
+      "corners_home": 2,
+      "corners_away": 12
     }
   ],
-  "match_count": 1
+  "match_count": 5
 }
