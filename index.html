@@ -524,6 +524,15 @@ function renderMatch(m) {
   html += '<div class="stats-grid">';
   function formLines(list, title) {
     if (!list || !list.length) return "";
+    const seen = {};
+    const clean = [];
+    (list || []).forEach(r => {
+      const k = (r.date || "") + "|" + (r.venue || "") + "|" + (r.ft || "") + "|" + (r.result || "");
+      if (seen[k]) return;
+      seen[k] = true;
+      clean.push(r);
+    });
+    list = clean;
     let h = '<div class="form-block"><div class="form-toggle" onclick="event.stopPropagation();this.nextElementSibling.classList.toggle(\'open\')">▶ ' + title + " (" + list.length + ")</div>";
     h += '<div class="form-lines">';
     list.forEach(r => {
