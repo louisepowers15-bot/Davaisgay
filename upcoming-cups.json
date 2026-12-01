@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T20:02:42.969026+00:00",
-  "from": "2026-11-30",
-  "to": "2026-12-20",
+  "generated_at": "2026-12-01T15:35:38.587557+00:00",
+  "from": "2026-12-01",
+  "to": "2026-12-21",
   "competitions": {
     "FA Cup": {
       "code": "eng.fa",
@@ -598,6 +598,25 @@
           "group": "UK"
         },
         {
+          "id": "401936574",
+          "date": "2026-12-08",
+          "kickoff": "19:00",
+          "kickoff_iso": "2026-12-08T19:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Stevenage"
+          },
+          "away": {
+            "name": "Gillingham"
+          },
+          "name": "Stevenage vs Gillingham",
+          "venue": "Lamex Stadium",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
           "id": "401936556",
           "date": "2026-12-08",
           "kickoff": "19:00",
@@ -687,25 +706,6 @@
           },
           "name": "Luton Town vs Crystal Palace U21",
           "venue": "Kenilworth Road",
-          "league": "EFL Trophy",
-          "league_code": "eng.trophy",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
-          "id": "401936574",
-          "date": "2026-12-08",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-08T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Stevenage"
-          },
-          "away": {
-            "name": "Gillingham"
-          },
-          "name": "Stevenage vs Gillingham",
-          "venue": "Lamex Stadium",
           "league": "EFL Trophy",
           "league_code": "eng.trophy",
           "region": "UK",
@@ -1577,7 +1577,7 @@
           "id": "401937569",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Bayonne"
@@ -1596,7 +1596,7 @@
           "id": "401937570",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Bressuire"
@@ -1615,7 +1615,7 @@
           "id": "401937566",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Castanet"
@@ -1634,7 +1634,7 @@
           "id": "401937572",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Chateaubriant"
@@ -1653,7 +1653,7 @@
           "id": "401937571",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Clermont Foot"
@@ -1672,7 +1672,7 @@
           "id": "401937594",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "ES Thaon"
@@ -1691,7 +1691,7 @@
           "id": "401937595",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "FC Chambly"
@@ -1710,7 +1710,7 @@
           "id": "401937578",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "FC Fleury 91"
@@ -1729,7 +1729,7 @@
           "id": "401937575",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "FC Limonest"
@@ -1745,29 +1745,10 @@
           "group": "Europe"
         },
         {
-          "id": "401937561",
-          "date": "2026-12-19",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Montpellier"
-          },
-          "away": {
-            "name": "La Tamponnaise"
-          },
-          "name": "Montpellier vs La Tamponnaise",
-          "venue": "",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
           "id": "401937576",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Lannion"
@@ -1786,7 +1767,7 @@
           "id": "401937598",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Les Ulis"
@@ -1805,7 +1786,7 @@
           "id": "401937584",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Lyon"
@@ -1821,10 +1802,29 @@
           "group": "Europe"
         },
         {
+          "id": "401937561",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Montpellier"
+          },
+          "away": {
+            "name": "La Tamponnaise"
+          },
+          "name": "Montpellier vs La Tamponnaise",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
           "id": "401937565",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Nice"
@@ -1843,7 +1843,7 @@
           "id": "401937562",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Nimes"
@@ -1862,7 +1862,7 @@
           "id": "401937581",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Oberlauterbach"
@@ -1881,7 +1881,7 @@
           "id": "401937599",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Paris FC"
@@ -1900,7 +1900,7 @@
           "id": "401937583",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Pays de Saint-Omer"
@@ -1919,7 +1919,7 @@
           "id": "401937563",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Pontarlier"
@@ -1938,7 +1938,7 @@
           "id": "401937582",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Racing Club de France"
@@ -1957,7 +1957,7 @@
           "id": "401937580",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Reipertswiller"
@@ -1976,7 +1976,7 @@
           "id": "401937573",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Riviera"
@@ -1995,7 +1995,7 @@
           "id": "401937568",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Sabl\u00e9 FC"
@@ -2014,7 +2014,7 @@
           "id": "401937577",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Saint-Pierre Milizac"
@@ -2033,7 +2033,7 @@
           "id": "401937567",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Saint-Pryv\u00e9 Saint Hilaire"
@@ -2052,7 +2052,7 @@
           "id": "401937560",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "St Paul en Jarez"
@@ -2071,7 +2071,7 @@
           "id": "401937579",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Stade Bordelais"
@@ -2090,7 +2090,7 @@
           "id": "401937597",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Stade de Reims"
@@ -2109,7 +2109,7 @@
           "id": "401937564",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Union Cosnoise"
@@ -2128,7 +2128,7 @@
           "id": "401937574",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "US Marseille Endoume"
@@ -2147,7 +2147,7 @@
           "id": "401937596",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Valenciennes"
@@ -2166,7 +2166,7 @@
           "id": "401937593",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Versailles 78"
@@ -4176,6 +4176,25 @@
           "group": "UK"
         },
         {
+          "id": "401936574",
+          "date": "2026-12-08",
+          "kickoff": "19:00",
+          "kickoff_iso": "2026-12-08T19:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Stevenage"
+          },
+          "away": {
+            "name": "Gillingham"
+          },
+          "name": "Stevenage vs Gillingham",
+          "venue": "Lamex Stadium",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
           "id": "401936556",
           "date": "2026-12-08",
           "kickoff": "19:00",
@@ -4265,25 +4284,6 @@
           },
           "name": "Luton Town vs Crystal Palace U21",
           "venue": "Kenilworth Road",
-          "league": "EFL Trophy",
-          "league_code": "eng.trophy",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
-          "id": "401936574",
-          "date": "2026-12-08",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-08T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Stevenage"
-          },
-          "away": {
-            "name": "Gillingham"
-          },
-          "name": "Stevenage vs Gillingham",
-          "venue": "Lamex Stadium",
           "league": "EFL Trophy",
           "league_code": "eng.trophy",
           "region": "UK",
@@ -5155,7 +5155,7 @@
           "id": "401937569",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Bayonne"
@@ -5174,7 +5174,7 @@
           "id": "401937570",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Bressuire"
@@ -5193,7 +5193,7 @@
           "id": "401937566",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Castanet"
@@ -5212,7 +5212,7 @@
           "id": "401937572",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Chateaubriant"
@@ -5231,7 +5231,7 @@
           "id": "401937571",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Clermont Foot"
@@ -5250,7 +5250,7 @@
           "id": "401937594",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "ES Thaon"
@@ -5269,7 +5269,7 @@
           "id": "401937595",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "FC Chambly"
@@ -5288,7 +5288,7 @@
           "id": "401937578",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "FC Fleury 91"
@@ -5307,7 +5307,7 @@
           "id": "401937575",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "FC Limonest"
@@ -5323,29 +5323,10 @@
           "group": "Europe"
         },
         {
-          "id": "401937561",
-          "date": "2026-12-19",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Montpellier"
-          },
-          "away": {
-            "name": "La Tamponnaise"
-          },
-          "name": "Montpellier vs La Tamponnaise",
-          "venue": "",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
           "id": "401937576",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Lannion"
@@ -5364,7 +5345,7 @@
           "id": "401937598",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Les Ulis"
@@ -5383,7 +5364,7 @@
           "id": "401937584",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Lyon"
@@ -5399,10 +5380,29 @@
           "group": "Europe"
         },
         {
+          "id": "401937561",
+          "date": "2026-12-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Montpellier"
+          },
+          "away": {
+            "name": "La Tamponnaise"
+          },
+          "name": "Montpellier vs La Tamponnaise",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
           "id": "401937565",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Nice"
@@ -5421,7 +5421,7 @@
           "id": "401937562",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Nimes"
@@ -5440,7 +5440,7 @@
           "id": "401937581",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Oberlauterbach"
@@ -5459,7 +5459,7 @@
           "id": "401937599",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Paris FC"
@@ -5478,7 +5478,7 @@
           "id": "401937583",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Pays de Saint-Omer"
@@ -5497,7 +5497,7 @@
           "id": "401937563",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Pontarlier"
@@ -5516,7 +5516,7 @@
           "id": "401937582",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Racing Club de France"
@@ -5535,7 +5535,7 @@
           "id": "401937580",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Reipertswiller"
@@ -5554,7 +5554,7 @@
           "id": "401937573",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Riviera"
@@ -5573,7 +5573,7 @@
           "id": "401937568",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Sabl\u00e9 FC"
@@ -5592,7 +5592,7 @@
           "id": "401937577",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Saint-Pierre Milizac"
@@ -5611,7 +5611,7 @@
           "id": "401937567",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Saint-Pryv\u00e9 Saint Hilaire"
@@ -5630,7 +5630,7 @@
           "id": "401937560",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "St Paul en Jarez"
@@ -5649,7 +5649,7 @@
           "id": "401937579",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Stade Bordelais"
@@ -5668,7 +5668,7 @@
           "id": "401937597",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Stade de Reims"
@@ -5687,7 +5687,7 @@
           "id": "401937564",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Union Cosnoise"
@@ -5706,7 +5706,7 @@
           "id": "401937574",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "US Marseille Endoume"
@@ -5725,7 +5725,7 @@
           "id": "401937596",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Valenciennes"
@@ -5744,7 +5744,7 @@
           "id": "401937593",
           "date": "2026-12-19",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2026-12-19T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Versailles 78"
