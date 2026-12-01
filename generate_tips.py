@@ -867,6 +867,7 @@ def match_stats(match: dict, factors: dict) -> dict:
             "venue_form_last5": v.get("chars") or "—",
             "venue_form_record": v.get("record") or "—",
             "overall3_matches": o3.get("matches") or [],
+            "overall5_matches": (hist.get("overall") or {}).get("matches") or [],
             "venue_matches": v.get("matches") or [],
             "l3_gf": g3.get("gf"), "l3_ga": g3.get("ga"), "l3_cs": g3.get("clean_sheets"),
             "venue_l5_gf": vg5.get("gf"), "venue_l5_ga": vg5.get("ga"), "venue_l5_cs": vg5.get("clean_sheets"),

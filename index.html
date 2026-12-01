@@ -582,6 +582,7 @@ function renderMatch(m) {
         html += '<div class="row"><span></span><span style="color:var(--gold2)">' + f + "</span></div>";
     });
     html += formLines(s.venue_matches, isHome ? "Last 5 home detail" : "Last 5 away detail");
+    html += formLines(s.overall5_matches || s.overall_matches, "Last 5 overall detail");
     html += formLines(s.overall3_matches, "Last 3 overall detail");
     if (s.note) html += '<div class="stat-note">' + s.note + "</div>";
     html += "</div>";

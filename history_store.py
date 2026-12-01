@@ -192,13 +192,38 @@ def resolve_team(matches: list, team: str) -> str:
 
 
 def load_matches() -> list:
-    if not MATCHES_PATH.exists():
-        return []
+    """Load history/matches.json and also root matches.json if present (merge by id)."""
+    paths = [MATCHES_PATH, ROOT / "matches.json"]
+    by_id = {}
+    for path in paths:
+        if not path.exists():
+            continue
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+            rows = data if isinstance(data, list) else (data.get("matches") or [])
+        except Exception:
+            continue
+        for m in rows:
+            mid = m.get("id")
+            if not mid:
+                continue
+            # Prefer richer / football-data rows; don't drop existing
+            if mid not in by_id:
+                by_id[mid] = m
+            else:
+                # keep existing unless new has more card stats
+                old, new = by_id[mid], m
+                if old.get("yellow_cards_home") is None and new.get("yellow_cards_home") is not None:
+                    by_id[mid] = new
+    merged = sorted(by_id.values(), key=lambda m: (m.get("date") or "", m.get("id") or ""))
+    # Auto-heal: if history/matches.json is tiny but we merged a large set, write it back
     try:
-        data = json.loads(MATCHES_PATH.read_text(encoding="utf-8"))
-        return data if isinstance(data, list) else data.get("matches") or []
-    except Exception:
-        return []
+        if len(merged) >= 500 and (not MATCHES_PATH.exists() or MATCHES_PATH.stat().st_size < 500_000):
+            MATCHES_PATH.write_text(json.dumps(merged), encoding="utf-8")
+            print(f"history: promoted {len(merged)} matches → {MATCHES_PATH}")
+    except Exception as e:
+        print(f"history promote skip: {e}")
+    return merged
 
 
 def save_matches(matches: list) -> None:
