@@ -43,6 +43,13 @@ FD_COMPS = {
 
 # Common short names from football-data.co.uk → expand before norm
 ALIASES = {
+    "coventry city": "coventry",
+    "coventry": "coventry",
+    "ipswich town": "ipswich",
+    "ipswich": "ipswich",
+    "espanyol": "espanol",
+    "rcd espanyol": "espanol",
+
     "nott'm forest": "nottingham forest",
     "nottm forest": "nottingham forest",
     "man united": "manchester united",
@@ -284,7 +291,9 @@ def ingest_results_file(path: Path, matches: list) -> int:
 
 
 def rebuild_from_results() -> dict:
-    matches = []
+    """Merge results-*.json into history — NEVER wipe football-data bootstrap rows."""
+    matches = load_matches()
+    before = len(matches)
     total_new = 0
     for path in sorted(ROOT.glob("results-*.json")):
         n = ingest_results_file(path, matches)
@@ -292,7 +301,7 @@ def rebuild_from_results() -> dict:
         print(f"  {path.name}: +{n}")
     matches.sort(key=lambda m: (m.get("date") or "", m.get("id") or ""))
     save_matches(matches)
-    print(f"History: {len(matches)} matches stored")
+    print(f"History: {len(matches)} matches stored (was {before}, +{total_new} from results)")
     return {"matches": len(matches), "added_this_run": total_new}
 
 
