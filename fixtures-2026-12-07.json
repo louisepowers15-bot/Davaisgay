@@ -1,0 +1,510 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-02T04:12:14.201107+00:00",
+  "source": "espn_scoreboard",
+  "leagues": [
+    {
+      "name": "FA Cup",
+      "code": "eng.fa",
+      "region": "UK",
+      "priority": 6,
+      "matches": [
+        {
+          "id": "401933801",
+          "league": "FA Cup",
+          "league_code": "eng.fa",
+          "region": "UK",
+          "priority": 6,
+          "kickoff": "19:30",
+          "kickoff_iso": "2026-12-07T19:30Z",
+          "status": "pre",
+          "venue": "Nethermoor Park",
+          "home": {
+            "name": "Guiseley",
+            "short": "GUI",
+            "id": "2588",
+            "record": "",
+            "form": "DWWWW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Notts County",
+            "short": "NCO",
+            "id": "340",
+            "record": "",
+            "form": "DDLWW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": null,
+            "draw": 390.0,
+            "away": null,
+            "raw": "NCO -230"
+          },
+          "name": "Guiseley vs Notts County"
+        }
+      ]
+    },
+    {
+      "name": "Scottish Premiership",
+      "code": "sco.1",
+      "region": "UK",
+      "priority": 9,
+      "matches": [
+        {
+          "id": "401878317",
+          "league": "Scottish Premiership",
+          "league_code": "sco.1",
+          "region": "UK",
+          "priority": 9,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-07T20:00Z",
+          "status": "pre",
+          "venue": "Easter Road",
+          "home": {
+            "name": "Hibernian",
+            "short": "HIBS",
+            "id": "258",
+            "record": "4-2-9",
+            "form": "LWLWW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Rangers",
+            "short": "RAN",
+            "id": "257",
+            "record": "11-3-1",
+            "form": "DWWWW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": null,
+            "draw": null,
+            "away": null,
+            "raw": ""
+          },
+          "name": "Hibernian vs Rangers"
+        }
+      ]
+    },
+    {
+      "name": "La Liga",
+      "code": "esp.1",
+      "region": "Europe",
+      "priority": 20,
+      "matches": [
+        {
+          "id": "401882778",
+          "league": "La Liga",
+          "league_code": "esp.1",
+          "region": "Europe",
+          "priority": 20,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-07T20:00Z",
+          "status": "pre",
+          "venue": "Ram\u00f3n S\u00e1nchez Pizju\u00e1n Stadium",
+          "home": {
+            "name": "Sevilla",
+            "short": "SEV",
+            "id": "243",
+            "record": "6-4-4",
+            "form": "WDDLW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "M\u00e1laga",
+            "short": "MCF",
+            "id": "99",
+            "record": "0-5-9",
+            "form": "DLLLW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": null,
+            "draw": 350.0,
+            "away": null,
+            "raw": "SEV -230"
+          },
+          "name": "Sevilla vs M\u00e1laga"
+        }
+      ]
+    },
+    {
+      "name": "La Liga 2",
+      "code": "esp.2",
+      "region": "Europe",
+      "priority": 21,
+      "matches": [
+        {
+          "id": "401882293",
+          "league": "La Liga 2",
+          "league_code": "esp.2",
+          "region": "Europe",
+          "priority": 21,
+          "kickoff": "15:15",
+          "kickoff_iso": "2026-12-07T15:15Z",
+          "status": "pre",
+          "venue": "Estadio Municipal de El Plant\u00edo",
+          "home": {
+            "name": "Burgos",
+            "short": "BUR",
+            "id": "12597",
+            "record": "8-3-5",
+            "form": "LWLWD",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "C\u00e1diz",
+            "short": "CAD",
+            "id": "3842",
+            "record": "3-5-8",
+            "form": "LWDLL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": null,
+            "draw": 255.0,
+            "away": null,
+            "raw": "BUR -130"
+          },
+          "name": "Burgos vs C\u00e1diz"
+        },
+        {
+          "id": "401883098",
+          "league": "La Liga 2",
+          "league_code": "esp.2",
+          "region": "Europe",
+          "priority": 21,
+          "kickoff": "17:30",
+          "kickoff_iso": "2026-12-07T17:30Z",
+          "status": "pre",
+          "venue": "Estadio Municipal Nuevo El Arc\u00e1ngel",
+          "home": {
+            "name": "C\u00f3rdoba",
+            "short": "COR",
+            "id": "8447",
+            "record": "8-2-6",
+            "form": "WWDWD",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Las Palmas",
+            "short": "LPA",
+            "id": "98",
+            "record": "8-2-6",
+            "form": "LWWLW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": null,
+          "name": "C\u00f3rdoba vs Las Palmas"
+        }
+      ]
+    },
+    {
+      "name": "Serie A",
+      "code": "ita.1",
+      "region": "Europe",
+      "priority": 22,
+      "matches": [
+        {
+          "id": "401875011",
+          "league": "Serie A",
+          "league_code": "ita.1",
+          "region": "Europe",
+          "priority": 22,
+          "kickoff": "17:30",
+          "kickoff_iso": "2026-12-07T17:30Z",
+          "status": "pre",
+          "venue": "Stadio Pier Luigi Penzo",
+          "home": {
+            "name": "Venezia",
+            "short": "VEN",
+            "id": "17530",
+            "record": "2-1-10",
+            "form": "DLWLL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Sassuolo",
+            "short": "SAS",
+            "id": "3997",
+            "record": "2-3-8",
+            "form": "DLLLL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": null,
+            "draw": 230.0,
+            "away": null,
+            "raw": "VEN +120"
+          },
+          "name": "Venezia vs Sassuolo"
+        },
+        {
+          "id": "401875107",
+          "league": "Serie A",
+          "league_code": "ita.1",
+          "region": "Europe",
+          "priority": 22,
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-07T19:45Z",
+          "status": "pre",
+          "venue": "Stadio Artemio Franchi",
+          "home": {
+            "name": "Fiorentina",
+            "short": "FIO",
+            "id": "109",
+            "record": "2-3-8",
+            "form": "LLDWD",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Cagliari",
+            "short": "CAG",
+            "id": "2925",
+            "record": "5-1-7",
+            "form": "LLWLL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": null,
+            "draw": 280.0,
+            "away": null,
+            "raw": "FIO -160"
+          },
+          "name": "Fiorentina vs Cagliari"
+        }
+      ]
+    },
+    {
+      "name": "Ligue 2",
+      "code": "fra.2",
+      "region": "Europe",
+      "priority": 27,
+      "matches": [
+        {
+          "id": "401876675",
+          "league": "Ligue 2",
+          "league_code": "fra.2",
+          "region": "Europe",
+          "priority": 27,
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-07T19:45Z",
+          "status": "pre",
+          "venue": "Stade Paul-Lignon",
+          "home": {
+            "name": "Rodez Aveyron",
+            "short": "AVE",
+            "id": "7719",
+            "record": "5-1-7",
+            "form": "DLLWW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Stade de Reims",
+            "short": "REIM",
+            "id": "3243",
+            "record": "5-6-2",
+            "form": "WLWLW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": null,
+            "draw": 240.0,
+            "away": null,
+            "raw": "REIM +120"
+          },
+          "name": "Rodez Aveyron vs Stade de Reims"
+        }
+      ]
+    },
+    {
+      "name": "Primeira Liga",
+      "code": "por.1",
+      "region": "Europe",
+      "priority": 29,
+      "matches": [
+        {
+          "id": "401885384",
+          "league": "Primeira Liga",
+          "league_code": "por.1",
+          "region": "Europe",
+          "priority": 29,
+          "kickoff": "20:15",
+          "kickoff_iso": "2026-12-07T20:15Z",
+          "status": "pre",
+          "venue": "Complexo Desportivo FC Alverca",
+          "home": {
+            "name": "Alverca",
+            "short": "ALV",
+            "id": "21613",
+            "record": "4-3-5",
+            "form": "WDLLL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Moreirense",
+            "short": "MFC",
+            "id": "3696",
+            "record": "4-2-6",
+            "form": "DLWWL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": null,
+            "draw": 245.0,
+            "away": null,
+            "raw": "ALV -120"
+          },
+          "name": "Alverca vs Moreirense"
+        }
+      ]
+    },
+    {
+      "name": "Super Lig",
+      "code": "tur.1",
+      "region": "Europe",
+      "priority": 31,
+      "matches": [
+        {
+          "id": "401888235",
+          "league": "Super Lig",
+          "league_code": "tur.1",
+          "region": "Europe",
+          "priority": 31,
+          "kickoff": "17:00",
+          "kickoff_iso": "2026-12-07T17:00Z",
+          "status": "pre",
+          "venue": "Recep Tayyip Erdogan Stadium",
+          "home": {
+            "name": "Kasimpasa",
+            "short": "KAS",
+            "id": "6870",
+            "record": "6-5-2",
+            "form": "LWWDW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Goztepe",
+            "short": "GOZ",
+            "id": "789",
+            "record": "5-3-5",
+            "form": "LWLWW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": null,
+          "name": "Kasimpasa vs Goztepe"
+        }
+      ]
+    },
+    {
+      "name": "Super League Greece",
+      "code": "gre.1",
+      "region": "Europe",
+      "priority": 33,
+      "matches": [
+        {
+          "id": "401896715",
+          "league": "Super League Greece",
+          "league_code": "gre.1",
+          "region": "Europe",
+          "priority": 33,
+          "kickoff": "17:00",
+          "kickoff_iso": "2026-12-07T17:00Z",
+          "status": "pre",
+          "venue": "Panetolikos Stadium",
+          "home": {
+            "name": "Panetolikos",
+            "short": "PAN",
+            "id": "11431",
+            "record": "4-0-8",
+            "form": "DWLLL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Atromitos",
+            "short": "ATRO",
+            "id": "6790",
+            "record": "1-4-6",
+            "form": "LDDWL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": null,
+            "draw": 215.0,
+            "away": null,
+            "raw": "ATRO +110"
+          },
+          "name": "Panetolikos vs Atromitos"
+        }
+      ]
+    },
+    {
+      "name": "Danish Superliga",
+      "code": "den.1",
+      "region": "Europe",
+      "priority": 34,
+      "matches": [
+        {
+          "id": "401874729",
+          "league": "Danish Superliga",
+          "league_code": "den.1",
+          "region": "Europe",
+          "priority": 34,
+          "kickoff": "18:00",
+          "kickoff_iso": "2026-12-07T18:00Z",
+          "status": "pre",
+          "venue": "Viborg Stadion",
+          "home": {
+            "name": "Viborg FF",
+            "short": "VIB",
+            "id": "3153",
+            "record": "9-3-4",
+            "form": "WDWWL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "S\u00f8nderjyske Fodbold",
+            "short": "SON",
+            "id": "8118",
+            "record": "2-4-10",
+            "form": "DLDLL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": null,
+            "draw": 370.0,
+            "away": null,
+            "raw": "VIB -220"
+          },
+          "name": "Viborg FF vs S\u00f8nderjyske Fodbold"
+        }
+      ]
+    }
+  ],
+  "match_count": 12
+}

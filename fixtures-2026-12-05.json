@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-11-30T19:49:58.621144+00:00",
+  "generated_at": "2026-12-02T04:11:57.760004+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -140,8 +140,8 @@
             "name": "Ipswich Town",
             "short": "IPS",
             "id": "373",
-            "record": "3-3-6",
-            "form": "DLLDD",
+            "record": "3-3-7",
+            "form": "LDLLD",
             "score": "0",
             "winner": false
           },
@@ -149,7 +149,7 @@
             "home": null,
             "draw": 340.0,
             "away": null,
-            "raw": "LEE -200"
+            "raw": "LEE -205"
           },
           "name": "Leeds United vs Ipswich Town"
         },
@@ -176,8 +176,8 @@
             "name": "Coventry City",
             "short": "COV",
             "id": "388",
-            "record": "4-0-8",
-            "form": "LWLWL",
+            "record": "5-0-8",
+            "form": "WLWLW",
             "score": "0",
             "winner": false
           },
@@ -335,9 +335,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 245.0,
+            "draw": 240.0,
             "away": null,
-            "raw": "BRC +155"
+            "raw": "BRC +150"
           },
           "name": "Bristol City vs Swansea City"
         },
@@ -625,7 +625,7 @@
             "home": null,
             "draw": 290.0,
             "away": null,
-            "raw": "WOL -140"
+            "raw": "WOL -130"
           },
           "name": "Wolverhampton Wanderers vs Southampton"
         }
@@ -651,8 +651,8 @@
             "name": "Peterborough United",
             "short": "PET",
             "id": "342",
-            "record": "3-4-8",
-            "form": "LWLLL",
+            "record": "3-4-9",
+            "form": "DLWLL",
             "score": "0",
             "winner": false
           },
@@ -660,8 +660,8 @@
             "name": "Oxford United",
             "short": "OXF",
             "id": "311",
-            "record": "8-6-1",
-            "form": "DWWWL",
+            "record": "9-6-1",
+            "form": "DDWWW",
             "score": "0",
             "winner": false
           },
@@ -704,7 +704,12 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": null,
+            "draw": 250.0,
+            "away": null,
+            "raw": "SAL +120"
+          },
           "name": "Tranmere Rovers vs Salford City"
         },
         {
@@ -721,8 +726,8 @@
             "name": "Walsall",
             "short": "WAL",
             "id": "401",
-            "record": "6-8-1",
-            "form": "WDLLW",
+            "record": "6-9-1",
+            "form": "DWDLL",
             "score": "0",
             "winner": false
           },
@@ -730,8 +735,8 @@
             "name": "Crawley Town",
             "short": "CRA",
             "id": "2594",
-            "record": "3-5-7",
-            "form": "DDWLL",
+            "record": "3-5-8",
+            "form": "LDDWL",
             "score": "0",
             "winner": false
           },
@@ -822,37 +827,6 @@
             "raw": "FGR -130"
           },
           "name": "Aldershot Town vs Forest Green Rovers"
-        },
-        {
-          "id": "401889165",
-          "league": "National League",
-          "league_code": "eng.5",
-          "region": "UK",
-          "priority": 5,
-          "kickoff": "15:00",
-          "kickoff_iso": "2026-12-05T15:00Z",
-          "status": "post",
-          "venue": "Aggborough Stadium",
-          "home": {
-            "name": "Kidderminster Harriers",
-            "short": "KID",
-            "id": "319",
-            "record": "6-8-6",
-            "form": "DLDDW",
-            "score": "0",
-            "winner": false
-          },
-          "away": {
-            "name": "Scunthorpe United",
-            "short": "SCU",
-            "id": "313",
-            "record": "4-2-13",
-            "form": "WLLDL",
-            "score": "0",
-            "winner": false
-          },
-          "odds": null,
-          "name": "Kidderminster Harriers vs Scunthorpe United"
         },
         {
           "id": "401889164",
@@ -1057,7 +1031,7 @@
             "short": "CHES",
             "id": "343",
             "record": "",
-            "form": "DWWWW",
+            "form": "WWWWW",
             "score": "0",
             "winner": false
           },
@@ -1066,7 +1040,7 @@
             "short": "CHL",
             "id": "320",
             "record": "",
-            "form": "WLLLW",
+            "form": "DWLLL",
             "score": "0",
             "winner": false
           },
@@ -1093,7 +1067,7 @@
             "short": "COL",
             "id": "339",
             "record": "",
-            "form": "DLWWW",
+            "form": "LWLWW",
             "score": "0",
             "winner": false
           },
@@ -1102,7 +1076,7 @@
             "short": "MNF",
             "id": "304",
             "record": "",
-            "form": "DDLWD",
+            "form": "DLDLW",
             "score": "0",
             "winner": false
           },
@@ -1129,7 +1103,7 @@
             "short": "EXE",
             "id": "324",
             "record": "",
-            "form": "DDWWL",
+            "form": "LDDWW",
             "score": "0",
             "winner": false
           },
@@ -1138,13 +1112,13 @@
             "short": "STE",
             "id": "285",
             "record": "",
-            "form": "DDWWW",
+            "form": "LDDWW",
             "score": "0",
             "winner": false
           },
           "odds": {
             "home": null,
-            "draw": 240.0,
+            "draw": 235.0,
             "away": null,
             "raw": "STE +120"
           },
@@ -1165,7 +1139,7 @@
             "short": "GRI",
             "id": "386",
             "record": "",
-            "form": "DDWLW",
+            "form": "WWDWL",
             "score": "0",
             "winner": false
           },
@@ -1174,7 +1148,7 @@
             "short": "OLD",
             "id": "332",
             "record": "",
-            "form": "LDLLW",
+            "form": "DLDLL",
             "score": "0",
             "winner": false
           },
@@ -1201,7 +1175,7 @@
             "short": "PTV",
             "id": "348",
             "record": "",
-            "form": "WDLWW",
+            "form": "WWDLW",
             "score": "0",
             "winner": false
           },
@@ -1210,7 +1184,7 @@
             "short": "LEY",
             "id": "309",
             "record": "",
-            "form": "WWLWW",
+            "form": "DWWLW",
             "score": "0",
             "winner": false
           },
@@ -1237,7 +1211,7 @@
             "short": "REA",
             "id": "338",
             "record": "",
-            "form": "DLLLW",
+            "form": "LWLLL",
             "score": "0",
             "winner": false
           },
@@ -1246,15 +1220,15 @@
             "short": "STO",
             "id": "400",
             "record": "",
-            "form": "LWWWW",
+            "form": "DLWWW",
             "score": "0",
             "winner": false
           },
           "odds": {
             "home": null,
-            "draw": 255.0,
+            "draw": 265.0,
             "away": null,
-            "raw": "STO +145"
+            "raw": "STO +140"
           },
           "name": "Reading vs Stockport County"
         },
@@ -1273,7 +1247,7 @@
             "short": "RCH",
             "id": "303",
             "record": "",
-            "form": "WLLWL",
+            "form": "DWLLW",
             "score": "0",
             "winner": false
           },
@@ -1282,7 +1256,7 @@
             "short": "NEW",
             "id": "635",
             "record": "",
-            "form": "LWDWL",
+            "form": "DLWDW",
             "score": "0",
             "winner": false
           },
@@ -1309,7 +1283,7 @@
             "short": "ROT",
             "id": "402",
             "record": "",
-            "form": "WDWLL",
+            "form": "DWDWL",
             "score": "0",
             "winner": false
           },
@@ -1318,7 +1292,7 @@
             "short": "BRI",
             "id": "308",
             "record": "",
-            "form": "LWLWW",
+            "form": "DLWLW",
             "score": "0",
             "winner": false
           },
@@ -1345,7 +1319,7 @@
             "short": "SHR",
             "id": "302",
             "record": "",
-            "form": "LLWWL",
+            "form": "DLLWW",
             "score": "0",
             "winner": false
           },
@@ -1354,7 +1328,7 @@
             "short": "BRT",
             "id": "2567",
             "record": "",
-            "form": "DLLLW",
+            "form": "DWLLL",
             "score": "0",
             "winner": false
           },
@@ -1381,7 +1355,7 @@
             "short": "WGA",
             "id": "350",
             "record": "",
-            "form": "DWWWW",
+            "form": "DDWWW",
             "score": "0",
             "winner": false
           },
@@ -1390,7 +1364,7 @@
             "short": "BAR",
             "id": "397",
             "record": "",
-            "form": "DLLLW",
+            "form": "DLLLL",
             "score": "0",
             "winner": false
           },
@@ -1417,7 +1391,7 @@
             "short": "YORK",
             "id": "315",
             "record": "",
-            "form": "DDWLW",
+            "form": "DLDWL",
             "score": "0",
             "winner": false
           },
@@ -1434,7 +1408,7 @@
             "home": null,
             "draw": 300.0,
             "away": null,
-            "raw": "YORK -115"
+            "raw": "YORK -105"
           },
           "name": "York City vs Carlisle United"
         },
@@ -1462,7 +1436,7 @@
             "short": "LEI",
             "id": "375",
             "record": "",
-            "form": "DDWWW",
+            "form": "DWDWW",
             "score": "0",
             "winner": false
           },
@@ -1760,8 +1734,8 @@
             "name": "Dunfermline Athletic",
             "short": "DFA",
             "id": "265",
-            "record": "6-7-1",
-            "form": "WWDWW",
+            "record": "7-7-1",
+            "form": "WWWDW",
             "score": "0",
             "winner": false
           },
@@ -1791,8 +1765,8 @@
             "name": "Arbroath",
             "short": "ARB",
             "id": "252",
-            "record": "5-2-8",
-            "form": "WLWWW",
+            "record": "5-2-9",
+            "form": "LWLWW",
             "score": "0",
             "winner": false
           },
@@ -1853,7 +1827,7 @@
             "short": "RAC",
             "id": "87",
             "record": "6-2-6",
-            "form": "WWWLW",
+            "form": "LWWWL",
             "score": "0",
             "winner": false
           },
@@ -1889,7 +1863,7 @@
             "short": "RAY",
             "id": "101",
             "record": "4-3-6",
-            "form": "WLLWW",
+            "form": "LWLLW",
             "score": "0",
             "winner": false
           },
@@ -1898,15 +1872,15 @@
             "short": "LEV",
             "id": "1538",
             "record": "2-6-6",
-            "form": "LDWDL",
+            "form": "LLDWD",
             "score": "0",
             "winner": false
           },
           "odds": {
             "home": null,
-            "draw": 280.0,
+            "draw": 285.0,
             "away": null,
-            "raw": "RAY -120"
+            "raw": "RAY -135"
           },
           "name": "Rayo Vallecano vs Levante"
         },
@@ -1976,9 +1950,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 1000.0,
+            "draw": 950.0,
             "away": null,
-            "raw": "BAR -900"
+            "raw": "BAR -800"
           },
           "name": "Barcelona vs Celta Vigo"
         }
@@ -2020,9 +1994,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 240.0,
+            "draw": 235.0,
             "away": null,
-            "raw": "RSO2 +110"
+            "raw": "RSO2 +120"
           },
           "name": "Real Sociedad II vs Legan\u00e9s"
         },
@@ -2077,7 +2051,7 @@
             "short": "AND",
             "id": "20179",
             "record": "3-2-10",
-            "form": "LLLDW",
+            "form": "DLLLD",
             "score": "0",
             "winner": false
           },
@@ -2085,12 +2059,17 @@
             "name": "Real Oviedo",
             "short": "OVI",
             "id": "92",
-            "record": "6-3-6",
-            "form": "LLWLL",
+            "record": "6-4-6",
+            "form": "DLLWL",
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": null,
+            "draw": 230.0,
+            "away": null,
+            "raw": "AND +115"
+          },
           "name": "FC Andorra vs Real Oviedo"
         },
         {
@@ -2123,9 +2102,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 205.0,
+            "draw": 200.0,
             "away": null,
-            "raw": "TEN +100"
+            "raw": "TEN +105"
           },
           "name": "Tenerife vs Eldense"
         }
@@ -2197,15 +2176,15 @@
             "short": "INT",
             "id": "110",
             "record": "10-2-1",
-            "form": "WWDWW",
+            "form": "WWWDW",
             "score": "0",
             "winner": false
           },
           "odds": {
             "home": null,
-            "draw": 390.0,
+            "draw": 400.0,
             "away": null,
-            "raw": "INT -200"
+            "raw": "INT -215"
           },
           "name": "Frosinone vs Internazionale"
         },
@@ -2285,7 +2264,7 @@
             "home": null,
             "draw": 220.0,
             "away": null,
-            "raw": "CES +135"
+            "raw": "CES +140"
           },
           "name": "Cesena vs Carrarese"
         },
@@ -2471,9 +2450,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 230.0,
+            "draw": 225.0,
             "away": null,
-            "raw": "FCU +140"
+            "raw": "FCU +135"
           },
           "name": "1. FC Union Berlin vs Hamburg SV"
         },
@@ -2501,7 +2480,7 @@
             "short": "BMG",
             "id": "268",
             "record": "1-2-8",
-            "form": "DLLDW",
+            "form": "LDLLD",
             "score": "0",
             "winner": false
           },
@@ -2509,7 +2488,7 @@
             "home": null,
             "draw": 500.0,
             "away": null,
-            "raw": "B04 -380"
+            "raw": "B04 -390"
           },
           "name": "Bayer Leverkusen vs Borussia M\u00f6nchengladbach"
         },
@@ -2537,7 +2516,7 @@
             "short": "KOE",
             "id": "122",
             "record": "3-4-4",
-            "form": "WDLDW",
+            "form": "DWDLD",
             "score": "0",
             "winner": false
           },
@@ -2615,9 +2594,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 280.0,
+            "draw": 295.0,
             "away": null,
-            "raw": "SCF -120"
+            "raw": "SCF -130"
           },
           "name": "SC Freiburg vs TSG Hoffenheim"
         },
@@ -2695,9 +2674,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 270.0,
+            "draw": 260.0,
             "away": null,
-            "raw": "FCN +105"
+            "raw": "FCN +110"
           },
           "name": "1. FC N\u00fcrnberg vs VfL Bochum"
         },
@@ -2731,9 +2710,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 290.0,
+            "draw": 265.0,
             "away": null,
-            "raw": "FCK -135"
+            "raw": "FCK -115"
           },
           "name": "Kaiserslautern vs SpVgg Greuther F\u00fcrth"
         },
@@ -2761,15 +2740,15 @@
             "short": "KSV",
             "id": "7884",
             "record": "2-5-6",
-            "form": "WLLLW",
+            "form": "DWLLL",
             "score": "0",
             "winner": false
           },
           "odds": {
             "home": null,
-            "draw": 255.0,
+            "draw": 250.0,
             "away": null,
-            "raw": "KSC +145"
+            "raw": "KSV +145"
           },
           "name": "Karlsruher SC vs Holstein Kiel"
         },
@@ -2797,15 +2776,15 @@
             "short": "BSC",
             "id": "129",
             "record": "12-1-0",
-            "form": "WWWWW",
+            "form": "LWWWW",
             "score": "0",
             "winner": false
           },
           "odds": {
             "home": null,
-            "draw": 270.0,
+            "draw": 260.0,
             "away": null,
-            "raw": "BSC +110"
+            "raw": "BSC +125"
           },
           "name": "Hannover 96 vs Hertha Berlin"
         }
@@ -2883,9 +2862,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 475.0,
+            "draw": 500.0,
             "away": null,
-            "raw": "MON -350"
+            "raw": "MON -380"
           },
           "name": "AS Monaco vs Angers"
         },
@@ -2919,9 +2898,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 400.0,
+            "draw": 450.0,
             "away": null,
-            "raw": "RCL -250"
+            "raw": "RCL -310"
           },
           "name": "Lens vs Le Havre AC"
         },
@@ -2955,9 +2934,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 370.0,
+            "draw": 360.0,
             "away": null,
-            "raw": "PAR -225"
+            "raw": "PAR -215"
           },
           "name": "Paris FC vs Le Mans"
         },
@@ -3035,7 +3014,7 @@
           },
           "odds": {
             "home": null,
-            "draw": 230.0,
+            "draw": 235.0,
             "away": null,
             "raw": "RSFC +140"
           },
@@ -3071,9 +3050,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 250.0,
+            "draw": 260.0,
             "away": null,
-            "raw": "ASSE -125"
+            "raw": "ASSE -140"
           },
           "name": "Saint-\u00c9tienne vs AS Nancy Lorraine"
         }
@@ -3100,7 +3079,7 @@
             "short": "WIL",
             "id": "156",
             "record": "0-4-10",
-            "form": "DLDLW",
+            "form": "DDLDL",
             "score": "0",
             "winner": false
           },
@@ -3117,7 +3096,7 @@
             "home": null,
             "draw": 550.0,
             "away": null,
-            "raw": "FEY -475"
+            "raw": "FEY -500"
           },
           "name": "Willem II vs Feyenoord Rotterdam"
         },
@@ -3260,16 +3239,16 @@
             "name": "Benfica",
             "short": "SLB",
             "id": "1929",
-            "record": "9-1-1",
-            "form": "LWWWW",
+            "record": "10-1-1",
+            "form": "WLWWW",
             "score": "0",
             "winner": false
           },
           "odds": {
             "home": null,
-            "draw": null,
+            "draw": 650.0,
             "away": null,
-            "raw": ""
+            "raw": "SLB -650"
           },
           "name": "C.D. Nacional vs Benfica"
         },
@@ -3323,8 +3302,8 @@
             "name": "Braga",
             "short": "SCB",
             "id": "2994",
-            "record": "5-2-4",
-            "form": "WWWDW",
+            "record": "5-3-4",
+            "form": "DWWWD",
             "score": "0",
             "winner": false
           },
@@ -3339,9 +3318,9 @@
           },
           "odds": {
             "home": null,
-            "draw": null,
+            "draw": 295.0,
             "away": null,
-            "raw": ""
+            "raw": "SCB -190"
           },
           "name": "Braga vs Arouca"
         }
@@ -3383,9 +3362,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 255.0,
+            "draw": 250.0,
             "away": null,
-            "raw": "KNY -115"
+            "raw": "KNY -110"
           },
           "name": "Konyaspor vs Gaziantep FK"
         },
@@ -3419,9 +3398,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 320.0,
+            "draw": 310.0,
             "away": null,
-            "raw": "AMED -200"
+            "raw": "AMED -195"
           },
           "name": "Amed SFK vs Alanyaspor"
         },
@@ -3698,9 +3677,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 310.0,
+            "draw": 330.0,
             "away": null,
-            "raw": "ROS -120"
+            "raw": "ROS -140"
           },
           "name": "V\u00e5lerenga vs Rosenborg"
         }
@@ -3839,5 +3818,5 @@
       ]
     }
   ],
-  "match_count": 103
+  "match_count": 102
 }

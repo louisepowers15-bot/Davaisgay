@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01T15:35:38.587557+00:00",
-  "from": "2026-12-01",
-  "to": "2026-12-21",
+  "generated_at": "2026-12-02T04:17:06.893061+00:00",
+  "from": "2026-12-02",
+  "to": "2026-12-22",
   "competitions": {
     "FA Cup": {
       "code": "eng.fa",
@@ -503,25 +503,6 @@
           "group": "UK"
         },
         {
-          "id": "401936558",
-          "date": "2026-12-08",
-          "kickoff": "19:00",
-          "kickoff_iso": "2026-12-08T19:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Bradford City"
-          },
-          "away": {
-            "name": "Nottingham Forest U21"
-          },
-          "name": "Bradford City vs Nottingham Forest U21",
-          "venue": "Valley Parade",
-          "league": "EFL Trophy",
-          "league_code": "eng.trophy",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
           "id": "401936578",
           "date": "2026-12-08",
           "kickoff": "19:00",
@@ -554,6 +535,25 @@
           },
           "name": "Chesterfield vs Oldham Athletic",
           "venue": "SMH Group Stadium",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401936557",
+          "date": "2026-12-08",
+          "kickoff": "19:00",
+          "kickoff_iso": "2026-12-08T19:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Huddersfield Town"
+          },
+          "away": {
+            "name": "Newcastle United U21"
+          },
+          "name": "Huddersfield Town vs Newcastle United U21",
+          "venue": "John Smith's Stadium",
           "league": "EFL Trophy",
           "league_code": "eng.trophy",
           "region": "UK",
@@ -655,57 +655,19 @@
           "group": "UK"
         },
         {
-          "id": "401936562",
+          "id": "401936558",
           "date": "2026-12-08",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-08T20:00Z",
+          "kickoff": "19:30",
+          "kickoff_iso": "2026-12-08T19:30Z",
           "status": "STATUS_SCHEDULED",
           "home": {
-            "name": "Barnet"
+            "name": "Bradford City"
           },
           "away": {
-            "name": "Leicester City"
+            "name": "Nottingham Forest U21"
           },
-          "name": "Barnet vs Leicester City",
-          "venue": "The Hive Stadium",
-          "league": "EFL Trophy",
-          "league_code": "eng.trophy",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
-          "id": "401936557",
-          "date": "2026-12-08",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-08T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Huddersfield Town"
-          },
-          "away": {
-            "name": "Newcastle United U21"
-          },
-          "name": "Huddersfield Town vs Newcastle United U21",
-          "venue": "John Smith's Stadium",
-          "league": "EFL Trophy",
-          "league_code": "eng.trophy",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
-          "id": "401936573",
-          "date": "2026-12-08",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-08T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Luton Town"
-          },
-          "away": {
-            "name": "Crystal Palace U21"
-          },
-          "name": "Luton Town vs Crystal Palace U21",
-          "venue": "Kenilworth Road",
+          "name": "Bradford City vs Nottingham Forest U21",
+          "venue": "Valley Parade",
           "league": "EFL Trophy",
           "league_code": "eng.trophy",
           "region": "UK",
@@ -729,9 +691,85 @@
           "league_code": "eng.trophy",
           "region": "UK",
           "group": "UK"
+        },
+        {
+          "id": "401936562",
+          "date": "2026-12-22",
+          "kickoff": "19:00",
+          "kickoff_iso": "2026-12-22T19:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Barnet"
+          },
+          "away": {
+            "name": "Leicester City"
+          },
+          "name": "Barnet vs Leicester City",
+          "venue": "The Hive Stadium",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401936573",
+          "date": "2026-12-22",
+          "kickoff": "19:00",
+          "kickoff_iso": "2026-12-22T19:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Luton Town"
+          },
+          "away": {
+            "name": "Crystal Palace U21"
+          },
+          "name": "Luton Town vs Crystal Palace U21",
+          "venue": "Kenilworth Road",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401936575",
+          "date": "2026-12-22",
+          "kickoff": "19:00",
+          "kickoff_iso": "2026-12-22T19:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Notts County"
+          },
+          "away": {
+            "name": "Blackpool"
+          },
+          "name": "Notts County vs Blackpool",
+          "venue": "Meadow Lane",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401936555",
+          "date": "2026-12-22",
+          "kickoff": "19:00",
+          "kickoff_iso": "2026-12-22T19:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Wycombe Wanderers"
+          },
+          "away": {
+            "name": "Arsenal U21"
+          },
+          "name": "Wycombe Wanderers vs Arsenal U21",
+          "venue": "Adams Park",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "group": "UK"
         }
       ],
-      "count": 13
+      "count": 15
     },
     "Scottish League Cup": {
       "code": "sco.cis",
@@ -767,196 +805,6 @@
       "region": "Europe",
       "group": "Europe",
       "matches": [
-        {
-          "id": "401936411",
-          "date": "2026-12-01",
-          "kickoff": "18:00",
-          "kickoff_iso": "2026-12-01T18:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Antequera CF"
-          },
-          "away": {
-            "name": "Levante"
-          },
-          "name": "Antequera CF vs Levante",
-          "venue": "Estadio El Maul\u00ed",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401936401",
-          "date": "2026-12-01",
-          "kickoff": "18:00",
-          "kickoff_iso": "2026-12-01T18:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Reus FC Reddis"
-          },
-          "away": {
-            "name": "Racing Santander"
-          },
-          "name": "Reus FC Reddis vs Racing Santander",
-          "venue": "Camp Nou Municipal",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401936417",
-          "date": "2026-12-01",
-          "kickoff": "18:30",
-          "kickoff_iso": "2026-12-01T18:30Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Huesca"
-          },
-          "away": {
-            "name": "Girona"
-          },
-          "name": "Huesca vs Girona",
-          "venue": "Estadio El Alcoraz",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401936424",
-          "date": "2026-12-01",
-          "kickoff": "19:00",
-          "kickoff_iso": "2026-12-01T19:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Albacete"
-          },
-          "away": {
-            "name": "Las Palmas"
-          },
-          "name": "Albacete vs Las Palmas",
-          "venue": "Carlos Belmonte",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401936422",
-          "date": "2026-12-01",
-          "kickoff": "19:00",
-          "kickoff_iso": "2026-12-01T19:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Ponferradina"
-          },
-          "away": {
-            "name": "FC Andorra"
-          },
-          "name": "Ponferradina vs FC Andorra",
-          "venue": "El Toral\u00edn",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401936406",
-          "date": "2026-12-01",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-01T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "CD Extremadura"
-          },
-          "away": {
-            "name": "Real Betis"
-          },
-          "name": "CD Extremadura vs Real Betis",
-          "venue": "Francisco de la Hera",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401936400",
-          "date": "2026-12-01",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-01T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "CE Europa"
-          },
-          "away": {
-            "name": "Rayo Vallecano"
-          },
-          "name": "CE Europa vs Rayo Vallecano",
-          "venue": "Camp Municipal de Futbol Nou Sardenya",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401936408",
-          "date": "2026-12-01",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-01T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "FC Cartagena"
-          },
-          "away": {
-            "name": "Elche"
-          },
-          "name": "FC Cartagena vs Elche",
-          "venue": "Estadio Cartagonova",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401936397",
-          "date": "2026-12-01",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-01T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Gimn\u00e1stica Torrelavega"
-          },
-          "away": {
-            "name": "Alav\u00e9s"
-          },
-          "name": "Gimn\u00e1stica Torrelavega vs Alav\u00e9s",
-          "venue": "El Malecon",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401936399",
-          "date": "2026-12-01",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-01T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Numancia"
-          },
-          "away": {
-            "name": "Athletic Club"
-          },
-          "name": "Numancia vs Athletic Club",
-          "venue": "Los Pajaritos",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
         {
           "id": "401936412",
           "date": "2026-12-02",
@@ -1300,7 +1148,7 @@
           "group": "Europe"
         }
       ],
-      "count": 28
+      "count": 18
     },
     "Coppa Italia": {
       "code": "ita.coppa_italia",
@@ -1308,25 +1156,6 @@
       "region": "Europe",
       "group": "Europe",
       "matches": [
-        {
-          "id": "401912257",
-          "date": "2026-12-01",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-01T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Internazionale"
-          },
-          "away": {
-            "name": "Genoa"
-          },
-          "name": "Internazionale vs Genoa",
-          "venue": "San Siro",
-          "league": "Coppa Italia",
-          "league_code": "ita.coppa_italia",
-          "region": "Europe",
-          "group": "Europe"
-        },
         {
           "id": "401912495",
           "date": "2026-12-02",
@@ -1404,7 +1233,7 @@
           "group": "Europe"
         }
       ],
-      "count": 5
+      "count": 4
     },
     "DFB-Pokal": {
       "code": "ger.dfb_pokal",
@@ -1412,82 +1241,6 @@
       "region": "Europe",
       "group": "Europe",
       "matches": [
-        {
-          "id": "401932919",
-          "date": "2026-12-01",
-          "kickoff": "17:00",
-          "kickoff_iso": "2026-12-01T17:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Holstein Kiel"
-          },
-          "away": {
-            "name": "FC Cologne"
-          },
-          "name": "Holstein Kiel vs FC Cologne",
-          "venue": "Holstein-Stadion",
-          "league": "DFB-Pokal",
-          "league_code": "ger.dfb_pokal",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401932937",
-          "date": "2026-12-01",
-          "kickoff": "17:00",
-          "kickoff_iso": "2026-12-01T17:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "VfB Stuttgart"
-          },
-          "away": {
-            "name": "Dynamo Dresden"
-          },
-          "name": "VfB Stuttgart vs Dynamo Dresden",
-          "venue": "MHPArena",
-          "league": "DFB-Pokal",
-          "league_code": "ger.dfb_pokal",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401932935",
-          "date": "2026-12-01",
-          "kickoff": "19:45",
-          "kickoff_iso": "2026-12-01T19:45Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Bayern Munich"
-          },
-          "away": {
-            "name": "Hertha Berlin"
-          },
-          "name": "Bayern Munich vs Hertha Berlin",
-          "venue": "Allianz Arena",
-          "league": "DFB-Pokal",
-          "league_code": "ger.dfb_pokal",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401932915",
-          "date": "2026-12-01",
-          "kickoff": "19:45",
-          "kickoff_iso": "2026-12-01T19:45Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Borussia M\u00f6nchengladbach"
-          },
-          "away": {
-            "name": "SV Darmstadt 98"
-          },
-          "name": "Borussia M\u00f6nchengladbach vs SV Darmstadt 98",
-          "venue": "BORUSSIA-PARK",
-          "league": "DFB-Pokal",
-          "league_code": "ger.dfb_pokal",
-          "region": "Europe",
-          "group": "Europe"
-        },
         {
           "id": "401932936",
           "date": "2026-12-02",
@@ -1565,7 +1318,7 @@
           "group": "Europe"
         }
       ],
-      "count": 8
+      "count": 4
     },
     "Coupe de France": {
       "code": "fra.coupe_de_france",
@@ -4081,25 +3834,6 @@
           "group": "UK"
         },
         {
-          "id": "401936558",
-          "date": "2026-12-08",
-          "kickoff": "19:00",
-          "kickoff_iso": "2026-12-08T19:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Bradford City"
-          },
-          "away": {
-            "name": "Nottingham Forest U21"
-          },
-          "name": "Bradford City vs Nottingham Forest U21",
-          "venue": "Valley Parade",
-          "league": "EFL Trophy",
-          "league_code": "eng.trophy",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
           "id": "401936578",
           "date": "2026-12-08",
           "kickoff": "19:00",
@@ -4132,6 +3866,25 @@
           },
           "name": "Chesterfield vs Oldham Athletic",
           "venue": "SMH Group Stadium",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401936557",
+          "date": "2026-12-08",
+          "kickoff": "19:00",
+          "kickoff_iso": "2026-12-08T19:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Huddersfield Town"
+          },
+          "away": {
+            "name": "Newcastle United U21"
+          },
+          "name": "Huddersfield Town vs Newcastle United U21",
+          "venue": "John Smith's Stadium",
           "league": "EFL Trophy",
           "league_code": "eng.trophy",
           "region": "UK",
@@ -4233,57 +3986,19 @@
           "group": "UK"
         },
         {
-          "id": "401936562",
+          "id": "401936558",
           "date": "2026-12-08",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-08T20:00Z",
+          "kickoff": "19:30",
+          "kickoff_iso": "2026-12-08T19:30Z",
           "status": "STATUS_SCHEDULED",
           "home": {
-            "name": "Barnet"
+            "name": "Bradford City"
           },
           "away": {
-            "name": "Leicester City"
+            "name": "Nottingham Forest U21"
           },
-          "name": "Barnet vs Leicester City",
-          "venue": "The Hive Stadium",
-          "league": "EFL Trophy",
-          "league_code": "eng.trophy",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
-          "id": "401936557",
-          "date": "2026-12-08",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-08T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Huddersfield Town"
-          },
-          "away": {
-            "name": "Newcastle United U21"
-          },
-          "name": "Huddersfield Town vs Newcastle United U21",
-          "venue": "John Smith's Stadium",
-          "league": "EFL Trophy",
-          "league_code": "eng.trophy",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
-          "id": "401936573",
-          "date": "2026-12-08",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-08T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Luton Town"
-          },
-          "away": {
-            "name": "Crystal Palace U21"
-          },
-          "name": "Luton Town vs Crystal Palace U21",
-          "venue": "Kenilworth Road",
+          "name": "Bradford City vs Nottingham Forest U21",
+          "venue": "Valley Parade",
           "league": "EFL Trophy",
           "league_code": "eng.trophy",
           "region": "UK",
@@ -4307,9 +4022,85 @@
           "league_code": "eng.trophy",
           "region": "UK",
           "group": "UK"
+        },
+        {
+          "id": "401936562",
+          "date": "2026-12-22",
+          "kickoff": "19:00",
+          "kickoff_iso": "2026-12-22T19:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Barnet"
+          },
+          "away": {
+            "name": "Leicester City"
+          },
+          "name": "Barnet vs Leicester City",
+          "venue": "The Hive Stadium",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401936573",
+          "date": "2026-12-22",
+          "kickoff": "19:00",
+          "kickoff_iso": "2026-12-22T19:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Luton Town"
+          },
+          "away": {
+            "name": "Crystal Palace U21"
+          },
+          "name": "Luton Town vs Crystal Palace U21",
+          "venue": "Kenilworth Road",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401936575",
+          "date": "2026-12-22",
+          "kickoff": "19:00",
+          "kickoff_iso": "2026-12-22T19:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Notts County"
+          },
+          "away": {
+            "name": "Blackpool"
+          },
+          "name": "Notts County vs Blackpool",
+          "venue": "Meadow Lane",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401936555",
+          "date": "2026-12-22",
+          "kickoff": "19:00",
+          "kickoff_iso": "2026-12-22T19:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Wycombe Wanderers"
+          },
+          "away": {
+            "name": "Arsenal U21"
+          },
+          "name": "Wycombe Wanderers vs Arsenal U21",
+          "venue": "Adams Park",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "group": "UK"
         }
       ],
-      "count": 13
+      "count": 15
     },
     {
       "code": "sco.cis",
@@ -4345,196 +4136,6 @@
       "region": "Europe",
       "group": "Europe",
       "matches": [
-        {
-          "id": "401936411",
-          "date": "2026-12-01",
-          "kickoff": "18:00",
-          "kickoff_iso": "2026-12-01T18:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Antequera CF"
-          },
-          "away": {
-            "name": "Levante"
-          },
-          "name": "Antequera CF vs Levante",
-          "venue": "Estadio El Maul\u00ed",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401936401",
-          "date": "2026-12-01",
-          "kickoff": "18:00",
-          "kickoff_iso": "2026-12-01T18:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Reus FC Reddis"
-          },
-          "away": {
-            "name": "Racing Santander"
-          },
-          "name": "Reus FC Reddis vs Racing Santander",
-          "venue": "Camp Nou Municipal",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401936417",
-          "date": "2026-12-01",
-          "kickoff": "18:30",
-          "kickoff_iso": "2026-12-01T18:30Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Huesca"
-          },
-          "away": {
-            "name": "Girona"
-          },
-          "name": "Huesca vs Girona",
-          "venue": "Estadio El Alcoraz",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401936424",
-          "date": "2026-12-01",
-          "kickoff": "19:00",
-          "kickoff_iso": "2026-12-01T19:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Albacete"
-          },
-          "away": {
-            "name": "Las Palmas"
-          },
-          "name": "Albacete vs Las Palmas",
-          "venue": "Carlos Belmonte",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401936422",
-          "date": "2026-12-01",
-          "kickoff": "19:00",
-          "kickoff_iso": "2026-12-01T19:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Ponferradina"
-          },
-          "away": {
-            "name": "FC Andorra"
-          },
-          "name": "Ponferradina vs FC Andorra",
-          "venue": "El Toral\u00edn",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401936406",
-          "date": "2026-12-01",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-01T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "CD Extremadura"
-          },
-          "away": {
-            "name": "Real Betis"
-          },
-          "name": "CD Extremadura vs Real Betis",
-          "venue": "Francisco de la Hera",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401936400",
-          "date": "2026-12-01",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-01T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "CE Europa"
-          },
-          "away": {
-            "name": "Rayo Vallecano"
-          },
-          "name": "CE Europa vs Rayo Vallecano",
-          "venue": "Camp Municipal de Futbol Nou Sardenya",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401936408",
-          "date": "2026-12-01",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-01T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "FC Cartagena"
-          },
-          "away": {
-            "name": "Elche"
-          },
-          "name": "FC Cartagena vs Elche",
-          "venue": "Estadio Cartagonova",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401936397",
-          "date": "2026-12-01",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-01T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Gimn\u00e1stica Torrelavega"
-          },
-          "away": {
-            "name": "Alav\u00e9s"
-          },
-          "name": "Gimn\u00e1stica Torrelavega vs Alav\u00e9s",
-          "venue": "El Malecon",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401936399",
-          "date": "2026-12-01",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-01T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Numancia"
-          },
-          "away": {
-            "name": "Athletic Club"
-          },
-          "name": "Numancia vs Athletic Club",
-          "venue": "Los Pajaritos",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
         {
           "id": "401936412",
           "date": "2026-12-02",
@@ -4878,7 +4479,7 @@
           "group": "Europe"
         }
       ],
-      "count": 28
+      "count": 18
     },
     {
       "code": "ita.coppa_italia",
@@ -4886,25 +4487,6 @@
       "region": "Europe",
       "group": "Europe",
       "matches": [
-        {
-          "id": "401912257",
-          "date": "2026-12-01",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-01T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Internazionale"
-          },
-          "away": {
-            "name": "Genoa"
-          },
-          "name": "Internazionale vs Genoa",
-          "venue": "San Siro",
-          "league": "Coppa Italia",
-          "league_code": "ita.coppa_italia",
-          "region": "Europe",
-          "group": "Europe"
-        },
         {
           "id": "401912495",
           "date": "2026-12-02",
@@ -4982,7 +4564,7 @@
           "group": "Europe"
         }
       ],
-      "count": 5
+      "count": 4
     },
     {
       "code": "ger.dfb_pokal",
@@ -4990,82 +4572,6 @@
       "region": "Europe",
       "group": "Europe",
       "matches": [
-        {
-          "id": "401932919",
-          "date": "2026-12-01",
-          "kickoff": "17:00",
-          "kickoff_iso": "2026-12-01T17:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Holstein Kiel"
-          },
-          "away": {
-            "name": "FC Cologne"
-          },
-          "name": "Holstein Kiel vs FC Cologne",
-          "venue": "Holstein-Stadion",
-          "league": "DFB-Pokal",
-          "league_code": "ger.dfb_pokal",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401932937",
-          "date": "2026-12-01",
-          "kickoff": "17:00",
-          "kickoff_iso": "2026-12-01T17:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "VfB Stuttgart"
-          },
-          "away": {
-            "name": "Dynamo Dresden"
-          },
-          "name": "VfB Stuttgart vs Dynamo Dresden",
-          "venue": "MHPArena",
-          "league": "DFB-Pokal",
-          "league_code": "ger.dfb_pokal",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401932935",
-          "date": "2026-12-01",
-          "kickoff": "19:45",
-          "kickoff_iso": "2026-12-01T19:45Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Bayern Munich"
-          },
-          "away": {
-            "name": "Hertha Berlin"
-          },
-          "name": "Bayern Munich vs Hertha Berlin",
-          "venue": "Allianz Arena",
-          "league": "DFB-Pokal",
-          "league_code": "ger.dfb_pokal",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401932915",
-          "date": "2026-12-01",
-          "kickoff": "19:45",
-          "kickoff_iso": "2026-12-01T19:45Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Borussia M\u00f6nchengladbach"
-          },
-          "away": {
-            "name": "SV Darmstadt 98"
-          },
-          "name": "Borussia M\u00f6nchengladbach vs SV Darmstadt 98",
-          "venue": "BORUSSIA-PARK",
-          "league": "DFB-Pokal",
-          "league_code": "ger.dfb_pokal",
-          "region": "Europe",
-          "group": "Europe"
-        },
         {
           "id": "401932936",
           "date": "2026-12-02",
@@ -5143,7 +4649,7 @@
           "group": "Europe"
         }
       ],
-      "count": 8
+      "count": 4
     },
     {
       "code": "fra.coupe_de_france",

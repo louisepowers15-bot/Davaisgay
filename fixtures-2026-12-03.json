@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-11-30T19:49:40.689140+00:00",
+  "generated_at": "2026-12-02T04:11:40.455584+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -39,11 +39,47 @@
           },
           "odds": {
             "home": null,
-            "draw": 290.0,
+            "draw": 280.0,
             "away": null,
-            "raw": "TOT -140"
+            "raw": "TOT -130"
           },
           "name": "Tottenham Hotspur vs Fulham"
+        },
+        {
+          "id": "401931999",
+          "league": "Premier League",
+          "league_code": "eng.1",
+          "region": "UK",
+          "priority": 1,
+          "kickoff": "03:00",
+          "kickoff_iso": "2026-12-04T03:00Z",
+          "status": "pre",
+          "venue": "Estadio BBVA",
+          "home": {
+            "name": "Monterrey",
+            "short": "MTY",
+            "id": "220",
+            "record": "",
+            "form": "WDWWL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Guadalajara",
+            "short": "GDL",
+            "id": "219",
+            "record": "",
+            "form": "WLWDW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": null,
+            "draw": 235.0,
+            "away": null,
+            "raw": "MTY +130"
+          },
+          "name": "Monterrey vs Guadalajara"
         },
         {
           "id": "401936409",
@@ -100,15 +136,15 @@
             "short": "GET",
             "id": "2922",
             "record": "",
-            "form": "DLLLW",
+            "form": "DLLLL",
             "score": "0",
             "winner": false
           },
           "odds": {
             "home": null,
-            "draw": 370.0,
+            "draw": 320.0,
             "away": null,
-            "raw": "GET -205"
+            "raw": "GET -175"
           },
           "name": "Real \u00c1vila vs Getafe"
         },
@@ -144,7 +180,7 @@
             "home": null,
             "draw": 380.0,
             "away": null,
-            "raw": "OSA -225"
+            "raw": "OSA -215"
           },
           "name": "Amorebieta vs Osasuna"
         },
@@ -178,9 +214,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 330.0,
+            "draw": 310.0,
             "away": null,
-            "raw": "MCF -135"
+            "raw": "MCF -115"
           },
           "name": "Coria vs M\u00e1laga"
         },
@@ -214,9 +250,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 370.0,
+            "draw": 320.0,
             "away": null,
-            "raw": "VAL -205"
+            "raw": "VAL -130"
           },
           "name": "Real Jaen CF vs Valencia"
         },
@@ -250,9 +286,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 225.0,
+            "draw": 230.0,
             "away": null,
-            "raw": "ZAR +155"
+            "raw": "ZAR +160"
           },
           "name": "Real Zaragoza vs Burgos"
         },
@@ -482,9 +518,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 270.0,
+            "draw": 275.0,
             "away": null,
-            "raw": "TAA -130"
+            "raw": "TAA -135"
           },
           "name": "Al Taawoun vs Abha"
         },
@@ -737,6 +773,130 @@
           "name": "KuPS Kuopio vs Kauno Zalgiris"
         },
         {
+          "id": "401937029",
+          "league": "Premier League",
+          "league_code": "eng.1",
+          "region": "UK",
+          "priority": 1,
+          "kickoff": "13:00",
+          "kickoff_iso": "2026-12-03T13:00Z",
+          "status": "pre",
+          "venue": "Aspire Zone Pitch 3",
+          "home": {
+            "name": "Italy U17",
+            "short": "ITA",
+            "id": "16218",
+            "record": "",
+            "form": "WWWWW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Belgium U17",
+            "short": "BEL",
+            "id": "6649",
+            "record": "",
+            "form": "WWLWL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": null,
+          "name": "Italy U17 vs Belgium U17"
+        },
+        {
+          "id": "401937032",
+          "league": "Premier League",
+          "league_code": "eng.1",
+          "region": "UK",
+          "priority": 1,
+          "kickoff": "14:00",
+          "kickoff_iso": "2026-12-03T14:00Z",
+          "status": "pre",
+          "venue": "Aspire Zone Pitch 5",
+          "home": {
+            "name": "Croatia U17",
+            "short": "CRO",
+            "id": "16287",
+            "record": "",
+            "form": "WWWDL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Argentina U17",
+            "short": "ARG",
+            "id": "8412",
+            "record": "",
+            "form": "WDWLL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": null,
+          "name": "Croatia U17 vs Argentina U17"
+        },
+        {
+          "id": "401937004",
+          "league": "Premier League",
+          "league_code": "eng.1",
+          "region": "UK",
+          "priority": 1,
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-12-03T15:00Z",
+          "status": "pre",
+          "venue": "Aspire Zone Pitch 2",
+          "home": {
+            "name": "Brazil U17",
+            "short": "BRA",
+            "id": "5377",
+            "record": "",
+            "form": "WWWWL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Morocco U17",
+            "short": "MAR",
+            "id": "16295",
+            "record": "",
+            "form": "WLDWL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": null,
+          "name": "Brazil U17 vs Morocco U17"
+        },
+        {
+          "id": "401937007",
+          "league": "Premier League",
+          "league_code": "eng.1",
+          "region": "UK",
+          "priority": 1,
+          "kickoff": "16:00",
+          "kickoff_iso": "2026-12-03T16:00Z",
+          "status": "pre",
+          "venue": "Aspire Zone Pitch 7",
+          "home": {
+            "name": "Spain U17",
+            "short": "ESP",
+            "id": "18767",
+            "record": "",
+            "form": "WWWWL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Republic of Ireland U17",
+            "short": "IRL",
+            "id": "130891",
+            "record": "",
+            "form": "WWWLL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": null,
+          "name": "Spain U17 vs Republic of Ireland U17"
+        },
+        {
           "id": "401933915",
           "league": "Premier League",
           "league_code": "eng.1",
@@ -830,7 +990,7 @@
             "home": null,
             "draw": 205.0,
             "away": null,
-            "raw": "PEN +110"
+            "raw": "PEN +125"
           },
           "name": "Liverpool vs Pe\u00f1arol"
         },
@@ -997,5 +1157,5 @@
       ]
     }
   ],
-  "match_count": 30
+  "match_count": 35
 }
