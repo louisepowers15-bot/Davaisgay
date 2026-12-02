@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-02T04:11:57.760004+00:00",
+  "generated_at": "2026-12-02T08:38:05.760001+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -183,9 +183,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 380.0,
+            "draw": 390.0,
             "away": null,
-            "raw": "MAN -210"
+            "raw": "MAN -220"
           },
           "name": "Manchester United vs Coventry City"
         },
@@ -665,7 +665,12 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": null,
+            "draw": 250.0,
+            "away": null,
+            "raw": "OXF +145"
+          },
           "name": "Peterborough United vs Oxford United"
         }
       ]
@@ -744,7 +749,7 @@
             "home": null,
             "draw": 310.0,
             "away": null,
-            "raw": "WAL -145"
+            "raw": "WAL -170"
           },
           "name": "Walsall vs Crawley Town"
         }
@@ -860,7 +865,7 @@
             "home": null,
             "draw": 275.0,
             "away": null,
-            "raw": "SOL -150"
+            "raw": "SOL -145"
           },
           "name": "Solihull Moors vs Eastleigh"
         },
@@ -1298,9 +1303,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 245.0,
+            "draw": 250.0,
             "away": null,
-            "raw": "BRI +120"
+            "raw": "BRI +130"
           },
           "name": "Rotherham United vs Bristol Rovers"
         },
@@ -1708,7 +1713,12 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": null,
+            "draw": 285.0,
+            "away": null,
+            "raw": "ICT -160"
+          },
           "name": "Greenock Morton vs Inverness Caledonian Thistle"
         },
         {
@@ -1739,7 +1749,12 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": null,
+            "draw": 225.0,
+            "away": null,
+            "raw": "PAR +115"
+          },
           "name": "Partick Thistle vs Dunfermline Athletic"
         },
         {
@@ -1770,7 +1785,12 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": null,
+            "draw": 210.0,
+            "away": null,
+            "raw": "ARB +145"
+          },
           "name": "Queen's Park vs Arbroath"
         },
         {
@@ -1801,7 +1821,12 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": null,
+            "draw": 215.0,
+            "away": null,
+            "raw": "STE +160"
+          },
           "name": "Stenhousemuir vs Ayr United"
         }
       ]
@@ -1916,7 +1941,7 @@
             "home": null,
             "draw": 330.0,
             "away": null,
-            "raw": "VIL -135"
+            "raw": "VIL -130"
           },
           "name": "Villarreal vs Real Sociedad"
         },
@@ -2262,9 +2287,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 220.0,
+            "draw": 215.0,
             "away": null,
-            "raw": "CES +140"
+            "raw": "CES +145"
           },
           "name": "Cesena vs Carrarese"
         },
@@ -2594,9 +2619,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 295.0,
+            "draw": 290.0,
             "away": null,
-            "raw": "SCF -130"
+            "raw": "SCF -125"
           },
           "name": "SC Freiburg vs TSG Hoffenheim"
         },

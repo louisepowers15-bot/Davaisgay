@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-02T04:13:15.602310+00:00",
+  "generated_at": "2026-12-02T08:38:39.689916+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -448,7 +448,12 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": null,
+            "draw": 260.0,
+            "away": null,
+            "raw": "CAR -145"
+          },
           "name": "Kidderminster Harriers vs Carlisle United"
         },
         {
@@ -941,9 +946,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 265.0,
+            "draw": 260.0,
             "away": null,
-            "raw": "AEK +145"
+            "raw": "AEK +155"
           },
           "name": "AEK Athens vs Galatasaray"
         },
