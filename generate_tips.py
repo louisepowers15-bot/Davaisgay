@@ -198,6 +198,24 @@ def implied_probs(dec: dict) -> dict:
     return {k: out[k] / s2 for k in out}
 
 
+
+DERBY_PAIRS = {
+    frozenset({"liverpool", "everton"}),
+    frozenset({"man united", "man city"}),
+    frozenset({"arsenal", "tottenham"}),
+    frozenset({"arsenal", "chelsea"}),
+    frozenset({"chelsea", "tottenham"}),
+    frozenset({"newcastle", "sunderland"}),
+    frozenset({"celtic", "rangers"}),
+    frozenset({"inter", "milan"}),
+    frozenset({"roma", "lazio"}),
+    frozenset({"real madrid", "barcelona"}),
+    frozenset({"real madrid", "ath madrid"}),
+    frozenset({"barcelona", "espanol"}),
+    frozenset({"dortmund", "schalke"}),
+    frozenset({"ajax", "feyenoord"}),
+}
+
 def is_derby(home: str, away: str) -> bool:
     try:
         import history_store as hs
