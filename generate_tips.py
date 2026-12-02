@@ -153,7 +153,7 @@ def american_to_decimal(a) -> float | None:
 
 
 def normalise_odds(odds: dict | None) -> dict:
-    """Return decimal 1X2. Converts American moneylines if still present."""
+    """Return decimal 1X2. Converts American moneylines. Does not invent 2.9 for missing sides."""
     def to_dec(v):
         if v is None:
             return None
@@ -161,7 +161,6 @@ def normalise_odds(odds: dict | None) -> dict:
             x = float(v)
         except (TypeError, ValueError):
             return None
-        # American style
         if x >= 100:
             return round(1.0 + x / 100.0, 2)
         if x <= -100:
@@ -171,46 +170,32 @@ def normalise_odds(odds: dict | None) -> dict:
         return None
 
     if not odds or not isinstance(odds, dict):
-        return {"home": 2.5, "draw": 3.3, "away": 2.9, "_est": True}
-    out = {}
-    for k in ("home", "draw", "away"):
-        d = to_dec(odds.get(k))
-        out[k] = d if d else {"home": 2.5, "draw": 3.3, "away": 2.9}[k]
-    # If any still missing, mark estimated
-    out["_est"] = any(odds.get(k) is None for k in ("home", "draw", "away"))
+        return {"home": None, "draw": None, "away": None, "_est": True, "_missing": True}
+    out = {k: to_dec(odds.get(k)) for k in ("home", "draw", "away")}
+    missing = [k for k in ("home", "draw", "away") if out[k] is None]
+    out["_est"] = bool(missing)
+    out["_missing"] = bool(missing)
     return out
 
 
 def implied_probs(dec: dict) -> dict:
-    raw = {k: 1.0 / v for k, v in dec.items()}
+    """Implied probs from decimal odds; only home/draw/away with real prices."""
+    raw = {}
+    for k in ("home", "draw", "away"):
+        v = dec.get(k)
+        try:
+            v = float(v)
+        except (TypeError, ValueError):
+            continue
+        if v and v > 1.01:
+            raw[k] = 1.0 / v
+    if not raw:
+        return {"home": 0.34, "draw": 0.28, "away": 0.38}
     s = sum(raw.values()) or 1.0
-    return {k: raw[k] / s for k in raw}
-
-
-DERBY_PAIRS = {
-    frozenset({"liverpool", "everton"}),
-    frozenset({"manchester united", "manchester city"}),
-    frozenset({"arsenal", "tottenham"}),
-    frozenset({"arsenal", "tottenham hotspur"}),
-    frozenset({"chelsea", "tottenham"}),
-    frozenset({"chelsea", "tottenham hotspur"}),
-    frozenset({"newcastle", "sunderland"}),
-    frozenset({"newcastle united", "sunderland"}),
-    frozenset({"aston villa", "birmingham"}),
-    frozenset({"aston villa", "birmingham city"}),
-    frozenset({"sheffield united", "sheffield wednesday"}),
-    frozenset({"nottingham forest", "derby"}),
-    frozenset({"nottingham forest", "derby county"}),
-    frozenset({"celtic", "rangers"}),
-    frozenset({"barcelona", "real madrid"}),
-    frozenset({"inter", "milan"}),
-    frozenset({"internazionale", "ac milan"}),
-    frozenset({"borussia dortmund", "schalke"}),
-    frozenset({"roma", "lazio"}),
-    frozenset({"benfica", "porto"}),
-    frozenset({"benfica", "sporting"}),
-    frozenset({"porto", "sporting"}),
-}
+    out = {k: raw.get(k, 0.0) / s for k in ("home", "draw", "away")}
+    # renormalize including zeros
+    s2 = sum(out.values()) or 1.0
+    return {k: out[k] / s2 for k in out}
 
 
 def is_derby(home: str, away: str) -> bool:

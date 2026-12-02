@@ -160,10 +160,12 @@ def parse_espn_odds(odds_list) -> dict | None:
     return None
 
 
-def enrich_odds_from_summary(league_code: str, event_id: str, odds: dict | None) -> dict | None:
+def enrich_odds_from_summary(league_code: str, event_id: str, odds: dict | None, home_abbr: str = "", away_abbr: str = "") -> dict | None:
     """Scoreboard often only has draw + details; summary pickcenter has full 1X2."""
     need = odds is None or odds.get("home") is None or odds.get("away") is None
-    if not need or not event_id:
+    if not event_id:
+        return odds
+    if not need:
         return odds
     url = (
         f"https://site.api.espn.com/apis/site/v2/sports/soccer/"
@@ -171,19 +173,47 @@ def enrich_odds_from_summary(league_code: str, event_id: str, odds: dict | None)
     )
     try:
         data = fetch_json(url)
-    except Exception:
-        return odds
+    except Exception as e:
+        print(f"  summary odds fail {event_id}: {e}", flush=True)
+        return assign_from_details(odds, home_abbr, away_abbr)
     pc = data.get("pickcenter") or data.get("odds") or []
     parsed = parse_espn_odds(pc if isinstance(pc, list) else [pc])
     if not parsed:
-        return odds
+        return assign_from_details(odds, home_abbr, away_abbr)
     if odds is None:
-        return parsed
+        odds = {}
     for k in ("home", "draw", "away"):
         if odds.get(k) is None and parsed.get(k) is not None:
             odds[k] = parsed[k]
-    if not odds.get("raw"):
-        odds["raw"] = parsed.get("raw")
+    if not odds.get("raw") and parsed.get("raw"):
+        odds["raw"] = parsed["raw"]
+    odds["source"] = "espn-summary"
+    return assign_from_details(odds, home_abbr, away_abbr)
+
+
+def assign_from_details(odds: dict | None, home_abbr: str, away_abbr: str) -> dict | None:
+    """Map details like 'RMA -235' onto home/away using team abbreviations."""
+    if not odds:
+        return odds
+    if odds.get("home") is not None and odds.get("away") is not None:
+        return odds
+    raw = str(odds.get("raw") or "")
+    m = re.search(r"([A-Za-z]{2,4})\s*([+-]?\d+)", raw)
+    if not m:
+        return odds
+    abr = m.group(1).upper()
+    ml = american_to_decimal(m.group(2))
+    if ml is None:
+        return odds
+    ha = (home_abbr or "").upper()
+    aa = (away_abbr or "").upper()
+    if abr == aa or (aa and abr in aa) or (aa and aa in abr):
+        odds["away"] = odds.get("away") or ml
+    elif abr == ha or (ha and abr in ha) or (ha and ha in abr):
+        odds["home"] = odds.get("home") or ml
+    elif odds.get("away") is None and odds.get("home") is None:
+        # Favourite only in details — if negative ML, still unknown side; leave
+        pass
     return odds
 
 
@@ -272,6 +302,16 @@ def scrape_day(d: date) -> dict:
         for ev in events:
             m = parse_event(ev, meta)
             if m:
+                try:
+                    m["odds"] = enrich_odds_from_summary(
+                        meta["code"],
+                        m.get("id") or "",
+                        m.get("odds"),
+                        (m.get("home") or {}).get("short") or "",
+                        (m.get("away") or {}).get("short") or "",
+                    )
+                except Exception as e:
+                    print(f"  odds enrich {m.get('id')}: {e}", flush=True)
                 matches.append(m)
                 all_matches.append(m)
         if matches:
