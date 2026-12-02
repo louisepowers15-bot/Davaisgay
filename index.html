@@ -636,7 +636,20 @@ function renderMatch(m) {
     html += '<div class="stat-note" style="margin:0.35rem 0 0.65rem">No head-to-head in stored results yet.</div>';
   }
 
+  const vfs = m.value_flags || [];
+  if (vfs.length) {
+    html += '<div style="margin:0.45rem 0;padding:0.5rem 0.65rem;border:1px solid #2563eb;background:#0a1628;border-radius:8px;font-size:0.82rem">';
+    html += '<div style="color:#93c5fd;font-weight:700;margin-bottom:0.25rem">VALUE WATCH (model vs price)</div>';
+    vfs.forEach(v => {
+      html += '<div style="margin:0.2rem 0;color:var(--text)">' + (v.label || "") + " @ " + (v.odds || "") +
+        " · model " + (v.model_pct != null ? v.model_pct + "%" : "—") +
+        " vs market " + (v.implied_pct != null ? v.implied_pct + "%" : "—") + "</div>";
+      if (v.note) html += '<div style="color:var(--muted);font-size:0.75rem">' + v.note + "</div>";
+    });
+    html += "</div>";
+  }
   if (tippable) {
+
     const bb = m.bet_builder || {};
     if (bb.scoreline) {
       html += '<div class="scoreline-box"><div class="lbl">Suggested scoreline</div><div class="val">' + bb.scoreline + "</div></div>";

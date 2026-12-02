@@ -429,6 +429,85 @@ def goals_tip(match: dict, factors: dict, rng: random.Random) -> dict:
 
 
 
+
+def value_scan(model_probs: dict, dec_odds: dict, match: dict) -> list:
+    """
+    Spot outcomes where the book price looks too long vs our model.
+    Classic edges: draws at 4.0+ when true rate ~25%, or 8–12/1 sides that win more often than 1/10.
+    Returns list of {outcome, label, model_pct, implied_pct, odds, edge, note}.
+    """
+    imp = implied_probs(dec_odds)
+    flags = []
+    home = (match.get("home") or {}).get("name") or "Home"
+    away = (match.get("away") or {}).get("name") or "Away"
+    labels = {"home": f"{home} win", "draw": "Draw", "away": f"{away} win"}
+
+    for key in ("home", "draw", "away"):
+        try:
+            odds = float(dec_odds.get(key) or 0)
+        except (TypeError, ValueError):
+            odds = 0.0
+        if odds < 1.01:
+            continue
+        model_p = float(model_probs.get(key) or 0)
+        impl_p = float(imp.get(key) or 0)
+        if model_p < 0.08:
+            continue
+        # edge in probability points and as ratio
+        edge = model_p - impl_p
+        if impl_p <= 0:
+            continue
+        ratio = model_p / impl_p
+
+        # Draw: market often underprices ~25% true rate
+        if key == "draw":
+            if odds >= 3.40 and model_p >= 0.22 and edge >= 0.04:
+                flags.append({
+                    "outcome": key,
+                    "label": labels[key],
+                    "model_pct": int(round(model_p * 100)),
+                    "implied_pct": int(round(impl_p * 100)),
+                    "odds": round(odds, 2),
+                    "edge": round(edge, 3),
+                    "note": (
+                        f"Draw at {odds:.2f} (~{impl_p:.0%} implied) but model ~{model_p:.0%}. "
+                        f"League draws land ~22–28% — this price may be long."
+                    ),
+                })
+            continue
+
+        # Long-priced sides (weaker team / underdog)
+        if odds >= 6.0 and model_p >= 0.12 and (edge >= 0.05 or ratio >= 1.35):
+            flags.append({
+                "outcome": key,
+                "label": labels[key],
+                "model_pct": int(round(model_p * 100)),
+                "implied_pct": int(round(impl_p * 100)),
+                "odds": round(odds, 2),
+                "edge": round(edge, 3),
+                "note": (
+                    f"{labels[key]} at {odds:.2f} (~{impl_p:.0%} implied) vs model ~{model_p:.0%}. "
+                    f"If that edge holds, the price is bigger than the chance."
+                ),
+            })
+        elif odds >= 4.0 and model_p >= 0.18 and edge >= 0.06:
+            flags.append({
+                "outcome": key,
+                "label": labels[key],
+                "model_pct": int(round(model_p * 100)),
+                "implied_pct": int(round(impl_p * 100)),
+                "odds": round(odds, 2),
+                "edge": round(edge, 3),
+                "note": (
+                    f"{labels[key]} at {odds:.2f} looks overpriced vs model {model_p:.0%} "
+                    f"(market ~{impl_p:.0%})."
+                ),
+            })
+
+    flags.sort(key=lambda x: -x["edge"])
+    return flags[:3]
+
+
 def bot_pick(bot: str, match: dict, factors: dict, dec_odds: dict, rng: random.Random) -> dict:
     """Score home / draw / away. Draws must be reachable when sides are close."""
     w = WEIGHTS[bot]
@@ -955,6 +1034,19 @@ def build_tips(d: date, fixtures: dict) -> dict:
                 })
             goals = goals_tip(match, factors, rng)
             tips = tips_1x2 + [goals]
+            # Blend 1X2 bot probs → model market for value scan
+            blend = {"home": 0.0, "draw": 0.0, "away": 0.0}
+            for t in tips_1x2:
+                for k in blend:
+                    blend[k] += float((t.get("probs") or {}).get(k) or 0)
+            n_bots = max(1, len(tips_1x2))
+            blend = {k: v / n_bots for k, v in blend.items()}
+            value_flags = value_scan(blend, dec, match)
+            if value_flags:
+                # Append a short value line onto GoalsGuru reason (goals stays primary)
+                vnotes = " | ".join(f"{v['label']} {v['odds']} (model {v['model_pct']}% vs mkt {v['implied_pct']}%)" for v in value_flags[:2])
+                goals["reason"] = (goals.get("reason") or "") + f" Value watch: {vnotes}."
+                goals["value_flags"] = value_flags
             counts = Counter(t["pick"] for t in tips_1x2)
             top_pick, n = counts.most_common(1)[0]
             avg_conf = sum(t["conf"] for t in tips_1x2 if t["pick"] == top_pick) / max(1, n)
@@ -1009,7 +1101,8 @@ def build_tips(d: date, fixtures: dict) -> dict:
                 "bet_builder": bb,
                 "stats": stats,
                 "tippable": tippable,
-                "tips": tips if tippable else [],  # hide bot noise on skips
+                "value_flags": value_flags,
+                "tips": tips if tippable else [],
             })
             if tippable:
                 hot.append({
