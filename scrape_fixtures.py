@@ -84,6 +84,110 @@ def fetch_json(url: str) -> dict:
         return json.loads(resp.read().decode("utf-8", "ignore"))
 
 
+
+def american_to_decimal(ml) -> float | None:
+    """ESPN soccer 1X2 is usually American moneyline. Convert to decimal."""
+    if ml is None:
+        return None
+    if isinstance(ml, dict):
+        ml = ml.get("decimal") or ml.get("moneyLine") or ml.get("value") or ml.get("odds")
+    try:
+        v = float(str(ml).replace(",", "").strip())
+    except (TypeError, ValueError):
+        return None
+    # Already looks like decimal odds (UK/EU style)
+    if 1.01 <= v <= 50 and abs(v - int(v)) > 1e-9:
+        return round(v, 2)
+    if 1.01 <= v <= 50 and v == int(v) and v <= 20:
+        # Ambiguous integer: treat as decimal only if small (2, 3, 4)
+        # American +200/+300 is common; +3 would be nonsense ML
+        pass
+    # American moneyline
+    if v >= 100:
+        return round(1.0 + v / 100.0, 2)   # +150 → 2.50
+    if v <= -100:
+        return round(1.0 + 100.0 / abs(v), 2)  # -200 → 1.50
+    # +50 to +99 rare; -99 to -1 invalid-ish
+    if v > 0:
+        return round(1.0 + v / 100.0, 2)
+    if v < 0:
+        return round(1.0 + 100.0 / abs(v), 2)
+    return None
+
+
+def parse_espn_odds(odds_list) -> dict | None:
+    """Extract 1X2 decimal odds from ESPN scoreboard/summary odds objects."""
+    if not odds_list:
+        return None
+    for od in odds_list:
+        if not isinstance(od, dict):
+            continue
+        details = od.get("details") or ""
+        home_odds = od.get("homeTeamOdds") if isinstance(od.get("homeTeamOdds"), dict) else {}
+        away_odds = od.get("awayTeamOdds") if isinstance(od.get("awayTeamOdds"), dict) else {}
+        draw_odds = od.get("drawOdds") if isinstance(od.get("drawOdds"), dict) else {}
+
+        h = home_odds.get("moneyLine")
+        if h is None:
+            h = home_odds.get("odds")
+        a = away_odds.get("moneyLine")
+        if a is None:
+            a = away_odds.get("odds")
+        dr = draw_odds.get("moneyLine")
+        if dr is None:
+            dr = draw_odds.get("odds")
+
+        hd = american_to_decimal(h)
+        ad = american_to_decimal(a)
+        dd = american_to_decimal(dr)
+
+        # Fallback: parse details like "RMA -235" when only favourite listed
+        if (hd is None or ad is None) and details:
+            m = re.search(r"([A-Z]{2,4})\s*([+-]?\d+)", str(details))
+            if m:
+                abr, ml = m.group(1), american_to_decimal(m.group(2))
+                # Without knowing home/away abbr mapping, leave for summary enrich
+                pass
+
+        if hd is not None or ad is not None or dd is not None:
+            return {
+                "home": hd,
+                "draw": dd,
+                "away": ad,
+                "raw": details or None,
+                "source": "espn",
+            }
+    return None
+
+
+def enrich_odds_from_summary(league_code: str, event_id: str, odds: dict | None) -> dict | None:
+    """Scoreboard often only has draw + details; summary pickcenter has full 1X2."""
+    need = odds is None or odds.get("home") is None or odds.get("away") is None
+    if not need or not event_id:
+        return odds
+    url = (
+        f"https://site.api.espn.com/apis/site/v2/sports/soccer/"
+        f"{league_code}/summary?event={event_id}"
+    )
+    try:
+        data = fetch_json(url)
+    except Exception:
+        return odds
+    pc = data.get("pickcenter") or data.get("odds") or []
+    parsed = parse_espn_odds(pc if isinstance(pc, list) else [pc])
+    if not parsed:
+        return odds
+    if odds is None:
+        return parsed
+    for k in ("home", "draw", "away"):
+        if odds.get(k) is None and parsed.get(k) is not None:
+            odds[k] = parsed[k]
+    if not odds.get("raw"):
+        odds["raw"] = parsed.get("raw")
+    return odds
+
+
+
 def parse_event(ev: dict, league_meta: dict) -> dict | None:
     comps = ev.get("competitions") or []
     if not comps:
@@ -129,42 +233,7 @@ def parse_event(ev: dict, league_meta: dict) -> dict | None:
         kick = ""
 
     venue = ((c0.get("venue") or {}).get("fullName")) or ""
-    odds = None
-    # ESPN sometimes embeds odds
-    for od in c0.get("odds") or []:
-        if not isinstance(od, dict):
-            continue
-        details = od.get("details") or ""
-        home_odds = od.get("homeTeamOdds") or {}
-        away_odds = od.get("awayTeamOdds") or {}
-        draw_odds = od.get("drawOdds") or {}
-        if not isinstance(home_odds, dict):
-            home_odds = {}
-        if not isinstance(away_odds, dict):
-            away_odds = {}
-        if not isinstance(draw_odds, dict):
-            draw_odds = {}
-        def dec(o):
-            # american or decimal?
-            if o is None:
-                return None
-            if isinstance(o, (int, float)):
-                return float(o)
-            try:
-                return float(str(o).replace(",", ""))
-            except Exception:
-                return None
-        # prefer decimal if present
-        h = home_odds.get("odds") or home_odds.get("moneyLine")
-        a = away_odds.get("odds") or away_odds.get("moneyLine")
-        dr = draw_odds.get("odds") or draw_odds.get("moneyLine")
-        odds = {
-            "home": dec(h) if not isinstance(h, dict) else dec((h or {}).get("decimal") or (h or {}).get("value")),
-            "draw": dec(dr) if not isinstance(dr, dict) else dec((dr or {}).get("decimal") or (dr or {}).get("value")),
-            "away": dec(a) if not isinstance(a, dict) else dec((a or {}).get("decimal") or (a or {}).get("value")),
-            "raw": details,
-        }
-        break
+    odds = parse_espn_odds(c0.get("odds") or [])
 
     return {
         "id": str(ev.get("id") or c0.get("id") or ""),

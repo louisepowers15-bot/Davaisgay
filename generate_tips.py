@@ -153,25 +153,31 @@ def american_to_decimal(a) -> float | None:
 
 
 def normalise_odds(odds: dict | None) -> dict:
-    """Return decimal 1X2 odds dict with sensible fallbacks."""
-    if not odds:
+    """Return decimal 1X2. Converts American moneylines if still present."""
+    def to_dec(v):
+        if v is None:
+            return None
+        try:
+            x = float(v)
+        except (TypeError, ValueError):
+            return None
+        # American style
+        if x >= 100:
+            return round(1.0 + x / 100.0, 2)
+        if x <= -100:
+            return round(1.0 + 100.0 / abs(x), 2)
+        if x > 1.01:
+            return round(x, 2)
+        return None
+
+    if not odds or not isinstance(odds, dict):
         return {"home": 2.5, "draw": 3.3, "away": 2.9, "_est": True}
     out = {}
     for k in ("home", "draw", "away"):
-        v = odds.get(k)
-        if v is None:
-            out[k] = {"home": 2.5, "draw": 3.3, "away": 2.9}[k]
-            continue
-        v = float(v)
-        # ESPN often uses American moneyline for soccer
-        if v > 20 or v < -20 or (v < 1 and v != 0):
-            d = american_to_decimal(v)
-            out[k] = d if d and d > 1.01 else {"home": 2.5, "draw": 3.3, "away": 2.9}[k]
-        elif v > 1.01:
-            out[k] = round(v, 2)
-        else:
-            d = american_to_decimal(v)
-            out[k] = d if d else {"home": 2.5, "draw": 3.3, "away": 2.9}[k]
+        d = to_dec(odds.get(k))
+        out[k] = d if d else {"home": 2.5, "draw": 3.3, "away": 2.9}[k]
+    # If any still missing, mark estimated
+    out["_est"] = any(odds.get(k) is None for k in ("home", "draw", "away"))
     return out
 
 
