@@ -1035,17 +1035,14 @@ def build_tips(d: date, fixtures: dict) -> dict:
             top_pick, n = counts.most_common(1)[0]
             avg_conf = sum(t["conf"] for t in tips_1x2 if t["pick"] == top_pick) / max(1, n)
             strength = "strong" if n >= 4 else ("solid" if n >= 3 and avg_conf >= 62 else ("lean" if n >= 3 else "split"))
-            # Odds never block a 1X2 tip — user decides if the price is worth it.
-            # GoalsGuru alone hunts value. Only skip on split / very low confidence.
-            try:
-                top_odds = float(dec.get(top_pick) or 0) or None
-            except (TypeError, ValueError):
-                top_odds = None
+            # Horse-style selectivity: skip thin edges / short prices as singles
+            top_odds = float(dec.get(top_pick) or 99)
             skip_reason = None
             if n < 3 or strength == "split":
                 skip_reason = "bots split — no forced tip"
-            elif avg_conf < 55:
+            elif avg_conf < 58:
                 skip_reason = "confidence too low — skip"
+            # short odds intentionally NOT skipped — user decides
             tippable = skip_reason is None
             odds_raw = match.get("odds")
             odds_est = not odds_raw or not any(
