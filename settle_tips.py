@@ -22,6 +22,8 @@ except ImportError:
 
 ROOT = Path(__file__).resolve().parent
 BOTS = ["FormFox", "HomeStrong", "AwayHunter", "TrendSpotter", "GoalsGuru"]
+# GoalsGuru value role starts here — ignore all earlier settled rows for that bot
+GOALSGURU_FROM = date(2026, 12, 2)
 
 
 def parse_date(arg: str) -> date:
@@ -259,7 +261,7 @@ def rebuild_leaderboard() -> dict:
             if b not in bots:
                 continue  # dropped bots ignored
             if b == "GoalsGuru":
-                continue  # rebuilt only from goals tip rows below
+                continue  # rebuilt only from value tip rows below (from GOALSGURU_FROM)
             bots[b]["tips"] += int(st_b.get("tips") or 0)
             bots[b]["wins"] += int(st_b.get("wins") or 0)
             bots[b]["stake"] += float(st_b.get("stake") or 0)
@@ -273,11 +275,16 @@ def rebuild_leaderboard() -> dict:
 
         for row in data.get("tips") or []:
             bot = row.get("bot") or ""
-            # GoalsGuru track record starts with goals markets only
+            # GoalsGuru: value 1X2 only, from GOALSGURU_FROM onwards (legacy Over 2.5 wiped)
             if bot == "GoalsGuru":
-                if row.get("kind") == "goals":
-                    continue  # drop legacy totals rows from track record
-                if row.get("kind") not in ("value", "1x2", None, ""):
+                try:
+                    day_d = datetime.strptime(str(day)[:10], "%Y-%m-%d").date()
+                except Exception:
+                    continue
+                if day_d < GOALSGURU_FROM:
+                    continue
+                if row.get("kind") not in ("value",):
+                    # only explicit value tips — not legacy goals / unlabeled rows
                     continue
             entry = {
                 "date": day,
@@ -297,7 +304,7 @@ def rebuild_leaderboard() -> dict:
                 bots[bot]["tips"] += 1
                 bots[bot]["stake"] += 1.0
                 bots[bot]["returns"] += float(row.get("return") or 0)
-                bots[bot]["odds_sum"] += float(row.get("odds") or 1.85)
+                bots[bot]["odds_sum"] += float(row.get("odds") or 0)
                 if row.get("won"):
                     bots[bot]["wins"] += 1
 
