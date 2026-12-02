@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-02T15:18:26.427424+00:00",
+  "generated_at": "2026-12-02T15:38:51.055181+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -449,11 +449,11 @@
             "winner": false
           },
           "odds": {
-            "home": null,
+            "home": 4.3,
             "draw": 3.6,
-            "away": null,
+            "away": 1.69,
             "raw": "CAR -145",
-            "source": "espn"
+            "source": "espn-summary"
           },
           "name": "Kidderminster Harriers vs Carlisle United"
         },
@@ -874,11 +874,11 @@
             "winner": false
           },
           "odds": {
-            "home": null,
+            "home": 2.7,
             "draw": 3.9,
-            "away": null,
+            "away": 2.35,
             "raw": "FEY +135",
-            "source": "espn"
+            "source": "espn-summary"
           },
           "name": "Viking FK vs Feyenoord Rotterdam"
         },
@@ -911,11 +911,11 @@
             "winner": false
           },
           "odds": {
-            "home": null,
+            "home": 1.19,
             "draw": 7.5,
-            "away": null,
+            "away": 11.0,
             "raw": "VIL -525",
-            "source": "espn"
+            "source": "espn-summary"
           },
           "name": "Villarreal vs Sabah FK"
         },
@@ -948,11 +948,11 @@
             "winner": false
           },
           "odds": {
-            "home": null,
+            "home": 2.55,
             "draw": 3.6,
-            "away": null,
+            "away": 2.6,
             "raw": "AEK +155",
-            "source": "espn"
+            "source": "espn-summary"
           },
           "name": "AEK Athens vs Galatasaray"
         },
@@ -985,11 +985,11 @@
             "winner": false
           },
           "odds": {
-            "home": null,
+            "home": 1.59,
             "draw": 4.5,
-            "away": null,
+            "away": 5.0,
             "raw": "ROMA -170",
-            "source": "espn"
+            "source": "espn-summary"
           },
           "name": "AS Roma vs Sporting CP"
         },
@@ -1022,11 +1022,11 @@
             "winner": false
           },
           "odds": {
-            "home": null,
+            "home": 3.6,
             "draw": 4.0,
-            "away": null,
+            "away": 1.87,
             "raw": "PSG -115",
-            "source": "espn"
+            "source": "espn-summary"
           },
           "name": "Aston Villa vs Paris Saint-Germain"
         },
@@ -1059,11 +1059,11 @@
             "winner": false
           },
           "odds": {
-            "home": null,
+            "home": 1.71,
             "draw": 4.6,
-            "away": null,
+            "away": 3.85,
             "raw": "BAR -140",
-            "source": "espn"
+            "source": "espn-summary"
           },
           "name": "Barcelona vs Manchester City"
         },
@@ -1096,11 +1096,11 @@
             "winner": false
           },
           "odds": {
-            "home": null,
+            "home": 1.17,
             "draw": 8.0,
-            "away": null,
+            "away": 12.0,
             "raw": "MUN -600",
-            "source": "espn"
+            "source": "espn-summary"
           },
           "name": "Bayern Munich vs Slavia Prague"
         },
@@ -1133,11 +1133,11 @@
             "winner": false
           },
           "odds": {
-            "home": null,
+            "home": 1.95,
             "draw": 4.2,
-            "away": null,
+            "away": 3.25,
             "raw": "MAN -105",
-            "source": "espn"
+            "source": "espn-summary"
           },
           "name": "Manchester United vs RB Leipzig"
         },
@@ -1170,11 +1170,11 @@
             "winner": false
           },
           "odds": {
-            "home": null,
+            "home": 1.77,
             "draw": 4.3,
-            "away": null,
+            "away": 3.9,
             "raw": "NAP -130",
-            "source": "espn"
+            "source": "espn-summary"
           },
           "name": "Napoli vs Club Brugge"
         }

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-02T15:17:34.526349+00:00",
+  "generated_at": "2026-12-02T15:37:39.318490+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -38,11 +38,11 @@
             "winner": false
           },
           "odds": {
-            "home": null,
+            "home": 1.77,
             "draw": 3.8,
-            "away": null,
+            "away": 4.6,
             "raw": "TOT -130",
-            "source": "espn"
+            "source": "espn-summary"
           },
           "name": "Tottenham Hotspur vs Fulham"
         },

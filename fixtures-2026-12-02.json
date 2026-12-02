@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T15:17:24.825725+00:00",
+  "generated_at": "2026-12-02T15:37:22.887739+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -38,11 +38,11 @@
             "winner": false
           },
           "odds": {
-            "home": null,
+            "home": 1.62,
             "draw": 4.3,
-            "away": null,
+            "away": 5.0,
             "raw": "CHE -160",
-            "source": "espn"
+            "source": "espn-summary"
           },
           "name": "Chelsea vs Crystal Palace"
         },
@@ -75,11 +75,11 @@
             "winner": false
           },
           "odds": {
-            "home": null,
+            "home": 4.0,
             "draw": 3.5,
-            "away": null,
+            "away": 1.95,
             "raw": "NFO -105",
-            "source": "espn"
+            "source": "espn-summary"
           },
           "name": "Hull City vs Nottingham Forest"
         },
@@ -112,11 +112,11 @@
             "winner": false
           },
           "odds": {
-            "home": null,
+            "home": 1.3,
             "draw": 5.75,
-            "away": null,
+            "away": 10.0,
             "raw": "LIV -330",
-            "source": "espn"
+            "source": "espn-summary"
           },
           "name": "Liverpool vs Sunderland"
         },
@@ -149,11 +149,11 @@
             "winner": false
           },
           "odds": {
-            "home": null,
+            "home": 1.67,
             "draw": 4.1,
-            "away": null,
+            "away": 4.9,
             "raw": "MNC -150",
-            "source": "espn"
+            "source": "espn-summary"
           },
           "name": "Manchester City vs Leeds United"
         },
@@ -186,11 +186,11 @@
             "winner": false
           },
           "odds": {
-            "home": null,
+            "home": 2.15,
             "draw": 3.5,
-            "away": null,
+            "away": 3.3,
             "raw": "BOU +115",
-            "source": "espn"
+            "source": "espn-summary"
           },
           "name": "AFC Bournemouth vs Brighton & Hove Albion"
         },
@@ -223,11 +223,11 @@
             "winner": false
           },
           "odds": {
-            "home": null,
+            "home": 1.95,
             "draw": 3.7,
-            "away": null,
+            "away": 3.8,
             "raw": "AVL -105",
-            "source": "espn"
+            "source": "espn-summary"
           },
           "name": "Aston Villa vs Everton"
         },
@@ -260,11 +260,11 @@
             "winner": false
           },
           "odds": {
-            "home": null,
+            "home": 3.75,
             "draw": 3.6,
-            "away": null,
+            "away": 2.0,
             "raw": "ARS +100",
-            "source": "espn"
+            "source": "espn-summary"
           },
           "name": "Brentford vs Arsenal"
         },
@@ -297,11 +297,11 @@
             "winner": false
           },
           "odds": {
-            "home": null,
+            "home": 2.4,
             "draw": 3.75,
-            "away": null,
+            "away": 2.75,
             "raw": "NEW +140",
-            "source": "espn"
+            "source": "espn-summary"
           },
           "name": "Newcastle United vs Manchester United"
         }
@@ -342,11 +342,11 @@
             "winner": false
           },
           "odds": {
-            "home": null,
+            "home": 7.5,
             "draw": 5.25,
-            "away": null,
+            "away": 1.36,
             "raw": "CEL -280",
-            "source": "espn"
+            "source": "espn-summary"
           },
           "name": "Dundee vs Celtic"
         },
@@ -379,11 +379,11 @@
             "winner": false
           },
           "odds": {
-            "home": null,
+            "home": 2.55,
             "draw": 3.4,
-            "away": null,
+            "away": 2.7,
             "raw": "FALK +155",
-            "source": "espn"
+            "source": "espn-summary"
           },
           "name": "Falkirk vs Motherwell"
         },
@@ -416,11 +416,11 @@
             "winner": false
           },
           "odds": {
-            "home": null,
+            "home": 1.51,
             "draw": 4.7,
-            "away": null,
+            "away": 5.5,
             "raw": "HOM -195",
-            "source": "espn"
+            "source": "espn-summary"
           },
           "name": "Heart of Midlothian vs Aberdeen"
         },
@@ -453,11 +453,11 @@
             "winner": false
           },
           "odds": {
-            "home": null,
+            "home": 2.95,
             "draw": 3.6,
-            "away": null,
+            "away": 2.25,
             "raw": "HIBS +125",
-            "source": "espn"
+            "source": "espn-summary"
           },
           "name": "Kilmarnock vs Hibernian"
         },
@@ -490,11 +490,11 @@
             "winner": false
           },
           "odds": {
-            "home": null,
+            "home": 1.26,
             "draw": 6.5,
-            "away": null,
+            "away": 9.0,
             "raw": "RAN -390",
-            "source": "espn"
+            "source": "espn-summary"
           },
           "name": "Rangers vs Dundee United"
         },
@@ -527,11 +527,11 @@
             "winner": false
           },
           "odds": {
-            "home": null,
+            "home": 1.91,
             "draw": 3.75,
-            "away": null,
+            "away": 3.7,
             "raw": "STJ -110",
-            "source": "espn"
+            "source": "espn-summary"
           },
           "name": "St Johnstone vs St Mirren"
         }
@@ -572,11 +572,11 @@
             "winner": false
           },
           "odds": {
-            "home": null,
+            "home": 6.0,
             "draw": 5.5,
-            "away": null,
+            "away": 1.43,
             "raw": "RMA -235",
-            "source": "espn"
+            "source": "espn-summary"
           },
           "name": "Real Sociedad vs Real Madrid"
         },
@@ -609,11 +609,11 @@
             "winner": false
           },
           "odds": {
-            "home": null,
+            "home": 1.4,
             "draw": 5.5,
-            "away": null,
+            "away": 6.5,
             "raw": "BAR -250",
-            "source": "espn"
+            "source": "espn-summary"
           },
           "name": "Barcelona vs Atl\u00e9tico Madrid"
         }
