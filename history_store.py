@@ -43,438 +43,6 @@ FD_COMPS = {
 
 # Common short names from football-data.co.uk → expand before norm
 ALIASES = {
-
-# --- England ---
-"manchester united": "man united",
-"man utd": "man united",
-"manchester utd": "man united",
-"man united": "man united",
-"manchester city": "man city",
-"man city": "man city",
-"tottenham hotspur": "tottenham",
-"spurs": "tottenham",
-"tottenham": "tottenham",
-"nottingham forest": "nottm forest",
-"nottm forest": "nottm forest",
-"notts forest": "nottm forest",
-"wolverhampton wanderers": "wolves",
-"wolverhampton": "wolves",
-"wolves": "wolves",
-"brighton and hove albion": "brighton",
-"brighton & hove albion": "brighton",
-"brighton": "brighton",
-"west ham united": "west ham",
-"west ham": "west ham",
-"newcastle united": "newcastle",
-"newcastle": "newcastle",
-"leicester city": "leicester",
-"leicester": "leicester",
-"leeds united": "leeds",
-"leeds": "leeds",
-"southampton": "southampton",
-"ipswich town": "ipswich",
-"ipswich": "ipswich",
-"coventry city": "coventry",
-"coventry": "coventry",
-"birmingham city": "birmingham",
-"birmingham": "birmingham",
-"blackburn rovers": "blackburn",
-"blackburn": "blackburn",
-"bristol city": "bristol city",
-"bristol rovers": "bristol rovers",
-"burnley": "burnley",
-"cardiff city": "cardiff",
-"cardiff": "cardiff",
-"derby county": "derby",
-"derby": "derby",
-"hull city": "hull",
-"hull": "hull",
-"middlesbrough": "middlesbrough",
-"millwall": "millwall",
-"norwich city": "norwich",
-"norwich": "norwich",
-"oxford united": "oxford",
-"oxford": "oxford",
-"plymouth argyle": "plymouth",
-"plymouth": "plymouth",
-"portsmouth": "portsmouth",
-"preston north end": "preston",
-"preston": "preston",
-"queens park rangers": "qpr",
-"qpr": "qpr",
-"sheffield united": "sheffield united",
-"sheffield utd": "sheffield united",
-"sheffield wednesday": "sheffield weds",
-"sheffield weds": "sheffield weds",
-"stoke city": "stoke",
-"stoke": "stoke",
-"sunderland": "sunderland",
-"swansea city": "swansea",
-"swansea": "swansea",
-"watford": "watford",
-"west bromwich albion": "west brom",
-"west brom": "west brom",
-"wrexham": "wrexham",
-# League One / Two / National
-"bolton wanderers": "bolton",
-"bolton": "bolton",
-"barnsley": "barnsley",
-"blackpool": "blackpool",
-"burton albion": "burton",
-"burton": "burton",
-"cambridge united": "cambridge",
-"cambridge": "cambridge",
-"charlton athletic": "charlton",
-"charlton": "charlton",
-"exeter city": "exeter",
-"exeter": "exeter",
-"huddersfield town": "huddersfield",
-"huddersfield": "huddersfield",
-"leyton orient": "orient",
-"orient": "orient",
-"lincoln city": "lincoln",
-"lincoln": "lincoln",
-"northampton town": "northampton",
-"northampton": "northampton",
-"peterborough united": "peterboro",
-"peterborough": "peterboro",
-"peterboro": "peterboro",
-"reading": "reading",
-"rotherham united": "rotherham",
-"rotherham": "rotherham",
-"shrewsbury town": "shrewsbury",
-"shrewsbury": "shrewsbury",
-"stevenage": "stevenage",
-"stockport county": "stockport",
-"stockport": "stockport",
-"wigan athletic": "wigan",
-"wigan": "wigan",
-"wrexham": "wrexham",
-"wycombe wanderers": "wycombe",
-"wycombe": "wycombe",
-"afc wimbledon": "wimbledon",
-"wimbledon": "wimbledon",
-"accrington stanley": "accrington",
-"accrington": "accrington",
-"bradford city": "bradford",
-"bradford": "bradford",
-"bristol rovers": "bristol rovers",
-"carlisle united": "carlisle",
-"carlisle": "carlisle",
-"cheltenham town": "cheltenham",
-"cheltenham": "cheltenham",
-"colchester united": "colchester",
-"colchester": "colchester",
-"crawley town": "crawley",
-"crawley": "crawley",
-"crewe alexandra": "crewe",
-"crewe": "crewe",
-"doncaster rovers": "doncaster",
-"doncaster": "doncaster",
-"fleetwood town": "fleetwood",
-"fleetwood": "fleetwood",
-"gillingham": "gillingham",
-"grimsby town": "grimsby",
-"grimsby": "grimsby",
-"harrogate town": "harrogate",
-"harrogate": "harrogate",
-"milton keynes dons": "mk dons",
-"mk dons": "mk dons",
-"morecambe": "morecambe",
-"newport county": "newport county",
-"notts county": "notts county",
-"port vale": "port vale",
-"salford city": "salford",
-"salford": "salford",
-"swindon town": "swindon",
-"swindon": "swindon",
-"tranmere rovers": "tranmere",
-"tranmere": "tranmere",
-"walsall": "walsall",
-"bradford": "bradford",
-"barnet": "barnet",
-"aldershot town": "aldershot",
-"aldershot": "aldershot",
-"altrincham": "altrincham",
-"boreham wood": "boreham wood",
-"bromley": "bromley",
-"chesterfield": "chesterfield",
-"dag & red": "dag and red",
-"dagenham and redbridge": "dag and red",
-"dagenham & redbridge": "dag and red",
-"eastleigh": "eastleigh",
-"ebbsfleet united": "ebbsfleet",
-"ebbsfleet": "ebbsfleet",
-"forest green rovers": "forest green",
-"forest green": "forest green",
-"fc halifax town": "halifax",
-"halifax": "halifax",
-"gateshead": "gateshead",
-"hartlepool united": "hartlepool",
-"hartlepool": "hartlepool",
-"maidenhead united": "maidenhead",
-"maidenhead": "maidenhead",
-"oldham athletic": "oldham",
-"oldham": "oldham",
-"rochdale": "rochdale",
-"solihull moors": "solihull",
-"solihull": "solihull",
-"southend united": "southend",
-"southend": "southend",
-"wealdstone": "wealdstone",
-"yeovil town": "yeovil",
-"yeovil": "yeovil",
-"york city": "york",
-"york": "york",
-"scunthorpe united": "scunthorpe",
-"scunthorpe": "scunthorpe",
-"tamworth": "tamworth",
-"braintree town": "braintree",
-"braintree": "braintree",
-"boston united": "boston",
-"boston": "boston",
-"fylde": "fylde",
-"afc fylde": "fylde",
-# Scotland
-"celtic": "celtic",
-"rangers": "rangers",
-"aberdeen": "aberdeen",
-"hearts": "hearts",
-"heart of midlothian": "hearts",
-"hibernian": "hibernian",
-"hibs": "hibernian",
-"kilmarnock": "kilmarnock",
-"motherwell": "motherwell",
-"st mirren": "st mirren",
-"dundee": "dundee",
-"dundee united": "dundee united",
-"ross county": "ross county",
-"st johnstone": "st johnstone",
-"livingston": "livingston",
-"partick thistle": "partick",
-"partick": "partick",
-"raith rovers": "raith",
-"raith": "raith",
-"dunfermline athletic": "dunfermline",
-"dunfermline": "dunfermline",
-"ayr united": "ayr",
-"ayr": "ayr",
-"greenock morton": "morton",
-"morton": "morton",
-"queens park": "queen of south",  # careful - skip bad maps
-# Spain
-"atletico madrid": "ath madrid",
-"atlético madrid": "ath madrid",
-"ath madrid": "ath madrid",
-"athletic club": "ath bilbao",
-"athletic bilbao": "ath bilbao",
-"ath bilbao": "ath bilbao",
-"real sociedad": "sociedad",
-"sociedad": "sociedad",
-"real betis": "betis",
-"betis": "betis",
-"celta vigo": "celta",
-"rc celta": "celta",
-"celta": "celta",
-"espanyol": "espanol",
-"rcd espanyol": "espanol",
-"espanol": "espanol",
-"rayo vallecano": "vallecano",
-"vallecano": "vallecano",
-"deportivo alaves": "alaves",
-"alaves": "alaves",
-"alavés": "alaves",
-"villarreal": "villarreal",
-"villarreal cf": "villarreal",
-"sevilla": "sevilla",
-"sevilla fc": "sevilla",
-"valencia": "valencia",
-"valencia cf": "valencia",
-"getafe": "getafe",
-"getafe cf": "getafe",
-"osasuna": "osasuna",
-"ca osasuna": "osasuna",
-"girona": "girona",
-"girona fc": "girona",
-"mallorca": "mallorca",
-"rcd mallorca": "mallorca",
-"las palmas": "las palmas",
-"ud las palmas": "las palmas",
-"leganes": "leganes",
-"cd leganes": "leganes",
-"real oviedo": "oviedo",
-"oviedo": "oviedo",
-"elche": "elche",
-"elche cf": "elche",
-"levante": "levante",
-"levante ud": "levante",
-"real madrid": "real madrid",
-"barcelona": "barcelona",
-"fc barcelona": "barcelona",
-# Italy
-"internazionale": "inter",
-"inter milan": "inter",
-"inter": "inter",
-"ac milan": "milan",
-"milan": "milan",
-"as roma": "roma",
-"roma": "roma",
-"ss lazio": "lazio",
-"lazio": "lazio",
-"juventus": "juventus",
-"ssc napoli": "napoli",
-"napoli": "napoli",
-"atalanta": "atalanta",
-"fiorentina": "fiorentina",
-"torino": "torino",
-"bologna": "bologna",
-"genoa": "genoa",
-"cagliari": "cagliari",
-"udinese": "udinese",
-"verona": "verona",
-"hellas verona": "verona",
-"lecce": "lecce",
-"empoli": "empoli",
-"monza": "monza",
-"como": "como",
-"parma": "parma",
-"venezia": "venezia",
-# Germany
-"bayern munich": "bayern munich",
-"bayern munchen": "bayern munich",
-"fc bayern munchen": "bayern munich",
-"borussia dortmund": "dortmund",
-"dortmund": "dortmund",
-"bayer leverkusen": "leverkusen",
-"leverkusen": "leverkusen",
-"rb leipzig": "rb leipzig",
-"eintracht frankfurt": "ein frankfurt",
-"frankfurt": "ein frankfurt",
-"borussia monchengladbach": "m'gladbach",
-"monchengladbach": "m'gladbach",
-"m'gladbach": "m'gladbach",
-"wolfsburg": "wolfsburg",
-"vfl wolfsburg": "wolfsburg",
-"hoffenheim": "hoffenheim",
-"tsg hoffenheim": "hoffenheim",
-"stuttgart": "stuttgart",
-"vfb stuttgart": "stuttgart",
-"sc freiburg": "freiburg",
-"freiburg": "freiburg",
-"fc augsburg": "augsburg",
-"augsburg": "augsburg",
-"mainz": "mainz",
-"mainz 05": "mainz",
-"1 fc union berlin": "union berlin",
-"union berlin": "union berlin",
-"werder bremen": "werder bremen",
-"fc koln": "fc koln",
-"1 fc koln": "fc koln",
-"cologne": "fc koln",
-"hamburg sv": "hamburg",
-"hamburger sv": "hamburg",
-"hamburg": "hamburg",
-"heidenheim": "heidenheim",
-"st pauli": "st pauli",
-"fc st pauli": "st pauli",
-# France
-"paris saint germain": "paris sg",
-"paris saint-germain": "paris sg",
-"psg": "paris sg",
-"paris sg": "paris sg",
-"olympique marseille": "marseille",
-"marseille": "marseille",
-"olympique lyonnais": "lyon",
-"lyon": "lyon",
-"as monaco": "monaco",
-"monaco": "monaco",
-"lille": "lille",
-"losc lille": "lille",
-"nice": "nice",
-"ogc nice": "nice",
-"rennes": "rennes",
-"stade rennais": "rennes",
-"strasbourg": "strasbourg",
-"lens": "lens",
-"rc lens": "lens",
-"nantes": "nantes",
-"fc nantes": "nantes",
-"toulouse": "toulouse",
-"brest": "brest",
-"stade brestois": "brest",
-"reims": "reims",
-"montpellier": "montpellier",
-"auxerre": "auxerre",
-"aj auxerre": "auxerre",
-"angers": "angers",
-"le havre": "le havre",
-"le havre ac": "le havre",
-# Netherlands
-"ajax amsterdam": "ajax",
-"ajax": "ajax",
-"psv eindhoven": "psv eindhoven",
-"psv": "psv eindhoven",
-"feyenoord rotterdam": "feyenoord",
-"feyenoord": "feyenoord",
-"az alkmaar": "az alkmaar",
-"az": "az alkmaar",
-"fc twente": "twente",
-"twente": "twente",
-"fc utrecht": "utrecht",
-"utrecht": "utrecht",
-"fc groningen": "groningen",
-"groningen": "groningen",
-"go ahead eagles": "go ahead eagles",
-"heerenveen": "heerenveen",
-"sc heerenveen": "heerenveen",
-"nec nijmegen": "nijmegen",
-"nijmegen": "nijmegen",
-"sparta rotterdam": "sparta rotterdam",
-"fortuna sittard": "fortuna sittard",
-"pec zwolle": "zwolle",
-"zwolle": "zwolle",
-"heracles almelo": "heracles",
-"heracles": "heracles",
-"willem ii": "willem ii",
-"excelsior": "excelsior",
-"telstar": "telstar",
-# Portugal
-"benfica": "benfica",
-"sl benfica": "benfica",
-"porto": "porto",
-"fc porto": "porto",
-"sporting cp": "sp lisbon",
-"sporting lisbon": "sp lisbon",
-"sp lisbon": "sp lisbon",
-"braga": "sp braga",
-"sc braga": "sp braga",
-"sp braga": "sp braga",
-"vitoria guimaraes": "guimaraes",
-"vitoria de guimaraes": "guimaraes",
-"guimaraes": "guimaraes",
-# Belgium
-"club brugge": "club brugge",
-"club brugge kv": "club brugge",
-"anderlecht": "anderlecht",
-"rsc anderlecht": "anderlecht",
-"genk": "genk",
-"krc genk": "genk",
-"gent": "gent",
-"kaa gent": "gent",
-"union st gilloise": "st gilloise",
-"union saint-gilloise": "st gilloise",
-"st gilloise": "st gilloise",
-# Turkey
-"galatasaray": "galatasaray",
-"fenerbahce": "fenerbahce",
-"besiktas": "besiktas",
-"trabzonspor": "trabzonspor",
-"goztepe": "goztep",
-"goztep": "goztep",
-"caykur rizespor": "rizespor",
-"rizespor": "rizespor",
-
-
     "leeds united": "leeds",
     "leeds": "leeds",
     "man united": "manchester united",
@@ -624,7 +192,8 @@ def norm(name: str) -> str:
     parts = [p for p in parts if p and p not in noise_words and p != "1"]
     s = " ".join(parts)
     s = ALIASES.get(s, s)
-    s = ALIASES.get(s, s)
+    
+
     # Final canon so ESPN long names and FD short names share one key
     CANON = {
         "manchester united": "man united", "man utd": "man united", "man united": "man united",
@@ -651,6 +220,7 @@ def norm(name: str) -> str:
     }
     s = CANON.get(s, s)
     return s
+
 
 
 def _team_index(matches: list) -> dict:
@@ -855,11 +425,40 @@ def rebuild_from_results() -> dict:
     return {"matches": len(matches), "added_this_run": total_new}
 
 
-def team_results(matches: list, team: str) -> list:
-    """All results for team, newest first, with venue and result from their POV."""
+
+# Competition names treated as cups / non-league for form (primary form = league only)
+CUP_NAME_FRAGMENTS = (
+    "cup", "trophy", "champions league", "europa league", "conference league",
+    "uefa", "friendly", "play-off", "playoff", "super cup", "community shield",
+    "efl trophy", "fa cup", "carabao", "league cup", "scottish cup",
+    "coppa", "copa del rey", "dfb-pokal", "coupe de france", "knvb", "taca",
+)
+
+def is_cup_competition(league: str) -> bool:
+    s = (league or "").lower().strip()
+    if not s:
+        return False
+    # Explicit domestic leagues that contain no cup word
+    if s in {
+        "premier league", "championship", "league one", "league two", "national league",
+        "scottish premiership", "scottish championship", "scottish league one", "scottish league two",
+        "la liga", "la liga 2", "serie a", "serie b", "bundesliga", "2. bundesliga",
+        "ligue 1", "ligue 2", "eredivisie", "primeira liga", "belgian pro league",
+        "super lig", "super league greece", "league of ireland premier",
+    }:
+        return False
+    return any(x in s for x in CUP_NAME_FRAGMENTS)
+
+
+def team_results(matches: list, team: str, league_only: bool = True) -> list:
+    """All results for team, newest first, with venue and result from their POV.
+    league_only=True (default): skip cup / European competition fixtures for form.
+    """
     nt = resolve_team(matches, team)
     out = []
     for m in matches:
+        if league_only and is_cup_competition(m.get("league") or ""):
+            continue
         hn, an = norm(m.get("home_name") or ""), norm(m.get("away_name") or "")
         if nt == hn:
             venue = "H"
@@ -1008,7 +607,7 @@ def team_goal_stats(matches: list, team: str, venue: str | None = None) -> dict:
     Goals for/against and clean sheets from history.
     venue: None = overall, 'H' = home only, 'A' = away only.
     """
-    rows = team_results(matches, team)
+    rows = team_results(matches, team, league_only=True)
     if venue in ("H", "A"):
         rows = [r for r in rows if r.get("venue") == venue]
     if not rows:
@@ -1225,7 +824,9 @@ def league_position_estimate(matches: list, team: str, league: str, season_prefi
 
 
 def team_form_pack(matches: list, team: str) -> dict:
-    all_rows = team_results(matches, team)
+    # Primary form = league only
+    all_rows = team_results(matches, team, league_only=True)
+    all_inc_cups = team_results(matches, team, league_only=False)
     home_rows = [r for r in all_rows if r["venue"] == "H"]
     away_rows = [r for r in all_rows if r["venue"] == "A"]
     overall = form_slice(all_rows, 5)
@@ -1266,13 +867,13 @@ def team_form_pack(matches: list, team: str) -> dict:
     # Highlight flags for notable runs (not full-season averages)
     flags = []
     if streaks["unbeaten"] >= 5:
-        flags.append(f"Unbeaten in last {streaks['unbeaten']} overall")
+        flags.append(f"Unbeaten in last {streaks['unbeaten']} (league)")
     if streaks["wins"] >= 4:
-        flags.append(f"Won last {streaks['wins']} overall")
+        flags.append(f"Won last {streaks['wins']} (league)")
     if streaks["clean_sheets"] >= 3:
-        flags.append(f"{streaks['clean_sheets']} clean sheets in a row overall")
+        flags.append(f"{streaks['clean_sheets']} clean sheets in a row (league)")
     if streaks["clean_sheets"] >= 5:
-        flags.append(f"No goals conceded in last {streaks['clean_sheets']} overall")
+        flags.append(f"No goals conceded in last {streaks['clean_sheets']} (league)")
     if streaks_home["unbeaten"] >= 5:
         flags.append(f"Unbeaten in last {streaks_home['unbeaten']} at home")
     if streaks_away["unbeaten"] >= 5:
@@ -1282,7 +883,13 @@ def team_form_pack(matches: list, team: str) -> dict:
     if streaks_away["clean_sheets"] >= 3:
         flags.append(f"{streaks_away['clean_sheets']} away clean sheets in a row")
     if streaks["winless"] >= 5:
-        flags.append(f"Winless in last {streaks['winless']} overall")
+        flags.append(f"Winless in last {streaks['winless']} (league)")
+    # Cup-inclusive run (only if longer / different from league-only)
+    cup_streaks = streak_stats(all_inc_cups)
+    if cup_streaks.get("unbeaten", 0) >= 5 and cup_streaks["unbeaten"] > streaks.get("unbeaten", 0):
+        flags.append(f"Unbeaten in last {cup_streaks['unbeaten']} all comps (cups included)")
+    if cup_streaks.get("wins", 0) >= 4 and cup_streaks["wins"] > streaks.get("wins", 0):
+        flags.append(f"Won last {cup_streaks['wins']} all comps (cups included)")
     if yellow_last5.get("avg") is not None and yellow_last5["avg"] >= 2.5:
         flags.append(f"High cards — ~{yellow_last5['avg']:.1f} yellows/game last {yellow_last5['n']}")
 

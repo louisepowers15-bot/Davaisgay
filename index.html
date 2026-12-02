@@ -2,1066 +2,1368 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Horse Racing Bot Chat</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Football Tips · Gold</title>
   <style>
     :root {
-      --bg: #0f172a; --card: #1e293b; --card-hover: #334155;
-      --text: #e2e8f0; --muted: #94a3b8; --border: #334155; --accent: #38bdf8;
+      --bg: #050505;
+      --panel: #0e0e0e;
+      --panel2: #161616;
+      --border: #2a2410;
+      --gold: #d4af37;
+      --gold2: #f0d060;
+      --gold-dim: #8a7330;
+      --text: #f5f5f5;
+      --muted: #a3a3a3;
+      --skip: #6b7280;
+      --win: #4ade80;
+      --lose: #f87171;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg); color: var(--text); line-height: 1.5; min-height: 100vh;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.45;
     }
-    .container { max-width: 960px; margin: 0 auto; padding: 1rem; }
-    header { text-align: center; padding: 1.25rem 0 0.75rem; }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 1rem 1rem 3rem; }
+    header {
+      text-align: center;
+      padding: 1.25rem 0 0.75rem;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 1rem;
+    }
     header h1 {
-      font-size: 1.7rem; font-weight: 700; color: var(--accent);
-      display: flex; align-items: center; justify-content: center; gap: 0.5rem;
+      font-size: 1.55rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--gold2);
+      text-shadow: 0 0 24px rgba(212, 175, 55, 0.25);
     }
-    header .meta { color: var(--muted); font-size: 0.9rem; margin-top: 0.25rem; }
-    .info-box {
-      background: #1e3a5f; border: 1px solid #334155; border-radius: 0.75rem;
-      padding: 0.85rem 1.1rem; margin: 1rem 0; font-size: 0.88rem; color: #bae6fd;
-    }
-    .tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0; }
-    .tab {
-      background: var(--card); border: 1px solid var(--border); color: var(--muted);
-      padding: 0.45rem 0.95rem; border-radius: 9999px; cursor: pointer; font-size: 0.85rem;
-    }
-    .tab:hover { background: var(--card-hover); color: var(--text); }
-    .tab.active { background: #0ea5e9; color: white; border-color: #0ea5e9; }
+    header p { color: var(--muted); font-size: 0.88rem; margin-top: 0.35rem; }
 
-    .meeting {
-      margin-bottom: 0.65rem; border: 1px solid var(--border);
-      border-radius: 0.75rem; overflow: hidden; background: var(--card);
+    /* Main tabs */
+    .main-tabs {
+      display: flex; flex-wrap: wrap; gap: 0.45rem;
+      margin: 1rem 0 1.1rem;
+      justify-content: center;
     }
-    .meeting-header {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 0.95rem 1.15rem; cursor: pointer; background: #1e293b;
-      font-size: 1.2rem; font-weight: 700; color: #f1f5f9; user-select: none;
+    .main-tab {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      color: var(--gold-dim);
+      padding: 0.55rem 1.05rem;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 0.88rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      transition: 0.15s ease;
     }
-    .meeting-header:hover { background: #273548; }
-    .meeting-header .chevron { transition: transform 0.2s; color: var(--muted); }
-    .meeting.open .meeting-header .chevron { transform: rotate(90deg); }
-    .meeting-body { display: none; border-top: 1px solid var(--border); }
-    .meeting.open .meeting-body { display: block; }
+    .main-tab:hover { border-color: var(--gold); color: var(--gold2); }
+    .main-tab.active {
+      background: linear-gradient(180deg, #3a3010, #1a1508);
+      border-color: var(--gold);
+      color: var(--gold2);
+      box-shadow: 0 0 16px rgba(212, 175, 55, 0.2);
+    }
 
-    .race { border-bottom: 1px solid var(--border); }
-    .race:last-child { border-bottom: none; }
-    .race-header {
-      padding: 0.65rem 1.15rem; font-size: 0.9rem; color: #cbd5e1;
-      background: #0f172a; border-bottom: 1px solid #1e293b;
-      display: flex; flex-wrap: wrap; gap: 0.5rem 1rem; align-items: baseline;
+    /* League list under a tab */
+    .league {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-bottom: 0.55rem;
+      overflow: hidden;
     }
-    .race-time { font-weight: 700; color: #38bdf8; font-size: 1rem; }
-    .race-name { font-weight: 500; }
+    .league-head {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 0.95rem 1.1rem;
+      cursor: pointer;
+      font-weight: 600;
+      background: var(--panel2);
+      user-select: none;
+    }
+    .league-head:hover { background: #1c1c1c; }
+    .league-head .count {
+      color: var(--gold-dim); font-weight: 500; font-size: 0.82rem;
+    }
+    .league-head .chev {
+      color: var(--gold); transition: transform 0.2s; margin-left: 0.5rem;
+    }
+    .league.open .chev { transform: rotate(90deg); }
+    .league-body { display: none; border-top: 1px solid var(--border); }
+    .league.open > .league-body { display: block; }
 
-    .col-headers {
-      display: grid; grid-template-columns: 130px 1fr 70px 60px 55px;
-      gap: 0.5rem; padding: 0.4rem 1.15rem; font-size: 0.7rem;
-      text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted);
-      background: #0f172a; border-bottom: 1px solid #1e293b;
+    /* Match row */
+    .match {
+      border-bottom: 1px solid #1a1a1a;
+      padding: 0.85rem 1rem;
     }
-    .tip {
-      display: grid; grid-template-columns: 130px 1fr 70px 60px 55px;
-      gap: 0.5rem; align-items: center; padding: 0.5rem 1.15rem;
-      border-bottom: 1px solid #1e293b; cursor: pointer;
+    .match:last-child { border-bottom: none; }
+    .match-row {
+      display: flex; flex-wrap: wrap; gap: 0.4rem 0.85rem;
+      align-items: center; cursor: pointer;
     }
-    .tip:last-child { border-bottom: none; }
-    .tip:hover { background: var(--card-hover); }
-    .bot-badge {
-      font-size: 0.72rem; font-weight: 600; padding: 0.18rem 0.45rem;
-      border-radius: 9999px; color: white; text-align: center; white-space: nowrap;
+    .kick {
+      color: var(--gold); font-weight: 700; font-size: 0.9rem; min-width: 3.1rem;
     }
-    .horse-name { font-weight: 500; font-size: 0.95rem; }
-    .stars { color: #fbbf24; letter-spacing: 1px; text-align: center; }
-    .odds { font-weight: 600; color: #fbbf24; text-align: right; }
-    .confidence {
-      font-size: 0.78rem; font-weight: 600; padding: 0.12rem 0.4rem;
-      border-radius: 9999px; text-align: center;
+    .vs-name { font-weight: 600; font-size: 0.98rem; flex: 1; min-width: 140px; }
+    .pred {
+      font-size: 0.82rem; font-weight: 700;
+      padding: 0.25rem 0.65rem; border-radius: 6px;
+      border: 1px solid var(--gold-dim);
+      color: var(--gold2);
+      background: #1a1608;
+      white-space: nowrap;
     }
-    .conf-high { background: #166534; color: #bbf7d0; }
-    .conf-mid  { background: #854d0e; color: #fef08a; }
-    .conf-low  { background: #7f1d1d; color: #fecaca; }
-    .ew-flag {
-      font-size: 0.65rem; background: #4c1d95; color: #e9d5ff;
-      padding: 0.08rem 0.35rem; border-radius: 4px; margin-left: 0.3rem;
+    .pred.skip {
+      border-color: #333; color: var(--skip); background: #111; font-weight: 500;
     }
-    .reason-panel {
-      display: none; grid-column: 1 / -1; background: #0f172a;
-      border-top: 1px solid #334155; padding: 0.75rem 1rem;
-      font-size: 0.88rem; color: #cbd5e1; line-height: 1.5;
-    }
-    .tip.open .reason-panel { display: block; }
-    .reason-panel strong { color: #e2e8f0; }
+    .pred.strong { border-color: var(--gold); box-shadow: 0 0 8px rgba(212,175,55,0.25); }
+    .conf-mini { color: var(--muted); font-size: 0.78rem; }
 
-    .section-title { font-size: 1.1rem; font-weight: 600; margin: 1.25rem 0 0.75rem; color: #f1f5f9; }
-    .card {
-      background: var(--card); border: 1px solid var(--border); border-radius: 0.75rem;
-      padding: 1rem 1.15rem; margin-bottom: 0.75rem;
+    /* Expanded match detail */
+    .match-detail {
+      display: none;
+      margin-top: 0.75rem;
+      padding: 0.85rem;
+      background: #0a0a0a;
+      border: 1px solid var(--border);
+      border-radius: 10px;
     }
-    .card h3 { font-size: 0.95rem; color: #38bdf8; margin-bottom: 0.35rem; }
-    .card p { font-size: 0.9rem; color: #cbd5e1; }
-    .hot-pick { border-color: #38bdf8; }
-    .consensus-bar {
-      background: linear-gradient(90deg, #0c4a6e 0%, #164e63 100%);
-      border: 1px solid #38bdf8; border-radius: 10px;
-      padding: 0.75rem 1rem; margin: 0.5rem 0 0.75rem;
-      display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem;
-    }
-    .consensus-bar .c-label { font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.04em; color: #7dd3fc; font-weight: 700; }
-    .consensus-bar .c-horse { font-size: 1.05rem; font-weight: 700; color: #f8fafc; }
-    .consensus-bar .c-meta { font-size: 0.85rem; color: #cbd5e1; }
-    .consensus-bar.strong { border-color: #4ade80; background: linear-gradient(90deg, #14532d 0%, #164e63 100%); }
-    .consensus-bar.solid { border-color: #38bdf8; }
-    .consensus-bar.lean { border-color: #fbbf24; }
-    .consensus-bar.split { border-color: #64748b; }
+    .match.open > .match-detail { display: block; }
 
-    .chat-line { display: flex; gap: 0.6rem; margin-bottom: 0.7rem; align-items: flex-start; }
-    .chat-bubble { background: #1e293b; border: 1px solid #334155; border-radius: 0.75rem; padding: 0.55rem 0.8rem; font-size: 0.9rem; color: #cbd5e1; flex: 1; }
-    .chat-bubble strong { color: #e2e8f0; }
-    .footer { text-align: center; padding: 2rem 0; color: var(--muted); font-size: 0.8rem; }
-    @media (max-width: 640px) {
-      .col-headers, .tip { grid-template-columns: 100px 1fr 55px 50px 48px; }
-      .bot-badge { font-size: 0.65rem; }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.65rem;
+      margin-bottom: 0.85rem;
     }
-  
-  .data-warn {
-    background: #3d2914; border: 1px solid #c47b2c; color: #f0d9b5;
-    padding: 12px 16px; border-radius: 10px; margin: 12px 0; font-size: 0.95rem; line-height: 1.45;
-  }
+    @media (max-width: 560px) {
+      .stats-grid { grid-template-columns: 1fr; }
+    }
+    .stat-card {
+      background: var(--panel2);
+      border: 1px solid #222;
+      border-radius: 8px;
+      padding: 0.65rem 0.75rem;
+    }
+    .stat-card h4 {
+      color: var(--gold); font-size: 0.8rem; margin-bottom: 0.35rem;
+      text-transform: uppercase; letter-spacing: 0.04em;
+    }
+    .stat-card .row {
+      display: flex; justify-content: space-between;
+      font-size: 0.84rem; padding: 0.15rem 0; color: #ddd;
+    }
+    .stat-card .row span:last-child { color: var(--gold2); font-weight: 600; }
+    .stat-note { font-size: 0.72rem; color: var(--muted); margin-top: 0.4rem; }
 
-    .lb-period-tabs { display:flex; flex-wrap:wrap; gap:0.4rem; margin:0.75rem 0 1rem; }
-    .lb-period-tabs button {
-      background: var(--card); border: 1px solid var(--border); color: var(--muted);
-      padding: 0.35rem 0.85rem; border-radius: 9999px; cursor: pointer; font-size: 0.8rem;
+    .scoreline-box {
+      border: 1px solid var(--gold-dim);
+      background: linear-gradient(90deg, #1a1508, #0e0e0e);
+      border-radius: 8px;
+      padding: 0.7rem 0.9rem;
+      margin-bottom: 0.75rem;
     }
-    .lb-period-tabs button.active { background:#0ea5e9; color:#fff; border-color:#0ea5e9; }
-    .lb-table th, .lb-table td { padding: 0.55rem 0.5rem; border-bottom: 1px solid var(--border); }
-    .lb-table tr.lb-best-roi { background: linear-gradient(90deg, rgba(234,179,8,0.18), transparent); }
-    .lb-table tr.lb-best-win { box-shadow: inset 3px 0 0 #38bdf8; }
-    .lb-crown { margin-left: 0.35rem; font-size: 0.95rem; }
+    .scoreline-box .lbl { font-size: 0.72rem; color: var(--gold-dim); text-transform: uppercase; }
+    .scoreline-box .val { font-size: 1.25rem; font-weight: 700; color: var(--gold2); }
+
+    .builder {
+      border: 1px dashed var(--gold-dim);
+      border-radius: 8px;
+      padding: 0.7rem 0.9rem;
+      margin-bottom: 0.65rem;
+    }
+    .builder h4 {
+      color: var(--gold); font-size: 0.78rem; text-transform: uppercase;
+      letter-spacing: 0.04em; margin-bottom: 0.4rem;
+    }
+    .builder li { margin-left: 1.1rem; margin-bottom: 0.25rem; font-size: 0.88rem; color: #e5e5e5; }
+    .builder .disc { font-size: 0.72rem; color: var(--muted); margin-top: 0.4rem; }
+
+    .bot-tip {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.5rem 0;
+      font-size: 0.86rem;
+      cursor: pointer;
+    }
+    .bot-tip .bot-name { color: var(--gold); font-weight: 700; font-size: 0.78rem; }
+    .bot-tip .reason {
+      display: none; margin-top: 0.35rem; color: var(--muted); font-size: 0.84rem;
+    }
+    .bot-tip.open .reason { display: block; }
+
+    .pick-card {
+      border: 1px solid #2a2418; border-radius: 12px; padding: 0.85rem 1rem;
+      margin-bottom: 0.55rem; background: #0c0c0c;
+    }
+    .pick-card.hot {
+      border-color: var(--gold-dim);
+      background: linear-gradient(90deg, rgba(212,175,55,0.1), #0c0c0c 50%);
+    }
+    .pick-card .title { font-weight: 700; font-size: 1rem; }
+    .pick-card .pick { color: var(--gold2); font-weight: 800; font-size: 1.05rem; margin-top: 0.25rem; }
+    .pick-card .meta { color: var(--muted); font-size: 0.82rem; margin-top: 0.2rem; }
+    .pick-card .odds-pill {
+      display: inline-block; margin-top: 0.35rem; padding: 0.2rem 0.55rem;
+      border-radius: 8px; border: 1px solid var(--gold-dim); color: var(--gold2); font-weight: 700;
+    }
+    .section-title {
+      color: var(--gold2); font-size: 1.05rem; font-weight: 700;
+      margin: 0.5rem 0 0.85rem; letter-spacing: 0.03em;
+    }
+    .empty {
+      text-align: center; color: var(--muted); padding: 2.5rem 1rem; font-size: 0.95rem;
+    }
+    .hint {
+      text-align: center; color: var(--muted); font-size: 0.8rem; margin-bottom: 0.85rem;
+    }
+
+
+
+    .lb-top {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-bottom: 0.85rem;
+    }
+    @media (max-width: 560px) { .lb-top { grid-template-columns: 1fr; } }
+    .lb-highlight {
+      background: linear-gradient(145deg, #14110a, #0c0c0c);
+      border: 1px solid #2a2418; border-radius: 14px;
+      padding: 1rem 1.1rem;
+    }
+    .lb-highlight .ttl { font-size: 0.75rem; color: var(--gold-dim); text-transform: uppercase; letter-spacing: 0.04em; }
+    .lb-highlight .big { font-size: 1.4rem; font-weight: 800; color: var(--gold2); margin: 0.35rem 0 0.2rem; }
+    .lb-highlight .sub { font-size: 0.82rem; color: var(--muted); }
     .lb-pill {
-      display:inline-block; font-size:0.7rem; font-weight:700; padding:0.1rem 0.45rem;
-      border-radius:9999px; margin-left:0.35rem; vertical-align:middle;
+      display: inline-block; padding: 0.18rem 0.6rem; border-radius: 999px;
+      background: #2a1f08; color: var(--gold2); font-size: 0.8rem; font-weight: 700;
+      border: 1px solid var(--gold-dim); margin-right: 0.35rem;
     }
-    .lb-pill-gold { background:#854d0e; color:#fef08a; }
-    .lb-pill-blue { background:#0c4a6e; color:#bae6fd; }
-    .lb-roi-pos { color:#4ade80; font-weight:600; }
-    .lb-roi-neg { color:#f87171; font-weight:600; }
-    .lb-podium {
-      display:grid; grid-template-columns:1fr; gap:0.5rem; margin:0.75rem 0 1rem;
+    .lb-consensus {
+      background: linear-gradient(145deg, #14110a, #0c0c0c);
+      border: 1px solid #2a2418; border-radius: 14px;
+      padding: 1rem 1.1rem; margin-bottom: 0.9rem;
     }
-    @media (min-width:640px){ .lb-podium { grid-template-columns:1fr 1fr; } }
-    .lb-podium-card {
-      background: var(--card); border:1px solid var(--border); border-radius:0.75rem;
-      padding:0.85rem 1rem;
+    .lb-consensus .ttl { color: var(--gold); font-weight: 700; font-size: 0.9rem; margin-bottom: 0.55rem; }
+    .lb-stats-row {
+      display: flex; flex-wrap: wrap; gap: 1.25rem 1.75rem; margin-bottom: 0.35rem;
     }
-    .lb-podium-card h3 { font-size:0.8rem; color:var(--muted); font-weight:600; margin-bottom:0.35rem; }
-    .lb-podium-card .val { font-size:1.15rem; font-weight:700; }
+    .lb-stats-row .n { font-size: 1.35rem; font-weight: 800; color: #fff; }
+    .lb-stats-row .l { font-size: 0.7rem; color: var(--muted); text-transform: uppercase; }
+    .lb-table-wrap {
+      overflow-x: auto; border: 1px solid #2a2418; border-radius: 14px;
+      background: #0c0c0c;
+    }
+    .lb-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    .lb-table th {
+      text-align: left; padding: 0.7rem 0.8rem; color: var(--gold-dim);
+      font-size: 0.72rem; text-transform: uppercase; border-bottom: 1px solid #222;
+      white-space: nowrap;
+    }
+    .lb-table td { padding: 0.75rem 0.8rem; border-bottom: 1px solid #1a1a1a; vertical-align: middle; }
+    .lb-table tr:last-child td { border-bottom: none; }
+    .lb-table tr.bot-row { cursor: pointer; transition: background 0.15s; }
+    .lb-table tr.bot-row:hover { background: rgba(212,175,55,0.08); }
+    .lb-table tr.best { background: rgba(212,175,55,0.1); border-left: 3px solid var(--gold); }
+    .pos { color: #4ade80; font-weight: 700; }
+    .neg { color: #f87171; font-weight: 700; }
+    .bot-chip {
+      display: inline-block; padding: 0.22rem 0.6rem; border-radius: 999px;
+      background: #1a1608; border: 1px solid var(--gold-dim); color: var(--gold2);
+      font-weight: 700; font-size: 0.82rem;
+    }
+    .badge-mini {
+      display: inline-block; margin-left: 0.3rem; padding: 0.12rem 0.4rem;
+      border-radius: 6px; font-size: 0.62rem; font-weight: 800;
+      background: var(--gold); color: #111; letter-spacing: 0.02em;
+    }
+    .style-chip {
+      display: inline-block; padding: 0.2rem 0.55rem; border-radius: 8px;
+      background: #151515; border: 1px solid #333; color: #bbb; font-size: 0.75rem;
+      max-width: 220px;
+    }
+    .tip-result {
+      border: 1px solid #222; border-radius: 12px; padding: 0.75rem 0.9rem;
+      margin-bottom: 0.5rem; background: #0c0c0c;
+    }
+    .tip-result.won {
+      border-color: rgba(74,222,128,0.45);
+      background: linear-gradient(90deg, rgba(74,222,128,0.08), #0c0c0c 55%);
+    }
+    .tip-result.lost {
+      border-color: rgba(248,113,113,0.3);
+      background: linear-gradient(90deg, rgba(248,113,113,0.06), #0c0c0c 55%);
+    }
+    .tip-result .match-name { font-weight: 700; font-size: 0.98rem; color: #f0f0f0; }
+    .tip-result .pick-line { color: var(--gold2); font-weight: 700; font-size: 0.95rem; }
+    .tip-result .meta { font-size: 0.8rem; color: var(--muted); }
+    .res-badge {
+      display: inline-block; padding: 0.15rem 0.5rem; border-radius: 6px;
+      font-size: 0.75rem; font-weight: 800;
+    }
+    .res-badge.w { background: rgba(74,222,128,0.2); color: #4ade80; }
+    .res-badge.l { background: rgba(248,113,113,0.15); color: #f87171; }
 
+
+    /* Leaderboard */
+    .lb-table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+    .lb-table th, .lb-table td {
+      padding: 0.55rem 0.45rem; border-bottom: 1px solid #222; text-align: left;
+    }
+    .lb-table th { color: var(--gold-dim); font-size: 0.75rem; text-transform: uppercase; }
+    .lb-table tr.best { background: rgba(212, 175, 55, 0.08); }
+    .pos { color: var(--win); font-weight: 700; }
+    .neg { color: var(--lose); font-weight: 700; }
+    .lb-cards { display: flex; flex-wrap: wrap; gap: 0.65rem; margin-bottom: 1rem; }
+    .lb-card {
+      flex: 1; min-width: 130px; background: var(--panel);
+      border: 1px solid var(--border); border-radius: 10px; padding: 0.7rem 0.85rem;
+    }
+    .lb-card .lbl { font-size: 0.72rem; color: var(--muted); text-transform: uppercase; }
+    .lb-card .val { color: var(--gold2); font-weight: 700; font-size: 1.05rem; margin-top: 0.2rem; }
+
+    .form-block { margin-top: 0.45rem; }
+    .form-toggle {
+      cursor: pointer; color: var(--gold); font-size: 0.78rem; font-weight: 600;
+      margin-top: 0.35rem; user-select: none;
+    }
+    .form-lines { display: none; margin-top: 0.4rem; font-size: 0.8rem; }
+    .form-lines.open { display: block; }
+    .form-line {
+      display: grid; grid-template-columns: 4.2rem 1.2rem 1fr 2.4rem 1.2rem;
+      gap: 0.25rem; padding: 0.22rem 0; border-bottom: 1px solid #1a1a1a; color: #ccc;
+    }
+    .form-line .res-W { color: #4ade80; font-weight: 700; }
+    .form-line .res-D { color: #fbbf24; font-weight: 700; }
+    .form-line .res-L { color: #f87171; font-weight: 700; }
+    .form-line .tag { color: var(--gold-dim); font-size: 0.72rem; grid-column: 1 / -1; padding-left: 0.2rem; }
+    footer {
+      text-align: center; color: #555; font-size: 0.75rem; margin-top: 2.5rem;
+    }
   
-    /* Mobile polish */
-    @media (max-width: 640px) {
-      header h1 { font-size: 1.35rem; }
-      .tabs { gap: 0.35rem; }
-      .tab { padding: 0.55rem 0.85rem; font-size: 0.8rem; }
-      .meeting-header { padding: 1rem 0.9rem; font-size: 1.05rem; min-height: 48px; }
-      .race-header { padding: 0.75rem 0.9rem; }
-      .tip-card { padding: 0.85rem; }
-      .lb-table { font-size: 0.82rem; }
-      .lb-table th, .lb-table td { padding: 0.5rem 0.35rem; }
+    .date-group {
+      margin: 0.65rem 0 0.35rem;
+      padding: 0.35rem 0.55rem;
+      color: var(--gold2);
+      font-weight: 700;
+      font-size: 0.82rem;
+      letter-spacing: 0.03em;
+      border-left: 3px solid var(--gold);
+      background: rgba(212,175,55,0.06);
     }
-    .going-banner {
-      display: inline-block; margin-left: 0.5rem; font-size: 0.75rem; font-weight: 600;
-      padding: 0.15rem 0.55rem; border-radius: 9999px; background: #1e3a5f; color: #bae6fd;
+    .bots-block {
+      margin: 0.55rem 0 0.35rem;
+      padding: 0.55rem 0.65rem;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #0c0c0c;
     }
-    .going-banner.soft { background: #3b1f5e; color: #e9d5ff; }
-    .going-banner.firm { background: #7c2d12; color: #fed7aa; }
-    .going-banner.heavy { background: #4c1d95; color: #ddd6fe; }
-    .sparkline { display:flex; align-items:flex-end; gap:3px; height:40px; margin:0.75rem 0 0.25rem; }
-    .sparkline span {
-      flex:1; min-width:6px; border-radius:3px 3px 0 0; background:#334155;
+    .bots-block .bot-tip {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--gold2);
+      padding: 0.4rem 0;
+      border-bottom: 1px solid #1a1a1a;
+      cursor: pointer;
     }
-    .sparkline span.pos { background:#22c55e; }
-    .sparkline span.neg { background:#ef4444; }
-    .cal-grid { display:grid; grid-template-columns:1fr; gap:0.5rem; margin:0.75rem 0; }
-    @media (min-width:640px){ .cal-grid { grid-template-columns:1fr 1fr 1fr; } }
-    .cal-card {
-      background: var(--card); border:1px solid var(--border); border-radius:0.65rem; padding:0.7rem 0.85rem;
-      font-size:0.82rem;
+    .bots-block .bot-tip:last-child { border-bottom: none; }
+    .bots-block .bot-name {
+      color: var(--gold);
+      font-weight: 800;
+      letter-spacing: 0.02em;
     }
-    .cal-card .lbl { color:var(--muted); font-size:0.75rem; }
-    .cal-card .num { font-weight:700; font-size:1.05rem; margin-top:0.15rem; }
-    .hot-card {
-      background: linear-gradient(135deg, #1e293b, #0f172a); border:1px solid #334155;
-      border-radius:0.75rem; padding:0.9rem 1rem; margin:0.75rem 0 1rem;
+    .bots-block .reason {
+      display: none;
+      font-weight: 400;
+      color: var(--muted);
+      font-size: 0.84rem;
+      margin-top: 0.35rem;
+      line-height: 1.4;
     }
-    .hot-card h3 { font-size:0.85rem; color:#fbbf24; margin-bottom:0.35rem; }
-
-    .lb-style-pill {
-      display:inline-block; font-size:0.72rem; font-weight:600; padding:0.15rem 0.5rem;
-      border-radius:9999px; background:#1e293b; color:#cbd5e1; border:1px solid #334155;
+    .bots-block .bot-tip.open .reason { display: block; }
+    .scoreline-mini {
+      margin: 0.45rem 0 0.25rem;
+      padding: 0.4rem 0.55rem;
+      border: 1px dashed #3a3418;
+      border-radius: 8px;
+      color: var(--gold-dim);
+      font-size: 0.82rem;
     }
-    .lb-bot-row { cursor:pointer; }
-    .lb-bot-row:hover { background: rgba(56,189,248,0.08); }
-    .lb-subtabs { display:flex; gap:0.4rem; flex-wrap:wrap; margin:0.75rem 0 0.5rem; }
-    .lb-subtabs button {
-      background:#1e293b; border:1px solid #334155; color:#94a3b8; border-radius:9999px;
-      padding:0.35rem 0.75rem; font-size:0.8rem; cursor:pointer;
-    }
-    .lb-subtabs button.active { background:#0ea5e9; color:#fff; border-color:#0ea5e9; }
-    .tip-result-row {
-      display:grid; grid-template-columns: 1fr auto auto auto; gap:0.4rem 0.6rem;
-      align-items:center; padding:0.55rem 0.65rem; border-radius:0.5rem;
-      margin:0.35rem 0; border:1px solid #1e293b; font-size:0.88rem;
-    }
-    .tip-result-row.win, .tip-result-row.place {
-      background: rgba(74,222,128,0.12); border-color: rgba(74,222,128,0.35);
-    }
-    .tip-result-row.lose {
-      background: rgba(248,113,113,0.10); border-color: rgba(248,113,113,0.3);
-    }
-    .tip-result-row.void {
-      background: rgba(148,163,184,0.12); border-color: #64748b;
-    }
-    .tip-result-row.void .pos { color:#94a3b8; }
-    .tip-result-row.unknown {
-      background: rgba(148,163,184,0.08); border-color: #334155;
-    }
-    .tip-result-row .horse { font-weight:600; color:#e2e8f0; }
-    .tip-result-row .meta { color:#94a3b8; font-size:0.78rem; }
-    .tip-result-row .pos { font-weight:700; }
-    .tip-result-row.win .pos, .tip-result-row.place .pos { color:#4ade80; }
-    .tip-result-row.lose .pos { color:#f87171; }
-    .bot-detail-back {
-      background:transparent; border:none; color:#38bdf8; cursor:pointer;
-      font-size:0.85rem; margin-bottom:0.5rem; padding:0;
-    }
-
+    .scoreline-mini strong { color: var(--gold2); font-size: 0.95rem; }
 
   </style>
-
 </head>
 <body>
-  <div class="container">
+  <div class="wrap">
     <header>
-      <h1><span>🏇</span> Horse Racing Bot Chat</h1>
-      <div class="meta" id="header-meta">UK & Ireland</div>
+      <h1>FOOTBALL TIPS</h1>
+      <p>UK · Europe · Cups · UEFA · International · Leaderboard</p>
     </header>
 
-    <div class="info-box">
-      🔥 on a race = Hot Pick of the day (Betty’s best) · Only BloodlineBetty (wins) + PlaceHunter (EW) · Click a tip for reasoning
+    <div class="main-tabs" id="main-tabs">
+      <button class="main-tab active" data-tab="uk">🇬🇧 UK</button>
+      <button class="main-tab" data-tab="europe">🇪🇺 Europe</button>
+      <button class="main-tab" data-tab="weekly">📅 Weekly</button>
+      <button class="main-tab" data-tab="cups">🏆 Cups</button>
+      <button class="main-tab" data-tab="uefa">⭐ UEFA</button>
+      <button class="main-tab" data-tab="hot">🔥 Hot Pick</button>
+      <button class="main-tab" data-tab="accas">🎯 Single · Double · Treble</button>
+      <button class="main-tab" data-tab="leaderboard">🏅 Leaderboard</button>
     </div>
-
-    <div class="tabs" id="main-tabs">
-      <button class="tab active" data-tab="today">📅 Today</button>
-      <button class="tab" data-tab="hot">🔥 Hot Pick</button>
-      <button class="tab" data-tab="big">🏆 Big Festivals</button>
-      <button class="tab" data-tab="doubles">🎲 Doubles & Accas</button>
-      <button class="tab" data-tab="leaderboard">🏅 Leaderboard</button>
-    </div>
-
-    <div id="content"><p style="color:#94a3b8;text-align:center;padding:2rem">Loading…</p></div>
-    <div class="footer">Free personal project · Bet responsibly (18+)</div>
+    <p class="hint" id="hint">Tap a league → games · Tap a game → stats, scoreline &amp; bet builder · Tight games are skipped</p>
+    <div id="content"><p class="empty">Loading…</p></div>
+    <footer>Not betting advice · 18+ · Gamble responsibly</footer>
   </div>
 
 <script>
-const BOTS = {
-  FormFox:        { name: "FormFox",        colour: "#3b82f6" },
-  HotTrainer:     { name: "HotTrainer",     colour: "#ef4444" },
-  BloodlineBetty: { name: "BloodlineBetty", colour: "#ec4899" },
-  DevilAdvocate:  { name: "DevilAdvocate",  colour: "#a855f7" },
-  PlaceHunter:    { name: "PlaceHunter",    colour: "#14b8a6" }
+const TAB_ORDER = {
+  uk: [
+    "Premier League", "Championship", "League One", "League Two", "National League",
+    "Scottish Premiership", "Scottish Championship", "Scottish League One", "Scottish League Two",
+    "League of Ireland Premier"
+  ],
+  europe: [
+    "La Liga", "La Liga 2", "Serie A", "Serie B", "Bundesliga", "2. Bundesliga",
+    "Ligue 1", "Ligue 2", "Eredivisie", "Primeira Liga", "Belgian Pro League",
+    "Super Lig", "Austrian Bundesliga", "Super League Greece", "Danish Superliga",
+    "Eliteserien", "Allsvenskan", "Swiss Super League", "Russian Premier League"
+  ],
+  cups: ["FA Cup", "EFL Cup", "EFL Trophy", "Scottish League Cup", "Copa del Rey", "Coppa Italia", "DFB-Pokal", "Coupe de France"],
+  uefa: ["Champions League", "Europa League", "Conference League"],
+  international: [],
 };
 
 let todayData = null;
-let currentTab = "today";
+let tomorrowData = null;
+let upcomingCupsData = null;
+let leaderboardData = null;
+let currentTab = "uk";
 
-/** Local calendar date YYYY-MM-DD (not UTC — avoids wrong day near midnight). */
-function getDateOffset(days) {
-  const d = new Date();
-  d.setDate(d.getDate() + days);
-  const y = d.getFullYear();
-  const m = String(d.getMonth() + 1).padStart(2, "0");
-  const day = String(d.getDate()).padStart(2, "0");
-  return y + "-" + m + "-" + day;
+function pad(n) { return n < 10 ? "0" + n : "" + n; }
+function localISO(d) {
+  return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
+}
+function isoToday() { return localISO(new Date()); }
+function isoTomorrow() {
+  const d = new Date(); d.setDate(d.getDate() + 1); return localISO(d);
 }
 
-async function fetchTipsForDate(dateStr) {
-  const paths = [
-    "./tips-" + dateStr + ".json",
-    "tips-" + dateStr + ".json"
-  ];
-  for (const path of paths) {
+async function loadJSON(name) {
+  for (const p of ["./" + name, name]) {
     try {
-      const res = await fetch(path + "?t=" + Date.now());
-      if (!res.ok) continue;
-      const data = await res.json();
-      if (data && Array.isArray(data.races) && data.races.length > 0) return data;
-      // file exists but empty races — keep note for UI
-      if (data && data.note) return data;
+      const r = await fetch(p + "?t=" + Date.now());
+      if (r.ok) return await r.json();
     } catch (e) {}
   }
   return null;
 }
 
-async function loadTips() {
-  // Always try TODAY first. Only fall back to a previous day if today has no races,
-  // and mark the UI so we never silently show the wrong day.
-  todayData = null;
-  let fallback = null;
-  const todayStr = getDateOffset(0);
-  try {
-    const data = await fetchTipsForDate(todayStr);
-    if (data && Array.isArray(data.races) && data.races.length > 0) {
-      todayData = data;
-      todayData._showingFallback = false;
-      return;
-    }
-    if (data) {
-      // Today's file exists but empty / not published
-      todayData = data;
-      todayData._showingFallback = false;
-    }
-  } catch (e) { console.error(e); }
-
-  for (const ds of [getDateOffset(-1), getDateOffset(-2)]) {
-    try {
-      const data = await fetchTipsForDate(ds);
-      if (data && Array.isArray(data.races) && data.races.length > 0) {
-        fallback = data;
-        fallback._showingFallback = true;
-        fallback._fallbackFrom = ds;
-        break;
-      }
-    } catch (e) { console.error(e); }
-  }
-  // Prefer a clear "not ready" for today over wrong-day tips if today file has a note
-  if (todayData && todayData.published === false && (!todayData.races || !todayData.races.length)) {
-    // keep todayData empty message — do not swap to yesterday silently
-    if (!todayData.note) {
-      todayData.note = "Today's card is not ready on the feed yet. Tips will appear after the morning auto-update once Sporting Life publishes runners.";
-    }
-    return;
-  }
-  if ((!todayData || !todayData.races || !todayData.races.length) && fallback) {
-    todayData = fallback;
-  }
-}
-
-function updateHeaderDate(dateStr) {
-  const el = document.getElementById("header-meta");
-  if (!el) return;
-  try {
-    const formatted = new Date(dateStr + "T12:00:00").toLocaleDateString("en-GB", {
-      weekday: "long", day: "numeric", month: "long", year: "numeric"
-    });
-    el.textContent = "UK & Ireland · " + formatted;
-  } catch (e) {
-    el.textContent = "UK & Ireland · " + dateStr;
-  }
-}
-
-function confClass(c) {
-  if (c >= 60) return "conf-high";
-  if (c >= 45) return "conf-mid";
-  return "conf-low";
-}
-
-function renderStars(n) {
-  n = Number(n) || 0;
-  if (n < 2) return "";
-  return "★".repeat(Math.min(n, 6));
-}
-
-function groupByMeeting(races) {
-  const map = {};
-  (races || []).forEach(r => {
-    const c = r.course || "Unknown";
-    if (!map[c]) map[c] = [];
-    map[c].push(r);
+function leaguesForTab(data, tab) {
+  if (!data || !data.leagues) return [];
+  const preferred = TAB_ORDER[tab] || [];
+  const list = data.leagues.filter(lg => {
+    const cat = lg.category || (
+      preferred.includes(lg.name) ? tab :
+      (lg.region === "UK" && tab === "uk") ? "uk" :
+      (lg.region === "Europe" && tab === "europe") ? "europe" : null
+    );
+    if (tab === "uk") return cat === "uk" || preferred.includes(lg.name);
+    if (tab === "europe") return cat === "europe" || preferred.includes(lg.name);
+    if (tab === "cups") return cat === "cups" || preferred.includes(lg.name);
+    if (tab === "uefa") return cat === "uefa" || preferred.includes(lg.name);
+    if (tab === "international") return cat === "international";
+    return false;
   });
-  return map;
+  // sort by preferred order
+  list.sort((a, b) => {
+    const ia = preferred.indexOf(a.name); const ib = preferred.indexOf(b.name);
+    return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
+  });
+  return list;
 }
 
-function renderRacecards(dataSet) {
-  if (!dataSet || !dataSet.races || dataSet.races.length === 0) {
-    const note = (dataSet && dataSet.note) ? dataSet.note : "";
-    if (note) {
-      return '<div class="data-warn"><strong>No tips for this date yet</strong><br>' + note + "</div>";
-    }
-    return '<p style="color:#94a3b8;text-align:center;padding:2.5rem">No tips available for this date yet.</p>';
+
+function toggleMatch(e, el) {
+  if (e) e.stopPropagation();
+  el.classList.toggle("open");
+}
+
+function renderMatch(m) {
+  const cons = m.consensus || {};
+  const tippable = m.tippable !== false && cons.tippable !== false && cons.pick;
+  const strength = cons.strength || "skip";
+  const predCls = tippable ? ("pred " + (strength === "strong" ? "strong" : "")) : "pred skip";
+  const predText = tippable
+    ? (cons.pick_label || "—") + (cons.odds != null ? "  ·  " + cons.odds : "")
+    : "No tip — too tight";
+
+  let html = '<div class="match" onclick="toggleMatch(event, this)">';
+  html += '<div class="match-row">';
+  html += '<span class="kick">' + (m.kickoff || "") + "</span>";
+  html += '<span class="vs-name">' + (m.name || "") + "</span>";
+  html += '<span class="' + predCls + '">' + predText + "</span>";
+  if (tippable && cons.avg_conf) {
+    html += '<span class="conf-mini">' + cons.avg_conf + "% · " + (cons.bot_count || 0) + " bots</span>";
   }
-  const meetings = groupByMeeting(dataSet.races);
-  let html = "";
-  if (dataSet.note) {
-    html += '<div class="data-warn">' + dataSet.note + "</div>";
+  html += "</div>";
+
+  // detail
+  html += '<div class="match-detail" onclick="event.stopPropagation()">';
+  if (m.venue) html += '<div style="color:var(--muted);font-size:0.8rem;margin-bottom:0.5rem">' + m.venue + "</div>";
+  const cardFlags = (m.stats && m.stats.card_flags) || [];
+  if (m.is_derby || cardFlags.length) {
+    html += '<div style="margin:0.35rem 0;padding:0.45rem 0.6rem;border:1px solid #a16207;background:#1a1205;border-radius:8px;color:#fbbf24;font-size:0.82rem;font-weight:600">';
+    html += (m.is_derby ? "DERBY · " : "") + cardFlags.join(" · ");
+    html += "</div>";
   }
-  Object.keys(meetings).sort().forEach(course => {
-    const goings = [...new Set((meetings[course] || []).map(r => (r.going || "").trim()).filter(Boolean))];
-    let goingHtml = "";
-    if (goings.length) {
-      const g = goings[0];
-      const gl = g.toLowerCase();
-      let gcls = "";
-      if (/heavy|soft|yielding/.test(gl)) gcls = "soft";
-      else if (/firm|hard/.test(gl)) gcls = "firm";
-      if (/heavy/.test(gl)) gcls = "heavy";
-      goingHtml = '<span class="going-banner ' + gcls + '">' + g + '</span>';
+
+  // stats
+  const st = m.stats || {};
+  html += '<div class="stats-grid">';
+  function formLines(list, title) {
+    if (!list || !list.length) return "";
+    const seen = {};
+    const clean = [];
+    (list || []).forEach(r => {
+      const k = (r.date || "") + "|" + (r.venue || "") + "|" + (r.ft || "") + "|" + (r.result || "");
+      if (seen[k]) return;
+      seen[k] = true;
+      clean.push(r);
+    });
+    list = clean;
+    let h = '<div class="form-block"><div class="form-toggle" onclick="event.stopPropagation();this.nextElementSibling.classList.toggle(\'open\')">▶ ' + title + " (" + list.length + ")</div>";
+    h += '<div class="form-lines">';
+    list.forEach(r => {
+      h += '<div class="form-line">';
+      h += "<span>" + (r.date || "") + "</span>";
+      h += "<span>" + (r.venue || "") + "</span>";
+      h += "<span>" + (r.opponent || "") + "</span>";
+      h += "<span>" + (r.ft || "") + "</span>";
+      h += '<span class="res-' + (r.result || "") + '">' + (r.result || "") + "</span>";
+      if (r.opp_label) h += '<span class="tag">' + r.opp_label + "</span>";
+      if (r.red_cards) h += '<span class="tag">Red cards: ' + r.red_cards + "</span>";
+      if (r.penalties) h += '<span class="tag">Penalties: ' + r.penalties + "</span>";
+      h += "</div>";
+    });
+    h += "</div></div>";
+    return h;
+  }
+  ["home", "away"].forEach(side => {
+    const s = st[side] || {};
+    const isHome = side === "home";
+    html += '<div class="stat-card"><h4>' + (s.name || side) + (isHome ? " (home)" : " (away)") + "</h4>";
+    // Spec: L5 venue form+stats, L3 overall form+stats, season %, streaks
+    html += '<div class="row"><span>' + (s.venue_form_label || (isHome ? "Last 5 home" : "Last 5 away")) + '</span><span>' +
+      (s.venue_form_last5 || "—") + " (" + (s.venue_form_record || "—") + ")</span></div>";
+    if (s.venue_l5_gf != null) {
+      html += '<div class="row"><span>L5 scored / conc</span><span>' + s.venue_l5_gf + " / " + s.venue_l5_ga + "</span></div>";
+      html += '<div class="row"><span>L5 clean sheets</span><span>' + (s.venue_l5_cs != null ? s.venue_l5_cs : "—") + "</span></div>";
     }
-    html += '<div class="meeting">' +
-      '<div class="meeting-header" onclick="this.parentElement.classList.toggle(\'open\')">' +
-      '<span>' + course + goingHtml + '</span><span class="chevron">▶</span></div>' +
-      '<div class="meeting-body">';
-    meetings[course].forEach(race => {
-      const rg = (race.going || "").trim();
-      const dist = (race.distance || "").trim();
-      const extra = [rg, dist].filter(Boolean).join(" · ");
-      html += '<div class="race"><div class="race-header">' +
-        '<span class="race-time">' + (race.time || "") + '</span>' +
-        '<span class="race-name">' + (race.name || "") + (extra ? ' <span style="color:#94a3b8;font-weight:400;font-size:0.85em">· ' + extra + '</span>' : '') + '</span></div>';
-      // HOT PICK OF THE DAY — highlight if this race is the single daily selection
-      const dayHot = (Array.isArray(dataSet.hot_picks) && dataSet.hot_picks[0]) ? dataSet.hot_picks[0] : null;
-      if (dayHot && dayHot.horse && dayHot.course === race.course && dayHot.time === race.time) {
-        html += '<div class="consensus-bar strong">' +
-          '<div><div class="c-label">🔥 HOT PICK OF THE DAY</div>' +
-          '<div class="c-horse">' + dayHot.horse +
-          (dayHot.type === "ew" ? ' <span class="ew-flag">E/W</span>' : '') +
-          '</div></div>' +
-          '<div class="c-meta">BloodlineBetty · conf ' + (dayHot.avg_conf || "?") +
-          ' · ' + (dayHot.type || "win") + ' @ ' + (dayHot.odds || "?") + '</div>' +
-          '</div>';
-      }
-      html += '<div class="col-headers"><div>Bot</div><div>Horse</div>' +
-        '<div style="text-align:center">Stars</div><div style="text-align:right">Odds</div>' +
-        '<div style="text-align:center">Conf</div></div>';
-      (race.tips || []).forEach(t => {
-        const bot = BOTS[t.bot] || { name: t.bot, colour: "#64748b" };
-        html += '<div class="tip" onclick="this.classList.toggle(\'open\')">' +
-          '<span class="bot-badge" style="background:' + bot.colour + '">' + bot.name + '</span>' +
-          '<span class="horse-name">' + t.horse + (t.type === "ew" ? '<span class="ew-flag">E/W</span>' : "") + '</span>' +
-          '<span class="stars">' + renderStars(t.stars) + '</span>' +
-          '<span class="odds">' + Number(t.odds).toFixed(2) + '</span>' +
-          '<span class="confidence ' + confClass(t.conf) + '">' + t.conf + '%</span>' +
-          '<div class="reason-panel"><strong>' + bot.name + ':</strong> ' + (t.reason || "No reasoning available.") + '</div>' +
-          '</div>';
+    html += '<div class="row"><span>Last 3 overall</span><span>' + (s.overall_form_last3 || "—") +
+      " (" + (s.overall_form_last3_record || "—") + ")</span></div>";
+    if (s.l3_gf != null) {
+      html += '<div class="row"><span>L3 scored / conc</span><span>' + s.l3_gf + " / " + s.l3_ga + "</span></div>";
+      html += '<div class="row"><span>L3 clean sheets</span><span>' + (s.l3_cs != null ? s.l3_cs : "—") + "</span></div>";
+    }
+    html += '<div class="row"><span>Season W-D-L</span><span>' + (s.record || "—") + "</span></div>";
+    html += '<div class="row"><span>Season win %</span><span>' + (s.win_pct != null ? s.win_pct + "%" : "—") + "</span></div>";
+    if (s.yellow_l5_avg != null) {
+      html += '<div class="row"><span>Yellows L5 avg</span><span>' + s.yellow_l5_avg + "/game</span></div>";
+    }
+    if (s.yellow_venue_l5_avg != null) {
+      html += '<div class="row"><span>Yellows L5 (venue)</span><span>' + s.yellow_venue_l5_avg + "/game</span></div>";
+    }
+    // BTTS rates from history
+    function bttsLabel(b) {
+      if (!b || b.n == null || b.n === 0) return null;
+      const pct = b.pct != null ? b.pct + "%" : "";
+      const lab = b.label || ((b.yes != null ? b.yes : "?") + "/" + b.n);
+      return lab + (pct ? " (" + pct + ")" : "");
+    }
+    const b5 = bttsLabel(s.btts_last5);
+    const b3 = bttsLabel(s.btts_last3);
+    const bv = bttsLabel(s.btts_venue_last5);
+    const b10 = bttsLabel(s.btts_last10);
+    if (b5) html += '<div class="row"><span>BTTS L5</span><span>' + b5 + "</span></div>";
+    if (bv) html += '<div class="row"><span>BTTS L5 (venue)</span><span>' + bv + "</span></div>";
+    if (b3) html += '<div class="row"><span>BTTS L3</span><span>' + b3 + "</span></div>";
+    if (b10) html += '<div class="row"><span>BTTS L10</span><span>' + b10 + "</span></div>";
+    if (s.position_label) {
+      html += '<div class="row"><span>League pos (est.)</span><span>' + s.position_label + "</span></div>";
+    }
+    const streaks = s.streaks || {};
+    const sv = s.streaks_venue || {};
+    if (streaks.unbeaten >= 5) html += '<div class="row"><span></span><span style="color:var(--gold2)">Unbeaten last ' + streaks.unbeaten + ' overall</span></div>';
+    if (streaks.wins >= 4) html += '<div class="row"><span></span><span style="color:var(--gold2)">Won last ' + streaks.wins + '</span></div>';
+    if (streaks.clean_sheets >= 3) html += '<div class="row"><span></span><span style="color:var(--gold2)">No goals conceded in last ' + streaks.clean_sheets + '</span></div>';
+    if (sv.unbeaten >= 5) html += '<div class="row"><span></span><span style="color:var(--gold2)">Unbeaten last ' + sv.unbeaten + (isHome ? ' at home' : ' away') + '</span></div>';
+    if (sv.clean_sheets >= 3) html += '<div class="row"><span></span><span style="color:var(--gold2)">' + sv.clean_sheets + ' CS in a row ' + (isHome ? 'home' : 'away') + '</span></div>';
+    if (streaks.winless >= 5) html += '<div class="row"><span></span><span style="color:#f87171">Winless last ' + streaks.winless + '</span></div>';
+    (s.flags || []).forEach(f => {
+      if (f.indexOf("vs stronger") >= 0 || f.indexOf("vs weaker") >= 0 || f.indexOf("Unbeaten") >= 0 || f.indexOf("clean") >= 0 || f.indexOf("Won last") >= 0)
+        html += '<div class="row"><span></span><span style="color:var(--gold2)">' + f + "</span></div>";
+    });
+    html += formLines(s.venue_matches, isHome ? "Last 5 home detail" : "Last 5 away detail");
+    html += formLines(s.overall5_matches || s.overall_matches, "Last 5 overall detail");
+    html += formLines(s.overall3_matches, "Last 3 overall detail");
+    if (s.note) html += '<div class="stat-note">' + s.note + "</div>";
+    html += "</div>";
+  });
+  html += "</div>";
+
+  const h2h = (m.stats || {}).h2h || {};
+  if ((m.stats || {}).is_derby) {
+    html += '<div class="stat-note" style="color:var(--gold2)">⚠ Derby — higher variance; form treated cautiously.</div>';
+  }
+  if (h2h.n > 0 && (h2h.matches || []).length) {
+    html += '<div class="scoreline-box" style="margin-top:0.5rem"><div class="lbl">Head to head</div>';
+    html += '<div class="val" style="font-size:1rem">' + (h2h.chars || h2h.record || "") +
+      ' <span style="color:var(--muted);font-size:0.8rem;font-weight:500">(' + h2h.n + ' · home view W-D-L ' + (h2h.record || "") + ')</span></div>';
+    html += '<div class="form-lines open" style="margin-top:0.5rem">';
+    (h2h.matches || []).forEach(r => {
+      html += '<div class="form-line">';
+      html += "<span>" + (r.date || "") + "</span>";
+      html += "<span>" + (r.venue || "") + "</span>";
+      html += "<span>" + (r.home_name || r.opponent || "") + " " + (r.ft || "") + " " + (r.away_name || "") + "</span>";
+      html += "<span></span>";
+      html += '<span class="res-' + (r.result || "") + '">' + (r.result || "") + "</span>";
+      html += "</div>";
+    });
+    html += "</div></div>";
+  } else {
+    html += '<div class="stat-note" style="margin:0.35rem 0 0.65rem">No head-to-head in stored results yet.</div>';
+  }
+
+  const vfs = m.value_flags || [];
+  if (vfs.length) {
+    html += '<div style="margin:0.45rem 0;padding:0.5rem 0.65rem;border:1px solid #2563eb;background:#0a1628;border-radius:8px;font-size:0.82rem">';
+    html += '<div style="color:#93c5fd;font-weight:700;margin-bottom:0.25rem">VALUE WATCH (model vs price)</div>';
+    vfs.forEach(v => {
+      html += '<div style="margin:0.2rem 0;color:var(--text)">' + (v.label || "") + " @ " + (v.odds || "") +
+        " · model " + (v.model_pct != null ? v.model_pct + "%" : "—") +
+        " vs market " + (v.implied_pct != null ? v.implied_pct + "%" : "—") + "</div>";
+      if (v.note) html += '<div style="color:var(--muted);font-size:0.75rem">' + v.note + "</div>";
+    });
+    html += "</div>";
+  }
+  if (tippable) {
+
+    const bb = m.bet_builder || {};
+    if (bb.scoreline) {
+      html += '<div class="scoreline-box"><div class="lbl">Suggested scoreline</div><div class="val">' + bb.scoreline + "</div></div>";
+    }
+    if (bb.legs && bb.legs.length) {
+      html += '<div class="builder"><h4>Bet builder</h4><ul>';
+      bb.legs.forEach(leg => {
+        html += "<li><b>" + leg.market + ":</b> " + leg.selection +
+          (leg.note ? ' <span style="color:var(--muted)">(' + leg.note + ")</span>" : "") + "</li>";
       });
-      html += '</div>';
-    });
-    html += '</div></div>';
-  });
-  return html;
-}
-
-function getHotPick(dataSet) {
-  if (!dataSet) return null;
-  // Prefer server-built hot_picks (3+ bots, conf floor)
-  if (Array.isArray(dataSet.hot_picks) && dataSet.hot_picks.length) {
-    return dataSet.hot_picks[0];
-  }
-  // Fallback: aggregate from race tips
-  const tallies = {};
-  (dataSet.races || []).forEach(function (race) {
-    (race.tips || []).forEach(function (t) {
-      const key = (race.course || "") + "|" + (race.time || "") + "|" + (t.horse || "");
-      if (!tallies[key]) {
-        tallies[key] = {
-          horse: t.horse,
-          course: race.course,
-          time: race.time,
-          race: race.name,
-          odds: t.odds,
-          bots: [],
-          confs: [],
-          type: t.type
-        };
-      }
-      tallies[key].bots.push(t.bot);
-      tallies[key].confs.push(t.conf || 0);
-    });
-  });
-  let best = null;
-  Object.keys(tallies).forEach(function (k) {
-    const v = tallies[k];
-    const n = v.bots.length;
-    const avg = v.confs.reduce(function (a, b) { return a + b; }, 0) / Math.max(1, n);
-    if (n < 3 || avg < 55) return;
-    const score = n * 10 + avg;
-    if (!best || score > best.score) {
-      best = {
-        horse: v.horse,
-        course: v.course,
-        time: v.time,
-        race: v.race,
-        odds: v.odds,
-        bot_count: n,
-        avg_conf: Math.round(avg * 10) / 10,
-        bots: v.bots,
-        type: v.type,
-        score: score
-      };
+      html += "</ul>";
+      if (bb.safer_alternative) html += '<div style="color:var(--muted);font-size:0.82rem">Safer: ' + bb.safer_alternative + "</div>";
+      if (bb.disclaimer) html += '<div class="disc">' + bb.disclaimer + "</div>";
+      html += "</div>";
     }
-  });
-  return best;
-}
-
-function renderHotPick() {
-  const list = (todayData && Array.isArray(todayData.hot_picks)) ? todayData.hot_picks : null;
-  if (list && list.length) {
-    let html = '<div class="section-title">Daily Hot Picks</div><p style="color:#94a3b8;text-align:center;font-size:0.85rem;margin:0 0 1rem">BloodlineBetty’s single best win tip of the day</p>';
-    list.slice(0, 8).forEach(function (hot) {
-      html += '<div class="card hot-pick"><h3>' + (hot.horse || "") + '</h3>' +
-        '<div style="color:#94a3b8;font-size:0.9rem">' + (hot.course || "") + " " + (hot.time || "") +
-        (hot.race ? " · " + hot.race : "") + "</div>" +
-        '<div style="margin-top:0.5rem"><b>' + (hot.bot_count || (hot.bots || []).length) + " bots</b> · avg conf " +
-        (hot.avg_conf || "?") + " · " + (hot.type || "win") + " @ " + (hot.odds || "?") + "</div>" +
-        '<div style="margin-top:0.35rem;font-size:0.85rem;color:#cbd5e1">' + (hot.bots || []).join(", ") + "</div></div>";
+    (m.tips || []).forEach(t => {
+      html += '<div class="bot-tip" onclick="this.classList.toggle(\'open\')">';
+      html += '<span class="bot-name">' + t.bot + "</span> · " + (t.pick_label || t.pick) +
+        " · " + (t.conf || "") + "%";
+      html += '<div class="reason">' + (t.reason || "") + "</div></div>";
     });
-    return html;
+  } else {
+    html += '<p style="color:var(--skip);font-size:0.88rem">Bots are split or confidence is too low — no forced tip on this game.</p>';
   }
-  const hot = getHotPick(todayData);
-  if (!hot) return '<p style="color:#94a3b8;text-align:center;padding:2rem">No hot pick today — Betty did not clear the quality bar on any race.</p>';
-  return '<div class="section-title">Today’s Hot Pick</div>' +
-    '<div class="card hot-pick"><h3>' + hot.horse + '</h3>' +
-    '<div style="color:#94a3b8">' + (hot.course || "") + " " + (hot.time || "") + "</div>" +
-    '<div style="margin-top:0.5rem"><b>' + (hot.bot_count || 0) + " bots</b> · conf " + (hot.avg_conf || "") +
-    " · " + (hot.type || "win") + " @ " + (hot.odds || "") + "</div></div>";
-}
 
-function topSelections(dataSet, typeFilter, limit) {
-  if (!dataSet || !dataSet.races) return [];
-  const picks = [];
-  dataSet.races.forEach(race => {
-    const byHorse = {};
-    (race.tips || []).forEach(t => {
-      if (typeFilter && t.type !== typeFilter) return;
-      if (!byHorse[t.horse]) byHorse[t.horse] = { horse: t.horse, course: race.course, time: race.time, odds: t.odds, conf: 0, count: 0 };
-      byHorse[t.horse].conf += Number(t.conf) || 0;
-      byHorse[t.horse].count += 1;
-      byHorse[t.horse].odds = t.odds;
-    });
-    Object.values(byHorse).forEach(p => { p.avg = p.conf / p.count; picks.push(p); });
-  });
-  picks.sort((a, b) => b.count - a.count || b.avg - a.avg);
-  const seen = new Set(); const unique = [];
-  for (const p of picks) {
-    if (seen.has(p.horse)) continue;
-    seen.add(p.horse); unique.push(p);
-    if (unique.length >= limit) break;
-  }
-  return unique;
-}
-
-function renderDoubles() {
-  const winPicks = topSelections(todayData, "win", 8);
-  const ewPicks = topSelections(todayData, "ew", 8);
-  const allPicks = topSelections(todayData, null, 10);
-  function combo(list, n, label) {
-    if (list.length < n) return '<div class="card"><h3>' + label + '</h3><p>Not enough selections yet.</p></div>';
-    const chosen = list.slice(0, n);
-    const names = chosen.map(p => p.horse + " (" + p.course + " " + p.time + ")").join(" + ");
-    const odds = chosen.reduce((a, p) => a * (Number(p.odds) || 2), 1);
-    return '<div class="card"><h3>' + label + '</h3><p>' + names +
-      '</p><p style="margin-top:0.35rem;color:#94a3b8;font-size:0.85rem">Approx combined odds: ' + odds.toFixed(1) + '</p></div>';
-  }
-  return '<div class="section-title">Doubles & Accas</div>' +
-    combo(winPicks, 2, "Winners Double") +
-    combo(ewPicks, 2, "Each-Way Double") +
-    combo(winPicks, 3, "Winners Treble") +
-    combo(ewPicks, 3, "Each-Way Treble") +
-    combo(allPicks, 6, "6-Fold (mixed)") +
-    '<p style="color:#94a3b8;font-size:0.85rem;margin-top:1rem">From Hot Pick / Betty win tips. Check current odds.</p>';
-}
-
-function renderBigFestivals() {
-  const festivals = [
-    ["Cheltenham Festival", "March · 4 days", "Champion Hurdle, Champion Chase, Stayers’, Gold Cup, Ryanair"],
-    ["Aintree Grand National Meeting", "April · 3 days", "Grand National, Mersey Novices’, Mildmay, Aintree Hurdle"],
-    ["Punchestown Festival", "Late April / early May · 5 days", "Irish Champions, Gold Cup, Champion Chase, Stayers"],
-    ["Royal Ascot", "June · 5 days", "Queen Anne, Prince of Wales’s, Gold Cup, Diamond Jubilee"],
-    ["Glorious Goodwood", "Late July / early August · 5 days", "Sussex Stakes, Goodwood Cup, Nassau, Lennox"],
-    ["York Ebor Festival", "August · 4 days", "International, Yorkshire Oaks, Nunthorpe, Ebor"],
-    ["Irish Champions Weekend", "September", "Irish Champion Stakes, Matron, National Stakes, Moyglare"],
-    ["British Champions Day", "October · Ascot", "Champion Stakes, QEII, Champions Sprint, Fillies & Mares"],
-    ["King George & Christmas", "December", "King George VI Chase, Christmas Hurdle, Savills Chase"]
-  ];
-  return '<div class="section-title">Major Festivals & Meetings</div>' +
-    festivals.map(f => '<div class="card"><h3>' + f[0] + '</h3>' +
-      '<p style="color:#94a3b8;font-size:0.85rem;margin-bottom:0.3rem">' + f[1] + '</p><p>' + f[2] + '</p></div>').join("");
-}
-
-function renderChat() {
-  const data = todayData;
-  const lines = (data && data.chat) || [];
-  const votes = (data && data.votes) || {};
-  if (!lines.length) {
-    return '<div class="section-title">Bot Chat Room</div>' +
-      '<p style="color:#94a3b8;text-align:center;padding:1.5rem">No chat/votes yet. Upload the new generate_tips.py and re-run the Action.</p>';
-  }
-  let html = '<div class="section-title">Bot Chat Room</div>' +
-    '<p style="color:#94a3b8;font-size:0.88rem;margin-bottom:1rem">Each bot nominates legs from its own tips. Votes are tallied for doubles, trebles and a 6-fold. Discussion below reflects agreement and disagreement.</p>';
-  if (votes.double && votes.double.length) {
-    html += '<div class="card hot-pick"><h3>Voted results</h3>' +
-      '<p><strong>Double:</strong> ' + votes.double.join(' + ') + '</p>' +
-      '<p><strong>Treble:</strong> ' + (votes.treble || []).join(' + ') + '</p>' +
-      '<p><strong>6-fold:</strong> ' + (votes.sixfold || []).join(' + ') + '</p></div>';
-  }
-  lines.forEach(line => {
-    const bot = BOTS[line.bot] || { name: line.bot, colour: "#64748b" };
-    html += '<div class="chat-line">' +
-      '<span class="bot-badge" style="background:' + bot.colour + '">' + bot.name + '</span>' +
-      '<div class="chat-bubble">' + (line.text || "") + '</div></div>';
-  });
+  html += "</div></div>";
   return html;
 }
 
-function renderLeaderboard() {
-  return '<div class="section-title">Bot Leaderboard</div>' +
-    '<div class="lb-period-tabs" id="lb-period-tabs">' +
-      '<button type="button" data-period="all" class="active">All time</button>' +
-      '<button type="button" data-period="week">This week</button>' +
-      '<button type="button" data-period="month">This month</button>' +
-      '<button type="button" data-period="year">This year</button>' +
-    '</div>' +
-    '<div class="lb-subtabs" id="lb-subtabs">' +
-      '<button type="button" data-lbview="summary" class="active">Summary</button>' +
-      '<button type="button" data-lbview="alltips">All tips</button>' +
-    '</div>' +
-    '<p style="color:#94a3b8;text-align:center;padding:1rem" id="lb-loading">Loading leaderboard…</p>' +
-    '<div id="lb-root"></div>';
-}
 
-
-
-
-function styleLabel(b) {
-  const w = (b.style && b.style.win) || 0;
-  const ew = (b.style && b.style.ew) || 0;
-  const total = w + ew;
-  const avg = Number(b.avg_odds) || 0;
-  if (!total) return "No tips yet";
-  const ewShare = ew / total;
-  let core;
-  if (ewShare >= 0.6) core = "Mostly each-way";
-  else if (ewShare >= 0.3) core = "Mix win + E/W";
-  else core = "Mostly win bets";
-  let price = "";
-  if (avg > 0) {
-    if (avg < 3.5) price = " · short prices";
-    else if (avg < 7) price = " · mid prices";
-    else price = " · bigger prices";
+function weekDates() {
+  // Saturday → Friday (football "week")
+  const now = new Date();
+  const day = now.getDay(); // 0 Sun … 6 Sat
+  const satOffset = day === 6 ? 0 : -(day + 1); // back to last Saturday
+  const sat = new Date(now);
+  sat.setDate(now.getDate() + satOffset);
+  const dates = [];
+  for (let i = 0; i < 7; i++) {
+    const d = new Date(sat);
+    d.setDate(sat.getDate() + i);
+    dates.push(localISO(d));
   }
-  return core + price + " (W " + w + " / EW " + ew + ")";
+  return dates;
 }
 
-function outcomeClass(outcome) {
-  const o = (outcome || "unknown").toLowerCase();
-  if (o === "win" || o === "place") return o;
-  if (o === "lose" || o === "loss") return "lose";
-  if (o === "void" || o === "nr" || o === "non-runner") return "void";
-  return "unknown";
+function formatDateLabel(iso) {
+  try {
+    return new Date(iso + "T12:00:00").toLocaleDateString("en-GB", {
+      weekday: "long", day: "numeric", month: "short"
+    });
+  } catch (e) { return iso; }
 }
 
-function posLabel(tip) {
-  const o = (tip.outcome || "").toLowerCase();
-  if (o === "void" || o === "nr" || o === "non-runner") return "Void (NR)";
-  const p = tip.position;
-  if (p != null && p !== "" && Number(p) > 0) {
-    const n = Number(p);
-    const suf = n === 1 ? "st" : n === 2 ? "nd" : n === 3 ? "rd" : "th";
-    return n + suf;
+/** Merge several daily tips files into league → date → matches for weekly view */
+function buildWeeklyBundle(files, regionTab) {
+  // files: [{date, leagues: [...]}, ...]
+  const byLeague = {};
+  (files || []).forEach(data => {
+    if (!data) return;
+    const ds = data.date || "";
+    leaguesForTab(data, regionTab === "uk" ? "uk" : "europe").forEach(lg => {
+      const key = lg.name;
+      if (!byLeague[key]) byLeague[key] = { name: key, category: lg.category, dates: {} };
+      (lg.matches || []).forEach(m => {
+        const d = ds || (m.date || "");
+        if (!byLeague[key].dates[d]) byLeague[key].dates[d] = [];
+        byLeague[key].dates[d].push(m);
+      });
+    });
+  });
+  return Object.values(byLeague);
+}
+
+
+function formatDateLabel(iso) {
+  try {
+    return new Date(iso + "T12:00:00").toLocaleDateString("en-GB", {
+      weekday: "long", day: "numeric", month: "short"
+    });
+  } catch (e) { return iso; }
+}
+function renderWeekly() {
+  const tipFiles = window.weekTipFiles || [];
+  const fixFiles = window.weekFixtureFiles || [];
+  // Merge fixtures + tips by league → date → matches (prefer tipped version)
+  const byLeague = {};
+  function regionForLeague(lgName, region) {
+    if ((TAB_ORDER.uk || []).includes(lgName)) return "UK";
+    if ((TAB_ORDER.europe || []).includes(lgName)) return "Europe";
+    return region || "";
   }
-  if (o === "win") return "1st";
-  if (o === "place") return "Placed";
-  if (o === "lose" || o === "loss") return "Unplaced";
-  return "—";
-}
-
-async function loadAllSettledTips() {
-  if (window._settledTipsCache) return window._settledTipsCache;
-  const tips = [];
-  const dates = new Set();
-  const lb = window._lbData;
-  if (lb && Array.isArray(lb.history)) {
-    lb.history.forEach(h => { if (h && h.date) dates.add(h.date); });
+  function ensure(lgName, region) {
+    const r = regionForLeague(lgName, region);
+    if (!byLeague[lgName]) byLeague[lgName] = { name: lgName, region: r, dates: {} };
+    else if (r && !byLeague[lgName].region) byLeague[lgName].region = r;
+    return byLeague[lgName];
   }
-  if (lb && lb.last_settled) dates.add(lb.last_settled);
-  if (lb && lb.reset_from) dates.add(lb.reset_from);
-  // also try last 10 local calendar days
-  for (let i = 0; i < 10; i++) dates.add(getDateOffset(-i));
+  function addMatch(lgName, region, date, match, fromTips) {
+    const lg = ensure(lgName, region);
+    if (!lg.dates[date]) lg.dates[date] = {};
+    const id = match.id || (match.name + "|" + (match.kickoff || ""));
+    const prev = lg.dates[date][id];
+    if (!prev || (fromTips && !(prev._fromTips))) {
+      const copy = Object.assign({}, match, { _fromTips: !!fromTips });
+      lg.dates[date][id] = copy;
+    }
+  }
+  fixFiles.forEach(data => {
+    if (!data) return;
+    const ds = data.date || "";
+    (data.leagues || []).forEach(lg => {
+      const region = lg.region || lg.category || "";
+      (lg.matches || []).forEach(m => addMatch(lg.name, region, ds, m, false));
+    });
+  });
+  tipFiles.forEach(data => {
+    if (!data) return;
+    const ds = data.date || "";
+    (data.leagues || []).forEach(lg => {
+      const region = lg.region || lg.category || "";
+      (lg.matches || []).forEach(m => addMatch(lg.name, region, ds, m, true));
+    });
+  });
 
-  await Promise.all([...dates].map(async (ds) => {
-    try {
-      const res = await fetch("./settled-" + ds + ".json?t=" + Date.now());
-      if (!res.ok) return;
-      const data = await res.json();
-      const day = data.date || ds;
-      (data.races || []).forEach(race => {
-        (race.tips || []).forEach(t => {
-          tips.push({
-            ...t,
-            date: day,
-            course: t.course || race.course || "",
-            time: t.time || race.time || "",
-            race: t.race || race.name || ""
-          });
+  function regionSection(title, regionTab) {
+    const preferred = TAB_ORDER[regionTab] || [];
+    const ukNames = new Set(TAB_ORDER.uk || []);
+    const euNames = new Set(TAB_ORDER.europe || []);
+    let list = Object.values(byLeague).filter(lg => {
+      if (regionTab === "uk") {
+        if (ukNames.has(lg.name)) return true;
+        if (euNames.has(lg.name)) return false;
+        const r = (lg.region || "").toLowerCase();
+        return r === "uk" || r === "united kingdom";
+      }
+      if (regionTab === "europe") {
+        if (euNames.has(lg.name)) return true;
+        if (ukNames.has(lg.name)) return false;
+        const r = (lg.region || "").toLowerCase();
+        return r === "europe" || r === "eu";
+      }
+      return preferred.includes(lg.name);
+    });
+    // Also include preferred leagues only if they have games (no empty 0-game shells)
+    list = list.filter(lg => {
+      let n = 0;
+      Object.values(lg.dates).forEach(bucket => { n += Object.keys(bucket).length; });
+      return n > 0;
+    });
+    list.sort((a, b) => {
+      const ia = preferred.indexOf(a.name), ib = preferred.indexOf(b.name);
+      return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
+    });
+
+    let html = '<div class="league" style="margin-bottom:0.9rem">';
+    html += '<div class="league-head" onclick="this.parentElement.classList.toggle(\'open\')">';
+    html += '<span>' + title + '</span>';
+    html += '<span class="count">' + list.length + ' leagues with games <span class="chev">▶</span></span></div>';
+    html += '<div class="league-body">';
+    if (!list.length) {
+      html += '<p class="empty" style="padding:0.75rem">No games in this region for Sat–Fri yet. Morning workflow scrapes the week of fixtures.</p>';
+    }
+    list.forEach(lg => {
+      const dates = Object.keys(lg.dates).sort();
+      let tipped = 0, total = 0;
+      dates.forEach(d => {
+        Object.values(lg.dates[d]).forEach(m => {
+          total++;
+          if (m.tippable !== false && (m.consensus || {}).pick) tipped++;
         });
       });
-    } catch (e) {}
-  }));
+      html += '<div class="league">';
+      html += '<div class="league-head" onclick="event.stopPropagation();this.parentElement.classList.toggle(\'open\')">';
+      html += '<span>' + lg.name + '</span>';
+      html += '<span class="count">' + tipped + ' tipped · ' + total + ' games <span class="chev">▶</span></span></div>';
+      html += '<div class="league-body">';
+      dates.forEach(d => {
+        html += '<div class="date-group">' + formatDateLabel(d) + '</div>';
+        Object.values(lg.dates[d]).forEach(m => { html += renderMatch(m); });
+      });
+      html += '</div></div>';
+    });
+    html += '</div></div>';
+    return html;
+  }
 
-  tips.sort((a, b) => {
-    const da = (b.date || "").localeCompare(a.date || "");
-    if (da) return da;
-    return String(a.time || "").localeCompare(String(b.time || ""));
+  const dates = weekDates();
+  const nFix = (window.weekFixtureFiles || []).length;
+  const nTip = (window.weekTipFiles || []).length;
+  return '<p class="hint">Weekly · Saturday ' + dates[0] + ' → Friday ' + dates[6] +
+    ' · loaded ' + nFix + ' fixture days / ' + nTip + ' tip days · click region → league → game</p>' +
+    regionSection("🇬🇧 UK", "uk") + regionSection("🇪🇺 Europe", "europe");
+}
+
+
+function renderLeaguesAll(data) {
+  // Tomorrow tab: all leagues, Premier League first and open
+  if (!data || !(data.leagues || []).length) {
+    return '<p class="empty">No tips file for tomorrow yet.<br>Upload tips-' + isoTomorrow() + '.json or run the morning workflow.</p>';
+  }
+  let html = '<p class="hint">Tomorrow · ' + (data.date || isoTomorrow()) + ' · all leagues</p>';
+  const preferred = ["Premier League", "Championship", "League One", "League Two", "Scottish Premiership",
+    "La Liga", "Serie A", "Bundesliga", "Ligue 1", "Eredivisie", "Primeira Liga"];
+  const leagues = (data.leagues || []).slice().sort((a, b) => {
+    const ia = preferred.indexOf(a.name); const ib = preferred.indexOf(b.name);
+    return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
   });
-  window._settledTipsCache = tips;
-  return tips;
-}
-
-function renderTipResultRow(t) {
-  const cls = outcomeClass(t.outcome);
-  const bot = BOTS[t.bot] || { name: t.bot, colour: "#64748b" };
-  const pnl = Number(t.pnl);
-  const pnlTxt = isNaN(pnl) ? "" : ((pnl >= 0 ? "+" : "") + pnl.toFixed(2));
-  const pnlCls = !isNaN(pnl) && pnl >= 0 ? "lb-roi-pos" : "lb-roi-neg";
-  return '<div class="tip-result-row ' + cls + '">' +
-    '<div><div class="horse">' + (t.horse || "?") +
-      (t.type === "ew" ? ' <span class="ew-flag">E/W</span>' : "") + "</div>" +
-      '<div class="meta">' + (t.date || "") + " · " + (t.course || "") + " " + (t.time || "") +
-      ' · <span class="bot-badge" style="background:' + bot.colour + ';font-size:0.7rem">' + bot.name + "</span></div></div>" +
-    '<div style="text-align:right">' + (t.odds != null ? Number(t.odds).toFixed(2) : "—") + "</div>" +
-    '<div class="pos">' + posLabel(t) + "</div>" +
-    '<div class="' + pnlCls + '" style="text-align:right">' + (pnlTxt || "—") + "</div>" +
-    "</div>";
-}
-
-function filterTipsForPeriod(tips, period) {
-  const reset = (window._lbData && window._lbData.reset_from) || "1970-01-01";
-  const today = getDateOffset(0);
-  return tips.filter(t => {
-    const d = t.date || "";
-    if (d < reset) return false;
-    if (period === "all") return true;
-    const age = (new Date(today + "T12:00:00") - new Date(d + "T12:00:00")) / 86400000;
-    if (period === "week") return age <= 7;
-    if (period === "month") return age <= 30;
-    if (period === "year") return age <= 365;
-    return true;
+  leagues.forEach((lg, idx) => {
+    const tipped = lg.tipped_count != null ? lg.tipped_count : (lg.matches || []).filter(m => m.tippable !== false && (m.consensus || {}).pick).length;
+    const total = (lg.matches || []).length;
+    const open = (lg.name === "Premier League" || idx === 0) ? " open" : "";
+    html += '<div class="league' + open + '">';
+    html += '<div class="league-head" onclick="this.parentElement.classList.toggle(\'open\')">';
+    html += "<span>" + lg.name + "</span>";
+    html += '<span class="count">' + tipped + " tipped · " + total + " games <span class=\"chev\">▶</span></span>";
+    html += '</div><div class="league-body">';
+    (lg.matches || []).forEach(m => { html += renderMatch(m); });
+    html += "</div></div>";
   });
+  return html;
 }
 
-
-async function fillLeaderboard(period) {
-  const root = document.getElementById("lb-root");
-  const loading = document.getElementById("lb-loading");
-  if (!root) {
-    console.warn("fillLeaderboard: #lb-root missing");
-    return;
+function renderLeagues(data, tab) {
+  let leagues = leaguesForTab(data, tab);
+  // Always show full league list for UK & Europe (empty = 0 games shell)
+  if (tab === "uk" || tab === "europe") {
+    const order = TAB_ORDER[tab] || [];
+    const have = new Set(leagues.map(l => l.name));
+    order.forEach(name => {
+      if (!have.has(name)) {
+        leagues.push({ name: name, category: tab, matches: [], tipped_count: 0 });
+      }
+    });
+    leagues.sort((a, b) => {
+      const ia = order.indexOf(a.name), ib = order.indexOf(b.name);
+      return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
+    });
   }
-  period = period || window._lbPeriod || "all";
-  window._lbPeriod = period;
-
-  let data = window._lbData || null;
-  if (!data) {
-    try {
-      const res = await fetch("./leaderboard.json?t=" + Date.now());
-      if (!res.ok) throw new Error("HTTP " + res.status);
-      data = await res.json();
-      window._lbData = data;
-    } catch (e) {
-      console.error("fillLeaderboard fetch failed", e);
-      if (loading) loading.remove();
-      root.innerHTML = '<p style="color:#f87171;text-align:center;padding:1.5rem">Could not load leaderboard.json (' + e.message + ').</p>';
-      return;
-    }
+  if (!leagues.length) {
+    return '<p class="empty">Nothing scheduled in this section for this date.<br>Cups & UEFA open the upcoming schedule when no games tip today.</p>';
   }
-  if (loading) loading.remove();
+  let html = "";
+  leagues.forEach(lg => {
+    const tipped = lg.tipped_count != null ? lg.tipped_count : (lg.matches || []).filter(m => m.tippable !== false && (m.consensus || {}).pick).length;
+    const total = (lg.matches || []).length;
+    html += '<div class="league">';
+    html += '<div class="league-head" onclick="this.parentElement.classList.toggle(\'open\')">';
+    html += "<span>" + lg.name + "</span>";
+    html += '<span class="count">' + tipped + " tipped · " + total + " games <span class=\"chev\">▶</span></span>";
+    html += "</div><div class=\"league-body\">";
+    (lg.matches || []).forEach(m => { html += renderMatch(m); });
+    html += "</div></div>";
+  });
+  return html;
+}
 
-  let slice = null;
-  if (data.periods && data.periods[period]) {
-    slice = data.periods[period];
-  } else if (period === "all" && data.bots) {
-    slice = { bots: data.bots, best_roi: data.best_roi, best_win: data.best_win };
-  }
-  if (!slice || !slice.bots) {
-    root.innerHTML = '<p style="color:#94a3b8;text-align:center;padding:1.5rem">No settled results yet for this period.</p>';
-    return;
-  }
+function botStyle(name) {
+  const map = {
+    "FormFox": "Form & season quality · 1X2",
+    "HomeStrong": "Home advantage · 1X2",
+    "AwayHunter": "Away form / travel · 1X2",
+    "TrendSpotter": "Momentum + mild value · 1X2",
+    "GoalsGuru": "Value 1X2 — long draws & underdogs when price > chance",
+  };
+  return map[name] || "Tipster";
+}
 
-  const bots = slice.bots;
-  const ACTIVE = ["FormFox","HotTrainer","BloodlineBetty","DevilAdvocate","PlaceHunter"];
-  const ranked = Object.keys(bots).filter(id => ACTIVE.indexOf(id) >= 0).map(id => {
-    const b = bots[id];
-    return { id: id, b: b, roi: b.roi_pct != null ? b.roi_pct : 0, win: b.win_pct != null ? b.win_pct : 0, tips: b.tips || 0 };
-  }).sort((a, c) => c.roi - a.roi);
-
-  const bestRoi = slice.best_roi || (ranked.filter(x => x.tips >= 5)[0] || ranked[0] || {}).id;
-  let bestWin = slice.best_win;
-  if (!bestWin) {
-    const byWin = ranked.slice().filter(x => x.tips >= 5).sort((a, c) => c.win - a.win);
-    bestWin = (byWin[0] || ranked[0] || {}).id;
-  }
-
-  const bestRoiBot = BOTS[bestRoi] || { name: bestRoi || "—", colour: "#64748b" };
-  const bestWinBot = BOTS[bestWin] || { name: bestWin || "—", colour: "#64748b" };
-  const bestRoiStats = bestRoi && bots[bestRoi] ? bots[bestRoi] : null;
-  const bestWinStats = bestWin && bots[bestWin] ? bots[bestWin] : null;
-
-  const hist = (data.history || []).slice(-14);
-  let spark = "";
+function collectBotTips(botName) {
+  const hist = ((leaderboardData || {}).history || {})[botName] || [];
   if (hist.length) {
-    const maxAbs = Math.max(1, ...hist.map(h => Math.abs(Number(h.pnl) || 0)));
-    spark = '<div style="margin:0.5rem 0 0.25rem;color:#94a3b8;font-size:0.8rem">Daily P&amp;L (all bots combined, last ' + hist.length + ' days)</div>' +
-      '<div class="sparkline">' + hist.map(h => {
-        const pnl = Number(h.pnl) || 0;
-        const hgt = Math.max(4, Math.round(36 * Math.abs(pnl) / maxAbs));
-        const cls = pnl > 0 ? "pos" : (pnl < 0 ? "neg" : "");
-        return '<span class="' + cls + '" style="height:' + hgt + 'px" title="' + (h.date || "") + ': ' + (pnl >= 0 ? "+" : "") + pnl + '"></span>';
-      }).join("") + '</div>' +
-      '<div style="display:flex;justify-content:space-between;color:#64748b;font-size:0.7rem">' +
-        '<span>' + (hist[0].date || "") + '</span><span>' + (hist[hist.length - 1].date || "") + '</span></div>';
+    return hist.map(t => ({
+      date: t.date,
+      league: t.league,
+      match: t.match,
+      pick: t.pick,
+      conf: t.conf,
+      odds: t.odds,
+      won: t.won,
+      ft: t.ft,
+      outcome: t.outcome,
+      pnl: t.pnl,
+      settled: true,
+    }));
   }
-
-  const hot = data.hot_pick || null;
-  let hotHtml = "";
-  if (hot && hot.n) {
-    const roiCls = (hot.roi_pct || 0) >= 0 ? "lb-roi-pos" : "lb-roi-neg";
-    hotHtml = '<div class="hot-card"><h3>🔥 Hot Pick of the day — track record</h3>' +
-      '<div style="display:flex;flex-wrap:wrap;gap:1rem;align-items:baseline">' +
-        '<div><span style="color:#94a3b8;font-size:0.8rem">Settled</span><div style="font-weight:700;font-size:1.1rem">' + hot.n + '</div></div>' +
-        '<div><span style="color:#94a3b8;font-size:0.8rem">Win%</span><div style="font-weight:700;font-size:1.1rem">' + (hot.win_pct || 0) + '%</div></div>' +
-        '<div><span style="color:#94a3b8;font-size:0.8rem">ROI</span><div class="' + roiCls + '" style="font-size:1.1rem">' + ((hot.roi_pct || 0) >= 0 ? "+" : "") + (hot.roi_pct || 0) + '%</div></div>' +
-        '<div><span style="color:#94a3b8;font-size:0.8rem">P&amp;L</span><div style="font-weight:700">' + ((hot.pnl || 0) >= 0 ? "+" : "") + (hot.pnl || 0) + '</div></div>' +
-      '</div>' +
-      '<p style="color:#94a3b8;font-size:0.78rem;margin-top:0.45rem">One pick per day (Betty’s best) · level £1 win stakes · reset from leaderboard date</p></div>';
-  }
-
-  const podium =
-    '<div class="lb-podium">' +
-      '<div class="lb-podium-card">' +
-        '<h3>🏆 Best ROI</h3>' +
-        '<div class="val"><span class="bot-badge" style="background:' + bestRoiBot.colour + '">' + bestRoiBot.name + '</span> ' +
-        (bestRoiStats ? '<span class="lb-roi-pos">+' + (bestRoiStats.roi_pct || 0) + '%</span>' : '—') + '</div>' +
-        (bestRoiStats ? '<div style="color:#94a3b8;font-size:0.8rem;margin-top:0.25rem">' + (bestRoiStats.tips || 0) + ' tips · Win ' + (bestRoiStats.win_pct || 0) + '%</div>' : '') +
-      '</div>' +
-      '<div class="lb-podium-card">' +
-        '<h3>🎯 Best strike rate</h3>' +
-        '<div class="val"><span class="bot-badge" style="background:' + bestWinBot.colour + '">' + bestWinBot.name + '</span> ' +
-        (bestWinStats ? (bestWinStats.win_pct || 0) + '%' : '—') + '</div>' +
-        (bestWinStats ? '<div style="color:#94a3b8;font-size:0.8rem;margin-top:0.25rem">' + (bestWinStats.tips || 0) + ' tips · ROI ' + ((bestWinStats.roi_pct || 0) >= 0 ? '+' : '') + (bestWinStats.roi_pct || 0) + '%</div>' : '') +
-      '</div>' +
-    '</div>';
-
-  const rows = ranked.map((row, idx) => {
-    const b = row.b;
-    const bot = BOTS[row.id] || { name: row.id, colour: "#64748b" };
-    const roi = row.roi;
-    const cls = [];
-    if (row.id === bestRoi) cls.push("lb-best-roi");
-    if (row.id === bestWin) cls.push("lb-best-win");
-    let pills = "";
-    if (row.id === bestRoi) pills += '<span class="lb-pill lb-pill-gold">BEST ROI</span>';
-    if (row.id === bestWin) pills += '<span class="lb-pill lb-pill-blue">BEST WIN%</span>';
-    if (idx === 0) pills += '<span class="lb-crown">👑</span>';
-    const roiCls = roi >= 0 ? "lb-roi-pos" : "lb-roi-neg";
-    const winBetPct = b.win_bet_pct;
-    const ewPlacePct = b.ew_place_pct;
-    const ewWinPct = b.ew_win_pct;
-    const winBetTxt = (b.win_tips || 0) > 0
-      ? ((winBetPct != null ? winBetPct : 0) + '% <span style="color:#64748b;font-size:0.75em">(' + (b.win_tips || 0) + ')</span>')
-      : '—';
-    const ewPlaceTxt = (b.ew_tips || 0) > 0
-      ? ((ewPlacePct != null ? ewPlacePct : 0) + '% <span style="color:#64748b;font-size:0.75em">(' + (b.ew_tips || 0) + ')</span>')
-      : '—';
-    const ewWinTxt = (b.ew_tips || 0) > 0
-      ? ((ewWinPct != null ? ewWinPct : 0) + '%')
-      : '—';
-    const roiSign = roi > 0 ? '+' : '';
-    return '<tr class="lb-bot-row ' + cls.join(" ") + '" data-bot="' + row.id + '">' +
-      '<td><span class="bot-badge" style="background:' + bot.colour + '">' + bot.name + '</span>' + pills + '</td>' +
-      '<td>' + (b.tips || 0) + '</td>' +
-      '<td title="Strike rate on win-only tips">' + winBetTxt + '</td>' +
-      '<td title="Each-way tips that finished in the paid places">' + ewPlaceTxt + '</td>' +
-      '<td title="% of each-way tips that finished first">' + ewWinTxt + '</td>' +
-      '<td class="' + roiCls + '">' + roiSign + roi + '%</td>' +
-      '<td>' + (b.avg_odds || 0) + '</td>' +
-      '<td><span class="lb-style-pill">' + styleLabel(b) + '</span></td></tr>';
-  }).join("");
-
-  let calHtml = '<div style="margin:1rem 0 0.35rem;color:#94a3b8;font-size:0.8rem">Confidence calibration (did high-conf tips actually win more?)</div><div class="cal-grid">';
-  let hasCal = false;
-  ranked.forEach(row => {
-    const conf = row.b.conf || {};
-    const low = conf.low || {};
-    const mid = conf.mid || {};
-    const high = conf.high || {};
-    if (!(low.n || mid.n || high.n)) return;
-    hasCal = true;
-    const bot = BOTS[row.id] || { name: row.id, colour: "#64748b" };
-    calHtml += '<div class="cal-card"><span class="bot-badge" style="background:' + bot.colour + '">' + bot.name + '</span>' +
-      '<div style="margin-top:0.45rem;display:flex;justify-content:space-between;gap:0.35rem">' +
-        '<div><div class="lbl">&lt;55%</div><div class="num">' + (low.win_pct != null ? low.win_pct : "—") + '%</div><div class="lbl">' + (low.n || 0) + ' tips</div></div>' +
-        '<div><div class="lbl">55–69%</div><div class="num">' + (mid.win_pct != null ? mid.win_pct : "—") + '%</div><div class="lbl">' + (mid.n || 0) + ' tips</div></div>' +
-        '<div><div class="lbl">70%+</div><div class="num">' + (high.win_pct != null ? high.win_pct : "—") + '%</div><div class="lbl">' + (high.n || 0) + ' tips</div></div>' +
-      '</div></div>';
-  });
-  calHtml += '</div>';
-  if (!hasCal) calHtml = "";
-
-  const periodLabel = { all: "All time", week: "Last 7 days", month: "Last 30 days", year: "Last 365 days" }[period] || period;
-  const view = window._lbView || "summary";
-  const settledAll = await loadAllSettledTips();
-  const settled = filterTipsForPeriod(settledAll, period);
-
-  let bodyHtml = "";
-  if (view === "alltips") {
-    const header = '<div style="display:grid;grid-template-columns:1fr auto auto auto;gap:0.4rem 0.6rem;padding:0.35rem 0.65rem;color:#94a3b8;font-size:0.75rem">' +
-      '<div>Tip</div><div style="text-align:right">Odds</div><div>Pos</div><div style="text-align:right">P&L</div></div>';
-    if (!settled.length) {
-      bodyHtml = '<p style="color:#94a3b8;text-align:center;padding:1.5rem">No settled tips in this period yet.</p>';
-    } else {
-      bodyHtml = header + settled.map(renderTipResultRow).join("");
-    }
-  } else if (view === "bot" && window._lbBot) {
-    const botId = window._lbBot;
-    const bot = BOTS[botId] || { name: botId, colour: "#64748b" };
-    const mine = settled.filter(t => t.bot === botId);
-    const stats = (slice.bots || {})[botId] || {};
-    const best = mine.slice().sort((a, b) => (Number(b.pnl) || -999) - (Number(a.pnl) || -999));
-    bodyHtml =
-      '<button type="button" class="bot-detail-back" id="lb-back-summary">← Back to summary</button>' +
-      '<div style="margin:0.35rem 0 0.75rem"><span class="bot-badge" style="background:' + bot.colour + '">' + bot.name + '</span>' +
-      '<div style="color:#94a3b8;font-size:0.85rem;margin-top:0.35rem">' + styleLabel(stats) + '</div>' +
-      '<div style="color:#94a3b8;font-size:0.85rem">Tips ' + (stats.tips || mine.length) +
-      ' · Win ' + (stats.win_pct != null ? stats.win_pct : "—") + '% · ROI ' +
-      ((stats.roi_pct || 0) >= 0 ? "+" : "") + (stats.roi_pct != null ? stats.roi_pct : "—") + '%</div></div>' +
-      '<div style="color:#e2e8f0;font-weight:600;margin:0.75rem 0 0.35rem">Best results (by P&L)</div>' +
-      (best.length ? best.slice(0, 12).map(renderTipResultRow).join("") :
-        '<p style="color:#94a3b8">No settled tips for this bot in the period.</p>') +
-      '<div style="color:#e2e8f0;font-weight:600;margin:1rem 0 0.35rem">All tips for ' + bot.name + '</div>' +
-      (mine.length ? mine.map(renderTipResultRow).join("") : "");
-  } else {
-    bodyHtml =
-      podium +
-      hotHtml +
-      spark +
-      '<p style="color:#94a3b8;font-size:0.85rem;margin:0.75rem 0">Showing: <strong style="color:#e2e8f0">' + periodLabel +
-      '</strong> · Updated: ' + (data.updated_at || "—") + ' · Win tips £1 · E/W tips £1x2 (£2 total) · <span style="color:#64748b">Click a bot for their tips</span></p>' +
-      '<table class="lb-table" style="width:100%;border-collapse:collapse;font-size:0.9rem">' +
-      '<thead><tr style="color:#94a3b8;text-align:left"><th>Bot</th><th>Tips</th><th>Win tips</th><th>EW place</th><th>EW 1st</th><th>ROI</th><th>Avg odds</th><th>Style</th></tr></thead>' +
-      '<tbody>' + rows + '</tbody></table>' +
-      '<p style="color:#64748b;font-size:0.75rem;margin:0.4rem 0 0">' +
-      'Win tips = strike rate on win-only tips · EW place = % of each-way tips in the paid places ' +
-      '(enhanced/extra places on bigger handicaps) · EW 1st = % of E/W tips that finished first</p>' +
-
-
-      calHtml;
-  }
-
-  root.innerHTML = bodyHtml;
-
-  const tabs = document.getElementById("lb-period-tabs");
-  if (tabs && !tabs._wired) {
-    tabs._wired = true;
-    tabs.addEventListener("click", function(e) {
-      const btn = e.target.closest("button[data-period]");
-      if (!btn) return;
-      tabs.querySelectorAll("button").forEach(b => b.classList.remove("active"));
-      btn.classList.add("active");
-      fillLeaderboard(btn.dataset.period);
-    });
-  }
-  if (tabs) {
-    tabs.querySelectorAll("button").forEach(b => {
-      b.classList.toggle("active", b.dataset.period === period);
-    });
-  }
-
-  const sub = document.getElementById("lb-subtabs");
-  if (sub && !sub._wired) {
-    sub._wired = true;
-    sub.addEventListener("click", function(e) {
-      const btn = e.target.closest("button[data-lbview]");
-      if (!btn) return;
-      window._lbView = btn.dataset.lbview;
-      if (window._lbView !== "bot") window._lbBot = null;
-      sub.querySelectorAll("button").forEach(b => b.classList.toggle("active", b.dataset.lbview === window._lbView));
-      fillLeaderboard(window._lbPeriod || "all");
-    });
-  }
-  if (sub) {
-    const v = window._lbView || "summary";
-    sub.querySelectorAll("button").forEach(b => b.classList.toggle("active", b.dataset.lbview === v || (v === "bot" && b.dataset.lbview === "summary")));
-  }
-
-  root.querySelectorAll("tr.lb-bot-row").forEach(tr => {
-    tr.addEventListener("click", function() {
-      window._lbBot = tr.getAttribute("data-bot");
-      window._lbView = "bot";
-      fillLeaderboard(window._lbPeriod || "all");
+  const out = [];
+  const data = todayData;
+  if (!data) return out;
+  (data.leagues || []).forEach(lg => {
+    (lg.matches || []).forEach(m => {
+      (m.tips || []).forEach(t => {
+        if (t.bot === botName) {
+          out.push({
+            date: data.date || "",
+            league: lg.name,
+            match: m.name,
+            pick: t.pick_label || t.pick,
+            conf: t.conf,
+            odds: t.odds,
+            settled: false,
+            reason: t.reason || "",
+          });
+        }
+      });
     });
   });
-  const back = document.getElementById("lb-back-summary");
-  if (back) {
-    back.addEventListener("click", function() {
-      window._lbView = "summary";
-      window._lbBot = null;
-      fillLeaderboard(window._lbPeriod || "all");
-    });
-  }
+  return out;
 }
 
-function renderContent() {
+function renderBotWeek(botName) {
+  const st = ((leaderboardData || {}).bots || {})[botName] || {};
+  const tips = collectBotTips(botName);
+  let html = '<div style="margin-bottom:0.75rem">';
+  html += '<div onclick="render()" style="cursor:pointer;color:var(--gold);font-size:0.9rem;margin-bottom:0.85rem">← Back to summary</div>';
+
+  html += '<div style="margin-bottom:0.85rem">';
+  html += '<span class="bot-chip" style="font-size:0.95rem">' + botName + '</span>';
+  html += '<div class="meta" style="margin-top:0.4rem">' + botStyle(botName) + '</div>';
+  html += '<div class="meta">Tips ' + (st.tips || 0) +
+    ' · Win ' + (st.win_pct != null ? st.win_pct : "—") + '% · ROI ' +
+    (st.roi != null ? ((st.roi >= 0 ? "+" : "") + st.roi) : "—") + '%</div>';
+  html += '</div>';
+
+  const settled = tips.filter(t => t.settled);
+  const openTips = tips.filter(t => !t.settled);
+
+  // Sort settled: winners by pnl desc first section, then all chronological optional
+  // Show all settled like horse "best results" but full list newest first
+  if (settled.length) {
+    html += '<div class="section-title">Settled tips</div>';
+    settled.forEach(t => {
+      const won = !!t.won;
+      const cls = won ? "won" : "lost";
+      const pnl = t.pnl != null ? ((t.pnl >= 0 ? "+" : "") + t.pnl.toFixed(2)) : (won ? "+" : "-1.00");
+      const odds = t.odds != null ? Number(t.odds).toFixed(2) : "—";
+      html += '<div class="tip-result ' + cls + '">';
+      html += '<div style="display:flex;justify-content:space-between;gap:0.75rem;flex-wrap:wrap;align-items:flex-start">';
+      html += '<div style="flex:1;min-width:180px">';
+      html += '<div class="match-name">' + (t.match || "") + '</div>';
+      html += '<div class="meta">' + (t.date || "") + (t.league ? " · " + t.league : "") + '</div>';
+      html += '<div class="pick-line" style="margin-top:0.35rem">' + (t.pick || "") +
+        ' <span class="meta">@ ' + odds + '</span></div>';
+      if (t.ft) html += '<div class="meta" style="margin-top:0.25rem">FT ' + t.ft +
+        (t.outcome ? " · result: " + t.outcome : "") + '</div>';
+      html += '</div>';
+      html += '<div style="text-align:right">';
+      html += '<div class="res-badge ' + (won ? "w" : "l") + '">' + (won ? "WON" : "LOST") + '</div>';
+      html += '<div class="' + (won ? "pos" : "neg") + '" style="margin-top:0.35rem;font-size:1.05rem">' +
+        odds + ' · ' + pnl + '</div>';
+      html += '</div></div></div>';
+    });
+  }
+
+  if (openTips.length) {
+    html += '<div class="section-title">Today’s open tips</div>';
+    openTips.forEach(t => {
+      html += '<div class="tip-result">';
+      html += '<div class="match-name">' + (t.match || "") + '</div>';
+      html += '<div class="meta">' + (t.league || "") + (t.conf != null ? " · " + t.conf + "%" : "") + '</div>';
+      html += '<div class="pick-line" style="margin-top:0.3rem">' + (t.pick || "") +
+        (t.odds != null ? " @ " + t.odds : "") + '</div>';
+      if (t.reason) html += '<div class="meta" style="margin-top:0.35rem">' + t.reason + '</div>';
+      html += '</div>';
+    });
+  }
+
+  if (!tips.length) {
+    html += '<p class="empty">No tips recorded for ' + botName + ' yet.</p>';
+  }
+  html += '</div>';
+  return html;
+}
+
+function showBotTips(botName) {
   const el = document.getElementById("content");
-  if (!el) return;
-  if (currentTab === "today") {
-    updateHeaderDate((todayData && todayData.date) || getDateOffset(0));
-    el.innerHTML = renderRacecards(todayData);
-  } else if (currentTab === "hot") {
-    updateHeaderDate((todayData && todayData.date) || getDateOffset(0));
-    el.innerHTML = renderHotPick();
-  } else if (currentTab === "big") {
-    el.innerHTML = renderBigFestivals();
-  } else if (currentTab === "doubles") {
-    el.innerHTML = renderDoubles();
-  } else if (currentTab === "leaderboard") {
-    el.innerHTML = renderLeaderboard();
-    // must run after DOM nodes exist
-    setTimeout(fillLeaderboard, 0);
-  }
+  const hint = document.getElementById("hint");
+  if (hint) hint.style.display = "none";
+  el.innerHTML = renderBotWeek(botName);
+  window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
-document.getElementById("main-tabs").addEventListener("click", function(e) {
-  const btn = e.target.closest(".tab");
+function renderLeaderboard(lb) {
+  if (!lb || !lb.bots || !Object.keys(lb.bots).length) {
+    return '<p class="empty">Leaderboard fills after evening results settle.</p>';
+  }
+  const rows = Object.entries(lb.bots).map(([name, s]) => ({
+    name,
+    tips: s.tips || 0,
+    wins: s.wins || 0,
+    win_pct: s.win_pct != null ? s.win_pct : 0,
+    roi: s.roi != null ? s.roi : 0,
+    pnl: s.pnl != null ? s.pnl : 0,
+    avg_odds: s.avg_odds != null ? s.avg_odds : 0,
+    style: botStyle(name),
+  }));
+  rows.sort((a, b) => b.roi - a.roi || b.pnl - a.pnl);
+  const bestRoi = lb.best_roi || (rows[0] && rows[0].name);
+  const bestSr = lb.best_strike || (rows.slice().sort((a,b) => b.win_pct - a.win_pct)[0] || {}).name;
+  const bestRoiRow = rows.find(r => r.name === bestRoi) || rows[0];
+  const bestSrRow = rows.find(r => r.name === bestSr) || rows[0];
+
+  let html = '<div class="section-title" style="margin-top:0">Bot Leaderboard</div>';
+
+  // Top cards like horse
+  if (bestRoiRow) {
+    html += '<div class="lb-top">';
+    html += '<div class="lb-highlight"><div class="ttl">🏆 Best ROI</div>';
+    html += '<div class="big"><span class="lb-pill">' + bestRoiRow.name + '</span><span class="pos">' +
+      (bestRoiRow.roi >= 0 ? "+" : "") + bestRoiRow.roi + '%</span></div>';
+    html += '<div class="sub">' + bestRoiRow.tips + ' tips · Win ' + bestRoiRow.win_pct + '%</div></div>';
+    html += '<div class="lb-highlight"><div class="ttl">🎯 Best strike rate</div>';
+    html += '<div class="big"><span class="lb-pill">' + (bestSrRow ? bestSrRow.name : "") + '</span>' +
+      (bestSrRow ? bestSrRow.win_pct : "—") + '%</div>';
+    html += '<div class="sub">' + (bestSrRow ? bestSrRow.tips : 0) + ' tips · ROI ' +
+      (bestSrRow && bestSrRow.roi >= 0 ? "+" : "") + (bestSrRow ? bestSrRow.roi : "—") + '%</div></div>';
+    html += '</div>';
+  }
+
+  const cons = lb.consensus || {};
+  if (cons.tips) {
+    html += '<div class="lb-consensus">';
+    html += '<div class="ttl">Consensus track record</div>';
+    html += '<div class="lb-stats-row">';
+    html += '<div><div class="n">' + cons.tips + '</div><div class="l">Settled</div></div>';
+    html += '<div><div class="n">' + (cons.win_pct != null ? cons.win_pct + "%" : "—") + '</div><div class="l">Win%</div></div>';
+    html += '<div><div class="n ' + ((cons.roi||0) >= 0 ? "pos" : "neg") + '">' +
+      (cons.roi != null ? ((cons.roi>=0?"+":"")+cons.roi+"%") : "—") + '</div><div class="l">ROI</div></div>';
+    html += '<div><div class="n ' + ((cons.pnl||0) >= 0 ? "pos" : "neg") + '">' +
+      (cons.pnl != null ? ((cons.pnl>=0?"+":"")+cons.pnl) : "—") + '</div><div class="l">P&L</div></div>';
+    html += '</div>';
+    html += '<div class="sub">Games where bots agreed · £1 stakes</div></div>';
+  }
+
+  html += '<p class="sub" style="margin:0.2rem 0 0.75rem;color:var(--muted)">Showing: All time · Updated ' +
+    (lb.updated_at || "").replace("T", " ").slice(0, 19) +
+    (lb.last_settled ? " · Last settled " + lb.last_settled : "") +
+    " · Win tips £1 · Click a bot for their tips</p>";
+
+  html += '<div class="lb-table-wrap"><table class="lb-table"><thead><tr>';
+  html += '<th>Bot</th><th>Tips</th><th>Win %</th><th>ROI</th><th>P&L</th><th>Avg odds</th><th>Style</th>';
+  html += '</tr></thead><tbody>';
+  rows.forEach((r) => {
+    const isBest = r.name === bestRoi || r.name === bestSr;
+    html += '<tr class="bot-row' + (isBest ? " best" : "") + '" onclick="showBotTips(\'' + r.name + '\')">';
+    html += '<td><span class="bot-chip">' + r.name + '</span>';
+    if (r.name === bestRoi) html += '<span class="badge-mini">BEST ROI</span>';
+    if (r.name === bestSr) html += '<span class="badge-mini">BEST WIN%</span>';
+    html += '</td>';
+    html += '<td>' + r.tips + '</td>';
+    html += '<td>' + r.win_pct + '% <span style="color:var(--muted);font-size:0.75rem">(' + r.wins + ')</span></td>';
+    html += '<td class="' + (r.roi >= 0 ? "pos" : "neg") + '">' + (r.roi >= 0 ? "+" : "") + r.roi + '%</td>';
+    html += '<td class="' + (r.pnl >= 0 ? "pos" : "neg") + '">' + (r.pnl >= 0 ? "+" : "") + r.pnl + '</td>';
+    html += '<td>' + r.avg_odds + '</td>';
+    html += '<td><span class="style-chip">' + r.style + '</span></td>';
+    html += '</tr>';
+  });
+  html += '</tbody></table></div>';
+  html += '<p class="stat-note" style="margin-top:0.75rem">Win % = settled tips won · ROI = profit / stake at £1 · Style = how that bot tends to tip</p>';
+  return html;
+}
+
+
+
+function renderAccas(data) {
+  const multi = (data && data.multi) || {};
+  const single = multi.single || ((data && data.singles) || [])[0] || null;
+  const dbl = multi.double || ((data && data.doubles) || [])[0] || null;
+  const treble = multi.treble || ((data && data.trebles) || [])[0] || null;
+  if (!single && !dbl && !treble) {
+    return '<p class="empty">No single / double / treble for this date — need enough consensus tips.</p>';
+  }
+  let html = '<div class="section-title">🎯 Best single · double · treble</div>';
+  html += '<p class="hint">One of each · treble does not use both legs from the double · not advice</p>';
+
+  if (single) {
+    html += '<div class="pick-card hot">';
+    html += '<div class="meta">SINGLE · £1 win</div>';
+    html += '<div class="title">' + (single.kickoff || "") + " · " + (single.league || "") + '</div>';
+    html += '<div class="title" style="margin-top:0.15rem">' + (single.match || "") + '</div>';
+    html += '<div class="pick">' + (single.pick_label || "") + '</div>';
+    html += '<div class="meta">' + (single.bot_count || "") + ' bots · ' + (single.avg_conf || "") + '%</div>';
+    if (single.odds != null) html += '<div class="odds-pill">@ ' + single.odds + (single.odds_est ? ' est.' : '') + '</div>';
+    html += '</div>';
+  }
+
+  function renderMultiCard(title, bet) {
+    if (!bet) return '';
+    let h = '<div class="pick-card">';
+    h += '<div class="meta">' + title + (bet.avg_conf != null ? ' · avg conf ' + bet.avg_conf + '%' : '') + '</div>';
+    (bet.legs || []).forEach((leg, li) => {
+      h += '<div style="margin-top:0.45rem;padding-top:0.35rem;' + (li ? 'border-top:1px solid #222' : '') + '">';
+      h += '<div class="title">' + (leg.kickoff || "") + " · " + (leg.league || "") + '</div>';
+      h += '<div class="title">' + (leg.match || "") + '</div>';
+      h += '<div class="pick">' + (leg.pick_label || "") +
+        (leg.odds != null ? ' <span class="meta">@ ' + leg.odds + '</span>' : '') + '</div>';
+      h += '</div>';
+    });
+    if (bet.combined_odds != null) {
+      h += '<div class="odds-pill" style="margin-top:0.55rem">Combined @ ' + bet.combined_odds + '</div>';
+    }
+    if (bet.note) h += '<div class="meta" style="margin-top:0.35rem">' + bet.note + '</div>';
+    h += '</div>';
+    return h;
+  }
+
+  html += renderMultiCard('DOUBLE', dbl);
+  html += renderMultiCard('TREBLE', treble);
+  return html;
+}
+
+
+function renderUpcomingCups(kind) {
+  // kind: "cups" | "uefa"
+  const data = upcomingCupsData;
+  if (!data) {
+    return '<p class="empty">Upcoming cups file missing (upcoming-cups.json).<br>Run scrape_upcoming_cups.py and upload it.</p>';
+  }
+  const list = kind === "uefa" ? (data.uefa || []) : (data.cups || []);
+  if (!list.length) return '<p class="empty">No upcoming competitions loaded.</p>';
+  let html = '<p class="hint">Next fixtures ' + (data.from || "") + ' → ' + (data.to || "") +
+    ' · Tips generate on match day · not live tips yet</p>';
+  // Group UK cups under UK region header for cups tab
+  if (kind === "cups") {
+    const groups = { UK: [], Europe: [] };
+    list.forEach(c => {
+      const g = c.group || (c.region === "UK" ? "UK" : "Europe");
+      (groups[g] || (groups[g] = [])).push(c);
+    });
+    ["UK", "Europe"].forEach(gname => {
+      const comps = groups[gname] || [];
+      if (!comps.length) return;
+      html += '<div class="section-title">' + gname + ' domestic cups</div>';
+      comps.forEach(c => { html += renderUpcomingComp(c); });
+    });
+  } else {
+    html += '<div class="section-title">UEFA competitions</div>';
+    list.forEach(c => { html += renderUpcomingComp(c); });
+  }
+  return html;
+}
+
+function renderUpcomingComp(c) {
+  const matches = c.matches || [];
+  let html = '<div class="league">';
+  html += '<div class="league-head" onclick="this.parentElement.classList.toggle(\'open\')">';
+  html += '<span>' + (c.name || "") + '</span>';
+  html += '<span class="count">' + matches.length + ' upcoming <span class="chev">▶</span></span>';
+  html += '</div><div class="league-body">';
+  if (!matches.length) {
+    html += '<p class="stat-note">No fixtures in the next window.</p>';
+  } else {
+    // group by date
+    const byDate = {};
+    matches.forEach(m => {
+      const d = m.date || "?";
+      (byDate[d] || (byDate[d] = [])).push(m);
+    });
+    Object.keys(byDate).sort().forEach(d => {
+      html += '<div class="meta" style="margin:0.5rem 0 0.25rem;color:var(--gold)">' + d + '</div>';
+      byDate[d].forEach(m => {
+        html += '<div class="match"><div class="match-row">';
+        html += '<span class="kick">' + (m.kickoff || "") + '</span>';
+        html += '<span class="vs-name">' + (m.name || "") + '</span>';
+        html += '<span class="pred skip">Tips on match day</span>';
+        html += '</div></div>';
+      });
+    });
+  }
+  html += '</div></div>';
+  return html;
+}
+
+function renderHotPicks(data) {
+  const list = (data && data.hot_picks) || [];
+  if (!list.length) return '<p class="empty">No hot picks today — bots were split or confidence was low.</p>';
+  let html = '<div class="section-title">🔥 Hot picks of the day</div>';
+  html += '<p class="hint">Best consensus tip of the day · not advice</p>';
+  list.forEach((h, i) => {
+    html += '<div class="pick-card' + (i === 0 ? ' hot' : '') + '">';
+    if (i === 0) html += '<div class="meta" style="color:var(--gold)">Top hot pick</div>';
+    html += '<div class="title">' + (h.kickoff || "") + " · " + (h.league || "") + '</div>';
+    html += '<div class="title" style="margin-top:0.15rem">' + (h.match || "") + '</div>';
+    html += '<div class="pick">' + (h.pick_label || "") + '</div>';
+    html += '<div class="meta">' + (h.bot_count || 0) + ' bots · ' + (h.avg_conf || "") + '% conf' +
+      (h.strength ? " · " + h.strength : "") +
+      (h.scoreline ? " · scoreline " + h.scoreline : "") + '</div>';
+    if (h.odds != null) html += '<div class="odds-pill">@ ' + h.odds + '</div>';
+    html += '</div>';
+  });
+  return html;
+}
+
+function renderSingles(data) {
+  const list = (data && data.singles) || (data && data.hot_picks) || [];
+  if (!list.length) return '<p class="empty">No singles selected for today.</p>';
+  let html = '<div class="section-title">1️⃣ Singles of the day</div>';
+  html += '<p class="hint">Best single of the day · £1 stake · not advice</p>';
+  list.forEach((h, i) => {
+    html += '<div class="pick-card">';
+    html += '<div class="meta">Single ' + (i + 1) + (h.stake_label ? " · " + h.stake_label : "") + '</div>';
+    html += '<div class="title">' + (h.kickoff || "") + " · " + (h.league || "") + '</div>';
+    html += '<div class="title" style="margin-top:0.15rem">' + (h.match || "") + '</div>';
+    html += '<div class="pick">' + (h.pick_label || "") + '</div>';
+    html += '<div class="meta">' + (h.bot_count || 0) + ' bots · ' + (h.avg_conf || "") + '%</div>';
+    if (h.odds != null) html += '<div class="odds-pill">@ ' + h.odds + '</div>';
+    html += '</div>';
+  });
+  return html;
+}
+
+function renderDoubles(data) {
+  const list = (data && data.doubles) || [];
+  if (!list.length) return '<p class="empty">No doubles built for today — need at least two strong consensus tips.</p>';
+  let html = '<div class="section-title">2️⃣ Doubles of the day</div>';
+  html += '<p class="hint">Best double of the day · two legs · not advice</p>';
+  list.forEach((d, i) => {
+    html += '<div class="pick-card">';
+    html += '<div class="meta">Double ' + (i + 1) + ' · avg conf ' + (d.avg_conf || "") + '%</div>';
+    (d.legs || []).forEach((leg, li) => {
+      html += '<div style="margin-top:0.45rem;padding-top:0.35rem;' + (li ? 'border-top:1px solid #222' : '') + '">';
+      html += '<div class="title">' + (leg.kickoff || "") + " · " + (leg.league || "") + '</div>';
+      html += '<div class="title">' + (leg.match || "") + '</div>';
+      html += '<div class="pick">' + (leg.pick_label || "") +
+        (leg.odds != null ? ' <span class="meta">@ ' + leg.odds + '</span>' : '') + '</div>';
+      html += '</div>';
+    });
+    if (d.combined_odds != null) {
+      html += '<div class="odds-pill" style="margin-top:0.55rem">Combined @ ' + d.combined_odds + '</div>';
+    }
+    html += '</div>';
+  });
+  return html;
+}
+
+function render() {
+  const el = document.getElementById("content");
+  const hint = document.getElementById("hint");
+  if (currentTab === "leaderboard") {
+    hint.style.display = "none";
+    el.innerHTML = renderLeaderboard(leaderboardData);
+    return;
+  }
+  if (currentTab === "hot") {
+    hint.style.display = "none";
+    el.innerHTML = renderHotPicks(todayData);
+    return;
+  }
+  if (currentTab === "accas") {
+    hint.style.display = "none";
+    el.innerHTML = renderAccas(todayData);
+    return;
+  }
+  if (currentTab === "cups" || currentTab === "uefa") {
+    hint.style.display = "none";
+    // Prefer today's tipped cup games if any; else upcoming schedule
+    const todayList = leaguesForTab(todayData, currentTab);
+    if (todayList.length) {
+      hint.style.display = "";
+      el.innerHTML = renderLeagues(todayData, currentTab);
+    } else {
+      el.innerHTML = renderUpcomingCups(currentTab);
+    }
+    return;
+  }
+  hint.style.display = "";
+    if (currentTab === "uk" || currentTab === "europe") {
+    // legacy single-day
+    el.innerHTML = renderLeagues(todayData, currentTab);
+    return;
+  }
+  if (currentTab === "weekly") {
+    if (hint) hint.style.display = "none";
+    el.innerHTML = renderWeekly();
+    return;
+  }
+  el.innerHTML = renderLeagues(todayData, currentTab);
+}
+
+
+document.getElementById("main-tabs").addEventListener("click", e => {
+  const btn = e.target.closest(".main-tab");
   if (!btn) return;
-  document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
+  document.querySelectorAll(".main-tab").forEach(t => t.classList.remove("active"));
   btn.classList.add("active");
-  currentTab = btn.dataset.tab;
-  renderContent();
+  currentTab = btn.getAttribute("data-tab");
+  render();
 });
 
-(async function() {
-  const el = document.getElementById("content");
+(async function init() {
   try {
-    await loadTips();
-  } catch (e) {
-    console.error(e);
-  }
-  try {
-    renderContent();
-  } catch (e) {
-    console.error(e);
-    if (el) {
-      el.innerHTML = '<div class="data-warn"><strong>Could not render tips</strong><br>' +
-        (e && e.message ? e.message : "Check the browser console.") + "</div>";
+    const day = isoToday();
+    todayData = await loadJSON("tips-" + day + ".json");
+    tomorrowData = await loadJSON("tips-" + isoTomorrow() + ".json");
+    upcomingCupsData = await loadJSON("upcoming-cups.json");
+    leaderboardData = await loadJSON("leaderboard.json");
+    // Load full week of tip files for Weekly tabs
+    const wdates = weekDates();
+    const weekFiles = await Promise.all(wdates.map(d => loadJSON("tips-" + d + ".json")));
+    window.weekTipFiles = weekFiles.filter(Boolean);
+    const weekFix = await Promise.all(wdates.map(d => loadJSON("fixtures-" + d + ".json")));
+    window.weekFixtureFiles = weekFix.filter(Boolean);
+    if ((!todayData || !(todayData.leagues || []).length) && window.weekTipFiles.length) {
+      todayData = window.weekTipFiles.find(f => f && (f.leagues || []).length) || todayData;
     }
-  }
-  if (!todayData || !todayData.races || !todayData.races.length) {
-    updateHeaderDate(getDateOffset(0));
+    if (!todayData && !(window.weekTipFiles || []).length) {
+      document.getElementById("content").innerHTML =
+        '<p class="empty">No tips files found for this week.<br>Run the morning workflow or upload tips-YYYY-MM-DD.json</p>';
+      return;
+    }
+    render();
+  } catch (err) {
+    console.error(err);
+    document.getElementById("content").innerHTML =
+      '<p class="empty">Load error: ' + (err && err.message ? err.message : err) + "</p>";
   }
 })();
 </script>

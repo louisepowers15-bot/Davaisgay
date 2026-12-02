@@ -1,46 +1,11 @@
 {
   "updated_at": null,
-  "reset_from": "2026-12-02",
-  "active_bots": [
-    "BloodlineBetty",
-    "PlaceHunter"
-  ],
-  "retired_bots": [
-    "FormFox",
-    "HotTrainer",
-    "DevilAdvocate",
-    "PaceProphet",
-    "ValueHunter"
-  ],
-  "bots": {},
-  "periods": {
-    "all": {
-      "bots": {}
-    },
-    "week": {
-      "bots": {}
-    },
-    "month": {
-      "bots": {}
-    },
-    "year": {
-      "bots": {}
-    }
-  },
-  "best_roi": null,
-  "best_win": null,
-  "hot_pick": {
-    "n": 0,
-    "wins": 0,
-    "places": 0,
-    "stakes": 0.0,
-    "returns": 0.0,
-    "pnl": 0.0,
-    "days": [],
-    "win_pct": 0.0,
-    "roi_pct": 0.0
-  },
-  "history": [],
   "last_settled": null,
-  "note": "Leaderboard reset 2026-12-02. Only BloodlineBetty + PlaceHunter. Hot Pick = one Betty pick/day (not multi-bot consensus)."
+  "stake_unit": 1.0,
+  "bots": {},
+  "consensus": {},
+  "best_roi": null,
+  "best_strike": null,
+  "history": [],
+  "note": "Football leaderboard reset after accidental horse-file upload. Rebuilds from settle after force-tips."
 }

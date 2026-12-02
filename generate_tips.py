@@ -341,98 +341,78 @@ def draw_miss_rate() -> float:
     return miss / total
 
 
-def goals_tip(match: dict, factors: dict, rng: random.Random) -> dict:
+def goals_tip(match: dict, factors: dict, dec_odds: dict, model_probs: dict | None, rng: random.Random) -> dict | None:
     """
-    GoalsGuru: total goals only (Over 1.5 / 2.5 / 3.5) with confidence.
-    Does not tip 1X2 or BTTS — bet builder must follow this for totals.
+    GoalsGuru = VALUE bot (not totals).
+    Only tips when the book price looks too long vs model chance:
+      - tight/even games with a long draw
+      - underdogs (often away) at big odds with a realistic win %
+    Skips the match if no clear value.
     """
-    def side_gf_ga(hist: dict, venue: str) -> tuple[float, float]:
-        if not hist:
-            return 1.25, 1.25
-        key5 = "goals_home_last5" if venue == "H" else "goals_away_last5"
-        g5 = hist.get(key5) or hist.get("goals_last5") or {}
-        g3 = hist.get("goals_last3") or {}
-        if g5.get("gf_pg") is not None:
-            return float(g5["gf_pg"]), float(g5.get("ga_pg") or 1.2)
-        n = g5.get("n") or g5.get("played") or 0
-        if n:
-            return float(g5.get("gf") or 0) / n, float(g5.get("ga") or 0) / n
-        n3 = g3.get("n") or g3.get("played") or 0
-        if n3:
-            return float(g3.get("gf") or 0) / n3, float(g3.get("ga") or 0) / n3
-        if g3.get("gf_pg") is not None:
-            return float(g3["gf_pg"]), float(g3.get("ga_pg") or 1.2)
-        return 1.25, 1.25
-
-    hh, ah = factors.get("home_hist") or {}, factors.get("away_hist") or {}
-    h_gf, h_ga = side_gf_ga(hh, "H")
-    a_gf, a_ga = side_gf_ga(ah, "A")
     home = (match.get("home") or {}).get("name") or "Home"
     away = (match.get("away") or {}).get("name") or "Away"
 
-    exp_home = max(0.25, min(3.2, 0.55 * h_gf + 0.45 * a_ga))
-    exp_away = max(0.25, min(3.2, 0.55 * a_gf + 0.45 * h_ga))
-    exp = max(1.2, min(4.5, exp_home + exp_away + rng.uniform(-0.05, 0.05)))
+    # Model probs: prefer blend from 1X2 bots; fallback from form gap
+    if model_probs and sum(model_probs.get(k, 0) for k in ("home", "draw", "away")) > 0.5:
+        probs = {k: float(model_probs.get(k) or 0) for k in ("home", "draw", "away")}
+    else:
+        hf = float(factors.get("home_form") or 0.5)
+        af = float(factors.get("away_form") or 0.5)
+        gap = hf - af
+        closeness = max(0.0, 1.0 - abs(gap) * 3.0)
+        h = 0.30 + 0.35 * hf + 0.10 * max(0.0, gap)
+        a = 0.30 + 0.35 * af + 0.10 * max(0.0, -gap)
+        d = 0.24 + 0.22 * closeness
+        tot = h + d + a
+        probs = {"home": h / tot, "draw": d / tot, "away": a / tot}
 
-    def p_over(line: float, mu: float) -> float:
-        # logistic around the line using expected goals
-        return max(0.08, min(0.92, 1.0 / (1.0 + pow(2.71828, -1.55 * (mu - line)))))
+    flags = value_scan(probs, dec_odds, match)
+    if not flags:
+        return None  # no value tip this match
 
-    p15 = p_over(1.5, exp)
-    p25 = p_over(2.5, exp)
-    p35 = p_over(3.5, exp)
+    best = flags[0]
+    pick = best["outcome"]  # home | draw | away
+    odds = float(best["odds"])
+    model_p = best["model_pct"] / 100.0
+    conf = int(round(48 + best["edge"] * 180 + min(12, (odds - 2.5) * 2)))
+    conf = max(52, min(86, conf))
 
-    # Most likely market: the line with strongest lean (max distance from 50%)
-    candidates = [
-        ("Over 1.5", p15, int(round(50 + p15 * 40))),
-        ("Under 1.5", 1 - p15, int(round(50 + (1 - p15) * 40))),
-        ("Over 2.5", p25, int(round(50 + p25 * 40))),
-        ("Under 2.5", 1 - p25, int(round(50 + (1 - p25) * 40))),
-        ("Over 3.5", p35, int(round(50 + p35 * 40))),
-        ("Under 3.5", 1 - p35, int(round(50 + (1 - p35) * 40))),
-    ]
-    # Prefer the best conf among common lines; bias slightly to 2.5
-    best = max(candidates, key=lambda x: (x[2] + (3 if "2.5" in x[0] else 0), x[1]))
-    pick_label, pick_p, conf = best[0], best[1], max(52, min(88, best[2]))
+    labels = {
+        "home": f"{home} win",
+        "draw": "Draw",
+        "away": f"{away} win",
+    }
+    pick_label = f"{labels[pick]} @ {odds:.2f} (value)"
 
-    over25 = "Yes" if p25 >= 0.5 else "No"
     reason = (
-        f"GoalsGuru is total-goals only (not 1X2, not BTTS). "
-        f"From recent scoring: {home} ~{exp_home:.1f}, {away} ~{exp_away:.1f} "
-        f"(combined ~{exp:.1f}). "
-        f"Model: Over 1.5 {p15:.0%} · Over 2.5 {p25:.0%} · Over 3.5 {p35:.0%}. "
-        f"Best line: {pick_label} at {conf}% confidence. "
-        f"Suggested shape ~{int(round(exp_home))}-{int(round(exp_away))}."
+        f"GoalsGuru hunts prices that are too big, not favourites. "
+        f"{best['note']} "
+        f"Model {best['model_pct']}% vs market ~{best['implied_pct']}% — edge ~{best['edge']:.0%}. "
+        f"Only tips when the odds look longer than the real chance (long draws / underdogs)."
     )
+    if abs(float(factors.get("home_form") or 0.5) - float(factors.get("away_form") or 0.5)) <= 0.10 and pick == "draw":
+        reason += " Form is tight, so a draw is a live outcome at a long price."
+    if pick == "away":
+        reason += f" {away} are priced as outsiders; model still gives them a realistic shot."
+    if pick == "home" and odds >= 3.5:
+        reason += f" {home} are not short; model still likes their chance more than the book."
+
     return {
         "bot": BOT_GOALS,
-        "pick": pick_label.lower().replace(" ", "_"),
-        "pick_label": f"{pick_label} ({conf}%) · μ~{exp:.1f}",
-        "market": "Total goals",
-        "selection": pick_label,
+        "pick": pick,
+        "pick_label": pick_label,
+        "market": "1X2 value",
+        "selection": labels[pick],
         "conf": conf,
-        "exp_goals": round(exp, 2),
-        "exp_home": round(exp_home, 2),
-        "exp_away": round(exp_away, 2),
-        "over15_prob": round(p15, 3),
-        "over25_prob": round(p25, 3),
-        "over35_prob": round(p35, 3),
-        "over25": over25,
-        "over25_pct": int(round(50 + max(p25, 1 - p25) * 38)),
-        "lines": {
-            "over_1.5": {"p": round(p15, 3), "conf": int(round(50 + p15 * 40))},
-            "under_1.5": {"p": round(1 - p15, 3), "conf": int(round(50 + (1 - p15) * 40))},
-            "over_2.5": {"p": round(p25, 3), "conf": int(round(50 + p25 * 40))},
-            "under_2.5": {"p": round(1 - p25, 3), "conf": int(round(50 + (1 - p25) * 40))},
-            "over_3.5": {"p": round(p35, 3), "conf": int(round(50 + p35 * 40))},
-            "under_3.5": {"p": round(1 - p35, 3), "conf": int(round(50 + (1 - p35) * 40))},
-        },
+        "odds": odds,
+        "probs": {k: round(v, 3) for k, v in probs.items()},
+        "value_flags": flags,
         "reason": reason,
-        "kind": "goals",
-        "odds": None,
-        "probs": {},
+        "kind": "value",
+        "edge": best["edge"],
+        "model_pct": best["model_pct"],
+        "implied_pct": best["implied_pct"],
     }
-
 
 
 
@@ -756,8 +736,8 @@ def bet_builder(
     btts_sel = (goals.get("btts") or "").title()
     over_p = float(goals.get("over25_prob") or 0) or None
 
-    # Total goals — only GoalsGuru (no BTTS leg; avoids contradictions)
-    if goals.get("selection") or goals.get("pick_label"):
+    # Totals: light form proxy only (GoalsGuru is value 1X2 now, not O/U)
+    if False and goals and (goals.get("selection") or goals.get("pick_label")):
         sel = goals.get("selection") or goals.get("pick_label")
         exp = goals.get("exp_goals")
         exp_h = goals.get("exp_home")
@@ -1038,9 +1018,7 @@ def build_tips(d: date, fixtures: dict) -> dict:
                     "reason": reason_for(bot, match, factors, res["pick"], res["conf"], dec),
                     "kind": "1x2",
                 })
-            goals = goals_tip(match, factors, rng)
-            tips = tips_1x2 + [goals]
-            # Blend 1X2 bot probs → model market for value scan
+            # Blend 1X2 bot probs for value model
             blend = {"home": 0.0, "draw": 0.0, "away": 0.0}
             for t in tips_1x2:
                 for k in blend:
@@ -1048,11 +1026,8 @@ def build_tips(d: date, fixtures: dict) -> dict:
             n_bots = max(1, len(tips_1x2))
             blend = {k: v / n_bots for k, v in blend.items()}
             value_flags = value_scan(blend, dec, match)
-            if value_flags:
-                # Append a short value line onto GoalsGuru reason (goals stays primary)
-                vnotes = " | ".join(f"{v['label']} {v['odds']} (model {v['model_pct']}% vs mkt {v['implied_pct']}%)" for v in value_flags[:2])
-                goals["reason"] = (goals.get("reason") or "") + f" Value watch: {vnotes}."
-                goals["value_flags"] = value_flags
+            goals = goals_tip(match, factors, dec, blend, rng)
+            tips = tips_1x2 + ([goals] if goals else [])
             counts = Counter(t["pick"] for t in tips_1x2)
             top_pick, n = counts.most_common(1)[0]
             avg_conf = sum(t["conf"] for t in tips_1x2 if t["pick"] == top_pick) / max(1, n)
@@ -1084,7 +1059,7 @@ def build_tips(d: date, fixtures: dict) -> dict:
                 "odds": dec.get(top_pick) if tippable else None,
                 "tippable": tippable,
             }
-            bb = bet_builder(match, factors, top_pick, dec, avg_conf, goals=goals) if tippable else {
+            bb = bet_builder(match, factors, top_pick, dec, avg_conf, goals=goals or {}) if tippable else {
                 "legs": [],
                 "scoreline": None,
                 "safer_alternative": None,
@@ -1232,7 +1207,7 @@ def build_tips(d: date, fixtures: dict) -> dict:
         "meta": {
             "bots": BOT_NAMES,
             "freeze_policy": "first_write_wins",
-            "note": "4×1X2 (FormFox, HomeStrong, AwayHunter, TrendSpotter) + GoalsGuru goals-only. Not betting advice.",
+            "note": "4×1X2 (FormFox, HomeStrong, AwayHunter, TrendSpotter) + GoalsGuru value 1X2 (long draws / underdogs). Not betting advice.",
         },
     }
 
