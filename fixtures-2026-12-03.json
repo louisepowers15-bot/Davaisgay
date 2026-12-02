@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-02T08:37:42.557880+00:00",
+  "generated_at": "2026-12-02T13:24:33.379891+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -142,9 +142,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 320.0,
+            "draw": 310.0,
             "away": null,
-            "raw": "GET -175"
+            "raw": "GET -170"
           },
           "name": "Real \u00c1vila vs Getafe"
         },
@@ -178,9 +178,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 380.0,
+            "draw": 370.0,
             "away": null,
-            "raw": "OSA -215"
+            "raw": "OSA -210"
           },
           "name": "Amorebieta vs Osasuna"
         },
@@ -214,9 +214,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 310.0,
+            "draw": 295.0,
             "away": null,
-            "raw": "MCF -115"
+            "raw": "MCF -105"
           },
           "name": "Coria vs M\u00e1laga"
         },
@@ -286,9 +286,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 230.0,
+            "draw": 235.0,
             "away": null,
-            "raw": "ZAR +160"
+            "raw": "ZAR +150"
           },
           "name": "Real Zaragoza vs Burgos"
         },
@@ -583,7 +583,12 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": null,
+            "draw": 270.0,
+            "away": null,
+            "raw": "ADL -120"
+          },
           "name": "Adelaide United FC vs BG Pathum United"
         },
         {
@@ -614,7 +619,12 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": null,
+            "draw": 1000.0,
+            "away": null,
+            "raw": "LCS -3500"
+          },
           "name": "Lion City Sailors FC vs Tai Po FC"
         },
         {
@@ -645,7 +655,12 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": null,
+            "draw": 1100.0,
+            "away": null,
+            "raw": "ZEL -2000"
+          },
           "name": "Machida Zelvia vs Tampines Rovers FC"
         },
         {
@@ -676,7 +691,12 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": null,
+            "draw": 340.0,
+            "away": null,
+            "raw": "SFC -215"
+          },
           "name": "Shanghai Shenhua FC vs PKR Svay Rieng"
         },
         {
@@ -707,7 +727,12 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": null,
+            "draw": 260.0,
+            "away": null,
+            "raw": "KIT +115"
+          },
           "name": "Kitchee SC vs Kuching City"
         },
         {
@@ -738,7 +763,12 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": null,
+            "draw": 285.0,
+            "away": null,
+            "raw": "GAN -165"
+          },
           "name": "Phnom Penh Crown FC vs Gangwon FC"
         },
         {
@@ -1151,7 +1181,12 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": null,
+            "draw": 245.0,
+            "away": null,
+            "raw": "DSP -140"
+          },
           "name": "Deportivo San Pedro vs Deportivo Mixco"
         }
       ]
