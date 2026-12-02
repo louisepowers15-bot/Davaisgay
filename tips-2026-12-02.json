@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T15:47:12.911969+00:00",
+  "generated_at": "2026-12-02T16:28:22.272276+00:00",
   "frozen": true,
   "leagues": [
     {
@@ -1617,21 +1617,52 @@
             "_missing": false
           },
           "consensus": {
-            "pick": null,
-            "pick_label": "price too short for a single (acca only territory)",
+            "pick": "home",
+            "pick_label": "Liverpool win",
             "bot_count": 4,
             "avg_conf": 65.0,
-            "strength": "skip",
+            "strength": "strong",
             "odds_est": false,
-            "bots": [],
-            "odds": null,
-            "tippable": false
+            "bots": [
+              "FormFox",
+              "HomeStrong",
+              "AwayHunter",
+              "TrendSpotter"
+            ],
+            "odds": 1.3,
+            "tippable": true
           },
           "bet_builder": {
-            "legs": [],
-            "scoreline": null,
-            "safer_alternative": null,
-            "disclaimer": "No builder \u2014 match skipped as too tight for a tip."
+            "legs": [
+              {
+                "market": "Match result",
+                "selection": "Liverpool to win",
+                "note": "Consensus 1X2"
+              },
+              {
+                "market": "Total goals",
+                "selection": "Under 2.5",
+                "note": "Form proxy"
+              },
+              {
+                "market": "Total corners",
+                "selection": "Under 10.5",
+                "note": "Proxy only \u2014 free feed has no corner averages yet"
+              },
+              {
+                "market": "Total cards",
+                "selection": "Under 4.5",
+                "note": "Lower card profile"
+              },
+              {
+                "market": "Scoreline",
+                "selection": "2-0",
+                "note": "Model scoreline"
+              }
+            ],
+            "scoreline": "2-0",
+            "safer": "Liverpool win or draw (1X)",
+            "note": "Scoreline & totals aligned with GoalsGuru Over 2.5 when available. Corners/cards are proxies. Not betting advice."
           },
           "stats": {
             "home": {
@@ -2233,7 +2264,7 @@
             "is_derby": false,
             "card_flags": []
           },
-          "tippable": false,
+          "tippable": true,
           "value_flags": [
             {
               "outcome": "away",
@@ -2254,7 +2285,108 @@
               "note": "Draw at 5.75 (~17% implied) but model ~26%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
-          "tips": []
+          "tips": [
+            {
+              "bot": "FormFox",
+              "pick": "home",
+              "pick_label": "Liverpool win",
+              "conf": 66,
+              "odds": 1.3,
+              "probs": {
+                "home": 0.506,
+                "draw": 0.244,
+                "away": 0.25
+              },
+              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Liverpool win. Liverpool last 5 overall: WLWLD (2-1-2 in that run). Sunderland last 5 overall: DLLLD (0-2-3). Liverpool season record is 6-4-2 (wins-draws-losses overall), 50% wins, 1.83 pts/game. Sunderland season record is 2-3-7 (W-D-L overall), 17% wins, 0.75 pts/game. Recent form edges toward Liverpool in Premier League (price about 1.30). H2H last 2 (mild factor only): WD from Liverpool's view \u2014 form still leads. Confidence 66%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "HomeStrong",
+              "pick": "home",
+              "pick_label": "Liverpool win",
+              "conf": 67,
+              "odds": 1.3,
+              "probs": {
+                "home": 0.522,
+                "draw": 0.248,
+                "away": 0.229
+              },
+              "reason": "HomeStrong only leans into home advantage when the numbers support it at Liverpool. Selection: Liverpool win. Liverpool last 5 overall: WLWLD (2-1-2 in that run). Sunderland last 5 overall: DLLLD (0-2-3). Liverpool season record is 6-4-2 (wins-draws-losses overall), 50% wins, 1.83 pts/game. Sunderland season record is 2-3-7 (W-D-L overall), 17% wins, 0.75 pts/game. Recent form edges toward Liverpool in Premier League (price about 1.30). H2H last 2 (mild factor only): WD from Liverpool's view \u2014 form still leads. Confidence 67%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "AwayHunter",
+              "pick": "home",
+              "pick_label": "Liverpool win",
+              "conf": 63,
+              "odds": 1.3,
+              "probs": {
+                "home": 0.439,
+                "draw": 0.268,
+                "away": 0.292
+              },
+              "reason": "AwayHunter asks whether Sunderland travel with enough away-form punch. Selection: Liverpool win. Liverpool last 5 overall: WLWLD (2-1-2 in that run). Sunderland last 5 overall: DLLLD (0-2-3). Liverpool season record is 6-4-2 (wins-draws-losses overall), 50% wins, 1.83 pts/game. Sunderland season record is 2-3-7 (W-D-L overall), 17% wins, 0.75 pts/game. Recent form edges toward Liverpool in Premier League (price about 1.30). H2H last 2 (mild factor only): WD from Liverpool's view \u2014 form still leads. Confidence 63%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "TrendSpotter",
+              "pick": "home",
+              "pick_label": "Liverpool win",
+              "conf": 64,
+              "odds": 1.3,
+              "probs": {
+                "home": 0.454,
+                "draw": 0.276,
+                "away": 0.27
+              },
+              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Liverpool win. Liverpool last 5 overall: WLWLD (2-1-2 in that run). Sunderland last 5 overall: DLLLD (0-2-3). Liverpool season record is 6-4-2 (wins-draws-losses overall), 50% wins, 1.83 pts/game. Sunderland season record is 2-3-7 (W-D-L overall), 17% wins, 0.75 pts/game. Recent form edges toward Liverpool in Premier League (price about 1.30). H2H last 2 (mild factor only): WD from Liverpool's view \u2014 form still leads. Confidence 64%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "GoalsGuru",
+              "pick": "away",
+              "pick_label": "Sunderland win @ 10.00 (value)",
+              "market": "1X2 value",
+              "selection": "Sunderland win",
+              "conf": 86,
+              "odds": 10.0,
+              "probs": {
+                "home": 0.48,
+                "draw": 0.259,
+                "away": 0.26
+              },
+              "value_flags": [
+                {
+                  "outcome": "away",
+                  "label": "Sunderland win",
+                  "model_pct": 26,
+                  "implied_pct": 10,
+                  "odds": 10.0,
+                  "edge": 0.164,
+                  "note": "Sunderland win at 10.00 (~10% implied) vs model ~26%. If that edge holds, the price is bigger than the chance."
+                },
+                {
+                  "outcome": "draw",
+                  "label": "Draw",
+                  "model_pct": 26,
+                  "implied_pct": 17,
+                  "odds": 5.75,
+                  "edge": 0.092,
+                  "note": "Draw at 5.75 (~17% implied) but model ~26%. League draws land ~22\u201328% \u2014 this price may be long."
+                }
+              ],
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Sunderland win at 10.00 (~10% implied) vs model ~26%. If that edge holds, the price is bigger than the chance. Model 26% vs market ~10% \u2014 edge ~16%. Only tips when the odds look longer than the real chance (long draws / underdogs). Sunderland are priced as outsiders; model still gives them a realistic shot.",
+              "kind": "value",
+              "edge": 0.164,
+              "model_pct": 26,
+              "implied_pct": 10,
+              "stars": 0
+            }
+          ]
         },
         {
           "id": "401879218",
@@ -6258,7 +6390,7 @@
           ]
         }
       ],
-      "tipped_count": 7
+      "tipped_count": 8
     },
     {
       "name": "Scottish Premiership",
@@ -6300,21 +6432,52 @@
             "_missing": false
           },
           "consensus": {
-            "pick": null,
-            "pick_label": "price too short for a single (acca only territory)",
+            "pick": "away",
+            "pick_label": "Celtic win",
             "bot_count": 4,
             "avg_conf": 64.0,
-            "strength": "skip",
+            "strength": "strong",
             "odds_est": false,
-            "bots": [],
-            "odds": null,
-            "tippable": false
+            "bots": [
+              "FormFox",
+              "HomeStrong",
+              "AwayHunter",
+              "TrendSpotter"
+            ],
+            "odds": 1.36,
+            "tippable": true
           },
           "bet_builder": {
-            "legs": [],
-            "scoreline": null,
-            "safer_alternative": null,
-            "disclaimer": "No builder \u2014 match skipped as too tight for a tip."
+            "legs": [
+              {
+                "market": "Match result",
+                "selection": "Celtic to win",
+                "note": "Consensus 1X2"
+              },
+              {
+                "market": "Total goals",
+                "selection": "Under 2.5",
+                "note": "Form proxy"
+              },
+              {
+                "market": "Total corners",
+                "selection": "Over 9.5",
+                "note": "Proxy only \u2014 free feed has no corner averages yet"
+              },
+              {
+                "market": "Total cards",
+                "selection": "Under 4.5",
+                "note": "Lower card profile"
+              },
+              {
+                "market": "Scoreline",
+                "selection": "0-2",
+                "note": "Model scoreline"
+              }
+            ],
+            "scoreline": "0-2",
+            "safer": "Celtic win or draw (X2)",
+            "note": "Scoreline & totals aligned with GoalsGuru Over 2.5 when available. Corners/cards are proxies. Not betting advice."
           },
           "stats": {
             "home": {
@@ -6970,7 +7133,7 @@
             "is_derby": false,
             "card_flags": []
           },
-          "tippable": false,
+          "tippable": true,
           "value_flags": [
             {
               "outcome": "home",
@@ -6991,7 +7154,108 @@
               "note": "Draw at 5.25 (~18% implied) but model ~27%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
-          "tips": []
+          "tips": [
+            {
+              "bot": "FormFox",
+              "pick": "away",
+              "pick_label": "Celtic win",
+              "conf": 64,
+              "odds": 1.36,
+              "probs": {
+                "home": 0.284,
+                "draw": 0.251,
+                "away": 0.465
+              },
+              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Celtic win. Dundee last 5 overall: LWDWD (2-2-1 in that run). Celtic last 5 overall: LLWWW (3-0-2). Dundee season record is 5-2-8 (wins-draws-losses overall), 33% wins, 1.13 pts/game. Celtic season record is 11-1-3 (W-D-L overall), 73% wins, 2.27 pts/game. Recent form edges toward Celtic away from home (price about 1.36). H2H last 6 (mild factor only): LLLWLD from Dundee's view \u2014 form still leads. Confidence 64%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "HomeStrong",
+              "pick": "away",
+              "pick_label": "Celtic win",
+              "conf": 64,
+              "odds": 1.36,
+              "probs": {
+                "home": 0.272,
+                "draw": 0.275,
+                "away": 0.453
+              },
+              "reason": "HomeStrong only leans into home advantage when the numbers support it at Dundee. Selection: Celtic win. Dundee last 5 overall: LWDWD (2-2-1 in that run). Celtic last 5 overall: LLWWW (3-0-2). Dundee season record is 5-2-8 (wins-draws-losses overall), 33% wins, 1.13 pts/game. Celtic season record is 11-1-3 (W-D-L overall), 73% wins, 2.27 pts/game. Recent form edges toward Celtic away from home (price about 1.36). H2H last 6 (mild factor only): LLLWLD from Dundee's view \u2014 form still leads. Confidence 64%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "AwayHunter",
+              "pick": "away",
+              "pick_label": "Celtic win",
+              "conf": 66,
+              "odds": 1.36,
+              "probs": {
+                "home": 0.242,
+                "draw": 0.265,
+                "away": 0.493
+              },
+              "reason": "AwayHunter asks whether Celtic travel with enough away-form punch. Selection: Celtic win. Dundee last 5 overall: LWDWD (2-2-1 in that run). Celtic last 5 overall: LLWWW (3-0-2). Dundee season record is 5-2-8 (wins-draws-losses overall), 33% wins, 1.13 pts/game. Celtic season record is 11-1-3 (W-D-L overall), 73% wins, 2.27 pts/game. Recent form edges toward Celtic away from home (price about 1.36). H2H last 6 (mild factor only): LLLWLD from Dundee's view \u2014 form still leads. Confidence 66%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "TrendSpotter",
+              "pick": "away",
+              "pick_label": "Celtic win",
+              "conf": 62,
+              "odds": 1.36,
+              "probs": {
+                "home": 0.295,
+                "draw": 0.291,
+                "away": 0.414
+              },
+              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Celtic win. Dundee last 5 overall: LWDWD (2-2-1 in that run). Celtic last 5 overall: LLWWW (3-0-2). Dundee season record is 5-2-8 (wins-draws-losses overall), 33% wins, 1.13 pts/game. Celtic season record is 11-1-3 (W-D-L overall), 73% wins, 2.27 pts/game. Recent form edges toward Celtic away from home (price about 1.36). H2H last 6 (mild factor only): LLLWLD from Dundee's view \u2014 form still leads. Confidence 62%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "GoalsGuru",
+              "pick": "home",
+              "pick_label": "Dundee win @ 7.50 (value)",
+              "market": "1X2 value",
+              "selection": "Dundee win",
+              "conf": 84,
+              "odds": 7.5,
+              "probs": {
+                "home": 0.273,
+                "draw": 0.271,
+                "away": 0.456
+              },
+              "value_flags": [
+                {
+                  "outcome": "home",
+                  "label": "Dundee win",
+                  "model_pct": 27,
+                  "implied_pct": 13,
+                  "odds": 7.5,
+                  "edge": 0.147,
+                  "note": "Dundee win at 7.50 (~13% implied) vs model ~27%. If that edge holds, the price is bigger than the chance."
+                },
+                {
+                  "outcome": "draw",
+                  "label": "Draw",
+                  "model_pct": 27,
+                  "implied_pct": 18,
+                  "odds": 5.25,
+                  "edge": 0.091,
+                  "note": "Draw at 5.25 (~18% implied) but model ~27%. League draws land ~22\u201328% \u2014 this price may be long."
+                }
+              ],
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Dundee win at 7.50 (~13% implied) vs model ~27%. If that edge holds, the price is bigger than the chance. Model 27% vs market ~13% \u2014 edge ~15%. Only tips when the odds look longer than the real chance (long draws / underdogs). Dundee are not short; model still likes their chance more than the book.",
+              "kind": "value",
+              "edge": 0.147,
+              "model_pct": 27,
+              "implied_pct": 13,
+              "stars": 0
+            }
+          ]
         },
         {
           "id": "401878325",
@@ -9275,21 +9539,52 @@
             "_missing": false
           },
           "consensus": {
-            "pick": null,
-            "pick_label": "price too short for a single (acca only territory)",
+            "pick": "home",
+            "pick_label": "Rangers win",
             "bot_count": 4,
             "avg_conf": 65.8,
-            "strength": "skip",
+            "strength": "strong",
             "odds_est": false,
-            "bots": [],
-            "odds": null,
-            "tippable": false
+            "bots": [
+              "FormFox",
+              "HomeStrong",
+              "AwayHunter",
+              "TrendSpotter"
+            ],
+            "odds": 1.26,
+            "tippable": true
           },
           "bet_builder": {
-            "legs": [],
-            "scoreline": null,
-            "safer_alternative": null,
-            "disclaimer": "No builder \u2014 match skipped as too tight for a tip."
+            "legs": [
+              {
+                "market": "Match result",
+                "selection": "Rangers to win",
+                "note": "Consensus 1X2"
+              },
+              {
+                "market": "Total goals",
+                "selection": "Over 2.5",
+                "note": "Form proxy"
+              },
+              {
+                "market": "Total corners",
+                "selection": "Over 9.5",
+                "note": "Proxy only \u2014 free feed has no corner averages yet"
+              },
+              {
+                "market": "Total cards",
+                "selection": "Under 4.5",
+                "note": "Lower card profile"
+              },
+              {
+                "market": "Scoreline",
+                "selection": "2-1",
+                "note": "Model scoreline"
+              }
+            ],
+            "scoreline": "2-1",
+            "safer": "Rangers win or draw (1X)",
+            "note": "Scoreline & totals aligned with GoalsGuru Over 2.5 when available. Corners/cards are proxies. Not betting advice."
           },
           "stats": {
             "home": {
@@ -9950,7 +10245,7 @@
             "is_derby": false,
             "card_flags": []
           },
-          "tippable": false,
+          "tippable": true,
           "value_flags": [
             {
               "outcome": "away",
@@ -9971,7 +10266,108 @@
               "note": "Draw at 6.50 (~15% implied) but model ~22%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
-          "tips": []
+          "tips": [
+            {
+              "bot": "FormFox",
+              "pick": "home",
+              "pick_label": "Rangers win",
+              "conf": 67,
+              "odds": 1.26,
+              "probs": {
+                "home": 0.519,
+                "draw": 0.209,
+                "away": 0.272
+              },
+              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Rangers win. Rangers last 5 overall: WWWWW (5-0-0 in that run, unbeaten). Dundee United last 5 overall: WDDWL (2-2-1). Rangers season record is 11-3-1 (wins-draws-losses overall), 73% wins, 2.40 pts/game. Dundee United season record is 5-5-4 (W-D-L overall), 36% wins, 1.43 pts/game. Recent form edges toward Rangers in Scottish Premiership (price about 1.26). H2H last 6 (mild factor only): DWDDWW from Rangers's view \u2014 form still leads. Confidence 67%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "HomeStrong",
+              "pick": "home",
+              "pick_label": "Rangers win",
+              "conf": 68,
+              "odds": 1.26,
+              "probs": {
+                "home": 0.535,
+                "draw": 0.202,
+                "away": 0.263
+              },
+              "reason": "HomeStrong only leans into home advantage when the numbers support it at Rangers. Selection: Rangers win. Rangers last 5 overall: WWWWW (5-0-0 in that run, unbeaten). Dundee United last 5 overall: WDDWL (2-2-1). Rangers season record is 11-3-1 (wins-draws-losses overall), 73% wins, 2.40 pts/game. Dundee United season record is 5-5-4 (W-D-L overall), 36% wins, 1.43 pts/game. Recent form edges toward Rangers in Scottish Premiership (price about 1.26). H2H last 6 (mild factor only): DWDDWW from Rangers's view \u2014 form still leads. Confidence 68%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "AwayHunter",
+              "pick": "home",
+              "pick_label": "Rangers win",
+              "conf": 63,
+              "odds": 1.26,
+              "probs": {
+                "home": 0.448,
+                "draw": 0.236,
+                "away": 0.316
+              },
+              "reason": "AwayHunter asks whether Dundee United travel with enough away-form punch. Selection: Rangers win. Rangers last 5 overall: WWWWW (5-0-0 in that run, unbeaten). Dundee United last 5 overall: WDDWL (2-2-1). Rangers season record is 11-3-1 (wins-draws-losses overall), 73% wins, 2.40 pts/game. Dundee United season record is 5-5-4 (W-D-L overall), 36% wins, 1.43 pts/game. Recent form edges toward Rangers in Scottish Premiership (price about 1.26). H2H last 6 (mild factor only): DWDDWW from Rangers's view \u2014 form still leads. Confidence 63%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "TrendSpotter",
+              "pick": "home",
+              "pick_label": "Rangers win",
+              "conf": 65,
+              "odds": 1.26,
+              "probs": {
+                "home": 0.477,
+                "draw": 0.247,
+                "away": 0.276
+              },
+              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Rangers win. Rangers last 5 overall: WWWWW (5-0-0 in that run, unbeaten). Dundee United last 5 overall: WDDWL (2-2-1). Rangers season record is 11-3-1 (wins-draws-losses overall), 73% wins, 2.40 pts/game. Dundee United season record is 5-5-4 (W-D-L overall), 36% wins, 1.43 pts/game. Recent form edges toward Rangers in Scottish Premiership (price about 1.26). H2H last 6 (mild factor only): DWDDWW from Rangers's view \u2014 form still leads. Confidence 65%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "GoalsGuru",
+              "pick": "away",
+              "pick_label": "Dundee United win @ 9.00 (value)",
+              "market": "1X2 value",
+              "selection": "Dundee United win",
+              "conf": 86,
+              "odds": 9.0,
+              "probs": {
+                "home": 0.495,
+                "draw": 0.224,
+                "away": 0.282
+              },
+              "value_flags": [
+                {
+                  "outcome": "away",
+                  "label": "Dundee United win",
+                  "model_pct": 28,
+                  "implied_pct": 10,
+                  "odds": 9.0,
+                  "edge": 0.177,
+                  "note": "Dundee United win at 9.00 (~10% implied) vs model ~28%. If that edge holds, the price is bigger than the chance."
+                },
+                {
+                  "outcome": "draw",
+                  "label": "Draw",
+                  "model_pct": 22,
+                  "implied_pct": 15,
+                  "odds": 6.5,
+                  "edge": 0.078,
+                  "note": "Draw at 6.50 (~15% implied) but model ~22%. League draws land ~22\u201328% \u2014 this price may be long."
+                }
+              ],
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Dundee United win at 9.00 (~10% implied) vs model ~28%. If that edge holds, the price is bigger than the chance. Model 28% vs market ~10% \u2014 edge ~18%. Only tips when the odds look longer than the real chance (long draws / underdogs). Dundee United are priced as outsiders; model still gives them a realistic shot.",
+              "kind": "value",
+              "edge": 0.177,
+              "model_pct": 28,
+              "implied_pct": 10,
+              "stars": 0
+            }
+          ]
         },
         {
           "id": "401878321",
@@ -10748,7 +11144,7 @@
           ]
         }
       ],
-      "tipped_count": 4
+      "tipped_count": 6
     },
     {
       "name": "La Liga",
@@ -10790,21 +11186,52 @@
             "_missing": false
           },
           "consensus": {
-            "pick": null,
-            "pick_label": "price too short for a single (acca only territory)",
+            "pick": "away",
+            "pick_label": "Real Madrid win",
             "bot_count": 4,
             "avg_conf": 65.8,
-            "strength": "skip",
+            "strength": "strong",
             "odds_est": false,
-            "bots": [],
-            "odds": null,
-            "tippable": false
+            "bots": [
+              "FormFox",
+              "HomeStrong",
+              "AwayHunter",
+              "TrendSpotter"
+            ],
+            "odds": 1.43,
+            "tippable": true
           },
           "bet_builder": {
-            "legs": [],
-            "scoreline": null,
-            "safer_alternative": null,
-            "disclaimer": "No builder \u2014 match skipped as too tight for a tip."
+            "legs": [
+              {
+                "market": "Match result",
+                "selection": "Real Madrid to win",
+                "note": "Consensus 1X2"
+              },
+              {
+                "market": "Total goals",
+                "selection": "Over 2.5",
+                "note": "Form proxy"
+              },
+              {
+                "market": "Total corners",
+                "selection": "Over 9.5",
+                "note": "Proxy only \u2014 free feed has no corner averages yet"
+              },
+              {
+                "market": "Total cards",
+                "selection": "Under 4.5",
+                "note": "Lower card profile"
+              },
+              {
+                "market": "Scoreline",
+                "selection": "1-2",
+                "note": "Model scoreline"
+              }
+            ],
+            "scoreline": "1-2",
+            "safer": "Real Madrid win or draw (X2)",
+            "note": "Scoreline & totals aligned with GoalsGuru Over 2.5 when available. Corners/cards are proxies. Not betting advice."
           },
           "stats": {
             "home": {
@@ -11446,7 +11873,7 @@
             "is_derby": false,
             "card_flags": []
           },
-          "tippable": false,
+          "tippable": true,
           "value_flags": [
             {
               "outcome": "home",
@@ -11467,7 +11894,108 @@
               "note": "Draw at 5.50 (~17% implied) but model ~22%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
-          "tips": []
+          "tips": [
+            {
+              "bot": "FormFox",
+              "pick": "away",
+              "pick_label": "Real Madrid win",
+              "conf": 66,
+              "odds": 1.43,
+              "probs": {
+                "home": 0.28,
+                "draw": 0.209,
+                "away": 0.51
+              },
+              "reason": "FormFox starts from season quality and last-5 shape, not the market. Here that process lands on Real Madrid win. Real Sociedad last 5 overall: LWWWL (3-0-2 in that run). Real Madrid last 5 overall: WWWLW (4-0-1). Real Sociedad season record is 7-1-6 (wins-draws-losses overall), 50% wins, 1.57 pts/game. Real Madrid season record is 11-0-3 (W-D-L overall), 79% wins, 2.36 pts/game. Recent form edges toward Real Madrid away from home (price about 1.43). H2H last 5 (mild factor only): LLLLL from Real Sociedad's view \u2014 form still leads. Confidence 66%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "HomeStrong",
+              "pick": "away",
+              "pick_label": "Real Madrid win",
+              "conf": 66,
+              "odds": 1.43,
+              "probs": {
+                "home": 0.278,
+                "draw": 0.227,
+                "away": 0.495
+              },
+              "reason": "HomeStrong only leans into home advantage when the numbers support it at Real Sociedad. Selection: Real Madrid win. Real Sociedad last 5 overall: LWWWL (3-0-2 in that run). Real Madrid last 5 overall: WWWLW (4-0-1). Real Sociedad season record is 7-1-6 (wins-draws-losses overall), 50% wins, 1.57 pts/game. Real Madrid season record is 11-0-3 (W-D-L overall), 79% wins, 2.36 pts/game. Recent form edges toward Real Madrid away from home (price about 1.43). H2H last 5 (mild factor only): LLLLL from Real Sociedad's view \u2014 form still leads. Confidence 66%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "AwayHunter",
+              "pick": "away",
+              "pick_label": "Real Madrid win",
+              "conf": 67,
+              "odds": 1.43,
+              "probs": {
+                "home": 0.248,
+                "draw": 0.226,
+                "away": 0.526
+              },
+              "reason": "AwayHunter asks whether Real Madrid travel with enough away-form punch. Selection: Real Madrid win. Real Sociedad last 5 overall: LWWWL (3-0-2 in that run). Real Madrid last 5 overall: WWWLW (4-0-1). Real Sociedad season record is 7-1-6 (wins-draws-losses overall), 50% wins, 1.57 pts/game. Real Madrid season record is 11-0-3 (W-D-L overall), 79% wins, 2.36 pts/game. Recent form edges toward Real Madrid away from home (price about 1.43). H2H last 5 (mild factor only): LLLLL from Real Sociedad's view \u2014 form still leads. Confidence 67%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "TrendSpotter",
+              "pick": "away",
+              "pick_label": "Real Madrid win",
+              "conf": 64,
+              "odds": 1.43,
+              "probs": {
+                "home": 0.299,
+                "draw": 0.232,
+                "away": 0.468
+              },
+              "reason": "TrendSpotter weighs momentum and whether the price still has value. Selection: Real Madrid win. Real Sociedad last 5 overall: LWWWL (3-0-2 in that run). Real Madrid last 5 overall: WWWLW (4-0-1). Real Sociedad season record is 7-1-6 (wins-draws-losses overall), 50% wins, 1.57 pts/game. Real Madrid season record is 11-0-3 (W-D-L overall), 79% wins, 2.36 pts/game. Recent form edges toward Real Madrid away from home (price about 1.43). H2H last 5 (mild factor only): LLLLL from Real Sociedad's view \u2014 form still leads. Confidence 64%.",
+              "kind": "1x2",
+              "stars": 4
+            },
+            {
+              "bot": "GoalsGuru",
+              "pick": "home",
+              "pick_label": "Real Sociedad win @ 6.00 (value)",
+              "market": "1X2 value",
+              "selection": "Real Sociedad win",
+              "conf": 76,
+              "odds": 6.0,
+              "probs": {
+                "home": 0.276,
+                "draw": 0.224,
+                "away": 0.5
+              },
+              "value_flags": [
+                {
+                  "outcome": "home",
+                  "label": "Real Sociedad win",
+                  "model_pct": 28,
+                  "implied_pct": 16,
+                  "odds": 6.0,
+                  "edge": 0.117,
+                  "note": "Real Sociedad win at 6.00 (~16% implied) vs model ~28%. If that edge holds, the price is bigger than the chance."
+                },
+                {
+                  "outcome": "draw",
+                  "label": "Draw",
+                  "model_pct": 22,
+                  "implied_pct": 17,
+                  "odds": 5.5,
+                  "edge": 0.05,
+                  "note": "Draw at 5.50 (~17% implied) but model ~22%. League draws land ~22\u201328% \u2014 this price may be long."
+                }
+              ],
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Real Sociedad win at 6.00 (~16% implied) vs model ~28%. If that edge holds, the price is bigger than the chance. Model 28% vs market ~16% \u2014 edge ~12%. Only tips when the odds look longer than the real chance (long draws / underdogs). Real Sociedad are not short; model still likes their chance more than the book.",
+              "kind": "value",
+              "edge": 0.117,
+              "model_pct": 28,
+              "implied_pct": 16,
+              "stars": 0
+            }
+          ]
         },
         {
           "id": "401882700",
@@ -12324,20 +12852,20 @@
           ]
         }
       ],
-      "tipped_count": 1
+      "tipped_count": 2
     }
   ],
   "hot_picks": [
     {
       "league": "Scottish Premiership",
       "category": "uk",
-      "match": "Falkirk vs Motherwell",
+      "match": "Rangers vs Dundee United",
       "kickoff": "19:45",
       "pick": "home",
-      "pick_label": "Falkirk win",
+      "pick_label": "Rangers win",
       "bot_count": 4,
-      "avg_conf": 65.2,
-      "odds": 2.55,
+      "avg_conf": 65.8,
+      "odds": 1.26,
       "strength": "strong",
       "scoreline": "2-1"
     }
@@ -12346,13 +12874,13 @@
     {
       "league": "Scottish Premiership",
       "category": "uk",
-      "match": "Falkirk vs Motherwell",
+      "match": "Rangers vs Dundee United",
       "kickoff": "19:45",
       "pick": "home",
-      "pick_label": "Falkirk win",
+      "pick_label": "Rangers win",
       "bot_count": 4,
-      "avg_conf": 65.2,
-      "odds": 2.55,
+      "avg_conf": 65.8,
+      "odds": 1.26,
       "strength": "strong",
       "scoreline": "2-1",
       "stake_label": "\u00a31 win",
@@ -12364,26 +12892,26 @@
       "kind": "double",
       "legs": [
         {
-          "match": "Falkirk vs Motherwell",
+          "match": "Rangers vs Dundee United",
           "league": "Scottish Premiership",
           "kickoff": "19:45",
-          "pick_label": "Falkirk win",
-          "odds": 2.55,
-          "avg_conf": 65.2,
+          "pick_label": "Rangers win",
+          "odds": 1.26,
+          "avg_conf": 65.8,
           "bot_count": 4
         },
         {
-          "match": "Kilmarnock vs Hibernian",
-          "league": "Scottish Premiership",
-          "kickoff": "19:45",
-          "pick_label": "Draw",
-          "odds": 3.6,
-          "avg_conf": 64.8,
+          "match": "Real Sociedad vs Real Madrid",
+          "league": "La Liga",
+          "kickoff": "18:00",
+          "pick_label": "Real Madrid win",
+          "odds": 1.43,
+          "avg_conf": 65.8,
           "bot_count": 4
         }
       ],
-      "combined_odds": 9.18,
-      "avg_conf": 65.0,
+      "combined_odds": 1.8,
+      "avg_conf": 65.8,
       "bot_agree": 4
     }
   ],
@@ -12392,6 +12920,15 @@
       "kind": "treble",
       "legs": [
         {
+          "match": "Rangers vs Dundee United",
+          "league": "Scottish Premiership",
+          "kickoff": "19:45",
+          "pick_label": "Rangers win",
+          "odds": 1.26,
+          "avg_conf": 65.8,
+          "bot_count": 4
+        },
+        {
           "match": "Falkirk vs Motherwell",
           "league": "Scottish Premiership",
           "kickoff": "19:45",
@@ -12401,26 +12938,17 @@
           "bot_count": 4
         },
         {
-          "match": "Newcastle United vs Manchester United",
+          "match": "Liverpool vs Sunderland",
           "league": "Premier League",
-          "kickoff": "20:15",
-          "pick_label": "Newcastle United win",
-          "odds": 2.4,
-          "avg_conf": 64.5,
-          "bot_count": 4
-        },
-        {
-          "match": "St Johnstone vs St Mirren",
-          "league": "Scottish Premiership",
-          "kickoff": "19:45",
-          "pick_label": "St Johnstone win",
-          "odds": 1.91,
-          "avg_conf": 64.5,
+          "kickoff": "19:30",
+          "pick_label": "Liverpool win",
+          "odds": 1.3,
+          "avg_conf": 65.0,
           "bot_count": 4
         }
       ],
-      "combined_odds": 11.69,
-      "avg_conf": 64.7,
+      "combined_odds": 4.18,
+      "avg_conf": 65.3,
       "bot_agree": 4,
       "note": "Does not use both legs from today's double"
     }
@@ -12429,13 +12957,13 @@
     "single": {
       "league": "Scottish Premiership",
       "category": "uk",
-      "match": "Falkirk vs Motherwell",
+      "match": "Rangers vs Dundee United",
       "kickoff": "19:45",
       "pick": "home",
-      "pick_label": "Falkirk win",
+      "pick_label": "Rangers win",
       "bot_count": 4,
-      "avg_conf": 65.2,
-      "odds": 2.55,
+      "avg_conf": 65.8,
+      "odds": 1.26,
       "strength": "strong",
       "scoreline": "2-1",
       "stake_label": "\u00a31 win",
@@ -12445,32 +12973,41 @@
       "kind": "double",
       "legs": [
         {
-          "match": "Falkirk vs Motherwell",
+          "match": "Rangers vs Dundee United",
           "league": "Scottish Premiership",
           "kickoff": "19:45",
-          "pick_label": "Falkirk win",
-          "odds": 2.55,
-          "avg_conf": 65.2,
+          "pick_label": "Rangers win",
+          "odds": 1.26,
+          "avg_conf": 65.8,
           "bot_count": 4
         },
         {
-          "match": "Kilmarnock vs Hibernian",
-          "league": "Scottish Premiership",
-          "kickoff": "19:45",
-          "pick_label": "Draw",
-          "odds": 3.6,
-          "avg_conf": 64.8,
+          "match": "Real Sociedad vs Real Madrid",
+          "league": "La Liga",
+          "kickoff": "18:00",
+          "pick_label": "Real Madrid win",
+          "odds": 1.43,
+          "avg_conf": 65.8,
           "bot_count": 4
         }
       ],
-      "combined_odds": 9.18,
-      "avg_conf": 65.0,
+      "combined_odds": 1.8,
+      "avg_conf": 65.8,
       "bot_agree": 4
     },
     "treble": {
       "kind": "treble",
       "legs": [
         {
+          "match": "Rangers vs Dundee United",
+          "league": "Scottish Premiership",
+          "kickoff": "19:45",
+          "pick_label": "Rangers win",
+          "odds": 1.26,
+          "avg_conf": 65.8,
+          "bot_count": 4
+        },
+        {
           "match": "Falkirk vs Motherwell",
           "league": "Scottish Premiership",
           "kickoff": "19:45",
@@ -12480,26 +13017,17 @@
           "bot_count": 4
         },
         {
-          "match": "Newcastle United vs Manchester United",
+          "match": "Liverpool vs Sunderland",
           "league": "Premier League",
-          "kickoff": "20:15",
-          "pick_label": "Newcastle United win",
-          "odds": 2.4,
-          "avg_conf": 64.5,
-          "bot_count": 4
-        },
-        {
-          "match": "St Johnstone vs St Mirren",
-          "league": "Scottish Premiership",
-          "kickoff": "19:45",
-          "pick_label": "St Johnstone win",
-          "odds": 1.91,
-          "avg_conf": 64.5,
+          "kickoff": "19:30",
+          "pick_label": "Liverpool win",
+          "odds": 1.3,
+          "avg_conf": 65.0,
           "bot_count": 4
         }
       ],
-      "combined_odds": 11.69,
-      "avg_conf": 64.7,
+      "combined_odds": 4.18,
+      "avg_conf": 65.3,
       "bot_agree": 4,
       "note": "Does not use both legs from today's double"
     }
