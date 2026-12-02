@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-02T13:25:21.121291+00:00",
+  "generated_at": "2026-12-02T15:18:15.852778+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -39,9 +39,10 @@
           },
           "odds": {
             "home": null,
-            "draw": 390.0,
+            "draw": 4.9,
             "away": null,
-            "raw": "NCO -230"
+            "raw": "NCO -230",
+            "source": "espn"
           },
           "name": "Guiseley vs Notts County"
         }
@@ -81,12 +82,7 @@
             "score": "0",
             "winner": false
           },
-          "odds": {
-            "home": null,
-            "draw": null,
-            "away": null,
-            "raw": ""
-          },
+          "odds": null,
           "name": "Hibernian vs Rangers"
         }
       ]
@@ -127,9 +123,10 @@
           },
           "odds": {
             "home": null,
-            "draw": 350.0,
+            "draw": 4.5,
             "away": null,
-            "raw": "SEV -230"
+            "raw": "SEV -230",
+            "source": "espn"
           },
           "name": "Sevilla vs M\u00e1laga"
         }
@@ -171,9 +168,10 @@
           },
           "odds": {
             "home": null,
-            "draw": 245.0,
+            "draw": 3.45,
             "away": null,
-            "raw": "BUR -125"
+            "raw": "BUR -125",
+            "source": "espn"
           },
           "name": "Burgos vs C\u00e1diz"
         },
@@ -246,9 +244,10 @@
           },
           "odds": {
             "home": null,
-            "draw": 230.0,
+            "draw": 3.3,
             "away": null,
-            "raw": "VEN +120"
+            "raw": "VEN +120",
+            "source": "espn"
           },
           "name": "Venezia vs Sassuolo"
         },
@@ -282,9 +281,10 @@
           },
           "odds": {
             "home": null,
-            "draw": 280.0,
+            "draw": 3.8,
             "away": null,
-            "raw": "FIO -160"
+            "raw": "FIO -160",
+            "source": "espn"
           },
           "name": "Fiorentina vs Cagliari"
         }
@@ -326,9 +326,10 @@
           },
           "odds": {
             "home": null,
-            "draw": 240.0,
+            "draw": 3.4,
             "away": null,
-            "raw": "REIM +120"
+            "raw": "REIM +120",
+            "source": "espn"
           },
           "name": "Rodez Aveyron vs Stade de Reims"
         }
@@ -370,9 +371,10 @@
           },
           "odds": {
             "home": null,
-            "draw": 230.0,
+            "draw": 3.3,
             "away": null,
-            "raw": "ALV -110"
+            "raw": "ALV -110",
+            "source": "espn"
           },
           "name": "Alverca vs Moreirense"
         }
@@ -453,9 +455,10 @@
           },
           "odds": {
             "home": null,
-            "draw": 215.0,
+            "draw": 3.15,
             "away": null,
-            "raw": "ATRO +110"
+            "raw": "ATRO +110",
+            "source": "espn"
           },
           "name": "Panetolikos vs Atromitos"
         }
@@ -497,9 +500,10 @@
           },
           "odds": {
             "home": null,
-            "draw": 370.0,
+            "draw": 4.7,
             "away": null,
-            "raw": "VIB -220"
+            "raw": "VIB -220",
+            "source": "espn"
           },
           "name": "Viborg FF vs S\u00f8nderjyske Fodbold"
         }
