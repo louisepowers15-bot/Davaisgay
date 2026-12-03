@@ -1,8 +1,83 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T21:06:25.913205+00:00",
+  "generated_at": "2026-12-03T21:58:31.479526+00:00",
   "source": "espn_scoreboard",
-  "leagues": [],
-  "matches": [],
-  "match_count": 0
+  "leagues": [
+    {
+      "name": "Premier League",
+      "code": "eng.1",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401878749",
+          "league": "Premier League",
+          "league_code": "eng.1",
+          "region": "UK",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-03T20:00Z",
+          "home": {
+            "name": "Tottenham Hotspur",
+            "id": "367",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Fulham",
+            "id": "370",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 1,
+          "outcome": "draw",
+          "name": "Tottenham Hotspur vs Fulham",
+          "ft": "1-1",
+          "yellow_home": 1,
+          "yellow_away": 2,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 15,
+          "fouls_away": 8,
+          "corners_home": 5,
+          "corners_away": 1
+        }
+      ]
+    }
+  ],
+  "matches": [
+    {
+      "id": "401878749",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "region": "UK",
+      "kickoff": "20:00",
+      "kickoff_iso": "2026-12-03T20:00Z",
+      "home": {
+        "name": "Tottenham Hotspur",
+        "id": "367",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Fulham",
+        "id": "370",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 1,
+      "outcome": "draw",
+      "name": "Tottenham Hotspur vs Fulham",
+      "ft": "1-1",
+      "yellow_home": 1,
+      "yellow_away": 2,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 15,
+      "fouls_away": 8,
+      "corners_home": 5,
+      "corners_away": 1
+    }
+  ],
+  "match_count": 1
 }

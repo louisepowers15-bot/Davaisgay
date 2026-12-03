@@ -1,79 +1,91 @@
 {
-  "updated_at": "2026-12-03T21:06:27.466402+00:00",
-  "last_settled": "2026-12-02",
+  "updated_at": "2026-12-03T21:58:32.639763+00:00",
+  "last_settled": "2026-12-03",
   "stake_unit": 1.0,
   "bots": {
     "FormFox": {
-      "tips": 192,
+      "tips": 193,
       "wins": 87,
-      "stake": 192.0,
+      "stake": 193.0,
       "returns": 240.51999999999998,
-      "odds_sum": 558.38,
-      "win_pct": 45.3,
-      "roi": 25.3,
-      "avg_odds": 2.91,
-      "pnl": 48.52
+      "odds_sum": 560.15,
+      "win_pct": 45.1,
+      "roi": 24.6,
+      "avg_odds": 2.9,
+      "pnl": 47.52
     },
     "HomeStrong": {
-      "tips": 192,
+      "tips": 193,
       "wins": 94,
-      "stake": 192.0,
+      "stake": 193.0,
       "returns": 249.32000000000002,
-      "odds_sum": 523.9300000000001,
-      "win_pct": 49.0,
-      "roi": 29.9,
-      "avg_odds": 2.73,
-      "pnl": 57.32
+      "odds_sum": 525.7,
+      "win_pct": 48.7,
+      "roi": 29.2,
+      "avg_odds": 2.72,
+      "pnl": 56.32
     },
     "AwayHunter": {
-      "tips": 192,
+      "tips": 193,
       "wins": 82,
-      "stake": 192.0,
+      "stake": 193.0,
       "returns": 231.72,
-      "odds_sum": 564.9300000000002,
-      "win_pct": 42.7,
-      "roi": 20.7,
+      "odds_sum": 566.7000000000002,
+      "win_pct": 42.5,
+      "roi": 20.1,
       "avg_odds": 2.94,
-      "pnl": 39.72
+      "pnl": 38.72
     },
     "TrendSpotter": {
-      "tips": 146,
+      "tips": 147,
       "wins": 65,
-      "stake": 146.0,
+      "stake": 147.0,
       "returns": 179.92,
-      "odds_sum": 424.5800000000001,
-      "win_pct": 44.5,
-      "roi": 23.2,
-      "avg_odds": 2.91,
-      "pnl": 33.92
+      "odds_sum": 426.3500000000001,
+      "win_pct": 44.2,
+      "roi": 22.4,
+      "avg_odds": 2.9,
+      "pnl": 32.92
     },
     "GoalsGuru": {
-      "tips": 12,
+      "tips": 13,
       "wins": 1,
-      "stake": 12.0,
+      "stake": 13.0,
       "returns": 3.6,
-      "odds_sum": 66.0,
-      "win_pct": 8.3,
-      "roi": -70.0,
-      "avg_odds": 5.5,
-      "pnl": -8.4
+      "odds_sum": 70.6,
+      "win_pct": 7.7,
+      "roi": -72.3,
+      "avg_odds": 5.43,
+      "pnl": -9.4
     }
   },
   "consensus": {
-    "tips": 192,
+    "tips": 193,
     "wins": 73,
-    "stake": 192.0,
+    "stake": 193.0,
     "returns": 204.72,
     "odds_sum": 0.0,
-    "win_pct": 38.0,
-    "roi": 6.6,
+    "win_pct": 37.8,
+    "roi": 6.1,
     "avg_odds": 0.0,
-    "pnl": 12.72
+    "pnl": 11.72
   },
   "best_roi": "HomeStrong",
   "best_strike": "HomeStrong",
   "history": {
     "FormFox": [
+      {
+        "date": "2026-12-03",
+        "match": "Tottenham Hotspur vs Fulham",
+        "league": "Premier League",
+        "pick": "Tottenham Hotspur win",
+        "odds": 1.77,
+        "conf": 66,
+        "outcome": "draw",
+        "ft": "1-1",
+        "won": false,
+        "pnl": -1.0
+      },
       {
         "date": "2026-12-02",
         "match": "Barcelona vs Atl\u00e9tico Madrid",
@@ -541,21 +553,21 @@
         "ft": "2-2",
         "won": false,
         "pnl": -1.0
-      },
-      {
-        "date": "2026-12-01",
-        "match": "Leyton Orient vs Peterborough United",
-        "league": "League One",
-        "pick": "Leyton Orient win",
-        "odds": 2.5,
-        "conf": 66,
-        "outcome": "home",
-        "ft": "2-1",
-        "won": true,
-        "pnl": 1.5
       }
     ],
     "HomeStrong": [
+      {
+        "date": "2026-12-03",
+        "match": "Tottenham Hotspur vs Fulham",
+        "league": "Premier League",
+        "pick": "Tottenham Hotspur win",
+        "odds": 1.77,
+        "conf": 67,
+        "outcome": "draw",
+        "ft": "1-1",
+        "won": false,
+        "pnl": -1.0
+      },
       {
         "date": "2026-12-02",
         "match": "Barcelona vs Atl\u00e9tico Madrid",
@@ -1023,21 +1035,21 @@
         "ft": "2-2",
         "won": false,
         "pnl": -1.0
-      },
-      {
-        "date": "2026-12-01",
-        "match": "Leyton Orient vs Peterborough United",
-        "league": "League One",
-        "pick": "Leyton Orient win",
-        "odds": 2.5,
-        "conf": 67,
-        "outcome": "home",
-        "ft": "2-1",
-        "won": true,
-        "pnl": 1.5
       }
     ],
     "AwayHunter": [
+      {
+        "date": "2026-12-03",
+        "match": "Tottenham Hotspur vs Fulham",
+        "league": "Premier League",
+        "pick": "Tottenham Hotspur win",
+        "odds": 1.77,
+        "conf": 63,
+        "outcome": "draw",
+        "ft": "1-1",
+        "won": false,
+        "pnl": -1.0
+      },
       {
         "date": "2026-12-02",
         "match": "Barcelona vs Atl\u00e9tico Madrid",
@@ -1505,21 +1517,21 @@
         "ft": "2-2",
         "won": false,
         "pnl": -1.0
-      },
-      {
-        "date": "2026-12-01",
-        "match": "Leyton Orient vs Peterborough United",
-        "league": "League One",
-        "pick": "Leyton Orient win",
-        "odds": 2.5,
-        "conf": 62,
-        "outcome": "home",
-        "ft": "2-1",
-        "won": true,
-        "pnl": 1.5
       }
     ],
     "TrendSpotter": [
+      {
+        "date": "2026-12-03",
+        "match": "Tottenham Hotspur vs Fulham",
+        "league": "Premier League",
+        "pick": "Tottenham Hotspur win",
+        "odds": 1.77,
+        "conf": 64,
+        "outcome": "draw",
+        "ft": "1-1",
+        "won": false,
+        "pnl": -1.0
+      },
       {
         "date": "2026-12-02",
         "match": "Barcelona vs Atl\u00e9tico Madrid",
@@ -1987,21 +1999,21 @@
         "ft": "2-2",
         "won": false,
         "pnl": -1.0
-      },
-      {
-        "date": "2026-12-01",
-        "match": "Leyton Orient vs Peterborough United",
-        "league": "League One",
-        "pick": "Leyton Orient win",
-        "odds": 2.5,
-        "conf": 65,
-        "outcome": "home",
-        "ft": "2-1",
-        "won": true,
-        "pnl": 1.5
       }
     ],
     "GoalsGuru": [
+      {
+        "date": "2026-12-03",
+        "match": "Tottenham Hotspur vs Fulham",
+        "league": "Premier League",
+        "pick": "Fulham win @ 4.60 (value)",
+        "odds": 4.6,
+        "conf": 65,
+        "outcome": "draw",
+        "ft": "1-1",
+        "won": false,
+        "pnl": -1.0
+      },
       {
         "date": "2026-12-02",
         "match": "Barcelona vs Atl\u00e9tico Madrid",
