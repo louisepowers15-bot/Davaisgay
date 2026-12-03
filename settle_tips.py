@@ -80,6 +80,9 @@ def find_result(match: dict, idx: dict):
 
 def settle_day(d: date) -> dict | None:
     tips = load_json(ROOT / f"tips-{d.isoformat()}.json")
+    if tips and (tips.get("weekly_provisional") or (tips.get("meta") or {}).get("weekly_provisional") or (tips.get("meta") or {}).get("source") == "weekly"):
+        print(f"SKIP settle {d}: weekly provisional — leaderboard only uses day-of tips")
+        return None
     results = load_json(ROOT / f"results-{d.isoformat()}.json")
     if not tips or not results:
         print(f"Missing tips or results for {d}")

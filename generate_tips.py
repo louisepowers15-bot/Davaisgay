@@ -1216,6 +1216,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--date", default="today")
     ap.add_argument("--force", action="store_true")
+    ap.add_argument("--weekly", action="store_true", help="Weekly provisional tips (not settled to leaderboard)")
     args = ap.parse_args()
     d = parse_date(args.date)
     out = ROOT / f"tips-{d.isoformat()}.json"
@@ -1242,6 +1243,11 @@ def main():
     else:
         fixtures = json.loads(fx_path.read_text(encoding="utf-8"))
         tips = build_tips(d, fixtures)
+    if getattr(args, "weekly", False):
+        tips["weekly_provisional"] = True
+        tips.setdefault("meta", {})["weekly_provisional"] = True
+        tips["meta"]["source"] = "weekly"
+        print("Marked weekly_provisional — will not settle to leaderboard")
         tips["published"] = True
 
     out.write_text(json.dumps(tips, indent=2), encoding="utf-8")
