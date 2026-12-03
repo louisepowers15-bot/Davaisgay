@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-02T15:37:39.318490+00:00",
+  "generated_at": "2026-12-03T08:50:44.937973+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -78,7 +78,7 @@
             "home": null,
             "draw": 3.35,
             "away": null,
-            "raw": "MTY +130",
+            "raw": "MTY +155",
             "source": "espn"
           },
           "name": "Monterrey vs Guadalajara"
@@ -146,7 +146,7 @@
             "home": null,
             "draw": 4.1,
             "away": null,
-            "raw": "GET -170",
+            "raw": "GET -175",
             "source": "espn"
           },
           "name": "Real \u00c1vila vs Getafe"
@@ -218,7 +218,7 @@
           },
           "odds": {
             "home": null,
-            "draw": 3.95,
+            "draw": 3.75,
             "away": null,
             "raw": "MCF -105",
             "source": "espn"
@@ -255,9 +255,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 4.4,
+            "draw": 4.0,
             "away": null,
-            "raw": "VAL -150",
+            "raw": "VAL -125",
             "source": "espn"
           },
           "name": "Real Jaen CF vs Valencia"
@@ -329,7 +329,7 @@
           },
           "odds": {
             "home": null,
-            "draw": 5.25,
+            "draw": 5.75,
             "away": null,
             "raw": "JUV -330",
             "source": "espn"
@@ -395,7 +395,13 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": null,
+            "draw": 4.3,
+            "away": null,
+            "raw": "UTR -170",
+            "source": "espn"
+          },
           "name": "FC Emmen vs FC Utrecht"
         },
         {
@@ -426,7 +432,13 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": null,
+            "draw": 4.8,
+            "away": null,
+            "raw": "RJC -245",
+            "source": "espn"
+          },
           "name": "Roda JC Kerkrade vs RKAV Volendam"
         },
         {
@@ -457,7 +469,13 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": null,
+            "draw": 10.5,
+            "away": null,
+            "raw": "AJA -1400",
+            "source": "espn"
+          },
           "name": "Ajax Amsterdam vs FC Den Bosch"
         },
         {
@@ -492,7 +510,7 @@
             "home": null,
             "draw": 3.95,
             "away": null,
-            "raw": "SHA -120",
+            "raw": "SHA -110",
             "source": "espn"
           },
           "name": "Al Shabab vs Al Ettifaq"
@@ -527,9 +545,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 3.8,
+            "draw": 3.75,
             "away": null,
-            "raw": "TAA -130",
+            "raw": "TAA -125",
             "source": "espn"
           },
           "name": "Al Taawoun vs Abha"
@@ -595,9 +613,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 3.6,
+            "draw": 3.9,
             "away": null,
-            "raw": "ADL -110",
+            "raw": "ADL -115",
             "source": "espn"
           },
           "name": "Adelaide United FC vs BG Pathum United"
@@ -632,9 +650,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 12.0,
+            "draw": 14.0,
             "away": null,
-            "raw": "LCS -5000",
+            "raw": "LCS -3000",
             "source": "espn"
           },
           "name": "Lion City Sailors FC vs Tai Po FC"
@@ -669,9 +687,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 11.0,
+            "draw": 10.0,
             "away": null,
-            "raw": "ZEL -1600",
+            "raw": "ZEL -1100",
             "source": "espn"
           },
           "name": "Machida Zelvia vs Tampines Rovers FC"
@@ -706,9 +724,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 4.4,
+            "draw": 4.2,
             "away": null,
-            "raw": "SFC -215",
+            "raw": "SFC -170",
             "source": "espn"
           },
           "name": "Shanghai Shenhua FC vs PKR Svay Rieng"
@@ -743,9 +761,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 3.85,
+            "draw": 3.7,
             "away": null,
-            "raw": "KIT +120",
+            "raw": "KIT +105",
             "source": "espn"
           },
           "name": "Kitchee SC vs Kuching City"
@@ -780,7 +798,7 @@
           },
           "odds": {
             "home": null,
-            "draw": 3.85,
+            "draw": 4.0,
             "away": null,
             "raw": "GAN -165",
             "source": "espn"
@@ -1001,7 +1019,13 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": null,
+            "draw": 3.35,
+            "away": null,
+            "raw": "COQ +150",
+            "source": "espn"
+          },
           "name": "Coquimbo Unido vs Universidad de Chile"
         },
         {
@@ -1034,9 +1058,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 3.05,
+            "draw": 2.85,
             "away": null,
-            "raw": "PEN +125",
+            "raw": "PEN +130",
             "source": "espn"
           },
           "name": "Liverpool vs Pe\u00f1arol"
@@ -1071,7 +1095,7 @@
           },
           "odds": {
             "home": null,
-            "draw": 3.85,
+            "draw": 3.8,
             "away": null,
             "raw": "CPT -150",
             "source": "espn"
@@ -1106,7 +1130,13 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": null,
+            "draw": 4.5,
+            "away": null,
+            "raw": "BULO -150",
+            "source": "espn"
+          },
           "name": "San Antonio Bulo Bulo vs GV San Jos\u00e9"
         },
         {
@@ -1137,7 +1167,13 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": null,
+            "draw": 4.8,
+            "away": null,
+            "raw": "AUR -275",
+            "source": "espn"
+          },
           "name": "Aurora vs Independiente Petrolero"
         },
         {
@@ -1154,7 +1190,7 @@
             "name": "CD Estrella Roja",
             "short": "EST",
             "id": "132449",
-            "record": "6-4-6",
+            "record": "",
             "form": "LWWLW",
             "score": "0",
             "winner": false
@@ -1163,7 +1199,7 @@
             "name": "Real Espa\u00f1a",
             "short": "ESP",
             "id": "7245",
-            "record": "8-5-3",
+            "record": "",
             "form": "LLDDW",
             "score": "0",
             "winner": false
@@ -1201,9 +1237,9 @@
           },
           "odds": {
             "home": null,
-            "draw": 3.35,
+            "draw": 3.5,
             "away": null,
-            "raw": "DSP -135",
+            "raw": "DSP -155",
             "source": "espn"
           },
           "name": "Deportivo San Pedro vs Deportivo Mixco"

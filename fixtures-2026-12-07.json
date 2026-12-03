@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-02T15:38:37.039381+00:00",
+  "generated_at": "2026-12-03T08:52:13.457722+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -68,8 +68,8 @@
             "name": "Hibernian",
             "short": "HIBS",
             "id": "258",
-            "record": "4-2-9",
-            "form": "LWLWW",
+            "record": "5-2-9",
+            "form": "DLWLW",
             "score": "0",
             "winner": false
           },
@@ -77,14 +77,16 @@
             "name": "Rangers",
             "short": "RAN",
             "id": "257",
-            "record": "11-3-1",
+            "record": "12-3-1",
             "form": "DWWWW",
             "score": "0",
             "winner": false
           },
           "odds": {
-            "home": 4.6,
-            "away": 1.53,
+            "home": 4.5,
+            "draw": 3.9,
+            "away": 1.67,
+            "raw": "RAN -150",
             "source": "espn-summary"
           },
           "name": "Hibernian vs Rangers"
@@ -166,7 +168,7 @@
             "short": "CAD",
             "id": "3842",
             "record": "3-5-8",
-            "form": "LWDLL",
+            "form": "DLWDL",
             "score": "0",
             "winner": false
           },
@@ -458,9 +460,9 @@
             "winner": false
           },
           "odds": {
-            "home": 3.45,
-            "draw": 3.15,
-            "away": 2.1,
+            "home": 3.3,
+            "draw": 3.2,
+            "away": 2.15,
             "raw": "ATRO +110",
             "source": "espn-summary"
           },

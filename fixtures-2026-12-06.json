@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-02T15:38:26.963408+00:00",
+  "generated_at": "2026-12-03T08:51:58.977727+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -23,8 +23,8 @@
             "name": "Everton",
             "short": "EVE",
             "id": "368",
-            "record": "4-5-3",
-            "form": "DLWWW",
+            "record": "4-5-4",
+            "form": "LDLWW",
             "score": "0",
             "winner": false
           },
@@ -60,8 +60,8 @@
             "name": "Newcastle United",
             "short": "NEW",
             "id": "361",
-            "record": "4-4-4",
-            "form": "WDDLL",
+            "record": "5-4-4",
+            "form": "WWDDL",
             "score": "0",
             "winner": false
           },
@@ -69,16 +69,16 @@
             "name": "Sunderland",
             "short": "SUN",
             "id": "366",
-            "record": "2-3-7",
-            "form": "LDDWL",
+            "record": "2-3-8",
+            "form": "LLDDW",
             "score": "0",
             "winner": false
           },
           "odds": {
-            "home": 1.83,
-            "draw": 3.7,
-            "away": 4.1,
-            "raw": "NEW -120",
+            "home": 1.74,
+            "draw": 3.8,
+            "away": 4.6,
+            "raw": "NEW -135",
             "source": "espn-summary"
           },
           "name": "Newcastle United vs Sunderland"
@@ -106,16 +106,16 @@
             "name": "Arsenal",
             "short": "ARS",
             "id": "359",
-            "record": "9-2-1",
-            "form": "DDDWW",
+            "record": "9-3-1",
+            "form": "DDDDW",
             "score": "0",
             "winner": false
           },
           "odds": {
             "home": 3.55,
             "draw": 3.5,
-            "away": 2.0,
-            "raw": "ARS +100",
+            "away": 2.05,
+            "raw": "ARS +105",
             "source": "espn-summary"
           },
           "name": "Tottenham Hotspur vs Arsenal"
@@ -276,10 +276,10 @@
             "winner": false
           },
           "odds": {
-            "home": 3.5,
-            "draw": 3.8,
-            "away": 1.95,
-            "raw": "PLY -105",
+            "home": 3.75,
+            "draw": 3.9,
+            "away": 1.87,
+            "raw": "PLY -115",
             "source": "espn-summary"
           },
           "name": "Crewe Alexandra vs Plymouth Argyle"
@@ -314,9 +314,9 @@
           },
           "odds": {
             "home": 7.5,
-            "draw": 4.7,
-            "away": 1.41,
-            "raw": "BAR -245",
+            "draw": 4.8,
+            "away": 1.4,
+            "raw": "BAR -250",
             "source": "espn-summary"
           },
           "name": "Plymouth Parkway vs Barnet"
@@ -389,16 +389,16 @@
             "name": "Real Madrid",
             "short": "RMA",
             "id": "86",
-            "record": "11-0-3",
-            "form": "DWWWW",
+            "record": "12-0-3",
+            "form": "WLWWW",
             "score": "0",
             "winner": false
           },
           "odds": {
-            "home": 4.4,
-            "draw": 4.3,
-            "away": 1.67,
-            "raw": "RMA -150",
+            "home": 5.0,
+            "draw": 4.4,
+            "away": 1.59,
+            "raw": "RMA -170",
             "source": "espn-summary"
           },
           "name": "Athletic Club vs Real Madrid"
@@ -432,10 +432,10 @@
             "winner": false
           },
           "odds": {
-            "home": 2.5,
-            "draw": 2.95,
-            "away": 3.15,
-            "raw": "GET +150",
+            "home": 2.45,
+            "draw": 2.9,
+            "away": 3.25,
+            "raw": "GET +145",
             "source": "espn-summary"
           },
           "name": "Getafe vs Valencia"
@@ -454,8 +454,8 @@
             "name": "Atl\u00e9tico Madrid",
             "short": "ATM",
             "id": "1068",
-            "record": "11-1-2",
-            "form": "WWWLL",
+            "record": "11-1-3",
+            "form": "LWWWL",
             "score": "0",
             "winner": false
           },
@@ -471,7 +471,7 @@
           "odds": {
             "home": 1.62,
             "draw": 4.3,
-            "away": 4.8,
+            "away": 4.7,
             "raw": "ATM -160",
             "source": "espn-summary"
           },
@@ -509,7 +509,7 @@
             "short": "MLL",
             "id": "84",
             "record": "6-7-2",
-            "form": "DDWDW",
+            "form": "DDDWD",
             "score": "0",
             "winner": false
           },
@@ -531,7 +531,7 @@
             "short": "CAS",
             "id": "4438",
             "record": "10-4-1",
-            "form": "DWWDW",
+            "form": "DDWWD",
             "score": "0",
             "winner": false
           },
@@ -540,14 +540,14 @@
             "short": "ALM",
             "id": "6832",
             "record": "12-2-2",
-            "form": "DWWWD",
+            "form": "DWWWW",
             "score": "0",
             "winner": false
           },
           "odds": {
             "home": 1.71,
-            "draw": 3.7,
-            "away": 4.4,
+            "draw": 3.75,
+            "away": 4.3,
             "raw": "CAS -140",
             "source": "espn-summary"
           },
@@ -568,7 +568,7 @@
             "short": "CEU",
             "id": "5404",
             "record": "1-2-13",
-            "form": "LLLLL",
+            "form": "DLLLL",
             "score": "0",
             "winner": false
           },
@@ -605,7 +605,7 @@
             "short": "RSG",
             "id": "3788",
             "record": "7-2-7",
-            "form": "DLDLW",
+            "form": "DLLDL",
             "score": "0",
             "winner": false
           },
@@ -614,7 +614,7 @@
             "short": "GRA",
             "id": "3747",
             "record": "9-3-3",
-            "form": "WDWWW",
+            "form": "DWDWW",
             "score": "0",
             "winner": false
           },
@@ -651,7 +651,7 @@
             "short": "VLL",
             "id": "95",
             "record": "6-4-6",
-            "form": "WDLWW",
+            "form": "DWDLW",
             "score": "0",
             "winner": false
           },
@@ -843,7 +843,7 @@
             "short": "CRE",
             "id": "4050",
             "record": "5-3-6",
-            "form": "WLLWW",
+            "form": "WWLLW",
             "score": "0",
             "winner": false
           },
@@ -894,10 +894,10 @@
             "winner": false
           },
           "odds": {
-            "home": 1.77,
-            "draw": 3.55,
+            "home": 1.8,
+            "draw": 3.5,
             "away": 4.2,
-            "raw": "AVE -130",
+            "raw": "AVE -125",
             "source": "espn-summary"
           },
           "name": "US Avellino vs Sudtirol"
@@ -1008,7 +1008,7 @@
             "short": "DOR",
             "id": "124",
             "record": "7-3-1",
-            "form": "LDWWW",
+            "form": "DLDWW",
             "score": "0",
             "winner": false
           },
@@ -1402,15 +1402,15 @@
             "short": "TWE",
             "id": "152",
             "record": "9-3-2",
-            "form": "WLWDW",
+            "form": "LWLWD",
             "score": "0",
             "winner": false
           },
           "odds": {
-            "home": 5.25,
-            "draw": 4.5,
-            "away": 1.5,
-            "raw": "TWE -200",
+            "home": 5.0,
+            "draw": 4.4,
+            "away": 1.51,
+            "raw": "TWE -195",
             "source": "espn-summary"
           },
           "name": "Go Ahead Eagles vs FC Twente"
@@ -1600,10 +1600,10 @@
             "winner": false
           },
           "odds": {
-            "home": 1.95,
+            "home": 2.0,
             "draw": 3.1,
-            "away": 4.0,
-            "raw": "FCF -105",
+            "away": 3.9,
+            "raw": "FCF +100",
             "source": "espn-summary"
           },
           "name": "FC Famalicao vs Acad\u00e9mico de Viseu"
@@ -1713,10 +1713,10 @@
             "winner": false
           },
           "odds": {
-            "home": 1.42,
-            "draw": 4.3,
-            "away": 7.0,
-            "raw": "GEN -240",
+            "home": 1.43,
+            "draw": 4.2,
+            "away": 6.5,
+            "raw": "GEN -230",
             "source": "espn-summary"
           },
           "name": "Genclerbirligi vs Eyupspor"
@@ -2062,10 +2062,10 @@
             "winner": false
           },
           "odds": {
-            "home": 1.18,
+            "home": 1.17,
             "draw": 7.0,
             "away": 11.0,
-            "raw": "PAOK -550",
+            "raw": "PAOK -575",
             "source": "espn-summary"
           },
           "name": "PAOK vs Volos NFC"
@@ -2405,10 +2405,10 @@
             "winner": false
           },
           "odds": {
-            "home": 2.55,
-            "draw": 3.3,
-            "away": 2.6,
-            "raw": "HAM +155",
+            "home": 2.45,
+            "draw": 3.25,
+            "away": 2.75,
+            "raw": "HAM +145",
             "source": "espn-summary"
           },
           "name": "Hamarkameratene vs Sandefjord"
