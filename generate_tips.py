@@ -687,15 +687,15 @@ def reason_for(bot: str, match: dict, factors: dict, pick: str, conf: int, dec_o
         sentences.append(
             f"Recent form edges toward {home}"
             + (f" in {league}" if league else "")
-            + f" (price about {dec_odds['home']:.2f})."
+            + f" (price about {(dec_odds.get('home') or 0):.2f})."
         )
     elif pick == "away":
         sentences.append(
-            f"Recent form edges toward {away} away from home (price about {dec_odds['away']:.2f})."
+            f"Recent form edges toward {away} away from home (price about {(dec_odds.get('away') or 0):.2f})."
         )
     else:
         sentences.append(
-            f"Last-5 form is close (gap {gap:+.2f}), so the draw at about {dec_odds['draw']:.2f} is preferred over forcing a side."
+            f"Last-5 form is close (gap {gap:+.2f}), so the draw at about {(dec_odds.get('draw') or 0):.2f} is preferred over forcing a side."
         )
 
     h2h = factors.get("h2h") or {}
