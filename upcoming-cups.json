@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03T08:53:34.277045+00:00",
-  "from": "2026-12-03",
-  "to": "2026-12-23",
+  "generated_at": "2026-12-04T10:53:37.795567+00:00",
+  "from": "2026-12-04",
+  "to": "2026-12-24",
   "competitions": {
     "FA Cup": {
       "code": "eng.fa",
@@ -804,123 +804,8 @@
       "name": "Copa del Rey",
       "region": "Europe",
       "group": "Europe",
-      "matches": [
-        {
-          "id": "401936409",
-          "date": "2026-12-03",
-          "kickoff": "18:00",
-          "kickoff_iso": "2026-12-03T18:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Atl\u00e9tico Paso"
-          },
-          "away": {
-            "name": "Sevilla"
-          },
-          "name": "Atl\u00e9tico Paso vs Sevilla",
-          "venue": "Campo Municipal de El Paso",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401936420",
-          "date": "2026-12-03",
-          "kickoff": "18:00",
-          "kickoff_iso": "2026-12-03T18:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Real \u00c1vila"
-          },
-          "away": {
-            "name": "Getafe"
-          },
-          "name": "Real \u00c1vila vs Getafe",
-          "venue": "Municipal Adolfo Su\u00e1rez",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401936418",
-          "date": "2026-12-03",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-03T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Amorebieta"
-          },
-          "away": {
-            "name": "Osasuna"
-          },
-          "name": "Amorebieta vs Osasuna",
-          "venue": "Urritxe",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401936407",
-          "date": "2026-12-03",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-03T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Coria"
-          },
-          "away": {
-            "name": "M\u00e1laga"
-          },
-          "name": "Coria vs M\u00e1laga",
-          "venue": "Estadio La Isla",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401936410",
-          "date": "2026-12-03",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-03T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Real Jaen CF"
-          },
-          "away": {
-            "name": "Valencia"
-          },
-          "name": "Real Jaen CF vs Valencia",
-          "venue": "Nuevo Estadio Municipal de La Victoria",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401936419",
-          "date": "2026-12-03",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-03T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Real Zaragoza"
-          },
-          "away": {
-            "name": "Burgos"
-          },
-          "name": "Real Zaragoza vs Burgos",
-          "venue": "Ibercaja Estadio",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        }
-      ],
-      "count": 6
+      "matches": [],
+      "count": 0
     },
     "Coppa Italia": {
       "code": "ita.coppa_italia",
@@ -928,25 +813,6 @@
       "region": "Europe",
       "group": "Europe",
       "matches": [
-        {
-          "id": "401912261",
-          "date": "2026-12-03",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-03T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Juventus"
-          },
-          "away": {
-            "name": "Sassuolo"
-          },
-          "name": "Juventus vs Sassuolo",
-          "venue": "Allianz Stadium",
-          "league": "Coppa Italia",
-          "league_code": "ita.coppa_italia",
-          "region": "Europe",
-          "group": "Europe"
-        },
         {
           "id": "401912258",
           "date": "2026-12-15",
@@ -986,7 +852,7 @@
           "group": "Europe"
         }
       ],
-      "count": 3
+      "count": 2
     },
     "DFB-Pokal": {
       "code": "ger.dfb_pokal",
@@ -1041,19 +907,38 @@
           "group": "Europe"
         },
         {
-          "id": "401937563",
+          "id": "401937565",
           "date": "2026-12-18",
           "kickoff": "19:45",
           "kickoff_iso": "2026-12-18T19:45Z",
           "status": "STATUS_SCHEDULED",
           "home": {
-            "name": "Pontarlier"
+            "name": "Nice"
           },
           "away": {
-            "name": "Saint-\u00c9tienne"
+            "name": "Toulouse"
           },
-          "name": "Pontarlier vs Saint-\u00c9tienne",
-          "venue": "Stade Leo Lagrange",
+          "name": "Nice vs Toulouse",
+          "venue": "Allianz Riviera",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937581",
+          "date": "2026-12-18",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-18T19:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Oberlauterbach"
+          },
+          "away": {
+            "name": "Strasbourg"
+          },
+          "name": "Oberlauterbach vs Strasbourg",
+          "venue": "Stade de la Meinau",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
@@ -1091,26 +976,26 @@
             "name": "Nantes"
           },
           "name": "Versailles 78 vs Nantes",
-          "venue": "Stade Georges Lef\u00e8vre",
+          "venue": "Stade S\u00e9bastien Charl\u00e9ty",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
           "group": "Europe"
         },
         {
-          "id": "401937581",
+          "id": "401937563",
           "date": "2026-12-18",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-18T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
-            "name": "Oberlauterbach"
+            "name": "Pontarlier"
           },
           "away": {
-            "name": "Strasbourg"
+            "name": "Saint-\u00c9tienne"
           },
-          "name": "Oberlauterbach vs Strasbourg",
-          "venue": "",
+          "name": "Pontarlier vs Saint-\u00c9tienne",
+          "venue": "Stade Leo Lagrange",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
@@ -1288,25 +1173,6 @@
           "group": "Europe"
         },
         {
-          "id": "401937565",
-          "date": "2026-12-19",
-          "kickoff": "17:00",
-          "kickoff_iso": "2026-12-19T17:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Nice"
-          },
-          "away": {
-            "name": "Toulouse"
-          },
-          "name": "Nice vs Toulouse",
-          "venue": "Allianz Riviera",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
           "id": "401937582",
           "date": "2026-12-19",
           "kickoff": "17:00",
@@ -1319,7 +1185,7 @@
             "name": "Le Havre AC"
           },
           "name": "Racing Club de France vs Le Havre AC",
-          "venue": "",
+          "venue": "Stade L\u00e9o-Lagrange",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
@@ -1376,7 +1242,7 @@
             "name": "Paris Saint-Germain"
           },
           "name": "Saint-Pierre Milizac vs Paris Saint-Germain",
-          "venue": "",
+          "venue": "Stade Francis-Le Bl\u00e9",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
@@ -1395,7 +1261,7 @@
             "name": "Marseille"
           },
           "name": "Castanet vs Marseille",
-          "venue": "",
+          "venue": "Stadium Municipal de Toulouse",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
@@ -1452,7 +1318,7 @@
             "name": "Stade Rennais"
           },
           "name": "Sabl\u00e9 FC vs Stade Rennais",
-          "venue": "",
+          "venue": "Stade R\u00e9my Lambert",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
@@ -1499,8 +1365,8 @@
         {
           "id": "401937594",
           "date": "2026-12-20",
-          "kickoff": "16:30",
-          "kickoff_iso": "2026-12-20T16:30Z",
+          "kickoff": "12:00",
+          "kickoff_iso": "2026-12-19T12:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "ES Thaon"
@@ -1509,7 +1375,7 @@
             "name": "US Quevilly"
           },
           "name": "ES Thaon vs US Quevilly",
-          "venue": "",
+          "venue": "Stade Robert Sayer",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
@@ -3811,123 +3677,8 @@
       "name": "Copa del Rey",
       "region": "Europe",
       "group": "Europe",
-      "matches": [
-        {
-          "id": "401936409",
-          "date": "2026-12-03",
-          "kickoff": "18:00",
-          "kickoff_iso": "2026-12-03T18:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Atl\u00e9tico Paso"
-          },
-          "away": {
-            "name": "Sevilla"
-          },
-          "name": "Atl\u00e9tico Paso vs Sevilla",
-          "venue": "Campo Municipal de El Paso",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401936420",
-          "date": "2026-12-03",
-          "kickoff": "18:00",
-          "kickoff_iso": "2026-12-03T18:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Real \u00c1vila"
-          },
-          "away": {
-            "name": "Getafe"
-          },
-          "name": "Real \u00c1vila vs Getafe",
-          "venue": "Municipal Adolfo Su\u00e1rez",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401936418",
-          "date": "2026-12-03",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-03T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Amorebieta"
-          },
-          "away": {
-            "name": "Osasuna"
-          },
-          "name": "Amorebieta vs Osasuna",
-          "venue": "Urritxe",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401936407",
-          "date": "2026-12-03",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-03T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Coria"
-          },
-          "away": {
-            "name": "M\u00e1laga"
-          },
-          "name": "Coria vs M\u00e1laga",
-          "venue": "Estadio La Isla",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401936410",
-          "date": "2026-12-03",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-03T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Real Jaen CF"
-          },
-          "away": {
-            "name": "Valencia"
-          },
-          "name": "Real Jaen CF vs Valencia",
-          "venue": "Nuevo Estadio Municipal de La Victoria",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401936419",
-          "date": "2026-12-03",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-03T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Real Zaragoza"
-          },
-          "away": {
-            "name": "Burgos"
-          },
-          "name": "Real Zaragoza vs Burgos",
-          "venue": "Ibercaja Estadio",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        }
-      ],
-      "count": 6
+      "matches": [],
+      "count": 0
     },
     {
       "code": "ita.coppa_italia",
@@ -3935,25 +3686,6 @@
       "region": "Europe",
       "group": "Europe",
       "matches": [
-        {
-          "id": "401912261",
-          "date": "2026-12-03",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-03T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Juventus"
-          },
-          "away": {
-            "name": "Sassuolo"
-          },
-          "name": "Juventus vs Sassuolo",
-          "venue": "Allianz Stadium",
-          "league": "Coppa Italia",
-          "league_code": "ita.coppa_italia",
-          "region": "Europe",
-          "group": "Europe"
-        },
         {
           "id": "401912258",
           "date": "2026-12-15",
@@ -3993,7 +3725,7 @@
           "group": "Europe"
         }
       ],
-      "count": 3
+      "count": 2
     },
     {
       "code": "ger.dfb_pokal",
@@ -4048,19 +3780,38 @@
           "group": "Europe"
         },
         {
-          "id": "401937563",
+          "id": "401937565",
           "date": "2026-12-18",
           "kickoff": "19:45",
           "kickoff_iso": "2026-12-18T19:45Z",
           "status": "STATUS_SCHEDULED",
           "home": {
-            "name": "Pontarlier"
+            "name": "Nice"
           },
           "away": {
-            "name": "Saint-\u00c9tienne"
+            "name": "Toulouse"
           },
-          "name": "Pontarlier vs Saint-\u00c9tienne",
-          "venue": "Stade Leo Lagrange",
+          "name": "Nice vs Toulouse",
+          "venue": "Allianz Riviera",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937581",
+          "date": "2026-12-18",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-18T19:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Oberlauterbach"
+          },
+          "away": {
+            "name": "Strasbourg"
+          },
+          "name": "Oberlauterbach vs Strasbourg",
+          "venue": "Stade de la Meinau",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
@@ -4098,26 +3849,26 @@
             "name": "Nantes"
           },
           "name": "Versailles 78 vs Nantes",
-          "venue": "Stade Georges Lef\u00e8vre",
+          "venue": "Stade S\u00e9bastien Charl\u00e9ty",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
           "group": "Europe"
         },
         {
-          "id": "401937581",
+          "id": "401937563",
           "date": "2026-12-18",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-18T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
-            "name": "Oberlauterbach"
+            "name": "Pontarlier"
           },
           "away": {
-            "name": "Strasbourg"
+            "name": "Saint-\u00c9tienne"
           },
-          "name": "Oberlauterbach vs Strasbourg",
-          "venue": "",
+          "name": "Pontarlier vs Saint-\u00c9tienne",
+          "venue": "Stade Leo Lagrange",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
@@ -4295,25 +4046,6 @@
           "group": "Europe"
         },
         {
-          "id": "401937565",
-          "date": "2026-12-19",
-          "kickoff": "17:00",
-          "kickoff_iso": "2026-12-19T17:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Nice"
-          },
-          "away": {
-            "name": "Toulouse"
-          },
-          "name": "Nice vs Toulouse",
-          "venue": "Allianz Riviera",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
           "id": "401937582",
           "date": "2026-12-19",
           "kickoff": "17:00",
@@ -4326,7 +4058,7 @@
             "name": "Le Havre AC"
           },
           "name": "Racing Club de France vs Le Havre AC",
-          "venue": "",
+          "venue": "Stade L\u00e9o-Lagrange",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
@@ -4383,7 +4115,7 @@
             "name": "Paris Saint-Germain"
           },
           "name": "Saint-Pierre Milizac vs Paris Saint-Germain",
-          "venue": "",
+          "venue": "Stade Francis-Le Bl\u00e9",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
@@ -4402,7 +4134,7 @@
             "name": "Marseille"
           },
           "name": "Castanet vs Marseille",
-          "venue": "",
+          "venue": "Stadium Municipal de Toulouse",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
@@ -4459,7 +4191,7 @@
             "name": "Stade Rennais"
           },
           "name": "Sabl\u00e9 FC vs Stade Rennais",
-          "venue": "",
+          "venue": "Stade R\u00e9my Lambert",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
@@ -4506,8 +4238,8 @@
         {
           "id": "401937594",
           "date": "2026-12-20",
-          "kickoff": "16:30",
-          "kickoff_iso": "2026-12-20T16:30Z",
+          "kickoff": "12:00",
+          "kickoff_iso": "2026-12-19T12:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "ES Thaon"
@@ -4516,7 +4248,7 @@
             "name": "US Quevilly"
           },
           "name": "ES Thaon vs US Quevilly",
-          "venue": "",
+          "venue": "Stade Robert Sayer",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",

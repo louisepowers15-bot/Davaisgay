@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-03T13:13:53.500085+00:00",
+  "generated_at": "2026-12-04T10:50:49.896697+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -293,7 +293,13 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": 1.29,
+            "draw": 5.25,
+            "away": 7.5,
+            "raw": "BOR -350",
+            "source": "espn-summary"
+          },
           "name": "Boreham Wood vs Sutton United"
         },
         {
@@ -911,10 +917,10 @@
             "winner": false
           },
           "odds": {
-            "home": 1.19,
-            "draw": 7.5,
+            "home": 1.18,
+            "draw": 8.0,
             "away": 11.0,
-            "raw": "VIL -525",
+            "raw": "VIL -550",
             "source": "espn-summary"
           },
           "name": "Villarreal vs Sabah FK"
@@ -1059,10 +1065,10 @@
             "winner": false
           },
           "odds": {
-            "home": 1.74,
-            "draw": 4.6,
-            "away": 3.75,
-            "raw": "BAR -135",
+            "home": 1.83,
+            "draw": 4.5,
+            "away": 3.45,
+            "raw": "BAR -120",
             "source": "espn-summary"
           },
           "name": "Barcelona vs Manchester City"
@@ -1133,10 +1139,10 @@
             "winner": false
           },
           "odds": {
-            "home": 1.95,
+            "home": 2.0,
             "draw": 4.1,
-            "away": 3.25,
-            "raw": "MAN -105",
+            "away": 3.15,
+            "raw": "MAN +100",
             "source": "espn-summary"
           },
           "name": "Manchester United vs RB Leipzig"
