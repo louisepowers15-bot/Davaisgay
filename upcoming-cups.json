@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T15:50:00.692470+00:00",
-  "from": "2026-12-04",
-  "to": "2026-12-24",
+  "generated_at": "2026-12-05T16:23:37.488064+00:00",
+  "from": "2026-12-05",
+  "to": "2026-12-25",
   "competitions": {
     "FA Cup": {
       "code": "eng.fa",
@@ -10,49 +10,11 @@
       "group": "UK",
       "matches": [
         {
-          "id": "401933793",
-          "date": "2026-12-04",
-          "kickoff": "19:30",
-          "kickoff_iso": "2026-12-04T19:30Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Wimborne Town"
-          },
-          "away": {
-            "name": "Bradford City"
-          },
-          "name": "Wimborne Town vs Bradford City",
-          "venue": "The Wyatt Homes Stadium",
-          "league": "FA Cup",
-          "league_code": "eng.fa",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
-          "id": "401933818",
-          "date": "2026-12-04",
-          "kickoff": "19:45",
-          "kickoff_iso": "2026-12-04T19:45Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Wycombe Wanderers"
-          },
-          "away": {
-            "name": "Milton Keynes Dons"
-          },
-          "name": "Wycombe Wanderers vs Milton Keynes Dons",
-          "venue": "Adams Park",
-          "league": "FA Cup",
-          "league_code": "eng.fa",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
           "id": "401933817",
           "date": "2026-12-05",
           "kickoff": "15:00",
           "kickoff_iso": "2026-12-05T15:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_SECOND_HALF",
           "home": {
             "name": "Chesterfield"
           },
@@ -71,7 +33,7 @@
           "date": "2026-12-05",
           "kickoff": "15:00",
           "kickoff_iso": "2026-12-05T15:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_SECOND_HALF",
           "home": {
             "name": "Colchester United"
           },
@@ -90,7 +52,7 @@
           "date": "2026-12-05",
           "kickoff": "15:00",
           "kickoff_iso": "2026-12-05T15:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_SECOND_HALF",
           "home": {
             "name": "Exeter City"
           },
@@ -109,7 +71,7 @@
           "date": "2026-12-05",
           "kickoff": "15:00",
           "kickoff_iso": "2026-12-05T15:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_SECOND_HALF",
           "home": {
             "name": "Grimsby Town"
           },
@@ -128,7 +90,7 @@
           "date": "2026-12-05",
           "kickoff": "15:00",
           "kickoff_iso": "2026-12-05T15:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_SECOND_HALF",
           "home": {
             "name": "Port Vale"
           },
@@ -147,7 +109,7 @@
           "date": "2026-12-05",
           "kickoff": "15:00",
           "kickoff_iso": "2026-12-05T15:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_SECOND_HALF",
           "home": {
             "name": "Reading"
           },
@@ -166,7 +128,7 @@
           "date": "2026-12-05",
           "kickoff": "15:00",
           "kickoff_iso": "2026-12-05T15:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_SECOND_HALF",
           "home": {
             "name": "Rochdale"
           },
@@ -185,7 +147,7 @@
           "date": "2026-12-05",
           "kickoff": "15:00",
           "kickoff_iso": "2026-12-05T15:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_SECOND_HALF",
           "home": {
             "name": "Rotherham United"
           },
@@ -204,7 +166,7 @@
           "date": "2026-12-05",
           "kickoff": "15:00",
           "kickoff_iso": "2026-12-05T15:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_SECOND_HALF",
           "home": {
             "name": "Shrewsbury Town"
           },
@@ -223,7 +185,7 @@
           "date": "2026-12-05",
           "kickoff": "15:00",
           "kickoff_iso": "2026-12-05T15:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_SECOND_HALF",
           "home": {
             "name": "Wigan Athletic"
           },
@@ -242,7 +204,7 @@
           "date": "2026-12-05",
           "kickoff": "15:00",
           "kickoff_iso": "2026-12-05T15:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_SECOND_HALF",
           "home": {
             "name": "York City"
           },
@@ -390,7 +352,7 @@
           "group": "UK"
         }
       ],
-      "count": 20
+      "count": 18
     },
     "EFL Cup": {
       "code": "eng.league_cup",
@@ -806,10 +768,48 @@
       "group": "Europe",
       "matches": [
         {
+          "id": "401938086",
+          "date": "2026-12-15",
+          "kickoff": "18:00",
+          "kickoff_iso": "2026-12-15T18:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "CE Europa"
+          },
+          "away": {
+            "name": "M\u00e1laga"
+          },
+          "name": "CE Europa vs M\u00e1laga",
+          "venue": "Camp Municipal de Futbol Nou Sardenya",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401938071",
+          "date": "2026-12-15",
+          "kickoff": "18:00",
+          "kickoff_iso": "2026-12-15T18:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Zamora CF"
+          },
+          "away": {
+            "name": "Real Betis"
+          },
+          "name": "Zamora CF vs Real Betis",
+          "venue": "Estadio Ruta de la Plata",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
           "id": "401938087",
-          "date": "2026-12-16",
+          "date": "2026-12-15",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
+          "kickoff_iso": "2026-12-15T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Antequera CF"
@@ -819,6 +819,101 @@
           },
           "name": "Antequera CF vs Villarreal",
           "venue": "Estadio El Maul\u00ed",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401938072",
+          "date": "2026-12-15",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-15T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "FC Cartagena"
+          },
+          "away": {
+            "name": "Sevilla"
+          },
+          "name": "FC Cartagena vs Sevilla",
+          "venue": "Estadio Cartagonova",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401938080",
+          "date": "2026-12-15",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-15T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Real Zaragoza"
+          },
+          "away": {
+            "name": "Barcelona"
+          },
+          "name": "Real Zaragoza vs Barcelona",
+          "venue": "Ibercaja Estadio",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401938088",
+          "date": "2026-12-16",
+          "kickoff": "18:00",
+          "kickoff_iso": "2026-12-16T18:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Castell\u00f3n"
+          },
+          "away": {
+            "name": "Albacete"
+          },
+          "name": "Castell\u00f3n vs Albacete",
+          "venue": "Nou Estadi Castalia",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401938085",
+          "date": "2026-12-16",
+          "kickoff": "18:00",
+          "kickoff_iso": "2026-12-16T18:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Girona"
+          },
+          "away": {
+            "name": "Alav\u00e9s"
+          },
+          "name": "Girona vs Alav\u00e9s",
+          "venue": "Estadi Montilivi",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401938082",
+          "date": "2026-12-16",
+          "kickoff": "18:00",
+          "kickoff_iso": "2026-12-16T18:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Reus FC Reddis"
+          },
+          "away": {
+            "name": "Real Sociedad"
+          },
+          "name": "Reus FC Reddis vs Real Sociedad",
+          "venue": "Camp Nou Municipal",
           "league": "Copa del Rey",
           "league_code": "esp.copa_del_rey",
           "region": "Europe",
@@ -844,63 +939,6 @@
           "group": "Europe"
         },
         {
-          "id": "401938068",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "C\u00e1diz"
-          },
-          "away": {
-            "name": "Sporting Gij\u00f3n"
-          },
-          "name": "C\u00e1diz vs Sporting Gij\u00f3n",
-          "venue": "Nuevo Mirandilla",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938088",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Castell\u00f3n"
-          },
-          "away": {
-            "name": "Albacete"
-          },
-          "name": "Castell\u00f3n vs Albacete",
-          "venue": "Nou Estadi Castalia",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938086",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "CE Europa"
-          },
-          "away": {
-            "name": "M\u00e1laga"
-          },
-          "name": "CE Europa vs M\u00e1laga",
-          "venue": "Camp Municipal de Futbol Nou Sardenya",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
           "id": "401938073",
           "date": "2026-12-16",
           "kickoff": "20:00",
@@ -914,63 +952,6 @@
           },
           "name": "FC Andorra vs Tenerife",
           "venue": "Estadi de la FAF d'Encamp",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938072",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "FC Cartagena"
-          },
-          "away": {
-            "name": "Sevilla"
-          },
-          "name": "FC Cartagena vs Sevilla",
-          "venue": "Estadio Cartagonova",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938085",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Girona"
-          },
-          "away": {
-            "name": "Alav\u00e9s"
-          },
-          "name": "Girona vs Alav\u00e9s",
-          "venue": "Estadi Montilivi",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938070",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Granada"
-          },
-          "away": {
-            "name": "Athletic Club"
-          },
-          "name": "Granada vs Athletic Club",
-          "venue": "Nuevo Estadio de Los C\u00e1rmenes",
           "league": "Copa del Rey",
           "league_code": "esp.copa_del_rey",
           "region": "Europe",
@@ -1015,63 +996,6 @@
           "group": "Europe"
         },
         {
-          "id": "401938083",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Real \u00c1vila"
-          },
-          "away": {
-            "name": "Real Madrid"
-          },
-          "name": "Real \u00c1vila vs Real Madrid",
-          "venue": "Municipal Adolfo Su\u00e1rez",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938080",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Real Zaragoza"
-          },
-          "away": {
-            "name": "Barcelona"
-          },
-          "name": "Real Zaragoza vs Barcelona",
-          "venue": "Ibercaja Estadio",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938082",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Reus FC Reddis"
-          },
-          "away": {
-            "name": "Real Sociedad"
-          },
-          "name": "Reus FC Reddis vs Real Sociedad",
-          "venue": "Camp Nou Municipal",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
           "id": "401938069",
           "date": "2026-12-16",
           "kickoff": "20:00",
@@ -1091,19 +1015,57 @@
           "group": "Europe"
         },
         {
-          "id": "401938071",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
+          "id": "401938068",
+          "date": "2026-12-17",
+          "kickoff": "18:00",
+          "kickoff_iso": "2026-12-17T18:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
-            "name": "Zamora CF"
+            "name": "C\u00e1diz"
           },
           "away": {
-            "name": "Real Betis"
+            "name": "Sporting Gij\u00f3n"
           },
-          "name": "Zamora CF vs Real Betis",
-          "venue": "Estadio Ruta de la Plata",
+          "name": "C\u00e1diz vs Sporting Gij\u00f3n",
+          "venue": "Nuevo Mirandilla",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401938070",
+          "date": "2026-12-17",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-17T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Granada"
+          },
+          "away": {
+            "name": "Athletic Club"
+          },
+          "name": "Granada vs Athletic Club",
+          "venue": "Nuevo Estadio de Los C\u00e1rmenes",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401938083",
+          "date": "2026-12-17",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-17T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Real \u00c1vila"
+          },
+          "away": {
+            "name": "Real Madrid"
+          },
+          "name": "Real \u00c1vila vs Real Madrid",
+          "venue": "Municipal Adolfo Su\u00e1rez",
           "league": "Copa del Rey",
           "league_code": "esp.copa_del_rey",
           "region": "Europe",
@@ -3188,49 +3150,11 @@
       "group": "UK",
       "matches": [
         {
-          "id": "401933793",
-          "date": "2026-12-04",
-          "kickoff": "19:30",
-          "kickoff_iso": "2026-12-04T19:30Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Wimborne Town"
-          },
-          "away": {
-            "name": "Bradford City"
-          },
-          "name": "Wimborne Town vs Bradford City",
-          "venue": "The Wyatt Homes Stadium",
-          "league": "FA Cup",
-          "league_code": "eng.fa",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
-          "id": "401933818",
-          "date": "2026-12-04",
-          "kickoff": "19:45",
-          "kickoff_iso": "2026-12-04T19:45Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Wycombe Wanderers"
-          },
-          "away": {
-            "name": "Milton Keynes Dons"
-          },
-          "name": "Wycombe Wanderers vs Milton Keynes Dons",
-          "venue": "Adams Park",
-          "league": "FA Cup",
-          "league_code": "eng.fa",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
           "id": "401933817",
           "date": "2026-12-05",
           "kickoff": "15:00",
           "kickoff_iso": "2026-12-05T15:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_SECOND_HALF",
           "home": {
             "name": "Chesterfield"
           },
@@ -3249,7 +3173,7 @@
           "date": "2026-12-05",
           "kickoff": "15:00",
           "kickoff_iso": "2026-12-05T15:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_SECOND_HALF",
           "home": {
             "name": "Colchester United"
           },
@@ -3268,7 +3192,7 @@
           "date": "2026-12-05",
           "kickoff": "15:00",
           "kickoff_iso": "2026-12-05T15:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_SECOND_HALF",
           "home": {
             "name": "Exeter City"
           },
@@ -3287,7 +3211,7 @@
           "date": "2026-12-05",
           "kickoff": "15:00",
           "kickoff_iso": "2026-12-05T15:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_SECOND_HALF",
           "home": {
             "name": "Grimsby Town"
           },
@@ -3306,7 +3230,7 @@
           "date": "2026-12-05",
           "kickoff": "15:00",
           "kickoff_iso": "2026-12-05T15:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_SECOND_HALF",
           "home": {
             "name": "Port Vale"
           },
@@ -3325,7 +3249,7 @@
           "date": "2026-12-05",
           "kickoff": "15:00",
           "kickoff_iso": "2026-12-05T15:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_SECOND_HALF",
           "home": {
             "name": "Reading"
           },
@@ -3344,7 +3268,7 @@
           "date": "2026-12-05",
           "kickoff": "15:00",
           "kickoff_iso": "2026-12-05T15:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_SECOND_HALF",
           "home": {
             "name": "Rochdale"
           },
@@ -3363,7 +3287,7 @@
           "date": "2026-12-05",
           "kickoff": "15:00",
           "kickoff_iso": "2026-12-05T15:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_SECOND_HALF",
           "home": {
             "name": "Rotherham United"
           },
@@ -3382,7 +3306,7 @@
           "date": "2026-12-05",
           "kickoff": "15:00",
           "kickoff_iso": "2026-12-05T15:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_SECOND_HALF",
           "home": {
             "name": "Shrewsbury Town"
           },
@@ -3401,7 +3325,7 @@
           "date": "2026-12-05",
           "kickoff": "15:00",
           "kickoff_iso": "2026-12-05T15:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_SECOND_HALF",
           "home": {
             "name": "Wigan Athletic"
           },
@@ -3420,7 +3344,7 @@
           "date": "2026-12-05",
           "kickoff": "15:00",
           "kickoff_iso": "2026-12-05T15:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_SECOND_HALF",
           "home": {
             "name": "York City"
           },
@@ -3568,7 +3492,7 @@
           "group": "UK"
         }
       ],
-      "count": 20
+      "count": 18
     },
     {
       "code": "eng.league_cup",
@@ -3984,10 +3908,48 @@
       "group": "Europe",
       "matches": [
         {
+          "id": "401938086",
+          "date": "2026-12-15",
+          "kickoff": "18:00",
+          "kickoff_iso": "2026-12-15T18:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "CE Europa"
+          },
+          "away": {
+            "name": "M\u00e1laga"
+          },
+          "name": "CE Europa vs M\u00e1laga",
+          "venue": "Camp Municipal de Futbol Nou Sardenya",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401938071",
+          "date": "2026-12-15",
+          "kickoff": "18:00",
+          "kickoff_iso": "2026-12-15T18:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Zamora CF"
+          },
+          "away": {
+            "name": "Real Betis"
+          },
+          "name": "Zamora CF vs Real Betis",
+          "venue": "Estadio Ruta de la Plata",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
           "id": "401938087",
-          "date": "2026-12-16",
+          "date": "2026-12-15",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
+          "kickoff_iso": "2026-12-15T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Antequera CF"
@@ -3997,6 +3959,101 @@
           },
           "name": "Antequera CF vs Villarreal",
           "venue": "Estadio El Maul\u00ed",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401938072",
+          "date": "2026-12-15",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-15T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "FC Cartagena"
+          },
+          "away": {
+            "name": "Sevilla"
+          },
+          "name": "FC Cartagena vs Sevilla",
+          "venue": "Estadio Cartagonova",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401938080",
+          "date": "2026-12-15",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-15T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Real Zaragoza"
+          },
+          "away": {
+            "name": "Barcelona"
+          },
+          "name": "Real Zaragoza vs Barcelona",
+          "venue": "Ibercaja Estadio",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401938088",
+          "date": "2026-12-16",
+          "kickoff": "18:00",
+          "kickoff_iso": "2026-12-16T18:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Castell\u00f3n"
+          },
+          "away": {
+            "name": "Albacete"
+          },
+          "name": "Castell\u00f3n vs Albacete",
+          "venue": "Nou Estadi Castalia",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401938085",
+          "date": "2026-12-16",
+          "kickoff": "18:00",
+          "kickoff_iso": "2026-12-16T18:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Girona"
+          },
+          "away": {
+            "name": "Alav\u00e9s"
+          },
+          "name": "Girona vs Alav\u00e9s",
+          "venue": "Estadi Montilivi",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401938082",
+          "date": "2026-12-16",
+          "kickoff": "18:00",
+          "kickoff_iso": "2026-12-16T18:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Reus FC Reddis"
+          },
+          "away": {
+            "name": "Real Sociedad"
+          },
+          "name": "Reus FC Reddis vs Real Sociedad",
+          "venue": "Camp Nou Municipal",
           "league": "Copa del Rey",
           "league_code": "esp.copa_del_rey",
           "region": "Europe",
@@ -4022,63 +4079,6 @@
           "group": "Europe"
         },
         {
-          "id": "401938068",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "C\u00e1diz"
-          },
-          "away": {
-            "name": "Sporting Gij\u00f3n"
-          },
-          "name": "C\u00e1diz vs Sporting Gij\u00f3n",
-          "venue": "Nuevo Mirandilla",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938088",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Castell\u00f3n"
-          },
-          "away": {
-            "name": "Albacete"
-          },
-          "name": "Castell\u00f3n vs Albacete",
-          "venue": "Nou Estadi Castalia",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938086",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "CE Europa"
-          },
-          "away": {
-            "name": "M\u00e1laga"
-          },
-          "name": "CE Europa vs M\u00e1laga",
-          "venue": "Camp Municipal de Futbol Nou Sardenya",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
           "id": "401938073",
           "date": "2026-12-16",
           "kickoff": "20:00",
@@ -4092,63 +4092,6 @@
           },
           "name": "FC Andorra vs Tenerife",
           "venue": "Estadi de la FAF d'Encamp",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938072",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "FC Cartagena"
-          },
-          "away": {
-            "name": "Sevilla"
-          },
-          "name": "FC Cartagena vs Sevilla",
-          "venue": "Estadio Cartagonova",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938085",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Girona"
-          },
-          "away": {
-            "name": "Alav\u00e9s"
-          },
-          "name": "Girona vs Alav\u00e9s",
-          "venue": "Estadi Montilivi",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938070",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Granada"
-          },
-          "away": {
-            "name": "Athletic Club"
-          },
-          "name": "Granada vs Athletic Club",
-          "venue": "Nuevo Estadio de Los C\u00e1rmenes",
           "league": "Copa del Rey",
           "league_code": "esp.copa_del_rey",
           "region": "Europe",
@@ -4193,63 +4136,6 @@
           "group": "Europe"
         },
         {
-          "id": "401938083",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Real \u00c1vila"
-          },
-          "away": {
-            "name": "Real Madrid"
-          },
-          "name": "Real \u00c1vila vs Real Madrid",
-          "venue": "Municipal Adolfo Su\u00e1rez",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938080",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Real Zaragoza"
-          },
-          "away": {
-            "name": "Barcelona"
-          },
-          "name": "Real Zaragoza vs Barcelona",
-          "venue": "Ibercaja Estadio",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938082",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Reus FC Reddis"
-          },
-          "away": {
-            "name": "Real Sociedad"
-          },
-          "name": "Reus FC Reddis vs Real Sociedad",
-          "venue": "Camp Nou Municipal",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
           "id": "401938069",
           "date": "2026-12-16",
           "kickoff": "20:00",
@@ -4269,19 +4155,57 @@
           "group": "Europe"
         },
         {
-          "id": "401938071",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
+          "id": "401938068",
+          "date": "2026-12-17",
+          "kickoff": "18:00",
+          "kickoff_iso": "2026-12-17T18:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
-            "name": "Zamora CF"
+            "name": "C\u00e1diz"
           },
           "away": {
-            "name": "Real Betis"
+            "name": "Sporting Gij\u00f3n"
           },
-          "name": "Zamora CF vs Real Betis",
-          "venue": "Estadio Ruta de la Plata",
+          "name": "C\u00e1diz vs Sporting Gij\u00f3n",
+          "venue": "Nuevo Mirandilla",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401938070",
+          "date": "2026-12-17",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-17T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Granada"
+          },
+          "away": {
+            "name": "Athletic Club"
+          },
+          "name": "Granada vs Athletic Club",
+          "venue": "Nuevo Estadio de Los C\u00e1rmenes",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401938083",
+          "date": "2026-12-17",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-17T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Real \u00c1vila"
+          },
+          "away": {
+            "name": "Real Madrid"
+          },
+          "name": "Real \u00c1vila vs Real Madrid",
+          "venue": "Municipal Adolfo Su\u00e1rez",
           "league": "Copa del Rey",
           "league_code": "esp.copa_del_rey",
           "region": "Europe",

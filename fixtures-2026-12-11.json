@@ -1,0 +1,694 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-05T16:21:17.864515+00:00",
+  "source": "espn_scoreboard",
+  "leagues": [
+    {
+      "name": "Championship",
+      "code": "eng.2",
+      "region": "UK",
+      "priority": 2,
+      "matches": [
+        {
+          "id": "401880099",
+          "league": "Championship",
+          "league_code": "eng.2",
+          "region": "UK",
+          "priority": 2,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-11T20:00Z",
+          "status": "pre",
+          "venue": "Toughsheet Community Stadium",
+          "home": {
+            "name": "Bolton Wanderers",
+            "short": "BOL",
+            "id": "358",
+            "record": "7-3-9",
+            "form": "DWLDL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Wrexham",
+            "short": "WXM",
+            "id": "352",
+            "record": "6-7-5",
+            "form": "DDWDW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": null,
+          "name": "Bolton Wanderers vs Wrexham"
+        }
+      ]
+    },
+    {
+      "name": "Scottish Championship",
+      "code": "sco.2",
+      "region": "UK",
+      "priority": 10,
+      "matches": [
+        {
+          "id": "401878511",
+          "league": "Scottish Championship",
+          "league_code": "sco.2",
+          "region": "UK",
+          "priority": 10,
+          "kickoff": "19:30",
+          "kickoff_iso": "2026-12-11T19:30Z",
+          "status": "pre",
+          "venue": "Gayfield Park",
+          "home": {
+            "name": "Arbroath",
+            "short": "ARB",
+            "id": "252",
+            "record": "5-2-9",
+            "form": "LWLWW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Partick Thistle",
+            "short": "PAR",
+            "id": "247",
+            "record": "10-4-2",
+            "form": "DWWWW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": null,
+          "name": "Arbroath vs Partick Thistle"
+        }
+      ]
+    },
+    {
+      "name": "La Liga",
+      "code": "esp.1",
+      "region": "Europe",
+      "priority": 20,
+      "matches": [
+        {
+          "id": "401882773",
+          "league": "La Liga",
+          "league_code": "esp.1",
+          "region": "Europe",
+          "priority": 20,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-11T20:00Z",
+          "status": "pre",
+          "venue": "Estadio Mart\u00ednez Valero",
+          "home": {
+            "name": "Elche",
+            "short": "ELC",
+            "id": "3751",
+            "record": "2-5-7",
+            "form": "LLDLL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Sevilla",
+            "short": "SEV",
+            "id": "243",
+            "record": "6-4-4",
+            "form": "DWDDL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 3.3,
+            "draw": 3.35,
+            "away": 2.2,
+            "raw": "SEV +120",
+            "source": "espn-summary"
+          },
+          "name": "Elche vs Sevilla"
+        }
+      ]
+    },
+    {
+      "name": "La Liga 2",
+      "code": "esp.2",
+      "region": "Europe",
+      "priority": 21,
+      "matches": [
+        {
+          "id": "401883094",
+          "league": "La Liga 2",
+          "league_code": "esp.2",
+          "region": "Europe",
+          "priority": 21,
+          "kickoff": "19:30",
+          "kickoff_iso": "2026-12-11T19:30Z",
+          "status": "pre",
+          "venue": "Power Horse Stadium",
+          "home": {
+            "name": "Almer\u00eda",
+            "short": "ALM",
+            "id": "6832",
+            "record": "12-2-2",
+            "form": "DWWWW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Albacete",
+            "short": "ALB",
+            "id": "2737",
+            "record": "5-1-10",
+            "form": "WWLWW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": null,
+          "name": "Almer\u00eda vs Albacete"
+        }
+      ]
+    },
+    {
+      "name": "Serie A",
+      "code": "ita.1",
+      "region": "Europe",
+      "priority": 22,
+      "matches": [
+        {
+          "id": "401874775",
+          "league": "Serie A",
+          "league_code": "ita.1",
+          "region": "Europe",
+          "priority": 22,
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-11T19:45Z",
+          "status": "pre",
+          "venue": "Stadio Friuli",
+          "home": {
+            "name": "Udinese",
+            "short": "UDI",
+            "id": "118",
+            "record": "2-3-8",
+            "form": "WDLLD",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Frosinone",
+            "short": "FRO",
+            "id": "4057",
+            "record": "7-2-4",
+            "form": "WLLWW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 2.75,
+            "draw": 3.65,
+            "away": 2.2,
+            "raw": "FRO +120",
+            "source": "espn-summary"
+          },
+          "name": "Udinese vs Frosinone"
+        }
+      ]
+    },
+    {
+      "name": "Bundesliga",
+      "code": "ger.1",
+      "region": "Europe",
+      "priority": 24,
+      "matches": [
+        {
+          "id": "401884704",
+          "league": "Bundesliga",
+          "league_code": "ger.1",
+          "region": "Europe",
+          "priority": 24,
+          "kickoff": "19:30",
+          "kickoff_iso": "2026-12-11T19:30Z",
+          "status": "pre",
+          "venue": "Volksparkstadion",
+          "home": {
+            "name": "Hamburg SV",
+            "short": "HSV",
+            "id": "127",
+            "record": "4-1-6",
+            "form": "DLWLL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Schalke 04",
+            "short": "S04",
+            "id": "133",
+            "record": "1-4-6",
+            "form": "DDLLL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 2.15,
+            "draw": 3.45,
+            "away": 2.95,
+            "raw": "HSV +115",
+            "source": "espn-summary"
+          },
+          "name": "Hamburg SV vs Schalke 04"
+        }
+      ]
+    },
+    {
+      "name": "2. Bundesliga",
+      "code": "ger.2",
+      "region": "Europe",
+      "priority": 25,
+      "matches": [
+        {
+          "id": "401885024",
+          "league": "2. Bundesliga",
+          "league_code": "ger.2",
+          "region": "Europe",
+          "priority": 25,
+          "kickoff": "17:30",
+          "kickoff_iso": "2026-12-11T17:30Z",
+          "status": "pre",
+          "venue": "MDCC-Arena",
+          "home": {
+            "name": "1. FC Magdeburg",
+            "short": "FCM",
+            "id": "10382",
+            "record": "8-2-3",
+            "form": "WWWDL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "1. FC N\u00fcrnberg",
+            "short": "FCN",
+            "id": "269",
+            "record": "7-3-4",
+            "form": "LLLWW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": null,
+          "name": "1. FC Magdeburg vs 1. FC N\u00fcrnberg"
+        },
+        {
+          "id": "401885025",
+          "league": "2. Bundesliga",
+          "league_code": "ger.2",
+          "region": "Europe",
+          "priority": 25,
+          "kickoff": "17:30",
+          "kickoff_iso": "2026-12-11T17:30Z",
+          "status": "pre",
+          "venue": "Sch\u00fccoArena",
+          "home": {
+            "name": "Arminia Bielefeld",
+            "short": "DSC",
+            "id": "2506",
+            "record": "5-4-5",
+            "form": "DDLWW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Kaiserslautern",
+            "short": "FCK",
+            "id": "130",
+            "record": "7-4-3",
+            "form": "DLLDW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": null,
+          "name": "Arminia Bielefeld vs Kaiserslautern"
+        }
+      ]
+    },
+    {
+      "name": "Ligue 1",
+      "code": "fra.1",
+      "region": "Europe",
+      "priority": 26,
+      "matches": [
+        {
+          "id": "401876375",
+          "league": "Ligue 1",
+          "league_code": "fra.1",
+          "region": "Europe",
+          "priority": 26,
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-11T19:45Z",
+          "status": "pre",
+          "venue": "Stade de l'Abb\u00e9-Deschamps",
+          "home": {
+            "name": "AJ Auxerre",
+            "short": "AUX",
+            "id": "172",
+            "record": "3-2-7",
+            "form": "LDLLD",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Toulouse",
+            "short": "TOU",
+            "id": "179",
+            "record": "4-5-4",
+            "form": "LWDWL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 3.75,
+            "draw": 3.65,
+            "away": 1.91,
+            "raw": "TOU -110",
+            "source": "espn-summary"
+          },
+          "name": "AJ Auxerre vs Toulouse"
+        }
+      ]
+    },
+    {
+      "name": "Ligue 2",
+      "code": "fra.2",
+      "region": "Europe",
+      "priority": 27,
+      "matches": [
+        {
+          "id": "401876669",
+          "league": "Ligue 2",
+          "league_code": "fra.2",
+          "region": "Europe",
+          "priority": 27,
+          "kickoff": "19:00",
+          "kickoff_iso": "2026-12-11T19:00Z",
+          "status": "pre",
+          "venue": "Stade Marcel-Picot",
+          "home": {
+            "name": "AS Nancy Lorraine",
+            "short": "ASNL",
+            "id": "3267",
+            "record": "9-1-3",
+            "form": "WWWWW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Clermont Foot",
+            "short": "CLE",
+            "id": "3171",
+            "record": "1-8-5",
+            "form": "DWLWW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": null,
+          "name": "AS Nancy Lorraine vs Clermont Foot"
+        },
+        {
+          "id": "401876673",
+          "league": "Ligue 2",
+          "league_code": "fra.2",
+          "region": "Europe",
+          "priority": 27,
+          "kickoff": "19:00",
+          "kickoff_iso": "2026-12-11T19:00Z",
+          "status": "pre",
+          "venue": "Stade de la Lib\u00e9ration",
+          "home": {
+            "name": "Boulogne",
+            "short": "BOU",
+            "id": "7869",
+            "record": "3-7-4",
+            "form": "DLLWL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Rodez Aveyron",
+            "short": "AVE",
+            "id": "7719",
+            "record": "5-1-7",
+            "form": "DLLWW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": null,
+          "name": "Boulogne vs Rodez Aveyron"
+        },
+        {
+          "id": "401876672",
+          "league": "Ligue 2",
+          "league_code": "fra.2",
+          "region": "Europe",
+          "priority": 27,
+          "kickoff": "19:00",
+          "kickoff_iso": "2026-12-11T19:00Z",
+          "status": "pre",
+          "venue": "Stade Municipal de Roudourou",
+          "home": {
+            "name": "Guingamp",
+            "short": "EAG",
+            "id": "171",
+            "record": "5-2-7",
+            "form": "WLLLW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Dijon FCO",
+            "short": "DIJO",
+            "id": "3170",
+            "record": "5-4-5",
+            "form": "DLLWW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": null,
+          "name": "Guingamp vs Dijon FCO"
+        },
+        {
+          "id": "401876668",
+          "league": "Ligue 2",
+          "league_code": "fra.2",
+          "region": "Europe",
+          "priority": 27,
+          "kickoff": "19:00",
+          "kickoff_iso": "2026-12-11T19:00Z",
+          "status": "pre",
+          "venue": "Stade de la Beaujoire",
+          "home": {
+            "name": "Nantes",
+            "short": "NAN",
+            "id": "165",
+            "record": "4-4-6",
+            "form": "DWWWW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Annecy",
+            "short": "ANN",
+            "id": "18066",
+            "record": "6-2-6",
+            "form": "DWWWL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": null,
+          "name": "Nantes vs Annecy"
+        },
+        {
+          "id": "401876671",
+          "league": "Ligue 2",
+          "league_code": "fra.2",
+          "region": "Europe",
+          "priority": 27,
+          "kickoff": "19:00",
+          "kickoff_iso": "2026-12-11T19:00Z",
+          "status": "pre",
+          "venue": "Stade Francis Le Basser",
+          "home": {
+            "name": "Stade Laval",
+            "short": "SLFC",
+            "id": "3266",
+            "record": "3-4-7",
+            "form": "DLWWL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Dunkerque",
+            "short": "DUN",
+            "id": "7732",
+            "record": "6-3-5",
+            "form": "WWLWL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": null,
+          "name": "Stade Laval vs Dunkerque"
+        }
+      ]
+    },
+    {
+      "name": "Primeira Liga",
+      "code": "por.1",
+      "region": "Europe",
+      "priority": 29,
+      "matches": [
+        {
+          "id": "401885375",
+          "league": "Primeira Liga",
+          "league_code": "por.1",
+          "region": "Europe",
+          "priority": 29,
+          "kickoff": "20:15",
+          "kickoff_iso": "2026-12-11T20:15Z",
+          "status": "pre",
+          "venue": "Est\u00e1dio do Fontelo",
+          "home": {
+            "name": "Acad\u00e9mico de Viseu",
+            "short": "ACV",
+            "id": "21607",
+            "record": "6-2-4",
+            "form": "LLWWL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Arouca",
+            "short": "FCA",
+            "id": "15784",
+            "record": "6-3-3",
+            "form": "DLLWW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": null,
+          "name": "Acad\u00e9mico de Viseu vs Arouca"
+        }
+      ]
+    },
+    {
+      "name": "Belgian Pro League",
+      "code": "bel.1",
+      "region": "Europe",
+      "priority": 30,
+      "matches": [
+        {
+          "id": "401878924",
+          "league": "Belgian Pro League",
+          "league_code": "bel.1",
+          "region": "Europe",
+          "priority": 30,
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-11T19:45Z",
+          "status": "pre",
+          "venue": "Cegeka Arena",
+          "home": {
+            "name": "Racing Genk",
+            "short": "GENK",
+            "id": "938",
+            "record": "5-4-4",
+            "form": "DWLLW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "OH Leuven",
+            "short": "OHL",
+            "id": "5579",
+            "record": "3-4-6",
+            "form": "DLWWD",
+            "score": "0",
+            "winner": false
+          },
+          "odds": null,
+          "name": "Racing Genk vs OH Leuven"
+        }
+      ]
+    },
+    {
+      "name": "Super Lig",
+      "code": "tur.1",
+      "region": "Europe",
+      "priority": 31,
+      "matches": [
+        {
+          "id": "401888364",
+          "league": "Super Lig",
+          "league_code": "tur.1",
+          "region": "Europe",
+          "priority": 31,
+          "kickoff": "17:00",
+          "kickoff_iso": "2026-12-11T17:00Z",
+          "status": "pre",
+          "venue": "\u00c7orum Sehir Stadyumu",
+          "home": {
+            "name": "\u00c7orum FK",
+            "short": "COR",
+            "id": "132334",
+            "record": "5-1-7",
+            "form": "LLLWL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Amed SFK",
+            "short": "AMED",
+            "id": "132335",
+            "record": "8-3-3",
+            "form": "DWLLW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": null,
+          "name": "\u00c7orum FK vs Amed SFK"
+        }
+      ]
+    },
+    {
+      "name": "Austrian Bundesliga",
+      "code": "aut.1",
+      "region": "Europe",
+      "priority": 32,
+      "matches": [
+        {
+          "id": "401881726",
+          "league": "Austrian Bundesliga",
+          "league_code": "aut.1",
+          "region": "Europe",
+          "priority": 32,
+          "kickoff": "18:30",
+          "kickoff_iso": "2026-12-11T18:30Z",
+          "status": "pre",
+          "venue": "SUN MINIMEAL Arena",
+          "home": {
+            "name": "Austria Lustenau",
+            "short": "ALU",
+            "id": "21540",
+            "record": "4-2-8",
+            "form": "DWWLL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "TSV Hartberg",
+            "short": "HAR",
+            "id": "6907",
+            "record": "6-3-5",
+            "form": "DLWWW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": null,
+          "name": "Austria Lustenau vs TSV Hartberg"
+        }
+      ]
+    }
+  ],
+  "match_count": 18
+}
