@@ -1,8 +1,806 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T11:25:29.155124+00:00",
+  "generated_at": "2026-12-05T02:59:32.120110+00:00",
   "source": "espn_scoreboard",
-  "leagues": [],
-  "matches": [],
-  "match_count": 0
+  "leagues": [
+    {
+      "name": "Championship",
+      "code": "eng.2",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401880116",
+          "league": "Championship",
+          "league_code": "eng.2",
+          "region": "UK",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-04T20:00Z",
+          "home": {
+            "name": "Sheffield United",
+            "id": "398",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "West Ham United",
+            "id": "371",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 1,
+          "outcome": "draw",
+          "name": "Sheffield United vs West Ham United",
+          "ft": "1-1",
+          "yellow_home": 2,
+          "yellow_away": 4,
+          "red_home": 1,
+          "red_away": 0,
+          "fouls_home": 11,
+          "fouls_away": 15,
+          "corners_home": 1,
+          "corners_away": 7
+        }
+      ]
+    },
+    {
+      "name": "National League",
+      "code": "eng.5",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401889168",
+          "league": "National League",
+          "league_code": "eng.5",
+          "region": "UK",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-04T19:45Z",
+          "home": {
+            "name": "Wealdstone",
+            "id": "3887",
+            "score": 2,
+            "winner": true
+          },
+          "away": {
+            "name": "Woking",
+            "id": "290",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 2,
+          "away_score": 1,
+          "outcome": "home",
+          "name": "Wealdstone vs Woking",
+          "ft": "2-1",
+          "yellow_home": null,
+          "yellow_away": null,
+          "red_home": null,
+          "red_away": null,
+          "fouls_home": null,
+          "fouls_away": null,
+          "corners_home": null,
+          "corners_away": null
+        }
+      ]
+    },
+    {
+      "name": "FA Cup",
+      "code": "eng.fa",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401933793",
+          "league": "FA Cup",
+          "league_code": "eng.fa",
+          "region": "UK",
+          "kickoff": "19:30",
+          "kickoff_iso": "2026-12-04T19:30Z",
+          "home": {
+            "name": "Wimborne Town",
+            "id": "133370",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "Bradford City",
+            "id": "387",
+            "score": 2,
+            "winner": true
+          },
+          "home_score": 0,
+          "away_score": 2,
+          "outcome": "away",
+          "name": "Wimborne Town vs Bradford City",
+          "ft": "0-2",
+          "yellow_home": 1,
+          "yellow_away": 2,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 10,
+          "fouls_away": 11,
+          "corners_home": 3,
+          "corners_away": 10
+        },
+        {
+          "id": "401933818",
+          "league": "FA Cup",
+          "league_code": "eng.fa",
+          "region": "UK",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-04T19:45Z",
+          "home": {
+            "name": "Wycombe Wanderers",
+            "id": "344",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "Milton Keynes Dons",
+            "id": "390",
+            "score": 2,
+            "winner": true
+          },
+          "home_score": 0,
+          "away_score": 2,
+          "outcome": "away",
+          "name": "Wycombe Wanderers vs Milton Keynes Dons",
+          "ft": "0-2",
+          "yellow_home": 0,
+          "yellow_away": 2,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 7,
+          "fouls_away": 8,
+          "corners_home": 9,
+          "corners_away": 2
+        }
+      ]
+    },
+    {
+      "name": "Scottish Championship",
+      "code": "sco.2",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401878515",
+          "league": "Scottish Championship",
+          "league_code": "sco.2",
+          "region": "UK",
+          "kickoff": "19:30",
+          "kickoff_iso": "2026-12-04T19:30Z",
+          "home": {
+            "name": "Livingston",
+            "id": "259",
+            "score": 3,
+            "winner": true
+          },
+          "away": {
+            "name": "Raith Rovers",
+            "id": "249",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 3,
+          "away_score": 1,
+          "outcome": "home",
+          "name": "Livingston vs Raith Rovers",
+          "ft": "3-1",
+          "yellow_home": 2,
+          "yellow_away": 3,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 14,
+          "fouls_away": 15,
+          "corners_home": 4,
+          "corners_away": 1
+        }
+      ]
+    },
+    {
+      "name": "La Liga",
+      "code": "esp.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401882786",
+          "league": "La Liga",
+          "league_code": "esp.1",
+          "region": "Europe",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-04T20:00Z",
+          "home": {
+            "name": "Alav\u00e9s",
+            "id": "96",
+            "score": 2,
+            "winner": false
+          },
+          "away": {
+            "name": "Espanyol",
+            "id": "88",
+            "score": 2,
+            "winner": false
+          },
+          "home_score": 2,
+          "away_score": 2,
+          "outcome": "draw",
+          "name": "Alav\u00e9s vs Espanyol",
+          "ft": "2-2",
+          "yellow_home": 4,
+          "yellow_away": 2,
+          "red_home": 0,
+          "red_away": 1,
+          "fouls_home": 15,
+          "fouls_away": 12,
+          "corners_home": 9,
+          "corners_away": 7
+        }
+      ]
+    },
+    {
+      "name": "Serie A",
+      "code": "ita.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401874984",
+          "league": "Serie A",
+          "league_code": "ita.1",
+          "region": "Europe",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-04T19:45Z",
+          "home": {
+            "name": "Bologna",
+            "id": "107",
+            "score": 1,
+            "winner": true
+          },
+          "away": {
+            "name": "AS Roma",
+            "id": "104",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "Bologna vs AS Roma",
+          "ft": "1-0",
+          "yellow_home": 1,
+          "yellow_away": 5,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 14,
+          "fouls_away": 19,
+          "corners_home": 3,
+          "corners_away": 10
+        }
+      ]
+    },
+    {
+      "name": "Bundesliga",
+      "code": "ger.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401884718",
+          "league": "Bundesliga",
+          "league_code": "ger.1",
+          "region": "Europe",
+          "kickoff": "19:30",
+          "kickoff_iso": "2026-12-04T19:30Z",
+          "home": {
+            "name": "Bayern Munich",
+            "id": "132",
+            "score": 1,
+            "winner": true
+          },
+          "away": {
+            "name": "SC Paderborn 07",
+            "id": "3307",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "Bayern Munich vs SC Paderborn 07",
+          "ft": "1-0",
+          "yellow_home": 2,
+          "yellow_away": 1,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 6,
+          "fouls_away": 7,
+          "corners_home": 7,
+          "corners_away": 4
+        }
+      ]
+    },
+    {
+      "name": "Ligue 1",
+      "code": "fra.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401876378",
+          "league": "Ligue 1",
+          "league_code": "fra.1",
+          "region": "Europe",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-04T19:45Z",
+          "home": {
+            "name": "Toulouse",
+            "id": "179",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "Paris Saint-Germain",
+            "id": "160",
+            "score": 2,
+            "winner": true
+          },
+          "home_score": 0,
+          "away_score": 2,
+          "outcome": "away",
+          "name": "Toulouse vs Paris Saint-Germain",
+          "ft": "0-2",
+          "yellow_home": 2,
+          "yellow_away": 1,
+          "red_home": 0,
+          "red_away": 1,
+          "fouls_home": 12,
+          "fouls_away": 8,
+          "corners_home": 5,
+          "corners_away": 8
+        }
+      ]
+    },
+    {
+      "name": "Eredivisie",
+      "code": "ned.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401875522",
+          "league": "Eredivisie",
+          "league_code": "ned.1",
+          "region": "Europe",
+          "kickoff": "19:00",
+          "kickoff_iso": "2026-12-04T19:00Z",
+          "home": {
+            "name": "Telstar",
+            "id": "3735",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "FC Groningen",
+            "id": "145",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 1,
+          "outcome": "draw",
+          "name": "Telstar vs FC Groningen",
+          "ft": "1-1",
+          "yellow_home": 2,
+          "yellow_away": 2,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 13,
+          "fouls_away": 21,
+          "corners_home": 3,
+          "corners_away": 5
+        }
+      ]
+    },
+    {
+      "name": "Primeira Liga",
+      "code": "por.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401885376",
+          "league": "Primeira Liga",
+          "league_code": "por.1",
+          "region": "Europe",
+          "kickoff": "20:15",
+          "kickoff_iso": "2026-12-04T20:15Z",
+          "home": {
+            "name": "Sporting CP",
+            "id": "2250",
+            "score": 3,
+            "winner": true
+          },
+          "away": {
+            "name": "Maritimo",
+            "id": "552",
+            "score": 2,
+            "winner": false
+          },
+          "home_score": 3,
+          "away_score": 2,
+          "outcome": "home",
+          "name": "Sporting CP vs Maritimo",
+          "ft": "3-2",
+          "yellow_home": 1,
+          "yellow_away": 6,
+          "red_home": 1,
+          "red_away": 0,
+          "fouls_home": 8,
+          "fouls_away": 15,
+          "corners_home": 6,
+          "corners_away": 5
+        }
+      ]
+    }
+  ],
+  "matches": [
+    {
+      "id": "401880116",
+      "league": "Championship",
+      "league_code": "eng.2",
+      "region": "UK",
+      "kickoff": "20:00",
+      "kickoff_iso": "2026-12-04T20:00Z",
+      "home": {
+        "name": "Sheffield United",
+        "id": "398",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "West Ham United",
+        "id": "371",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 1,
+      "outcome": "draw",
+      "name": "Sheffield United vs West Ham United",
+      "ft": "1-1",
+      "yellow_home": 2,
+      "yellow_away": 4,
+      "red_home": 1,
+      "red_away": 0,
+      "fouls_home": 11,
+      "fouls_away": 15,
+      "corners_home": 1,
+      "corners_away": 7
+    },
+    {
+      "id": "401889168",
+      "league": "National League",
+      "league_code": "eng.5",
+      "region": "UK",
+      "kickoff": "19:45",
+      "kickoff_iso": "2026-12-04T19:45Z",
+      "home": {
+        "name": "Wealdstone",
+        "id": "3887",
+        "score": 2,
+        "winner": true
+      },
+      "away": {
+        "name": "Woking",
+        "id": "290",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 2,
+      "away_score": 1,
+      "outcome": "home",
+      "name": "Wealdstone vs Woking",
+      "ft": "2-1",
+      "yellow_home": null,
+      "yellow_away": null,
+      "red_home": null,
+      "red_away": null,
+      "fouls_home": null,
+      "fouls_away": null,
+      "corners_home": null,
+      "corners_away": null
+    },
+    {
+      "id": "401933793",
+      "league": "FA Cup",
+      "league_code": "eng.fa",
+      "region": "UK",
+      "kickoff": "19:30",
+      "kickoff_iso": "2026-12-04T19:30Z",
+      "home": {
+        "name": "Wimborne Town",
+        "id": "133370",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Bradford City",
+        "id": "387",
+        "score": 2,
+        "winner": true
+      },
+      "home_score": 0,
+      "away_score": 2,
+      "outcome": "away",
+      "name": "Wimborne Town vs Bradford City",
+      "ft": "0-2",
+      "yellow_home": 1,
+      "yellow_away": 2,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 10,
+      "fouls_away": 11,
+      "corners_home": 3,
+      "corners_away": 10
+    },
+    {
+      "id": "401933818",
+      "league": "FA Cup",
+      "league_code": "eng.fa",
+      "region": "UK",
+      "kickoff": "19:45",
+      "kickoff_iso": "2026-12-04T19:45Z",
+      "home": {
+        "name": "Wycombe Wanderers",
+        "id": "344",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Milton Keynes Dons",
+        "id": "390",
+        "score": 2,
+        "winner": true
+      },
+      "home_score": 0,
+      "away_score": 2,
+      "outcome": "away",
+      "name": "Wycombe Wanderers vs Milton Keynes Dons",
+      "ft": "0-2",
+      "yellow_home": 0,
+      "yellow_away": 2,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 7,
+      "fouls_away": 8,
+      "corners_home": 9,
+      "corners_away": 2
+    },
+    {
+      "id": "401878515",
+      "league": "Scottish Championship",
+      "league_code": "sco.2",
+      "region": "UK",
+      "kickoff": "19:30",
+      "kickoff_iso": "2026-12-04T19:30Z",
+      "home": {
+        "name": "Livingston",
+        "id": "259",
+        "score": 3,
+        "winner": true
+      },
+      "away": {
+        "name": "Raith Rovers",
+        "id": "249",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 3,
+      "away_score": 1,
+      "outcome": "home",
+      "name": "Livingston vs Raith Rovers",
+      "ft": "3-1",
+      "yellow_home": 2,
+      "yellow_away": 3,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 14,
+      "fouls_away": 15,
+      "corners_home": 4,
+      "corners_away": 1
+    },
+    {
+      "id": "401882786",
+      "league": "La Liga",
+      "league_code": "esp.1",
+      "region": "Europe",
+      "kickoff": "20:00",
+      "kickoff_iso": "2026-12-04T20:00Z",
+      "home": {
+        "name": "Alav\u00e9s",
+        "id": "96",
+        "score": 2,
+        "winner": false
+      },
+      "away": {
+        "name": "Espanyol",
+        "id": "88",
+        "score": 2,
+        "winner": false
+      },
+      "home_score": 2,
+      "away_score": 2,
+      "outcome": "draw",
+      "name": "Alav\u00e9s vs Espanyol",
+      "ft": "2-2",
+      "yellow_home": 4,
+      "yellow_away": 2,
+      "red_home": 0,
+      "red_away": 1,
+      "fouls_home": 15,
+      "fouls_away": 12,
+      "corners_home": 9,
+      "corners_away": 7
+    },
+    {
+      "id": "401874984",
+      "league": "Serie A",
+      "league_code": "ita.1",
+      "region": "Europe",
+      "kickoff": "19:45",
+      "kickoff_iso": "2026-12-04T19:45Z",
+      "home": {
+        "name": "Bologna",
+        "id": "107",
+        "score": 1,
+        "winner": true
+      },
+      "away": {
+        "name": "AS Roma",
+        "id": "104",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "Bologna vs AS Roma",
+      "ft": "1-0",
+      "yellow_home": 1,
+      "yellow_away": 5,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 14,
+      "fouls_away": 19,
+      "corners_home": 3,
+      "corners_away": 10
+    },
+    {
+      "id": "401884718",
+      "league": "Bundesliga",
+      "league_code": "ger.1",
+      "region": "Europe",
+      "kickoff": "19:30",
+      "kickoff_iso": "2026-12-04T19:30Z",
+      "home": {
+        "name": "Bayern Munich",
+        "id": "132",
+        "score": 1,
+        "winner": true
+      },
+      "away": {
+        "name": "SC Paderborn 07",
+        "id": "3307",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "Bayern Munich vs SC Paderborn 07",
+      "ft": "1-0",
+      "yellow_home": 2,
+      "yellow_away": 1,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 6,
+      "fouls_away": 7,
+      "corners_home": 7,
+      "corners_away": 4
+    },
+    {
+      "id": "401876378",
+      "league": "Ligue 1",
+      "league_code": "fra.1",
+      "region": "Europe",
+      "kickoff": "19:45",
+      "kickoff_iso": "2026-12-04T19:45Z",
+      "home": {
+        "name": "Toulouse",
+        "id": "179",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Paris Saint-Germain",
+        "id": "160",
+        "score": 2,
+        "winner": true
+      },
+      "home_score": 0,
+      "away_score": 2,
+      "outcome": "away",
+      "name": "Toulouse vs Paris Saint-Germain",
+      "ft": "0-2",
+      "yellow_home": 2,
+      "yellow_away": 1,
+      "red_home": 0,
+      "red_away": 1,
+      "fouls_home": 12,
+      "fouls_away": 8,
+      "corners_home": 5,
+      "corners_away": 8
+    },
+    {
+      "id": "401875522",
+      "league": "Eredivisie",
+      "league_code": "ned.1",
+      "region": "Europe",
+      "kickoff": "19:00",
+      "kickoff_iso": "2026-12-04T19:00Z",
+      "home": {
+        "name": "Telstar",
+        "id": "3735",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "FC Groningen",
+        "id": "145",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 1,
+      "outcome": "draw",
+      "name": "Telstar vs FC Groningen",
+      "ft": "1-1",
+      "yellow_home": 2,
+      "yellow_away": 2,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 13,
+      "fouls_away": 21,
+      "corners_home": 3,
+      "corners_away": 5
+    },
+    {
+      "id": "401885376",
+      "league": "Primeira Liga",
+      "league_code": "por.1",
+      "region": "Europe",
+      "kickoff": "20:15",
+      "kickoff_iso": "2026-12-04T20:15Z",
+      "home": {
+        "name": "Sporting CP",
+        "id": "2250",
+        "score": 3,
+        "winner": true
+      },
+      "away": {
+        "name": "Maritimo",
+        "id": "552",
+        "score": 2,
+        "winner": false
+      },
+      "home_score": 3,
+      "away_score": 2,
+      "outcome": "home",
+      "name": "Sporting CP vs Maritimo",
+      "ft": "3-2",
+      "yellow_home": 1,
+      "yellow_away": 6,
+      "red_home": 1,
+      "red_away": 0,
+      "fouls_home": 8,
+      "fouls_away": 15,
+      "corners_home": 6,
+      "corners_away": 5
+    }
+  ],
+  "match_count": 11
 }
