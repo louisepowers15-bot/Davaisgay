@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-05T16:14:50.109934+00:00",
+  "generated_at": "2026-12-05T19:11:38.889217+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -32,12 +32,16 @@
             "name": "Norwich City",
             "short": "NOR",
             "id": "381",
-            "record": "8-2-8",
-            "form": "DDWWW",
+            "record": "8-3-8",
+            "form": "DDDWW",
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": 3.4,
+            "away": 1.91,
+            "source": "espn-summary"
+          },
           "name": "Blackburn Rovers vs Norwich City"
         },
         {
@@ -68,7 +72,11 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": 2.3,
+            "away": 2.7,
+            "source": "espn-summary"
+          },
           "name": "Millwall vs Sheffield United"
         },
         {
@@ -85,8 +93,8 @@
             "name": "Queens Park Rangers",
             "short": "QPR",
             "id": "334",
-            "record": "7-8-3",
-            "form": "DDWWD",
+            "record": "7-8-4",
+            "form": "DDDWW",
             "score": "0",
             "winner": false
           },
@@ -94,12 +102,16 @@
             "name": "Wolverhampton Wanderers",
             "short": "WOL",
             "id": "380",
-            "record": "10-5-3",
-            "form": "DWWDW",
+            "record": "11-5-3",
+            "form": "DDWWD",
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": 3.4,
+            "away": 1.91,
+            "source": "espn-summary"
+          },
           "name": "Queens Park Rangers vs Wolverhampton Wanderers"
         },
         {
@@ -130,7 +142,11 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": 1.62,
+            "away": 4.33,
+            "source": "espn-summary"
+          },
           "name": "Swansea City vs Bolton Wanderers"
         },
         {
@@ -147,8 +163,8 @@
             "name": "West Bromwich Albion",
             "short": "WBA",
             "id": "383",
-            "record": "10-5-3",
-            "form": "DWDWD",
+            "record": "11-5-3",
+            "form": "DWWDW",
             "score": "0",
             "winner": false
           },
@@ -156,12 +172,16 @@
             "name": "Cardiff City",
             "short": "CAR",
             "id": "347",
-            "record": "4-6-8",
-            "form": "LLLWD",
+            "record": "5-6-8",
+            "form": "WLLLW",
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": 1.71,
+            "away": 1.04,
+            "source": "espn-summary"
+          },
           "name": "West Bromwich Albion vs Cardiff City"
         },
         {
@@ -178,8 +198,8 @@
             "name": "Wrexham",
             "short": "WXM",
             "id": "352",
-            "record": "6-7-5",
-            "form": "DDWDW",
+            "record": "6-8-5",
+            "form": "DWDWD",
             "score": "0",
             "winner": false
           },
@@ -187,12 +207,16 @@
             "name": "Charlton Athletic",
             "short": "CHA",
             "id": "372",
-            "record": "5-5-8",
-            "form": "LWLWL",
+            "record": "6-5-8",
+            "form": "WLWLW",
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": 1.66,
+            "away": 4.5,
+            "source": "espn-summary"
+          },
           "name": "Wrexham vs Charlton Athletic"
         },
         {
@@ -209,8 +233,8 @@
             "name": "Birmingham City",
             "short": "BIR",
             "id": "392",
-            "record": "9-5-4",
-            "form": "LWLWW",
+            "record": "9-5-5",
+            "form": "LLWLW",
             "score": "0",
             "winner": false
           },
@@ -223,7 +247,11 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": 1.45,
+            "away": 1.06,
+            "source": "espn-summary"
+          },
           "name": "Birmingham City vs Watford"
         },
         {
@@ -254,7 +282,11 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": 2.25,
+            "away": 2.65,
+            "source": "espn-summary"
+          },
           "name": "West Ham United vs Middlesbrough"
         }
       ]
@@ -297,7 +329,7 @@
             "home": 1.29,
             "draw": 5.25,
             "away": 7.5,
-            "raw": "BOR -350",
+            "raw": "BOR -340",
             "source": "espn-summary"
           },
           "name": "Boreham Wood vs Sutton United"
@@ -316,8 +348,8 @@
             "name": "Aldershot Town",
             "short": "ALD",
             "id": "632",
-            "record": "8-3-9",
-            "form": "WLWLL",
+            "record": "8-3-10",
+            "form": "DWLWL",
             "score": "0",
             "winner": false
           },
@@ -325,8 +357,8 @@
             "name": "Altrincham",
             "short": "ALT",
             "id": "633",
-            "record": "10-2-8",
-            "form": "DWLLL",
+            "record": "10-3-8",
+            "form": "DDWLL",
             "score": "0",
             "winner": false
           },
@@ -347,8 +379,8 @@
             "name": "Eastleigh",
             "short": "ELH",
             "id": "3897",
-            "record": "7-4-9",
-            "form": "DLWLL",
+            "record": "7-4-10",
+            "form": "DWLWL",
             "score": "0",
             "winner": false
           },
@@ -378,8 +410,8 @@
             "name": "Harrogate Town",
             "short": "HAR",
             "id": "19262",
-            "record": "12-2-5",
-            "form": "WLWLD",
+            "record": "12-3-5",
+            "form": "DWLWL",
             "score": "0",
             "winner": false
           },
@@ -409,8 +441,8 @@
             "name": "Hartlepool United",
             "short": "HAR",
             "id": "323",
-            "record": "7-1-12",
-            "form": "DWWDL",
+            "record": "8-1-12",
+            "form": "DLWWD",
             "score": "0",
             "winner": false
           },
@@ -418,8 +450,8 @@
             "name": "Forest Green Rovers",
             "short": "FGR",
             "id": "282",
-            "record": "6-4-7",
-            "form": "DLLLD",
+            "record": "7-4-7",
+            "form": "DWLLL",
             "score": "0",
             "winner": false
           },
@@ -450,7 +482,7 @@
             "short": "CAR",
             "id": "322",
             "record": "10-5-5",
-            "form": "DLWWW",
+            "form": "DWLWW",
             "score": "0",
             "winner": false
           },
@@ -477,8 +509,8 @@
             "name": "Solihull Moors",
             "short": "SOL",
             "id": "13061",
-            "record": "6-1-13",
-            "form": "DLWWW",
+            "record": "7-1-13",
+            "form": "DLLWW",
             "score": "0",
             "winner": false
           },
@@ -486,8 +518,8 @@
             "name": "Worthing",
             "short": "WOR",
             "id": "128663",
-            "record": "9-6-5",
-            "form": "DLWDL",
+            "record": "10-6-5",
+            "form": "WDLWD",
             "score": "0",
             "winner": false
           },
@@ -508,8 +540,8 @@
             "name": "Southend United",
             "short": "SOUT",
             "id": "310",
-            "record": "11-5-4",
-            "form": "DWLWL",
+            "record": "11-6-4",
+            "form": "DWWLW",
             "score": "0",
             "winner": false
           },
@@ -517,8 +549,8 @@
             "name": "Boston United",
             "short": "BOST",
             "id": "3256",
-            "record": "5-3-12",
-            "form": "DLLLW",
+            "record": "5-3-13",
+            "form": "LLLLL",
             "score": "0",
             "winner": false
           },
@@ -557,7 +589,7 @@
             "short": "TRN",
             "id": "345",
             "record": "",
-            "form": "WWWLL",
+            "form": "DWWWL",
             "score": "0",
             "winner": false
           },
@@ -588,7 +620,7 @@
             "short": "EXE",
             "id": "324",
             "record": "",
-            "form": "LDDWW",
+            "form": "DLDDW",
             "score": "0",
             "winner": false
           },
@@ -610,7 +642,7 @@
             "short": "CHES",
             "id": "343",
             "record": "",
-            "form": "WWWWW",
+            "form": "DWWWW",
             "score": "0",
             "winner": false
           },
@@ -619,7 +651,7 @@
             "short": "OLD",
             "id": "332",
             "record": "",
-            "form": "DLDLL",
+            "form": "DDLDL",
             "score": "0",
             "winner": false
           },
@@ -703,7 +735,7 @@
             "short": "OXF",
             "id": "311",
             "record": "",
-            "form": "DDWWW",
+            "form": "DWDWW",
             "score": "0",
             "winner": false
           },
@@ -734,7 +766,7 @@
             "short": "STE",
             "id": "285",
             "record": "",
-            "form": "LDDWW",
+            "form": "DLDDW",
             "score": "0",
             "winner": false
           },
@@ -765,7 +797,7 @@
             "short": "STO",
             "id": "400",
             "record": "",
-            "form": "DLWWW",
+            "form": "DWLWW",
             "score": "0",
             "winner": false
           },
@@ -774,7 +806,7 @@
             "short": "PTV",
             "id": "348",
             "record": "",
-            "form": "WWDLW",
+            "form": "DWWDL",
             "score": "0",
             "winner": false
           },
@@ -796,7 +828,7 @@
             "short": "WGA",
             "id": "350",
             "record": "",
-            "form": "DDWWW",
+            "form": "WDDWW",
             "score": "0",
             "winner": false
           },
@@ -875,13 +907,13 @@
             "short": "FEY",
             "id": "142",
             "record": "1-0-4",
-            "form": "DLLLL",
+            "form": "LDLLL",
             "score": "0",
             "winner": false
           },
           "odds": {
             "home": 2.6,
-            "draw": 3.85,
+            "draw": 3.9,
             "away": 2.45,
             "raw": "FEY +145",
             "source": "espn-summary"
@@ -917,10 +949,10 @@
             "winner": false
           },
           "odds": {
-            "home": 1.18,
+            "home": 1.19,
             "draw": 8.0,
-            "away": 11.0,
-            "raw": "VIL -550",
+            "away": 12.0,
+            "raw": "VIL -525",
             "source": "espn-summary"
           },
           "name": "Villarreal vs Sabah FK"
@@ -1014,7 +1046,7 @@
             "short": "AVL",
             "id": "362",
             "record": "3-0-2",
-            "form": "WDLDD",
+            "form": "DWDLD",
             "score": "0",
             "winner": false
           },
@@ -1125,7 +1157,7 @@
             "short": "MAN",
             "id": "360",
             "record": "2-1-2",
-            "form": "LLDLD",
+            "form": "WLLDL",
             "score": "0",
             "winner": false
           },
@@ -1134,7 +1166,7 @@
             "short": "RBL",
             "id": "11420",
             "record": "2-0-3",
-            "form": "WDWWW",
+            "form": "LWDWW",
             "score": "0",
             "winner": false
           },
@@ -1215,8 +1247,8 @@
             "name": "Padova",
             "short": "PAD",
             "id": "3952",
-            "record": "4-4-6",
-            "form": "LLDDD",
+            "record": "4-5-6",
+            "form": "DLLDD",
             "score": "0",
             "winner": false
           },
@@ -1268,8 +1300,8 @@
             "name": "Vicenza",
             "short": "VIC",
             "id": "120",
-            "record": "2-5-7",
-            "form": "DLDLL",
+            "record": "2-6-7",
+            "form": "DDLDL",
             "score": "0",
             "winner": false
           },

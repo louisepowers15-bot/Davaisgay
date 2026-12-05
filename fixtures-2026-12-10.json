@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-05T16:18:36.266044+00:00",
+  "generated_at": "2026-12-05T19:12:14.873070+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -24,7 +24,7 @@
             "short": "LEI",
             "id": "375",
             "record": "7-5-5",
-            "form": "DWDWW",
+            "form": "WLWDW",
             "score": "0",
             "winner": false
           },
@@ -78,7 +78,7 @@
             "short": "TSG",
             "id": "7911",
             "record": "2-1-2",
-            "form": "LWLWD",
+            "form": "DLWLW",
             "score": "0",
             "winner": false
           },
@@ -157,10 +157,10 @@
             "winner": false
           },
           "odds": {
-            "home": 1.44,
-            "draw": 4.9,
-            "away": 6.0,
-            "raw": "AZ -225",
+            "home": 1.4,
+            "draw": 5.0,
+            "away": 7.0,
+            "raw": "AZ -250",
             "source": "espn-summary"
           },
           "name": "AZ Alkmaar vs SK Sturm Graz"
@@ -226,7 +226,7 @@
             "short": "CRY",
             "id": "384",
             "record": "2-2-1",
-            "form": "DLWLL",
+            "form": "DLLWL",
             "score": "0",
             "winner": false
           },
@@ -337,7 +337,7 @@
             "short": "CEL",
             "id": "256",
             "record": "2-0-3",
-            "form": "DLWWW",
+            "form": "WWLWW",
             "score": "0",
             "winner": false
           },
@@ -439,7 +439,7 @@
             "short": "BOU",
             "id": "349",
             "record": "5-0-0",
-            "form": "DWWWW",
+            "form": "LDWWW",
             "score": "0",
             "winner": false
           },
@@ -476,7 +476,7 @@
             "short": "B04",
             "id": "131",
             "record": "4-0-1",
-            "form": "LWWWW",
+            "form": "DLWWW",
             "score": "0",
             "winner": false
           },
@@ -513,7 +513,7 @@
             "short": "SLB",
             "id": "1929",
             "record": "4-0-1",
-            "form": "WLWWW",
+            "form": "WWLWW",
             "score": "0",
             "winner": false
           },
@@ -795,8 +795,8 @@
           },
           "odds": {
             "home": 1.74,
-            "draw": 3.8,
-            "away": 4.3,
+            "draw": 3.85,
+            "away": 4.4,
             "raw": "KBH -135",
             "source": "espn-summary"
           },
@@ -831,10 +831,10 @@
             "winner": false
           },
           "odds": {
-            "home": 1.18,
+            "home": 1.19,
             "draw": 7.0,
             "away": 13.0,
-            "raw": "GET -550",
+            "raw": "GET -525",
             "source": "espn-summary"
           },
           "name": "Getafe vs Inter D'Escaldes"
@@ -868,10 +868,10 @@
             "winner": false
           },
           "odds": {
-            "home": 5.0,
-            "draw": 4.2,
-            "away": 1.57,
-            "raw": "RSB -175",
+            "home": 5.25,
+            "draw": 4.3,
+            "away": 1.59,
+            "raw": "RSB -170",
             "source": "espn-summary"
           },
           "name": "Iberia 1999 vs Red Star Belgrade"
@@ -905,8 +905,8 @@
             "winner": false
           },
           "odds": {
-            "home": 3.95,
-            "draw": 3.7,
+            "home": 4.0,
+            "draw": 3.75,
             "away": 1.83,
             "raw": "CSKA -120",
             "source": "espn-summary"
@@ -973,8 +973,8 @@
             "winner": false
           },
           "odds": {
-            "home": 4.8,
-            "draw": 4.2,
+            "home": 4.9,
+            "draw": 4.3,
             "away": 1.61,
             "raw": "ATA -165",
             "source": "espn-summary"
@@ -996,7 +996,7 @@
             "short": "SCF",
             "id": "126",
             "record": "3-0-1",
-            "form": "WDWWW",
+            "form": "DWDWW",
             "score": "0",
             "winner": false
           },
@@ -1010,10 +1010,10 @@
             "winner": false
           },
           "odds": {
-            "home": 1.77,
-            "draw": 3.8,
-            "away": 4.1,
-            "raw": "SCF -130",
+            "home": 1.8,
+            "draw": 3.85,
+            "away": 4.2,
+            "raw": "SCF -125",
             "source": "espn-summary"
           },
           "name": "SC Freiburg vs Panathinaikos"
@@ -1047,10 +1047,10 @@
             "winner": false
           },
           "odds": {
-            "home": 3.6,
-            "draw": 3.65,
-            "away": 1.91,
-            "raw": "SCB -110",
+            "home": 3.65,
+            "draw": 3.7,
+            "away": 1.95,
+            "raw": "SCB -105",
             "source": "espn-summary"
           },
           "name": "SK Brann vs Braga"
@@ -1084,10 +1084,10 @@
             "winner": false
           },
           "odds": {
-            "home": 1.54,
-            "draw": 4.5,
+            "home": 1.56,
+            "draw": 4.6,
             "away": 5.0,
-            "raw": "TRAB -185",
+            "raw": "TRAB -180",
             "source": "espn-summary"
           },
           "name": "Trabzonspor vs Jablonec"
@@ -1107,7 +1107,7 @@
             "short": "AGF",
             "id": "7853",
             "record": "1-2-1",
-            "form": "WWWWD",
+            "form": "DWWWW",
             "score": "0",
             "winner": false
           },

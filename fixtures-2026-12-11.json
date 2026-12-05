@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-05T16:21:17.864515+00:00",
+  "generated_at": "2026-12-05T19:12:30.090545+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -32,12 +32,16 @@
             "name": "Wrexham",
             "short": "WXM",
             "id": "352",
-            "record": "6-7-5",
-            "form": "DDWDW",
+            "record": "6-8-5",
+            "form": "DWDWD",
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": 2.85,
+            "away": 2.15,
+            "source": "espn-summary"
+          },
           "name": "Bolton Wanderers vs Wrexham"
         }
       ]
@@ -62,8 +66,8 @@
             "name": "Arbroath",
             "short": "ARB",
             "id": "252",
-            "record": "5-2-9",
-            "form": "LWLWW",
+            "record": "6-2-9",
+            "form": "DLWLW",
             "score": "0",
             "winner": false
           },
@@ -71,7 +75,7 @@
             "name": "Partick Thistle",
             "short": "PAR",
             "id": "247",
-            "record": "10-4-2",
+            "record": "10-5-2",
             "form": "DWWWW",
             "score": "0",
             "winner": false
@@ -194,8 +198,8 @@
             "name": "Frosinone",
             "short": "FRO",
             "id": "4057",
-            "record": "7-2-4",
-            "form": "WLLWW",
+            "record": "7-3-4",
+            "form": "DWLLW",
             "score": "0",
             "winner": false
           },
@@ -230,8 +234,8 @@
             "name": "Hamburg SV",
             "short": "HSV",
             "id": "127",
-            "record": "4-1-6",
-            "form": "DLWLL",
+            "record": "5-1-6",
+            "form": "WDLWL",
             "score": "0",
             "winner": false
           },
@@ -345,8 +349,8 @@
             "name": "AJ Auxerre",
             "short": "AUX",
             "id": "172",
-            "record": "3-2-7",
-            "form": "LDLLD",
+            "record": "3-3-7",
+            "form": "DLDLL",
             "score": "0",
             "winner": false
           },
@@ -360,10 +364,10 @@
             "winner": false
           },
           "odds": {
-            "home": 3.75,
-            "draw": 3.65,
-            "away": 1.91,
-            "raw": "TOU -110",
+            "home": 4.0,
+            "draw": 3.75,
+            "away": 1.8,
+            "raw": "TOU -125",
             "source": "espn-summary"
           },
           "name": "AJ Auxerre vs Toulouse"
@@ -679,8 +683,8 @@
             "name": "TSV Hartberg",
             "short": "HAR",
             "id": "6907",
-            "record": "6-3-5",
-            "form": "DLWWW",
+            "record": "6-3-6",
+            "form": "LDLWW",
             "score": "0",
             "winner": false
           },
