@@ -2,7 +2,7 @@ name: Update football tips and results
 
 on:
   schedule:
-    # Morning: fixtures + fixtures + tips (always refresh forms) + upcoming cups
+    # Morning: fixtures + fixtures + tips today+tomorrow (always refresh forms) + upcoming cups
     - cron: "0 7 * * *"
     # Mid-morning: fixtures refresh only (tips untouched)
     - cron: "0 11 * * *"
@@ -78,16 +78,17 @@ jobs:
           python3 - <<'PY'
           from datetime import date, timedelta
           import subprocess, sys
+          # Only today + tomorrow (week-ahead tips go stale; forms need day-of history)
           start = date.today()
-          for i in range(0, 7):
+          for i, label in enumerate(("today", "tomorrow")):
               d = (start + timedelta(days=i)).isoformat()
-              print("===", d, "===")
+              print("===", label, d, "===")
               subprocess.call([sys.executable, "scrape_fixtures.py", "--date", d])
-              # Always rebuild: stale week-ahead tips had empty forms (no --force was freezing them)
               cmd = [sys.executable, "generate_tips.py", "--date", d, "--force"]
-              if i > 0:
-                  cmd.append("--weekly")
-              subprocess.call(cmd)
+              if i == 1:
+                  cmd.append("--weekly")  # tomorrow = provisional, not leaderboard
+              rc = subprocess.call(cmd)
+              print("generate_tips", d, "rc", rc)
           PY
           python scrape_upcoming_cups.py || true
           test -f tips-$(date -u +%Y-%m-%d).json
@@ -109,8 +110,9 @@ jobs:
           python3 - <<'PY'
           from datetime import date, timedelta
           import subprocess, sys
-          for i in range(0, 7):
+          for i in range(0, 2):  # today + tomorrow only
               d = (date.today() + timedelta(days=i)).isoformat()
+              print("fixtures", d)
               subprocess.call([sys.executable, "scrape_fixtures.py", "--date", d])
           PY
 
