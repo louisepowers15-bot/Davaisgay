@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-05T19:11:19.917146+00:00",
+  "generated_at": "2026-12-06T11:24:46.431311+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -39,9 +39,9 @@
           },
           "odds": {
             "home": 5.75,
-            "draw": 4.6,
-            "away": 1.53,
-            "raw": "NCO -190",
+            "draw": 4.5,
+            "away": 1.54,
+            "raw": "NCO -185",
             "source": "espn-summary"
           },
           "name": "Guiseley vs Notts County"
@@ -173,10 +173,10 @@
             "winner": false
           },
           "odds": {
-            "home": 1.87,
-            "draw": 3.45,
-            "away": 4.0,
-            "raw": "BUR -115",
+            "home": 1.91,
+            "draw": 3.4,
+            "away": 3.9,
+            "raw": "BUR -110",
             "source": "espn-summary"
           },
           "name": "Burgos vs C\u00e1diz"
@@ -209,7 +209,13 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": 1.74,
+            "draw": 4.0,
+            "away": 4.1,
+            "raw": "COR -135",
+            "source": "espn-summary"
+          },
           "name": "C\u00f3rdoba vs Las Palmas"
         }
       ]
@@ -286,10 +292,10 @@
             "winner": false
           },
           "odds": {
-            "home": 1.65,
-            "draw": 3.85,
-            "away": 4.8,
-            "raw": "FIO -155",
+            "home": 1.67,
+            "draw": 3.8,
+            "away": 4.6,
+            "raw": "FIO -150",
             "source": "espn-summary"
           },
           "name": "Fiorentina vs Cagliari"
