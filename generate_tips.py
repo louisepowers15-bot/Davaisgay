@@ -1220,13 +1220,19 @@ def main():
     args = ap.parse_args()
     d = parse_date(args.date)
     out = ROOT / f"tips-{d.isoformat()}.json"
+    # Only skip if already regenerated TODAY (UTC). Week-ahead tips from earlier days
+    # must be overwritten so form/history is fresh — this was why stats stayed empty every day.
     if out.exists() and not args.force:
         try:
             existing = json.loads(out.read_text(encoding="utf-8"))
             n = sum(len(lg.get("matches") or []) for lg in existing.get("leagues") or [])
-            if n > 0:
-                print(f"SKIP: {out.name} already has {n} matches — frozen. Use --force to overwrite.")
+            gen = str(existing.get("generated_at") or "")[:10]
+            today_utc = datetime.now(timezone.utc).date().isoformat()
+            if n > 0 and gen == today_utc:
+                print(f"SKIP: {out.name} already regenerated today ({gen}). Use --force to overwrite.")
                 return
+            if n > 0:
+                print(f"REFRESH: {out.name} is stale (generated {gen or 'unknown'}) — rebuilding with current history")
         except Exception:
             pass
 
