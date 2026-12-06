@@ -1,0 +1,3894 @@
+{
+  "date": "2026-11-28",
+  "generated_at": "2026-11-29T14:29:50.973876+00:00",
+  "source": "espn_scoreboard",
+  "leagues": [
+    {
+      "name": "Premier League",
+      "code": "eng.1",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401879227",
+          "league": "Premier League",
+          "league_code": "eng.1",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Leeds United",
+            "id": "357",
+            "score": 3,
+            "winner": true
+          },
+          "away": {
+            "name": "Coventry City",
+            "id": "388",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 3,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "Leeds United vs Coventry City",
+          "ft": "3-0"
+        },
+        {
+          "id": "401879226",
+          "league": "Premier League",
+          "league_code": "eng.1",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Manchester United",
+            "id": "360",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "Brentford",
+            "id": "337",
+            "score": 4,
+            "winner": true
+          },
+          "home_score": 0,
+          "away_score": 4,
+          "outcome": "away",
+          "name": "Manchester United vs Brentford",
+          "ft": "0-4"
+        },
+        {
+          "id": "401878752",
+          "league": "Premier League",
+          "league_code": "eng.1",
+          "region": "UK",
+          "kickoff": "17:30",
+          "kickoff_iso": "2026-11-28T17:30Z",
+          "home": {
+            "name": "Ipswich Town",
+            "id": "373",
+            "score": 2,
+            "winner": false
+          },
+          "away": {
+            "name": "Aston Villa",
+            "id": "362",
+            "score": 2,
+            "winner": false
+          },
+          "home_score": 2,
+          "away_score": 2,
+          "outcome": "draw",
+          "name": "Ipswich Town vs Aston Villa",
+          "ft": "2-2"
+        }
+      ]
+    },
+    {
+      "name": "Championship",
+      "code": "eng.2",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401880135",
+          "league": "Championship",
+          "league_code": "eng.2",
+          "region": "UK",
+          "kickoff": "12:30",
+          "kickoff_iso": "2026-11-28T12:30Z",
+          "home": {
+            "name": "Blackburn Rovers",
+            "id": "365",
+            "score": 1,
+            "winner": true
+          },
+          "away": {
+            "name": "Charlton Athletic",
+            "id": "372",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "Blackburn Rovers vs Charlton Athletic",
+          "ft": "1-0"
+        },
+        {
+          "id": "401880133",
+          "league": "Championship",
+          "league_code": "eng.2",
+          "region": "UK",
+          "kickoff": "12:30",
+          "kickoff_iso": "2026-11-28T12:30Z",
+          "home": {
+            "name": "Lincoln City",
+            "id": "314",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "Wolverhampton Wanderers",
+            "id": "380",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 0,
+          "away_score": 0,
+          "outcome": "draw",
+          "name": "Lincoln City vs Wolverhampton Wanderers",
+          "ft": "0-0"
+        },
+        {
+          "id": "401880131",
+          "league": "Championship",
+          "league_code": "eng.2",
+          "region": "UK",
+          "kickoff": "12:30",
+          "kickoff_iso": "2026-11-28T12:30Z",
+          "home": {
+            "name": "Preston North End",
+            "id": "394",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Norwich City",
+            "id": "381",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 1,
+          "outcome": "draw",
+          "name": "Preston North End vs Norwich City",
+          "ft": "1-1"
+        },
+        {
+          "id": "401880136",
+          "league": "Championship",
+          "league_code": "eng.2",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Birmingham City",
+            "id": "392",
+            "score": 2,
+            "winner": false
+          },
+          "away": {
+            "name": "Bolton Wanderers",
+            "id": "358",
+            "score": 4,
+            "winner": true
+          },
+          "home_score": 2,
+          "away_score": 4,
+          "outcome": "away",
+          "name": "Birmingham City vs Bolton Wanderers",
+          "ft": "2-4"
+        },
+        {
+          "id": "401880134",
+          "league": "Championship",
+          "league_code": "eng.2",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Derby County",
+            "id": "374",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "Watford",
+            "id": "395",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 0,
+          "away_score": 0,
+          "outcome": "draw",
+          "name": "Derby County vs Watford",
+          "ft": "0-0"
+        },
+        {
+          "id": "401880132",
+          "league": "Championship",
+          "league_code": "eng.2",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Millwall",
+            "id": "391",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "Burnley",
+            "id": "379",
+            "score": 1,
+            "winner": true
+          },
+          "home_score": 0,
+          "away_score": 1,
+          "outcome": "away",
+          "name": "Millwall vs Burnley",
+          "ft": "0-1"
+        },
+        {
+          "id": "401880130",
+          "league": "Championship",
+          "league_code": "eng.2",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Queens Park Rangers",
+            "id": "334",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Sheffield United",
+            "id": "398",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 1,
+          "outcome": "draw",
+          "name": "Queens Park Rangers vs Sheffield United",
+          "ft": "1-1"
+        },
+        {
+          "id": "401880127",
+          "league": "Championship",
+          "league_code": "eng.2",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "West Bromwich Albion",
+            "id": "383",
+            "score": 1,
+            "winner": true
+          },
+          "away": {
+            "name": "Bristol City",
+            "id": "333",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "West Bromwich Albion vs Bristol City",
+          "ft": "1-0"
+        },
+        {
+          "id": "401880126",
+          "league": "Championship",
+          "league_code": "eng.2",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "West Ham United",
+            "id": "371",
+            "score": 1,
+            "winner": true
+          },
+          "away": {
+            "name": "Stoke City",
+            "id": "336",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "West Ham United vs Stoke City",
+          "ft": "1-0"
+        },
+        {
+          "id": "401880125",
+          "league": "Championship",
+          "league_code": "eng.2",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Wrexham",
+            "id": "352",
+            "score": 1,
+            "winner": true
+          },
+          "away": {
+            "name": "Portsmouth",
+            "id": "385",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "Wrexham vs Portsmouth",
+          "ft": "1-0"
+        }
+      ]
+    },
+    {
+      "name": "League One",
+      "code": "eng.3",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401880725",
+          "league": "League One",
+          "league_code": "eng.3",
+          "region": "UK",
+          "kickoff": "12:30",
+          "kickoff_iso": "2026-11-28T12:30Z",
+          "home": {
+            "name": "Milton Keynes Dons",
+            "id": "390",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "Notts County",
+            "id": "340",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 0,
+          "away_score": 0,
+          "outcome": "draw",
+          "name": "Milton Keynes Dons vs Notts County",
+          "ft": "0-0"
+        },
+        {
+          "id": "401880724",
+          "league": "League One",
+          "league_code": "eng.3",
+          "region": "UK",
+          "kickoff": "12:30",
+          "kickoff_iso": "2026-11-28T12:30Z",
+          "home": {
+            "name": "Peterborough United",
+            "id": "342",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Cambridge United",
+            "id": "351",
+            "score": 2,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 2,
+          "outcome": "away",
+          "name": "Peterborough United vs Cambridge United",
+          "ft": "1-2"
+        },
+        {
+          "id": "401880730",
+          "league": "League One",
+          "league_code": "eng.3",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "AFC Wimbledon",
+            "id": "3802",
+            "score": 2,
+            "winner": true
+          },
+          "away": {
+            "name": "Barnsley",
+            "id": "397",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 2,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "AFC Wimbledon vs Barnsley",
+          "ft": "2-0"
+        },
+        {
+          "id": "401880729",
+          "league": "League One",
+          "league_code": "eng.3",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Bromley",
+            "id": "3129",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "Burton Albion",
+            "id": "2567",
+            "score": 3,
+            "winner": true
+          },
+          "home_score": 0,
+          "away_score": 3,
+          "outcome": "away",
+          "name": "Bromley vs Burton Albion",
+          "ft": "0-3"
+        },
+        {
+          "id": "401880727",
+          "league": "League One",
+          "league_code": "eng.3",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Leicester City",
+            "id": "375",
+            "score": 1,
+            "winner": true
+          },
+          "away": {
+            "name": "Mansfield Town",
+            "id": "304",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "Leicester City vs Mansfield Town",
+          "ft": "1-0"
+        },
+        {
+          "id": "401880726",
+          "league": "League One",
+          "league_code": "eng.3",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Luton Town",
+            "id": "301",
+            "score": 2,
+            "winner": false
+          },
+          "away": {
+            "name": "Oxford United",
+            "id": "311",
+            "score": 2,
+            "winner": false
+          },
+          "home_score": 2,
+          "away_score": 2,
+          "outcome": "draw",
+          "name": "Luton Town vs Oxford United",
+          "ft": "2-2"
+        },
+        {
+          "id": "401880723",
+          "league": "League One",
+          "league_code": "eng.3",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Sheffield Wednesday",
+            "id": "399",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Reading",
+            "id": "338",
+            "score": 4,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 4,
+          "outcome": "away",
+          "name": "Sheffield Wednesday vs Reading",
+          "ft": "1-4"
+        },
+        {
+          "id": "401880722",
+          "league": "League One",
+          "league_code": "eng.3",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Stevenage",
+            "id": "285",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "Blackpool",
+            "id": "346",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 0,
+          "away_score": 0,
+          "outcome": "draw",
+          "name": "Stevenage vs Blackpool",
+          "ft": "0-0"
+        },
+        {
+          "id": "401880721",
+          "league": "League One",
+          "league_code": "eng.3",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Stockport County",
+            "id": "400",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Leyton Orient",
+            "id": "309",
+            "score": 2,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 2,
+          "outcome": "away",
+          "name": "Stockport County vs Leyton Orient",
+          "ft": "1-2"
+        },
+        {
+          "id": "401880720",
+          "league": "League One",
+          "league_code": "eng.3",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Wigan Athletic",
+            "id": "350",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Plymouth Argyle",
+            "id": "307",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 1,
+          "outcome": "draw",
+          "name": "Wigan Athletic vs Plymouth Argyle",
+          "ft": "1-1"
+        },
+        {
+          "id": "401880719",
+          "league": "League One",
+          "league_code": "eng.3",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Wycombe Wanderers",
+            "id": "344",
+            "score": 2,
+            "winner": false
+          },
+          "away": {
+            "name": "Bradford City",
+            "id": "387",
+            "score": 2,
+            "winner": false
+          },
+          "home_score": 2,
+          "away_score": 2,
+          "outcome": "draw",
+          "name": "Wycombe Wanderers vs Bradford City",
+          "ft": "2-2"
+        }
+      ]
+    },
+    {
+      "name": "League Two",
+      "code": "eng.4",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401881252",
+          "league": "League Two",
+          "league_code": "eng.4",
+          "region": "UK",
+          "kickoff": "12:30",
+          "kickoff_iso": "2026-11-28T12:30Z",
+          "home": {
+            "name": "Bristol Rovers",
+            "id": "308",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Tranmere Rovers",
+            "id": "345",
+            "score": 3,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 3,
+          "outcome": "away",
+          "name": "Bristol Rovers vs Tranmere Rovers",
+          "ft": "1-3"
+        },
+        {
+          "id": "401881249",
+          "league": "League Two",
+          "league_code": "eng.4",
+          "region": "UK",
+          "kickoff": "12:30",
+          "kickoff_iso": "2026-11-28T12:30Z",
+          "home": {
+            "name": "Exeter City",
+            "id": "324",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "Crawley Town",
+            "id": "2594",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 0,
+          "away_score": 0,
+          "outcome": "draw",
+          "name": "Exeter City vs Crawley Town",
+          "ft": "0-0"
+        },
+        {
+          "id": "401881251",
+          "league": "League Two",
+          "league_code": "eng.4",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Colchester United",
+            "id": "339",
+            "score": 2,
+            "winner": true
+          },
+          "away": {
+            "name": "York City",
+            "id": "315",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 2,
+          "away_score": 1,
+          "outcome": "home",
+          "name": "Colchester United vs York City",
+          "ft": "2-1"
+        },
+        {
+          "id": "401881250",
+          "league": "League Two",
+          "league_code": "eng.4",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Crewe Alexandra",
+            "id": "396",
+            "score": 2,
+            "winner": false
+          },
+          "away": {
+            "name": "Grimsby Town",
+            "id": "386",
+            "score": 3,
+            "winner": true
+          },
+          "home_score": 2,
+          "away_score": 3,
+          "outcome": "away",
+          "name": "Crewe Alexandra vs Grimsby Town",
+          "ft": "2-3"
+        },
+        {
+          "id": "401881248",
+          "league": "League Two",
+          "league_code": "eng.4",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Fleetwood Town",
+            "id": "3891",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Accrington Stanley",
+            "id": "2731",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 1,
+          "outcome": "draw",
+          "name": "Fleetwood Town vs Accrington Stanley",
+          "ft": "1-1"
+        },
+        {
+          "id": "401881247",
+          "league": "League Two",
+          "league_code": "eng.4",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Port Vale",
+            "id": "348",
+            "score": 3,
+            "winner": true
+          },
+          "away": {
+            "name": "Newport County",
+            "id": "635",
+            "score": 2,
+            "winner": false
+          },
+          "home_score": 3,
+          "away_score": 2,
+          "outcome": "home",
+          "name": "Port Vale vs Newport County",
+          "ft": "3-2"
+        },
+        {
+          "id": "401881246",
+          "league": "League Two",
+          "league_code": "eng.4",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Rochdale",
+            "id": "303",
+            "score": 2,
+            "winner": true
+          },
+          "away": {
+            "name": "Barnet",
+            "id": "280",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 2,
+          "away_score": 1,
+          "outcome": "home",
+          "name": "Rochdale vs Barnet",
+          "ft": "2-1"
+        },
+        {
+          "id": "401881245",
+          "league": "League Two",
+          "league_code": "eng.4",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Rotherham United",
+            "id": "402",
+            "score": 5,
+            "winner": true
+          },
+          "away": {
+            "name": "Oldham Athletic",
+            "id": "332",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 5,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "Rotherham United vs Oldham Athletic",
+          "ft": "5-0"
+        },
+        {
+          "id": "401881244",
+          "league": "League Two",
+          "league_code": "eng.4",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Salford City",
+            "id": "4703",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Gillingham",
+            "id": "389",
+            "score": 2,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 2,
+          "outcome": "away",
+          "name": "Salford City vs Gillingham",
+          "ft": "1-2"
+        },
+        {
+          "id": "401881243",
+          "league": "League Two",
+          "league_code": "eng.4",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Shrewsbury Town",
+            "id": "302",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Cheltenham Town",
+            "id": "320",
+            "score": 3,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 3,
+          "outcome": "away",
+          "name": "Shrewsbury Town vs Cheltenham Town",
+          "ft": "1-3"
+        },
+        {
+          "id": "401881242",
+          "league": "League Two",
+          "league_code": "eng.4",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Swindon Town",
+            "id": "341",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "Chesterfield",
+            "id": "343",
+            "score": 2,
+            "winner": true
+          },
+          "home_score": 0,
+          "away_score": 2,
+          "outcome": "away",
+          "name": "Swindon Town vs Chesterfield",
+          "ft": "0-2"
+        },
+        {
+          "id": "401881241",
+          "league": "League Two",
+          "league_code": "eng.4",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Walsall",
+            "id": "401",
+            "score": 3,
+            "winner": true
+          },
+          "away": {
+            "name": "Northampton Town",
+            "id": "353",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 3,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "Walsall vs Northampton Town",
+          "ft": "3-0"
+        }
+      ]
+    },
+    {
+      "name": "National League",
+      "code": "eng.5",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401889178",
+          "league": "National League",
+          "league_code": "eng.5",
+          "region": "UK",
+          "kickoff": "12:30",
+          "kickoff_iso": "2026-11-28T12:30Z",
+          "home": {
+            "name": "AFC Fylde",
+            "id": "13884",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "Aldershot Town",
+            "id": "632",
+            "score": 1,
+            "winner": true
+          },
+          "home_score": 0,
+          "away_score": 1,
+          "outcome": "away",
+          "name": "AFC Fylde vs Aldershot Town",
+          "ft": "0-1"
+        },
+        {
+          "id": "401889177",
+          "league": "National League",
+          "league_code": "eng.5",
+          "region": "UK",
+          "kickoff": "12:30",
+          "kickoff_iso": "2026-11-28T12:30Z",
+          "home": {
+            "name": "Woking",
+            "id": "290",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Barrow",
+            "id": "642",
+            "score": 2,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 2,
+          "outcome": "away",
+          "name": "Woking vs Barrow",
+          "ft": "1-2"
+        },
+        {
+          "id": "401889415",
+          "league": "National League",
+          "league_code": "eng.5",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "AFC Hornchurch",
+            "id": "10167",
+            "score": 1,
+            "winner": true
+          },
+          "away": {
+            "name": "Solihull Moors",
+            "id": "13061",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "AFC Hornchurch vs Solihull Moors",
+          "ft": "1-0"
+        },
+        {
+          "id": "401889176",
+          "league": "National League",
+          "league_code": "eng.5",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Altrincham",
+            "id": "633",
+            "score": 2,
+            "winner": false
+          },
+          "away": {
+            "name": "Worthing",
+            "id": "128663",
+            "score": 2,
+            "winner": false
+          },
+          "home_score": 2,
+          "away_score": 2,
+          "outcome": "draw",
+          "name": "Altrincham vs Worthing",
+          "ft": "2-2"
+        },
+        {
+          "id": "401889175",
+          "league": "National League",
+          "league_code": "eng.5",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Boreham Wood",
+            "id": "2595",
+            "score": 3,
+            "winner": true
+          },
+          "away": {
+            "name": "Gateshead",
+            "id": "3138",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 3,
+          "away_score": 1,
+          "outcome": "home",
+          "name": "Boreham Wood vs Gateshead",
+          "ft": "3-1"
+        },
+        {
+          "id": "401889174",
+          "league": "National League",
+          "league_code": "eng.5",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Boston United",
+            "id": "3256",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "Kidderminster Harriers",
+            "id": "319",
+            "score": 2,
+            "winner": true
+          },
+          "home_score": 0,
+          "away_score": 2,
+          "outcome": "away",
+          "name": "Boston United vs Kidderminster Harriers",
+          "ft": "0-2"
+        },
+        {
+          "id": "401889173",
+          "league": "National League",
+          "league_code": "eng.5",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Carlisle United",
+            "id": "322",
+            "score": 3,
+            "winner": true
+          },
+          "away": {
+            "name": "Sutton United",
+            "id": "3231",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 3,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "Carlisle United vs Sutton United",
+          "ft": "3-0"
+        },
+        {
+          "id": "401889172",
+          "league": "National League",
+          "league_code": "eng.5",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Eastleigh",
+            "id": "3897",
+            "score": 3,
+            "winner": true
+          },
+          "away": {
+            "name": "FC Halifax Town",
+            "id": "312",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 3,
+          "away_score": 1,
+          "outcome": "home",
+          "name": "Eastleigh vs FC Halifax Town",
+          "ft": "3-1"
+        },
+        {
+          "id": "401889171",
+          "league": "National League",
+          "league_code": "eng.5",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Forest Green Rovers",
+            "id": "282",
+            "score": 3,
+            "winner": true
+          },
+          "away": {
+            "name": "Tamworth",
+            "id": "645",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 3,
+          "away_score": 1,
+          "outcome": "home",
+          "name": "Forest Green Rovers vs Tamworth",
+          "ft": "3-1"
+        },
+        {
+          "id": "401889170",
+          "league": "National League",
+          "league_code": "eng.5",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Harrogate Town",
+            "id": "19262",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "Yeovil Town",
+            "id": "284",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 0,
+          "away_score": 0,
+          "outcome": "draw",
+          "name": "Harrogate Town vs Yeovil Town",
+          "ft": "0-0"
+        },
+        {
+          "id": "401889169",
+          "league": "National League",
+          "league_code": "eng.5",
+          "region": "UK",
+          "kickoff": "17:30",
+          "kickoff_iso": "2026-11-28T17:30Z",
+          "home": {
+            "name": "Hartlepool United",
+            "id": "323",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Southend United",
+            "id": "310",
+            "score": 2,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 2,
+          "outcome": "away",
+          "name": "Hartlepool United vs Southend United",
+          "ft": "1-2"
+        }
+      ]
+    },
+    {
+      "name": "Scottish Premiership",
+      "code": "sco.1",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401878332",
+          "league": "Scottish Premiership",
+          "league_code": "sco.1",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Aberdeen",
+            "id": "263",
+            "score": 2,
+            "winner": true
+          },
+          "away": {
+            "name": "Dundee",
+            "id": "261",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 2,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "Aberdeen vs Dundee",
+          "ft": "2-0"
+        },
+        {
+          "id": "401878331",
+          "league": "Scottish Premiership",
+          "league_code": "sco.1",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Dundee United",
+            "id": "264",
+            "score": 2,
+            "winner": false
+          },
+          "away": {
+            "name": "St Johnstone",
+            "id": "267",
+            "score": 7,
+            "winner": true
+          },
+          "home_score": 2,
+          "away_score": 7,
+          "outcome": "away",
+          "name": "Dundee United vs St Johnstone",
+          "ft": "2-7"
+        },
+        {
+          "id": "401878328",
+          "league": "Scottish Premiership",
+          "league_code": "sco.1",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "Rangers",
+            "id": "257",
+            "score": 2,
+            "winner": true
+          },
+          "away": {
+            "name": "Falkirk",
+            "id": "254",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 2,
+          "away_score": 1,
+          "outcome": "home",
+          "name": "Rangers vs Falkirk",
+          "ft": "2-1"
+        },
+        {
+          "id": "401878327",
+          "league": "Scottish Premiership",
+          "league_code": "sco.1",
+          "region": "UK",
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-11-28T15:00Z",
+          "home": {
+            "name": "St Mirren",
+            "id": "250",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Kilmarnock",
+            "id": "260",
+            "score": 4,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 4,
+          "outcome": "away",
+          "name": "St Mirren vs Kilmarnock",
+          "ft": "1-4"
+        },
+        {
+          "id": "401878329",
+          "league": "Scottish Premiership",
+          "league_code": "sco.1",
+          "region": "UK",
+          "kickoff": "17:45",
+          "kickoff_iso": "2026-11-28T17:45Z",
+          "home": {
+            "name": "Motherwell",
+            "id": "266",
+            "score": 3,
+            "winner": true
+          },
+          "away": {
+            "name": "Hibernian",
+            "id": "258",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 3,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "Motherwell vs Hibernian",
+          "ft": "3-0"
+        }
+      ]
+    },
+    {
+      "name": "La Liga",
+      "code": "esp.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401882796",
+          "league": "La Liga",
+          "league_code": "esp.1",
+          "region": "Europe",
+          "kickoff": "13:00",
+          "kickoff_iso": "2026-11-28T13:00Z",
+          "home": {
+            "name": "Real Betis",
+            "id": "244",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "Rayo Vallecano",
+            "id": "101",
+            "score": 1,
+            "winner": true
+          },
+          "home_score": 0,
+          "away_score": 1,
+          "outcome": "away",
+          "name": "Real Betis vs Rayo Vallecano",
+          "ft": "0-1"
+        },
+        {
+          "id": "401882790",
+          "league": "La Liga",
+          "league_code": "esp.1",
+          "region": "Europe",
+          "kickoff": "15:15",
+          "kickoff_iso": "2026-11-28T15:15Z",
+          "home": {
+            "name": "M\u00e1laga",
+            "id": "99",
+            "score": 3,
+            "winner": false
+          },
+          "away": {
+            "name": "Athletic Club",
+            "id": "93",
+            "score": 4,
+            "winner": true
+          },
+          "home_score": 3,
+          "away_score": 4,
+          "outcome": "away",
+          "name": "M\u00e1laga vs Athletic Club",
+          "ft": "3-4"
+        },
+        {
+          "id": "401882793",
+          "league": "La Liga",
+          "league_code": "esp.1",
+          "region": "Europe",
+          "kickoff": "17:30",
+          "kickoff_iso": "2026-11-28T17:30Z",
+          "home": {
+            "name": "Elche",
+            "id": "3751",
+            "score": 2,
+            "winner": false
+          },
+          "away": {
+            "name": "Atl\u00e9tico Madrid",
+            "id": "1068",
+            "score": 3,
+            "winner": true
+          },
+          "home_score": 2,
+          "away_score": 3,
+          "outcome": "away",
+          "name": "Elche vs Atl\u00e9tico Madrid",
+          "ft": "2-3"
+        },
+        {
+          "id": "401882789",
+          "league": "La Liga",
+          "league_code": "esp.1",
+          "region": "Europe",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-11-28T20:00Z",
+          "home": {
+            "name": "Real Madrid",
+            "id": "86",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Alav\u00e9s",
+            "id": "96",
+            "score": 2,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 2,
+          "outcome": "away",
+          "name": "Real Madrid vs Alav\u00e9s",
+          "ft": "1-2"
+        }
+      ]
+    },
+    {
+      "name": "Serie A",
+      "code": "ita.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401875081",
+          "league": "Serie A",
+          "league_code": "ita.1",
+          "region": "Europe",
+          "kickoff": "14:00",
+          "kickoff_iso": "2026-11-28T14:00Z",
+          "home": {
+            "name": "Frosinone",
+            "id": "4057",
+            "score": 3,
+            "winner": true
+          },
+          "away": {
+            "name": "Parma",
+            "id": "115",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 3,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "Frosinone vs Parma",
+          "ft": "3-0"
+        },
+        {
+          "id": "401874826",
+          "league": "Serie A",
+          "league_code": "ita.1",
+          "region": "Europe",
+          "kickoff": "17:00",
+          "kickoff_iso": "2026-11-28T17:00Z",
+          "home": {
+            "name": "Torino",
+            "id": "239",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Lazio",
+            "id": "112",
+            "score": 2,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 2,
+          "outcome": "away",
+          "name": "Torino vs Lazio",
+          "ft": "1-2"
+        },
+        {
+          "id": "401874977",
+          "league": "Serie A",
+          "league_code": "ita.1",
+          "region": "Europe",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-11-28T19:45Z",
+          "home": {
+            "name": "Internazionale",
+            "id": "110",
+            "score": 4,
+            "winner": true
+          },
+          "away": {
+            "name": "Genoa",
+            "id": "3263",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 4,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "Internazionale vs Genoa",
+          "ft": "4-0"
+        }
+      ]
+    },
+    {
+      "name": "Bundesliga",
+      "code": "ger.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401884721",
+          "league": "Bundesliga",
+          "league_code": "ger.1",
+          "region": "Europe",
+          "kickoff": "14:30",
+          "kickoff_iso": "2026-11-28T14:30Z",
+          "home": {
+            "name": "FC Cologne",
+            "id": "122",
+            "score": 5,
+            "winner": true
+          },
+          "away": {
+            "name": "SV Elversberg",
+            "id": "10388",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 5,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "FC Cologne vs SV Elversberg",
+          "ft": "5-0"
+        },
+        {
+          "id": "401884722",
+          "league": "Bundesliga",
+          "league_code": "ger.1",
+          "region": "Europe",
+          "kickoff": "14:30",
+          "kickoff_iso": "2026-11-28T14:30Z",
+          "home": {
+            "name": "Hamburg SV",
+            "id": "127",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "Bayern Munich",
+            "id": "132",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 0,
+          "away_score": 0,
+          "outcome": "draw",
+          "name": "Hamburg SV vs Bayern Munich",
+          "ft": "0-0"
+        },
+        {
+          "id": "401884723",
+          "league": "Bundesliga",
+          "league_code": "ger.1",
+          "region": "Europe",
+          "kickoff": "14:30",
+          "kickoff_iso": "2026-11-28T14:30Z",
+          "home": {
+            "name": "Mainz",
+            "id": "2950",
+            "score": 2,
+            "winner": true
+          },
+          "away": {
+            "name": "1. FC Union Berlin",
+            "id": "598",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 2,
+          "away_score": 1,
+          "outcome": "home",
+          "name": "Mainz vs 1. FC Union Berlin",
+          "ft": "2-1"
+        },
+        {
+          "id": "401884719",
+          "league": "Bundesliga",
+          "league_code": "ger.1",
+          "region": "Europe",
+          "kickoff": "14:30",
+          "kickoff_iso": "2026-11-28T14:30Z",
+          "home": {
+            "name": "SC Paderborn 07",
+            "id": "3307",
+            "score": 8,
+            "winner": true
+          },
+          "away": {
+            "name": "Schalke 04",
+            "id": "133",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 8,
+          "away_score": 1,
+          "outcome": "home",
+          "name": "SC Paderborn 07 vs Schalke 04",
+          "ft": "8-1"
+        },
+        {
+          "id": "401884726",
+          "league": "Bundesliga",
+          "league_code": "ger.1",
+          "region": "Europe",
+          "kickoff": "17:30",
+          "kickoff_iso": "2026-11-28T17:30Z",
+          "home": {
+            "name": "VfB Stuttgart",
+            "id": "134",
+            "score": 2,
+            "winner": false
+          },
+          "away": {
+            "name": "Eintracht Frankfurt",
+            "id": "125",
+            "score": 2,
+            "winner": false
+          },
+          "home_score": 2,
+          "away_score": 2,
+          "outcome": "draw",
+          "name": "VfB Stuttgart vs Eintracht Frankfurt",
+          "ft": "2-2"
+        }
+      ]
+    },
+    {
+      "name": "Ligue 1",
+      "code": "fra.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401876394",
+          "league": "Ligue 1",
+          "league_code": "fra.1",
+          "region": "Europe",
+          "kickoff": "16:15",
+          "kickoff_iso": "2026-11-28T16:15Z",
+          "home": {
+            "name": "Angers",
+            "id": "7868",
+            "score": 2,
+            "winner": false
+          },
+          "away": {
+            "name": "Lens",
+            "id": "175",
+            "score": 5,
+            "winner": true
+          },
+          "home_score": 2,
+          "away_score": 5,
+          "outcome": "away",
+          "name": "Angers vs Lens",
+          "ft": "2-5"
+        },
+        {
+          "id": "401876391",
+          "league": "Ligue 1",
+          "league_code": "fra.1",
+          "region": "Europe",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-11-28T19:45Z",
+          "home": {
+            "name": "Le Havre AC",
+            "id": "3236",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Strasbourg",
+            "id": "180",
+            "score": 3,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 3,
+          "outcome": "away",
+          "name": "Le Havre AC vs Strasbourg",
+          "ft": "1-3"
+        },
+        {
+          "id": "401876390",
+          "league": "Ligue 1",
+          "league_code": "fra.1",
+          "region": "Europe",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-11-28T19:45Z",
+          "home": {
+            "name": "Le Mans",
+            "id": "2697",
+            "score": 2,
+            "winner": true
+          },
+          "away": {
+            "name": "Lille",
+            "id": "166",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 2,
+          "away_score": 1,
+          "outcome": "home",
+          "name": "Le Mans vs Lille",
+          "ft": "2-1"
+        },
+        {
+          "id": "401876388",
+          "league": "Ligue 1",
+          "league_code": "fra.1",
+          "region": "Europe",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-11-28T19:45Z",
+          "home": {
+            "name": "Nice",
+            "id": "2502",
+            "score": 4,
+            "winner": true
+          },
+          "away": {
+            "name": "Troyes",
+            "id": "170",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 4,
+          "away_score": 1,
+          "outcome": "home",
+          "name": "Nice vs Troyes",
+          "ft": "4-1"
+        },
+        {
+          "id": "401876387",
+          "league": "Ligue 1",
+          "league_code": "fra.1",
+          "region": "Europe",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-11-28T19:45Z",
+          "home": {
+            "name": "Paris Saint-Germain",
+            "id": "160",
+            "score": 2,
+            "winner": true
+          },
+          "away": {
+            "name": "Lorient",
+            "id": "273",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 2,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "Paris Saint-Germain vs Lorient",
+          "ft": "2-0"
+        }
+      ]
+    },
+    {
+      "name": "Eredivisie",
+      "code": "ned.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401875537",
+          "league": "Eredivisie",
+          "league_code": "ned.1",
+          "region": "Europe",
+          "kickoff": "15:30",
+          "kickoff_iso": "2026-11-28T15:30Z",
+          "home": {
+            "name": "Excelsior",
+            "id": "2566",
+            "score": 1,
+            "winner": true
+          },
+          "away": {
+            "name": "Telstar",
+            "id": "3735",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "Excelsior vs Telstar",
+          "ft": "1-0"
+        },
+        {
+          "id": "401875531",
+          "league": "Eredivisie",
+          "league_code": "ned.1",
+          "region": "Europe",
+          "kickoff": "17:45",
+          "kickoff_iso": "2026-11-28T17:45Z",
+          "home": {
+            "name": "PSV Eindhoven",
+            "id": "148",
+            "score": 4,
+            "winner": true
+          },
+          "away": {
+            "name": "Go Ahead Eagles",
+            "id": "3706",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 4,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "PSV Eindhoven vs Go Ahead Eagles",
+          "ft": "4-0"
+        },
+        {
+          "id": "401875530",
+          "league": "Eredivisie",
+          "league_code": "ned.1",
+          "region": "Europe",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-11-28T20:00Z",
+          "home": {
+            "name": "SC Cambuur",
+            "id": "3736",
+            "score": 2,
+            "winner": false
+          },
+          "away": {
+            "name": "Sparta Rotterdam",
+            "id": "151",
+            "score": 2,
+            "winner": false
+          },
+          "home_score": 2,
+          "away_score": 2,
+          "outcome": "draw",
+          "name": "SC Cambuur vs Sparta Rotterdam",
+          "ft": "2-2"
+        }
+      ]
+    },
+    {
+      "name": "Primeira Liga",
+      "code": "por.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401885392",
+          "league": "Primeira Liga",
+          "league_code": "por.1",
+          "region": "Europe",
+          "kickoff": "15:30",
+          "kickoff_iso": "2026-11-28T15:30Z",
+          "home": {
+            "name": "Arouca",
+            "id": "15784",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "Rio Ave",
+            "id": "3822",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 0,
+          "away_score": 0,
+          "outcome": "draw",
+          "name": "Arouca vs Rio Ave",
+          "ft": "0-0"
+        },
+        {
+          "id": "401885388",
+          "league": "Primeira Liga",
+          "league_code": "por.1",
+          "region": "Europe",
+          "kickoff": "15:30",
+          "kickoff_iso": "2026-11-28T15:30Z",
+          "home": {
+            "name": "Moreirense",
+            "id": "3696",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "Santa Clara",
+            "id": "12215",
+            "score": 2,
+            "winner": true
+          },
+          "home_score": 0,
+          "away_score": 2,
+          "outcome": "away",
+          "name": "Moreirense vs Santa Clara",
+          "ft": "0-2"
+        },
+        {
+          "id": "401885393",
+          "league": "Primeira Liga",
+          "league_code": "por.1",
+          "region": "Europe",
+          "kickoff": "18:00",
+          "kickoff_iso": "2026-11-28T18:00Z",
+          "home": {
+            "name": "Acad\u00e9mico de Viseu",
+            "id": "21607",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Alverca",
+            "id": "21613",
+            "score": 2,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 2,
+          "outcome": "away",
+          "name": "Acad\u00e9mico de Viseu vs Alverca",
+          "ft": "1-2"
+        },
+        {
+          "id": "401885385",
+          "league": "Primeira Liga",
+          "league_code": "por.1",
+          "region": "Europe",
+          "kickoff": "20:30",
+          "kickoff_iso": "2026-11-28T20:30Z",
+          "home": {
+            "name": "Vit\u00f3ria de Guimaraes",
+            "id": "5309",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Estrela",
+            "id": "21610",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 1,
+          "outcome": "draw",
+          "name": "Vit\u00f3ria de Guimaraes vs Estrela",
+          "ft": "1-1"
+        }
+      ]
+    }
+  ],
+  "matches": [
+    {
+      "id": "401879227",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Leeds United",
+        "id": "357",
+        "score": 3,
+        "winner": true
+      },
+      "away": {
+        "name": "Coventry City",
+        "id": "388",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 3,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "Leeds United vs Coventry City",
+      "ft": "3-0"
+    },
+    {
+      "id": "401879226",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Manchester United",
+        "id": "360",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Brentford",
+        "id": "337",
+        "score": 4,
+        "winner": true
+      },
+      "home_score": 0,
+      "away_score": 4,
+      "outcome": "away",
+      "name": "Manchester United vs Brentford",
+      "ft": "0-4"
+    },
+    {
+      "id": "401878752",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "region": "UK",
+      "kickoff": "17:30",
+      "kickoff_iso": "2026-11-28T17:30Z",
+      "home": {
+        "name": "Ipswich Town",
+        "id": "373",
+        "score": 2,
+        "winner": false
+      },
+      "away": {
+        "name": "Aston Villa",
+        "id": "362",
+        "score": 2,
+        "winner": false
+      },
+      "home_score": 2,
+      "away_score": 2,
+      "outcome": "draw",
+      "name": "Ipswich Town vs Aston Villa",
+      "ft": "2-2"
+    },
+    {
+      "id": "401880135",
+      "league": "Championship",
+      "league_code": "eng.2",
+      "region": "UK",
+      "kickoff": "12:30",
+      "kickoff_iso": "2026-11-28T12:30Z",
+      "home": {
+        "name": "Blackburn Rovers",
+        "id": "365",
+        "score": 1,
+        "winner": true
+      },
+      "away": {
+        "name": "Charlton Athletic",
+        "id": "372",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "Blackburn Rovers vs Charlton Athletic",
+      "ft": "1-0"
+    },
+    {
+      "id": "401880133",
+      "league": "Championship",
+      "league_code": "eng.2",
+      "region": "UK",
+      "kickoff": "12:30",
+      "kickoff_iso": "2026-11-28T12:30Z",
+      "home": {
+        "name": "Lincoln City",
+        "id": "314",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Wolverhampton Wanderers",
+        "id": "380",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 0,
+      "away_score": 0,
+      "outcome": "draw",
+      "name": "Lincoln City vs Wolverhampton Wanderers",
+      "ft": "0-0"
+    },
+    {
+      "id": "401880131",
+      "league": "Championship",
+      "league_code": "eng.2",
+      "region": "UK",
+      "kickoff": "12:30",
+      "kickoff_iso": "2026-11-28T12:30Z",
+      "home": {
+        "name": "Preston North End",
+        "id": "394",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Norwich City",
+        "id": "381",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 1,
+      "outcome": "draw",
+      "name": "Preston North End vs Norwich City",
+      "ft": "1-1"
+    },
+    {
+      "id": "401880136",
+      "league": "Championship",
+      "league_code": "eng.2",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Birmingham City",
+        "id": "392",
+        "score": 2,
+        "winner": false
+      },
+      "away": {
+        "name": "Bolton Wanderers",
+        "id": "358",
+        "score": 4,
+        "winner": true
+      },
+      "home_score": 2,
+      "away_score": 4,
+      "outcome": "away",
+      "name": "Birmingham City vs Bolton Wanderers",
+      "ft": "2-4"
+    },
+    {
+      "id": "401880134",
+      "league": "Championship",
+      "league_code": "eng.2",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Derby County",
+        "id": "374",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Watford",
+        "id": "395",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 0,
+      "away_score": 0,
+      "outcome": "draw",
+      "name": "Derby County vs Watford",
+      "ft": "0-0"
+    },
+    {
+      "id": "401880132",
+      "league": "Championship",
+      "league_code": "eng.2",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Millwall",
+        "id": "391",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Burnley",
+        "id": "379",
+        "score": 1,
+        "winner": true
+      },
+      "home_score": 0,
+      "away_score": 1,
+      "outcome": "away",
+      "name": "Millwall vs Burnley",
+      "ft": "0-1"
+    },
+    {
+      "id": "401880130",
+      "league": "Championship",
+      "league_code": "eng.2",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Queens Park Rangers",
+        "id": "334",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Sheffield United",
+        "id": "398",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 1,
+      "outcome": "draw",
+      "name": "Queens Park Rangers vs Sheffield United",
+      "ft": "1-1"
+    },
+    {
+      "id": "401880127",
+      "league": "Championship",
+      "league_code": "eng.2",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "West Bromwich Albion",
+        "id": "383",
+        "score": 1,
+        "winner": true
+      },
+      "away": {
+        "name": "Bristol City",
+        "id": "333",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "West Bromwich Albion vs Bristol City",
+      "ft": "1-0"
+    },
+    {
+      "id": "401880126",
+      "league": "Championship",
+      "league_code": "eng.2",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "West Ham United",
+        "id": "371",
+        "score": 1,
+        "winner": true
+      },
+      "away": {
+        "name": "Stoke City",
+        "id": "336",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "West Ham United vs Stoke City",
+      "ft": "1-0"
+    },
+    {
+      "id": "401880125",
+      "league": "Championship",
+      "league_code": "eng.2",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Wrexham",
+        "id": "352",
+        "score": 1,
+        "winner": true
+      },
+      "away": {
+        "name": "Portsmouth",
+        "id": "385",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "Wrexham vs Portsmouth",
+      "ft": "1-0"
+    },
+    {
+      "id": "401880725",
+      "league": "League One",
+      "league_code": "eng.3",
+      "region": "UK",
+      "kickoff": "12:30",
+      "kickoff_iso": "2026-11-28T12:30Z",
+      "home": {
+        "name": "Milton Keynes Dons",
+        "id": "390",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Notts County",
+        "id": "340",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 0,
+      "away_score": 0,
+      "outcome": "draw",
+      "name": "Milton Keynes Dons vs Notts County",
+      "ft": "0-0"
+    },
+    {
+      "id": "401880724",
+      "league": "League One",
+      "league_code": "eng.3",
+      "region": "UK",
+      "kickoff": "12:30",
+      "kickoff_iso": "2026-11-28T12:30Z",
+      "home": {
+        "name": "Peterborough United",
+        "id": "342",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Cambridge United",
+        "id": "351",
+        "score": 2,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 2,
+      "outcome": "away",
+      "name": "Peterborough United vs Cambridge United",
+      "ft": "1-2"
+    },
+    {
+      "id": "401880730",
+      "league": "League One",
+      "league_code": "eng.3",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "AFC Wimbledon",
+        "id": "3802",
+        "score": 2,
+        "winner": true
+      },
+      "away": {
+        "name": "Barnsley",
+        "id": "397",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 2,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "AFC Wimbledon vs Barnsley",
+      "ft": "2-0"
+    },
+    {
+      "id": "401880729",
+      "league": "League One",
+      "league_code": "eng.3",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Bromley",
+        "id": "3129",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Burton Albion",
+        "id": "2567",
+        "score": 3,
+        "winner": true
+      },
+      "home_score": 0,
+      "away_score": 3,
+      "outcome": "away",
+      "name": "Bromley vs Burton Albion",
+      "ft": "0-3"
+    },
+    {
+      "id": "401880727",
+      "league": "League One",
+      "league_code": "eng.3",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Leicester City",
+        "id": "375",
+        "score": 1,
+        "winner": true
+      },
+      "away": {
+        "name": "Mansfield Town",
+        "id": "304",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "Leicester City vs Mansfield Town",
+      "ft": "1-0"
+    },
+    {
+      "id": "401880726",
+      "league": "League One",
+      "league_code": "eng.3",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Luton Town",
+        "id": "301",
+        "score": 2,
+        "winner": false
+      },
+      "away": {
+        "name": "Oxford United",
+        "id": "311",
+        "score": 2,
+        "winner": false
+      },
+      "home_score": 2,
+      "away_score": 2,
+      "outcome": "draw",
+      "name": "Luton Town vs Oxford United",
+      "ft": "2-2"
+    },
+    {
+      "id": "401880723",
+      "league": "League One",
+      "league_code": "eng.3",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Sheffield Wednesday",
+        "id": "399",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Reading",
+        "id": "338",
+        "score": 4,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 4,
+      "outcome": "away",
+      "name": "Sheffield Wednesday vs Reading",
+      "ft": "1-4"
+    },
+    {
+      "id": "401880722",
+      "league": "League One",
+      "league_code": "eng.3",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Stevenage",
+        "id": "285",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Blackpool",
+        "id": "346",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 0,
+      "away_score": 0,
+      "outcome": "draw",
+      "name": "Stevenage vs Blackpool",
+      "ft": "0-0"
+    },
+    {
+      "id": "401880721",
+      "league": "League One",
+      "league_code": "eng.3",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Stockport County",
+        "id": "400",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Leyton Orient",
+        "id": "309",
+        "score": 2,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 2,
+      "outcome": "away",
+      "name": "Stockport County vs Leyton Orient",
+      "ft": "1-2"
+    },
+    {
+      "id": "401880720",
+      "league": "League One",
+      "league_code": "eng.3",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Wigan Athletic",
+        "id": "350",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Plymouth Argyle",
+        "id": "307",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 1,
+      "outcome": "draw",
+      "name": "Wigan Athletic vs Plymouth Argyle",
+      "ft": "1-1"
+    },
+    {
+      "id": "401880719",
+      "league": "League One",
+      "league_code": "eng.3",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Wycombe Wanderers",
+        "id": "344",
+        "score": 2,
+        "winner": false
+      },
+      "away": {
+        "name": "Bradford City",
+        "id": "387",
+        "score": 2,
+        "winner": false
+      },
+      "home_score": 2,
+      "away_score": 2,
+      "outcome": "draw",
+      "name": "Wycombe Wanderers vs Bradford City",
+      "ft": "2-2"
+    },
+    {
+      "id": "401881252",
+      "league": "League Two",
+      "league_code": "eng.4",
+      "region": "UK",
+      "kickoff": "12:30",
+      "kickoff_iso": "2026-11-28T12:30Z",
+      "home": {
+        "name": "Bristol Rovers",
+        "id": "308",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Tranmere Rovers",
+        "id": "345",
+        "score": 3,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 3,
+      "outcome": "away",
+      "name": "Bristol Rovers vs Tranmere Rovers",
+      "ft": "1-3"
+    },
+    {
+      "id": "401881249",
+      "league": "League Two",
+      "league_code": "eng.4",
+      "region": "UK",
+      "kickoff": "12:30",
+      "kickoff_iso": "2026-11-28T12:30Z",
+      "home": {
+        "name": "Exeter City",
+        "id": "324",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Crawley Town",
+        "id": "2594",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 0,
+      "away_score": 0,
+      "outcome": "draw",
+      "name": "Exeter City vs Crawley Town",
+      "ft": "0-0"
+    },
+    {
+      "id": "401881251",
+      "league": "League Two",
+      "league_code": "eng.4",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Colchester United",
+        "id": "339",
+        "score": 2,
+        "winner": true
+      },
+      "away": {
+        "name": "York City",
+        "id": "315",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 2,
+      "away_score": 1,
+      "outcome": "home",
+      "name": "Colchester United vs York City",
+      "ft": "2-1"
+    },
+    {
+      "id": "401881250",
+      "league": "League Two",
+      "league_code": "eng.4",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Crewe Alexandra",
+        "id": "396",
+        "score": 2,
+        "winner": false
+      },
+      "away": {
+        "name": "Grimsby Town",
+        "id": "386",
+        "score": 3,
+        "winner": true
+      },
+      "home_score": 2,
+      "away_score": 3,
+      "outcome": "away",
+      "name": "Crewe Alexandra vs Grimsby Town",
+      "ft": "2-3"
+    },
+    {
+      "id": "401881248",
+      "league": "League Two",
+      "league_code": "eng.4",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Fleetwood Town",
+        "id": "3891",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Accrington Stanley",
+        "id": "2731",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 1,
+      "outcome": "draw",
+      "name": "Fleetwood Town vs Accrington Stanley",
+      "ft": "1-1"
+    },
+    {
+      "id": "401881247",
+      "league": "League Two",
+      "league_code": "eng.4",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Port Vale",
+        "id": "348",
+        "score": 3,
+        "winner": true
+      },
+      "away": {
+        "name": "Newport County",
+        "id": "635",
+        "score": 2,
+        "winner": false
+      },
+      "home_score": 3,
+      "away_score": 2,
+      "outcome": "home",
+      "name": "Port Vale vs Newport County",
+      "ft": "3-2"
+    },
+    {
+      "id": "401881246",
+      "league": "League Two",
+      "league_code": "eng.4",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Rochdale",
+        "id": "303",
+        "score": 2,
+        "winner": true
+      },
+      "away": {
+        "name": "Barnet",
+        "id": "280",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 2,
+      "away_score": 1,
+      "outcome": "home",
+      "name": "Rochdale vs Barnet",
+      "ft": "2-1"
+    },
+    {
+      "id": "401881245",
+      "league": "League Two",
+      "league_code": "eng.4",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Rotherham United",
+        "id": "402",
+        "score": 5,
+        "winner": true
+      },
+      "away": {
+        "name": "Oldham Athletic",
+        "id": "332",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 5,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "Rotherham United vs Oldham Athletic",
+      "ft": "5-0"
+    },
+    {
+      "id": "401881244",
+      "league": "League Two",
+      "league_code": "eng.4",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Salford City",
+        "id": "4703",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Gillingham",
+        "id": "389",
+        "score": 2,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 2,
+      "outcome": "away",
+      "name": "Salford City vs Gillingham",
+      "ft": "1-2"
+    },
+    {
+      "id": "401881243",
+      "league": "League Two",
+      "league_code": "eng.4",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Shrewsbury Town",
+        "id": "302",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Cheltenham Town",
+        "id": "320",
+        "score": 3,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 3,
+      "outcome": "away",
+      "name": "Shrewsbury Town vs Cheltenham Town",
+      "ft": "1-3"
+    },
+    {
+      "id": "401881242",
+      "league": "League Two",
+      "league_code": "eng.4",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Swindon Town",
+        "id": "341",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Chesterfield",
+        "id": "343",
+        "score": 2,
+        "winner": true
+      },
+      "home_score": 0,
+      "away_score": 2,
+      "outcome": "away",
+      "name": "Swindon Town vs Chesterfield",
+      "ft": "0-2"
+    },
+    {
+      "id": "401881241",
+      "league": "League Two",
+      "league_code": "eng.4",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Walsall",
+        "id": "401",
+        "score": 3,
+        "winner": true
+      },
+      "away": {
+        "name": "Northampton Town",
+        "id": "353",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 3,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "Walsall vs Northampton Town",
+      "ft": "3-0"
+    },
+    {
+      "id": "401889178",
+      "league": "National League",
+      "league_code": "eng.5",
+      "region": "UK",
+      "kickoff": "12:30",
+      "kickoff_iso": "2026-11-28T12:30Z",
+      "home": {
+        "name": "AFC Fylde",
+        "id": "13884",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Aldershot Town",
+        "id": "632",
+        "score": 1,
+        "winner": true
+      },
+      "home_score": 0,
+      "away_score": 1,
+      "outcome": "away",
+      "name": "AFC Fylde vs Aldershot Town",
+      "ft": "0-1"
+    },
+    {
+      "id": "401889177",
+      "league": "National League",
+      "league_code": "eng.5",
+      "region": "UK",
+      "kickoff": "12:30",
+      "kickoff_iso": "2026-11-28T12:30Z",
+      "home": {
+        "name": "Woking",
+        "id": "290",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Barrow",
+        "id": "642",
+        "score": 2,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 2,
+      "outcome": "away",
+      "name": "Woking vs Barrow",
+      "ft": "1-2"
+    },
+    {
+      "id": "401889415",
+      "league": "National League",
+      "league_code": "eng.5",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "AFC Hornchurch",
+        "id": "10167",
+        "score": 1,
+        "winner": true
+      },
+      "away": {
+        "name": "Solihull Moors",
+        "id": "13061",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "AFC Hornchurch vs Solihull Moors",
+      "ft": "1-0"
+    },
+    {
+      "id": "401889176",
+      "league": "National League",
+      "league_code": "eng.5",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Altrincham",
+        "id": "633",
+        "score": 2,
+        "winner": false
+      },
+      "away": {
+        "name": "Worthing",
+        "id": "128663",
+        "score": 2,
+        "winner": false
+      },
+      "home_score": 2,
+      "away_score": 2,
+      "outcome": "draw",
+      "name": "Altrincham vs Worthing",
+      "ft": "2-2"
+    },
+    {
+      "id": "401889175",
+      "league": "National League",
+      "league_code": "eng.5",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Boreham Wood",
+        "id": "2595",
+        "score": 3,
+        "winner": true
+      },
+      "away": {
+        "name": "Gateshead",
+        "id": "3138",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 3,
+      "away_score": 1,
+      "outcome": "home",
+      "name": "Boreham Wood vs Gateshead",
+      "ft": "3-1"
+    },
+    {
+      "id": "401889174",
+      "league": "National League",
+      "league_code": "eng.5",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Boston United",
+        "id": "3256",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Kidderminster Harriers",
+        "id": "319",
+        "score": 2,
+        "winner": true
+      },
+      "home_score": 0,
+      "away_score": 2,
+      "outcome": "away",
+      "name": "Boston United vs Kidderminster Harriers",
+      "ft": "0-2"
+    },
+    {
+      "id": "401889173",
+      "league": "National League",
+      "league_code": "eng.5",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Carlisle United",
+        "id": "322",
+        "score": 3,
+        "winner": true
+      },
+      "away": {
+        "name": "Sutton United",
+        "id": "3231",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 3,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "Carlisle United vs Sutton United",
+      "ft": "3-0"
+    },
+    {
+      "id": "401889172",
+      "league": "National League",
+      "league_code": "eng.5",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Eastleigh",
+        "id": "3897",
+        "score": 3,
+        "winner": true
+      },
+      "away": {
+        "name": "FC Halifax Town",
+        "id": "312",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 3,
+      "away_score": 1,
+      "outcome": "home",
+      "name": "Eastleigh vs FC Halifax Town",
+      "ft": "3-1"
+    },
+    {
+      "id": "401889171",
+      "league": "National League",
+      "league_code": "eng.5",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Forest Green Rovers",
+        "id": "282",
+        "score": 3,
+        "winner": true
+      },
+      "away": {
+        "name": "Tamworth",
+        "id": "645",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 3,
+      "away_score": 1,
+      "outcome": "home",
+      "name": "Forest Green Rovers vs Tamworth",
+      "ft": "3-1"
+    },
+    {
+      "id": "401889170",
+      "league": "National League",
+      "league_code": "eng.5",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Harrogate Town",
+        "id": "19262",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Yeovil Town",
+        "id": "284",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 0,
+      "away_score": 0,
+      "outcome": "draw",
+      "name": "Harrogate Town vs Yeovil Town",
+      "ft": "0-0"
+    },
+    {
+      "id": "401889169",
+      "league": "National League",
+      "league_code": "eng.5",
+      "region": "UK",
+      "kickoff": "17:30",
+      "kickoff_iso": "2026-11-28T17:30Z",
+      "home": {
+        "name": "Hartlepool United",
+        "id": "323",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Southend United",
+        "id": "310",
+        "score": 2,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 2,
+      "outcome": "away",
+      "name": "Hartlepool United vs Southend United",
+      "ft": "1-2"
+    },
+    {
+      "id": "401878332",
+      "league": "Scottish Premiership",
+      "league_code": "sco.1",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Aberdeen",
+        "id": "263",
+        "score": 2,
+        "winner": true
+      },
+      "away": {
+        "name": "Dundee",
+        "id": "261",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 2,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "Aberdeen vs Dundee",
+      "ft": "2-0"
+    },
+    {
+      "id": "401878331",
+      "league": "Scottish Premiership",
+      "league_code": "sco.1",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Dundee United",
+        "id": "264",
+        "score": 2,
+        "winner": false
+      },
+      "away": {
+        "name": "St Johnstone",
+        "id": "267",
+        "score": 7,
+        "winner": true
+      },
+      "home_score": 2,
+      "away_score": 7,
+      "outcome": "away",
+      "name": "Dundee United vs St Johnstone",
+      "ft": "2-7"
+    },
+    {
+      "id": "401878328",
+      "league": "Scottish Premiership",
+      "league_code": "sco.1",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "Rangers",
+        "id": "257",
+        "score": 2,
+        "winner": true
+      },
+      "away": {
+        "name": "Falkirk",
+        "id": "254",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 2,
+      "away_score": 1,
+      "outcome": "home",
+      "name": "Rangers vs Falkirk",
+      "ft": "2-1"
+    },
+    {
+      "id": "401878327",
+      "league": "Scottish Premiership",
+      "league_code": "sco.1",
+      "region": "UK",
+      "kickoff": "15:00",
+      "kickoff_iso": "2026-11-28T15:00Z",
+      "home": {
+        "name": "St Mirren",
+        "id": "250",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Kilmarnock",
+        "id": "260",
+        "score": 4,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 4,
+      "outcome": "away",
+      "name": "St Mirren vs Kilmarnock",
+      "ft": "1-4"
+    },
+    {
+      "id": "401878329",
+      "league": "Scottish Premiership",
+      "league_code": "sco.1",
+      "region": "UK",
+      "kickoff": "17:45",
+      "kickoff_iso": "2026-11-28T17:45Z",
+      "home": {
+        "name": "Motherwell",
+        "id": "266",
+        "score": 3,
+        "winner": true
+      },
+      "away": {
+        "name": "Hibernian",
+        "id": "258",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 3,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "Motherwell vs Hibernian",
+      "ft": "3-0"
+    },
+    {
+      "id": "401882796",
+      "league": "La Liga",
+      "league_code": "esp.1",
+      "region": "Europe",
+      "kickoff": "13:00",
+      "kickoff_iso": "2026-11-28T13:00Z",
+      "home": {
+        "name": "Real Betis",
+        "id": "244",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Rayo Vallecano",
+        "id": "101",
+        "score": 1,
+        "winner": true
+      },
+      "home_score": 0,
+      "away_score": 1,
+      "outcome": "away",
+      "name": "Real Betis vs Rayo Vallecano",
+      "ft": "0-1"
+    },
+    {
+      "id": "401882790",
+      "league": "La Liga",
+      "league_code": "esp.1",
+      "region": "Europe",
+      "kickoff": "15:15",
+      "kickoff_iso": "2026-11-28T15:15Z",
+      "home": {
+        "name": "M\u00e1laga",
+        "id": "99",
+        "score": 3,
+        "winner": false
+      },
+      "away": {
+        "name": "Athletic Club",
+        "id": "93",
+        "score": 4,
+        "winner": true
+      },
+      "home_score": 3,
+      "away_score": 4,
+      "outcome": "away",
+      "name": "M\u00e1laga vs Athletic Club",
+      "ft": "3-4"
+    },
+    {
+      "id": "401882793",
+      "league": "La Liga",
+      "league_code": "esp.1",
+      "region": "Europe",
+      "kickoff": "17:30",
+      "kickoff_iso": "2026-11-28T17:30Z",
+      "home": {
+        "name": "Elche",
+        "id": "3751",
+        "score": 2,
+        "winner": false
+      },
+      "away": {
+        "name": "Atl\u00e9tico Madrid",
+        "id": "1068",
+        "score": 3,
+        "winner": true
+      },
+      "home_score": 2,
+      "away_score": 3,
+      "outcome": "away",
+      "name": "Elche vs Atl\u00e9tico Madrid",
+      "ft": "2-3"
+    },
+    {
+      "id": "401882789",
+      "league": "La Liga",
+      "league_code": "esp.1",
+      "region": "Europe",
+      "kickoff": "20:00",
+      "kickoff_iso": "2026-11-28T20:00Z",
+      "home": {
+        "name": "Real Madrid",
+        "id": "86",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Alav\u00e9s",
+        "id": "96",
+        "score": 2,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 2,
+      "outcome": "away",
+      "name": "Real Madrid vs Alav\u00e9s",
+      "ft": "1-2"
+    },
+    {
+      "id": "401875081",
+      "league": "Serie A",
+      "league_code": "ita.1",
+      "region": "Europe",
+      "kickoff": "14:00",
+      "kickoff_iso": "2026-11-28T14:00Z",
+      "home": {
+        "name": "Frosinone",
+        "id": "4057",
+        "score": 3,
+        "winner": true
+      },
+      "away": {
+        "name": "Parma",
+        "id": "115",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 3,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "Frosinone vs Parma",
+      "ft": "3-0"
+    },
+    {
+      "id": "401874826",
+      "league": "Serie A",
+      "league_code": "ita.1",
+      "region": "Europe",
+      "kickoff": "17:00",
+      "kickoff_iso": "2026-11-28T17:00Z",
+      "home": {
+        "name": "Torino",
+        "id": "239",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Lazio",
+        "id": "112",
+        "score": 2,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 2,
+      "outcome": "away",
+      "name": "Torino vs Lazio",
+      "ft": "1-2"
+    },
+    {
+      "id": "401874977",
+      "league": "Serie A",
+      "league_code": "ita.1",
+      "region": "Europe",
+      "kickoff": "19:45",
+      "kickoff_iso": "2026-11-28T19:45Z",
+      "home": {
+        "name": "Internazionale",
+        "id": "110",
+        "score": 4,
+        "winner": true
+      },
+      "away": {
+        "name": "Genoa",
+        "id": "3263",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 4,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "Internazionale vs Genoa",
+      "ft": "4-0"
+    },
+    {
+      "id": "401884721",
+      "league": "Bundesliga",
+      "league_code": "ger.1",
+      "region": "Europe",
+      "kickoff": "14:30",
+      "kickoff_iso": "2026-11-28T14:30Z",
+      "home": {
+        "name": "FC Cologne",
+        "id": "122",
+        "score": 5,
+        "winner": true
+      },
+      "away": {
+        "name": "SV Elversberg",
+        "id": "10388",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 5,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "FC Cologne vs SV Elversberg",
+      "ft": "5-0"
+    },
+    {
+      "id": "401884722",
+      "league": "Bundesliga",
+      "league_code": "ger.1",
+      "region": "Europe",
+      "kickoff": "14:30",
+      "kickoff_iso": "2026-11-28T14:30Z",
+      "home": {
+        "name": "Hamburg SV",
+        "id": "127",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Bayern Munich",
+        "id": "132",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 0,
+      "away_score": 0,
+      "outcome": "draw",
+      "name": "Hamburg SV vs Bayern Munich",
+      "ft": "0-0"
+    },
+    {
+      "id": "401884723",
+      "league": "Bundesliga",
+      "league_code": "ger.1",
+      "region": "Europe",
+      "kickoff": "14:30",
+      "kickoff_iso": "2026-11-28T14:30Z",
+      "home": {
+        "name": "Mainz",
+        "id": "2950",
+        "score": 2,
+        "winner": true
+      },
+      "away": {
+        "name": "1. FC Union Berlin",
+        "id": "598",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 2,
+      "away_score": 1,
+      "outcome": "home",
+      "name": "Mainz vs 1. FC Union Berlin",
+      "ft": "2-1"
+    },
+    {
+      "id": "401884719",
+      "league": "Bundesliga",
+      "league_code": "ger.1",
+      "region": "Europe",
+      "kickoff": "14:30",
+      "kickoff_iso": "2026-11-28T14:30Z",
+      "home": {
+        "name": "SC Paderborn 07",
+        "id": "3307",
+        "score": 8,
+        "winner": true
+      },
+      "away": {
+        "name": "Schalke 04",
+        "id": "133",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 8,
+      "away_score": 1,
+      "outcome": "home",
+      "name": "SC Paderborn 07 vs Schalke 04",
+      "ft": "8-1"
+    },
+    {
+      "id": "401884726",
+      "league": "Bundesliga",
+      "league_code": "ger.1",
+      "region": "Europe",
+      "kickoff": "17:30",
+      "kickoff_iso": "2026-11-28T17:30Z",
+      "home": {
+        "name": "VfB Stuttgart",
+        "id": "134",
+        "score": 2,
+        "winner": false
+      },
+      "away": {
+        "name": "Eintracht Frankfurt",
+        "id": "125",
+        "score": 2,
+        "winner": false
+      },
+      "home_score": 2,
+      "away_score": 2,
+      "outcome": "draw",
+      "name": "VfB Stuttgart vs Eintracht Frankfurt",
+      "ft": "2-2"
+    },
+    {
+      "id": "401876394",
+      "league": "Ligue 1",
+      "league_code": "fra.1",
+      "region": "Europe",
+      "kickoff": "16:15",
+      "kickoff_iso": "2026-11-28T16:15Z",
+      "home": {
+        "name": "Angers",
+        "id": "7868",
+        "score": 2,
+        "winner": false
+      },
+      "away": {
+        "name": "Lens",
+        "id": "175",
+        "score": 5,
+        "winner": true
+      },
+      "home_score": 2,
+      "away_score": 5,
+      "outcome": "away",
+      "name": "Angers vs Lens",
+      "ft": "2-5"
+    },
+    {
+      "id": "401876391",
+      "league": "Ligue 1",
+      "league_code": "fra.1",
+      "region": "Europe",
+      "kickoff": "19:45",
+      "kickoff_iso": "2026-11-28T19:45Z",
+      "home": {
+        "name": "Le Havre AC",
+        "id": "3236",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Strasbourg",
+        "id": "180",
+        "score": 3,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 3,
+      "outcome": "away",
+      "name": "Le Havre AC vs Strasbourg",
+      "ft": "1-3"
+    },
+    {
+      "id": "401876390",
+      "league": "Ligue 1",
+      "league_code": "fra.1",
+      "region": "Europe",
+      "kickoff": "19:45",
+      "kickoff_iso": "2026-11-28T19:45Z",
+      "home": {
+        "name": "Le Mans",
+        "id": "2697",
+        "score": 2,
+        "winner": true
+      },
+      "away": {
+        "name": "Lille",
+        "id": "166",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 2,
+      "away_score": 1,
+      "outcome": "home",
+      "name": "Le Mans vs Lille",
+      "ft": "2-1"
+    },
+    {
+      "id": "401876388",
+      "league": "Ligue 1",
+      "league_code": "fra.1",
+      "region": "Europe",
+      "kickoff": "19:45",
+      "kickoff_iso": "2026-11-28T19:45Z",
+      "home": {
+        "name": "Nice",
+        "id": "2502",
+        "score": 4,
+        "winner": true
+      },
+      "away": {
+        "name": "Troyes",
+        "id": "170",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 4,
+      "away_score": 1,
+      "outcome": "home",
+      "name": "Nice vs Troyes",
+      "ft": "4-1"
+    },
+    {
+      "id": "401876387",
+      "league": "Ligue 1",
+      "league_code": "fra.1",
+      "region": "Europe",
+      "kickoff": "19:45",
+      "kickoff_iso": "2026-11-28T19:45Z",
+      "home": {
+        "name": "Paris Saint-Germain",
+        "id": "160",
+        "score": 2,
+        "winner": true
+      },
+      "away": {
+        "name": "Lorient",
+        "id": "273",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 2,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "Paris Saint-Germain vs Lorient",
+      "ft": "2-0"
+    },
+    {
+      "id": "401875537",
+      "league": "Eredivisie",
+      "league_code": "ned.1",
+      "region": "Europe",
+      "kickoff": "15:30",
+      "kickoff_iso": "2026-11-28T15:30Z",
+      "home": {
+        "name": "Excelsior",
+        "id": "2566",
+        "score": 1,
+        "winner": true
+      },
+      "away": {
+        "name": "Telstar",
+        "id": "3735",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "Excelsior vs Telstar",
+      "ft": "1-0"
+    },
+    {
+      "id": "401875531",
+      "league": "Eredivisie",
+      "league_code": "ned.1",
+      "region": "Europe",
+      "kickoff": "17:45",
+      "kickoff_iso": "2026-11-28T17:45Z",
+      "home": {
+        "name": "PSV Eindhoven",
+        "id": "148",
+        "score": 4,
+        "winner": true
+      },
+      "away": {
+        "name": "Go Ahead Eagles",
+        "id": "3706",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 4,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "PSV Eindhoven vs Go Ahead Eagles",
+      "ft": "4-0"
+    },
+    {
+      "id": "401875530",
+      "league": "Eredivisie",
+      "league_code": "ned.1",
+      "region": "Europe",
+      "kickoff": "20:00",
+      "kickoff_iso": "2026-11-28T20:00Z",
+      "home": {
+        "name": "SC Cambuur",
+        "id": "3736",
+        "score": 2,
+        "winner": false
+      },
+      "away": {
+        "name": "Sparta Rotterdam",
+        "id": "151",
+        "score": 2,
+        "winner": false
+      },
+      "home_score": 2,
+      "away_score": 2,
+      "outcome": "draw",
+      "name": "SC Cambuur vs Sparta Rotterdam",
+      "ft": "2-2"
+    },
+    {
+      "id": "401885392",
+      "league": "Primeira Liga",
+      "league_code": "por.1",
+      "region": "Europe",
+      "kickoff": "15:30",
+      "kickoff_iso": "2026-11-28T15:30Z",
+      "home": {
+        "name": "Arouca",
+        "id": "15784",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Rio Ave",
+        "id": "3822",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 0,
+      "away_score": 0,
+      "outcome": "draw",
+      "name": "Arouca vs Rio Ave",
+      "ft": "0-0"
+    },
+    {
+      "id": "401885388",
+      "league": "Primeira Liga",
+      "league_code": "por.1",
+      "region": "Europe",
+      "kickoff": "15:30",
+      "kickoff_iso": "2026-11-28T15:30Z",
+      "home": {
+        "name": "Moreirense",
+        "id": "3696",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Santa Clara",
+        "id": "12215",
+        "score": 2,
+        "winner": true
+      },
+      "home_score": 0,
+      "away_score": 2,
+      "outcome": "away",
+      "name": "Moreirense vs Santa Clara",
+      "ft": "0-2"
+    },
+    {
+      "id": "401885393",
+      "league": "Primeira Liga",
+      "league_code": "por.1",
+      "region": "Europe",
+      "kickoff": "18:00",
+      "kickoff_iso": "2026-11-28T18:00Z",
+      "home": {
+        "name": "Acad\u00e9mico de Viseu",
+        "id": "21607",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Alverca",
+        "id": "21613",
+        "score": 2,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 2,
+      "outcome": "away",
+      "name": "Acad\u00e9mico de Viseu vs Alverca",
+      "ft": "1-2"
+    },
+    {
+      "id": "401885385",
+      "league": "Primeira Liga",
+      "league_code": "por.1",
+      "region": "Europe",
+      "kickoff": "20:30",
+      "kickoff_iso": "2026-11-28T20:30Z",
+      "home": {
+        "name": "Vit\u00f3ria de Guimaraes",
+        "id": "5309",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Estrela",
+        "id": "21610",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 1,
+      "outcome": "draw",
+      "name": "Vit\u00f3ria de Guimaraes vs Estrela",
+      "ft": "1-1"
+    }
+  ],
+  "match_count": 76
+}
