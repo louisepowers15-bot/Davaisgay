@@ -84,9 +84,8 @@ jobs:
               d = (start + timedelta(days=i)).isoformat()
               print("===", label, d, "===")
               subprocess.call([sys.executable, "scrape_fixtures.py", "--date", d])
+              # Both days get full tips (tomorrow refreshes again when it becomes "today")
               cmd = [sys.executable, "generate_tips.py", "--date", d, "--force"]
-              if i == 1:
-                  cmd.append("--weekly")  # tomorrow = provisional, not leaderboard
               rc = subprocess.call(cmd)
               print("generate_tips", d, "rc", rc)
           PY
