@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-06T19:08:28.986737+00:00",
+  "generated_at": "2026-12-07T20:38:22.153861+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -17,7 +17,7 @@
           "priority": 6,
           "kickoff": "19:30",
           "kickoff_iso": "2026-12-07T19:30Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Nethermoor Park",
           "home": {
             "name": "Guiseley",
@@ -34,14 +34,14 @@
             "id": "340",
             "record": "",
             "form": "DDLWW",
-            "score": "0",
+            "score": "3",
             "winner": false
           },
           "odds": {
-            "home": 5.75,
-            "draw": 4.5,
-            "away": 1.54,
-            "raw": "NCO -185",
+            "home": 6.0,
+            "draw": 4.6,
+            "away": 1.51,
+            "raw": "NCO -195",
             "source": "espn-summary"
           },
           "name": "Guiseley vs Notts County"
@@ -62,7 +62,7 @@
           "priority": 9,
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-07T20:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Easter Road",
           "home": {
             "name": "Hibernian",
@@ -79,14 +79,14 @@
             "id": "257",
             "record": "12-3-1",
             "form": "DWWWW",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 4.9,
-            "draw": 4.2,
-            "away": 1.61,
-            "raw": "RAN -165",
+            "home": 5.25,
+            "draw": 4.3,
+            "away": 1.57,
+            "raw": "RAN -175",
             "source": "espn-summary"
           },
           "name": "Hibernian vs Rangers"
@@ -107,7 +107,7 @@
           "priority": 20,
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-07T20:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Ram\u00f3n S\u00e1nchez Pizju\u00e1n Stadium",
           "home": {
             "name": "Sevilla",
@@ -115,7 +115,7 @@
             "id": "243",
             "record": "6-4-4",
             "form": "DWDDL",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "away": {
@@ -124,14 +124,14 @@
             "id": "99",
             "record": "0-5-9",
             "form": "WLLLL",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 1.44,
+            "home": 1.45,
             "draw": 4.6,
             "away": 7.0,
-            "raw": "SEV -225",
+            "raw": "SEV -220",
             "source": "espn-summary"
           },
           "name": "Sevilla vs M\u00e1laga"
@@ -152,31 +152,31 @@
           "priority": 21,
           "kickoff": "15:15",
           "kickoff_iso": "2026-12-07T15:15Z",
-          "status": "pre",
+          "status": "post",
           "venue": "Estadio Municipal de El Plant\u00edo",
           "home": {
             "name": "Burgos",
             "short": "BUR",
             "id": "12597",
-            "record": "8-3-5",
-            "form": "LLWLW",
-            "score": "0",
-            "winner": false
+            "record": "9-3-5",
+            "form": "WLLWL",
+            "score": "4",
+            "winner": true
           },
           "away": {
             "name": "C\u00e1diz",
             "short": "CAD",
             "id": "3842",
-            "record": "3-5-8",
-            "form": "DLWDL",
-            "score": "0",
+            "record": "3-5-9",
+            "form": "LWLWD",
+            "score": "3",
             "winner": false
           },
           "odds": {
-            "home": 1.95,
-            "draw": 3.45,
-            "away": 4.0,
-            "raw": "BUR -105",
+            "home": 2.0,
+            "draw": 3.3,
+            "away": 3.85,
+            "raw": "BUR +100",
             "source": "espn-summary"
           },
           "name": "Burgos vs C\u00e1diz"
@@ -189,31 +189,31 @@
           "priority": 21,
           "kickoff": "17:30",
           "kickoff_iso": "2026-12-07T17:30Z",
-          "status": "pre",
+          "status": "post",
           "venue": "Estadio Municipal Nuevo El Arc\u00e1ngel",
           "home": {
             "name": "C\u00f3rdoba",
             "short": "COR",
             "id": "8447",
-            "record": "8-2-6",
-            "form": "WWDWD",
-            "score": "0",
-            "winner": false
+            "record": "9-2-6",
+            "form": "WWWDW",
+            "score": "4",
+            "winner": true
           },
           "away": {
             "name": "Las Palmas",
             "short": "LPA",
             "id": "98",
-            "record": "8-2-6",
-            "form": "LWWLW",
-            "score": "0",
+            "record": "8-2-7",
+            "form": "LLWWL",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 1.77,
-            "draw": 4.1,
-            "away": 4.0,
-            "raw": "COR -130",
+            "home": 1.67,
+            "draw": 4.3,
+            "away": 4.5,
+            "raw": "COR -150",
             "source": "espn-summary"
           },
           "name": "C\u00f3rdoba vs Las Palmas"
@@ -234,31 +234,31 @@
           "priority": 22,
           "kickoff": "17:30",
           "kickoff_iso": "2026-12-07T17:30Z",
-          "status": "pre",
+          "status": "post",
           "venue": "Stadio Pier Luigi Penzo",
           "home": {
             "name": "Venezia",
             "short": "VEN",
             "id": "17530",
-            "record": "2-1-10",
-            "form": "DLWLL",
-            "score": "0",
-            "winner": false
+            "record": "3-1-10",
+            "form": "WDLWL",
+            "score": "2",
+            "winner": true
           },
           "away": {
             "name": "Sassuolo",
             "short": "SAS",
             "id": "3997",
-            "record": "2-3-8",
-            "form": "LDLLL",
-            "score": "0",
+            "record": "2-3-9",
+            "form": "LLDLL",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 2.15,
-            "draw": 3.35,
-            "away": 3.15,
-            "raw": "VEN +115",
+            "home": 2.2,
+            "draw": 3.3,
+            "away": 3.1,
+            "raw": "VEN +120",
             "source": "espn-summary"
           },
           "name": "Venezia vs Sassuolo"
@@ -271,7 +271,7 @@
           "priority": 22,
           "kickoff": "19:45",
           "kickoff_iso": "2026-12-07T19:45Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Stadio Artemio Franchi",
           "home": {
             "name": "Fiorentina",
@@ -279,7 +279,7 @@
             "id": "109",
             "record": "2-3-8",
             "form": "LLDWD",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "away": {
@@ -288,13 +288,13 @@
             "id": "2925",
             "record": "5-1-7",
             "form": "LLWLL",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
             "home": 1.67,
-            "draw": 3.8,
-            "away": 4.6,
+            "draw": 3.65,
+            "away": 4.8,
             "raw": "FIO -150",
             "source": "espn-summary"
           },
@@ -316,7 +316,7 @@
           "priority": 27,
           "kickoff": "19:45",
           "kickoff_iso": "2026-12-07T19:45Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Stade Paul-Lignon",
           "home": {
             "name": "Rodez Aveyron",
@@ -333,7 +333,7 @@
             "id": "3243",
             "record": "5-6-2",
             "form": "WLWLW",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
@@ -361,7 +361,7 @@
           "priority": 29,
           "kickoff": "20:15",
           "kickoff_iso": "2026-12-07T20:15Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Complexo Desportivo FC Alverca",
           "home": {
             "name": "Alverca",
@@ -382,10 +382,10 @@
             "winner": false
           },
           "odds": {
-            "home": 1.83,
-            "draw": 3.45,
-            "away": 4.2,
-            "raw": "ALV -120",
+            "home": 2.05,
+            "draw": 3.2,
+            "away": 3.75,
+            "raw": "ALV +105",
             "source": "espn-summary"
           },
           "name": "Alverca vs Moreirense"
@@ -406,27 +406,31 @@
           "priority": 31,
           "kickoff": "17:00",
           "kickoff_iso": "2026-12-07T17:00Z",
-          "status": "pre",
+          "status": "post",
           "venue": "Recep Tayyip Erdogan Stadium",
           "home": {
             "name": "Kasimpasa",
             "short": "KAS",
             "id": "6870",
-            "record": "6-5-2",
-            "form": "LWWDW",
-            "score": "0",
+            "record": "6-6-2",
+            "form": "DLWWD",
+            "score": "1",
             "winner": false
           },
           "away": {
             "name": "Goztepe",
             "short": "GOZ",
             "id": "789",
-            "record": "5-3-5",
-            "form": "LWLWW",
-            "score": "0",
+            "record": "5-4-5",
+            "form": "DLWLW",
+            "score": "1",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": 1.09,
+            "away": 1.09,
+            "source": "espn-summary"
+          },
           "name": "Kasimpasa vs Goztepe"
         }
       ]
@@ -445,29 +449,29 @@
           "priority": 33,
           "kickoff": "17:00",
           "kickoff_iso": "2026-12-07T17:00Z",
-          "status": "pre",
+          "status": "post",
           "venue": "Panetolikos Stadium",
           "home": {
             "name": "Panetolikos",
             "short": "PAN",
             "id": "11431",
-            "record": "4-0-8",
-            "form": "DWLLL",
-            "score": "0",
-            "winner": false
+            "record": "5-0-8",
+            "form": "WLWLL",
+            "score": "2",
+            "winner": true
           },
           "away": {
             "name": "Atromitos",
             "short": "ATRO",
             "id": "6790",
-            "record": "1-4-6",
-            "form": "LDDWL",
-            "score": "0",
+            "record": "1-4-7",
+            "form": "LLDDW",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 3.45,
-            "draw": 3.25,
+            "home": 3.65,
+            "draw": 3.1,
             "away": 2.15,
             "raw": "ATRO +115",
             "source": "espn-summary"
@@ -490,31 +494,31 @@
           "priority": 34,
           "kickoff": "18:00",
           "kickoff_iso": "2026-12-07T18:00Z",
-          "status": "pre",
+          "status": "post",
           "venue": "Viborg Stadion",
           "home": {
             "name": "Viborg FF",
             "short": "VIB",
             "id": "3153",
-            "record": "9-3-4",
-            "form": "WDWWL",
-            "score": "0",
-            "winner": false
+            "record": "10-3-4",
+            "form": "WWDWW",
+            "score": "2",
+            "winner": true
           },
           "away": {
             "name": "S\u00f8nderjyske Fodbold",
             "short": "SON",
             "id": "8118",
-            "record": "2-4-10",
-            "form": "DLDLL",
+            "record": "2-4-11",
+            "form": "LDLDL",
             "score": "0",
             "winner": false
           },
           "odds": {
-            "home": 1.45,
-            "draw": 4.9,
-            "away": 6.0,
-            "raw": "VIB -220",
+            "home": 1.4,
+            "draw": 5.0,
+            "away": 6.5,
+            "raw": "VIB -250",
             "source": "espn-summary"
           },
           "name": "Viborg FF vs S\u00f8nderjyske Fodbold"

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T16:22:25.776431+00:00",
-  "from": "2026-12-06",
-  "to": "2026-12-26",
+  "generated_at": "2026-12-07T20:45:03.027967+00:00",
+  "from": "2026-12-07",
+  "to": "2026-12-27",
   "competitions": {
     "FA Cup": {
       "code": "eng.fa",
@@ -10,87 +10,11 @@
       "group": "UK",
       "matches": [
         {
-          "id": "401933795",
-          "date": "2026-12-06",
-          "kickoff": "12:15",
-          "kickoff_iso": "2026-12-06T12:15Z",
-          "status": "STATUS_FULL_TIME",
-          "home": {
-            "name": "Salisbury FC"
-          },
-          "away": {
-            "name": "Blackpool"
-          },
-          "name": "Salisbury FC vs Blackpool",
-          "venue": "The Raymond McEnhill Stadium",
-          "league": "FA Cup",
-          "league_code": "eng.fa",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
-          "id": "401933792",
-          "date": "2026-12-06",
-          "kickoff": "14:30",
-          "kickoff_iso": "2026-12-06T14:30Z",
-          "status": "STATUS_SECOND_HALF",
-          "home": {
-            "name": "AFC Fylde"
-          },
-          "away": {
-            "name": "Luton Town"
-          },
-          "name": "AFC Fylde vs Luton Town",
-          "venue": "Mill Farm Sports Village",
-          "league": "FA Cup",
-          "league_code": "eng.fa",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
-          "id": "401933794",
-          "date": "2026-12-06",
-          "kickoff": "15:15",
-          "kickoff_iso": "2026-12-06T15:15Z",
-          "status": "STATUS_SECOND_HALF",
-          "home": {
-            "name": "Crewe Alexandra"
-          },
-          "away": {
-            "name": "Plymouth Argyle"
-          },
-          "name": "Crewe Alexandra vs Plymouth Argyle",
-          "venue": "Mornflake Stadium",
-          "league": "FA Cup",
-          "league_code": "eng.fa",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
-          "id": "401933815",
-          "date": "2026-12-06",
-          "kickoff": "17:30",
-          "kickoff_iso": "2026-12-06T17:30Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Plymouth Parkway"
-          },
-          "away": {
-            "name": "Barnet"
-          },
-          "name": "Plymouth Parkway vs Barnet",
-          "venue": "Manadon Sports Hub",
-          "league": "FA Cup",
-          "league_code": "eng.fa",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
           "id": "401933801",
           "date": "2026-12-07",
           "kickoff": "19:30",
           "kickoff_iso": "2026-12-07T19:30Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_SECOND_HALF",
           "home": {
             "name": "Guiseley"
           },
@@ -105,7 +29,7 @@
           "group": "UK"
         }
       ],
-      "count": 5
+      "count": 1
     },
     "EFL Cup": {
       "code": "eng.league_cup",
@@ -704,7 +628,7 @@
             "name": "Tenerife"
           },
           "name": "FC Andorra vs Tenerife",
-          "venue": "Estadi de la FAF d'Encamp",
+          "venue": "Estadi Nacional d'Andorra",
           "league": "Copa del Rey",
           "league_code": "esp.copa_del_rey",
           "region": "Europe",
@@ -2903,87 +2827,11 @@
       "group": "UK",
       "matches": [
         {
-          "id": "401933795",
-          "date": "2026-12-06",
-          "kickoff": "12:15",
-          "kickoff_iso": "2026-12-06T12:15Z",
-          "status": "STATUS_FULL_TIME",
-          "home": {
-            "name": "Salisbury FC"
-          },
-          "away": {
-            "name": "Blackpool"
-          },
-          "name": "Salisbury FC vs Blackpool",
-          "venue": "The Raymond McEnhill Stadium",
-          "league": "FA Cup",
-          "league_code": "eng.fa",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
-          "id": "401933792",
-          "date": "2026-12-06",
-          "kickoff": "14:30",
-          "kickoff_iso": "2026-12-06T14:30Z",
-          "status": "STATUS_SECOND_HALF",
-          "home": {
-            "name": "AFC Fylde"
-          },
-          "away": {
-            "name": "Luton Town"
-          },
-          "name": "AFC Fylde vs Luton Town",
-          "venue": "Mill Farm Sports Village",
-          "league": "FA Cup",
-          "league_code": "eng.fa",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
-          "id": "401933794",
-          "date": "2026-12-06",
-          "kickoff": "15:15",
-          "kickoff_iso": "2026-12-06T15:15Z",
-          "status": "STATUS_SECOND_HALF",
-          "home": {
-            "name": "Crewe Alexandra"
-          },
-          "away": {
-            "name": "Plymouth Argyle"
-          },
-          "name": "Crewe Alexandra vs Plymouth Argyle",
-          "venue": "Mornflake Stadium",
-          "league": "FA Cup",
-          "league_code": "eng.fa",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
-          "id": "401933815",
-          "date": "2026-12-06",
-          "kickoff": "17:30",
-          "kickoff_iso": "2026-12-06T17:30Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Plymouth Parkway"
-          },
-          "away": {
-            "name": "Barnet"
-          },
-          "name": "Plymouth Parkway vs Barnet",
-          "venue": "Manadon Sports Hub",
-          "league": "FA Cup",
-          "league_code": "eng.fa",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
           "id": "401933801",
           "date": "2026-12-07",
           "kickoff": "19:30",
           "kickoff_iso": "2026-12-07T19:30Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_SECOND_HALF",
           "home": {
             "name": "Guiseley"
           },
@@ -2998,7 +2846,7 @@
           "group": "UK"
         }
       ],
-      "count": 5
+      "count": 1
     },
     {
       "code": "eng.league_cup",
@@ -3597,7 +3445,7 @@
             "name": "Tenerife"
           },
           "name": "FC Andorra vs Tenerife",
-          "venue": "Estadi de la FAF d'Encamp",
+          "venue": "Estadi Nacional d'Andorra",
           "league": "Copa del Rey",
           "league_code": "esp.copa_del_rey",
           "region": "Europe",
