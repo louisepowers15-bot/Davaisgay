@@ -399,13 +399,13 @@
   <div class="wrap">
     <header>
       <h1>FOOTBALL TIPS</h1>
-      <p>UK · Europe · Cups · UEFA · International · Leaderboard</p>
+      <p>UK · Europe · Tomorrow · Cups · UEFA · Leaderboard</p>
     </header>
 
     <div class="main-tabs" id="main-tabs">
       <button class="main-tab active" data-tab="uk">🇬🇧 UK</button>
       <button class="main-tab" data-tab="europe">🇪🇺 Europe</button>
-      <button class="main-tab" data-tab="weekly">📅 Weekly</button>
+      <button class="main-tab" data-tab="tomorrow">📅 Tomorrow</button>
       <button class="main-tab" data-tab="cups">🏆 Cups</button>
       <button class="main-tab" data-tab="uefa">⭐ UEFA</button>
       <button class="main-tab" data-tab="hot">🔥 Hot Pick</button>
@@ -849,7 +849,7 @@ function renderWeekly() {
 function renderLeaguesAll(data) {
   // Tomorrow tab: all leagues, Premier League first and open
   if (!data || !(data.leagues || []).length) {
-    return '<p class="empty">No tips file for tomorrow yet.<br>Upload tips-' + isoTomorrow() + '.json or run the morning workflow.</p>';
+    return '<p class="empty">No tips for tomorrow yet — morning job builds them after today's tips.<br>Expected file: tips-' + isoTomorrow() + '.json or run the morning workflow.</p>';
   }
   let html = '<p class="hint">Tomorrow · ' + (data.date || isoTomorrow()) + ' · all leagues</p>';
   const preferred = ["Premier League", "Championship", "League One", "League Two", "Scottish Premiership",
@@ -1320,9 +1320,11 @@ function render() {
     el.innerHTML = renderLeagues(todayData, currentTab);
     return;
   }
-  if (currentTab === "weekly") {
-    if (hint) hint.style.display = "none";
-    el.innerHTML = renderWeekly();
+  if (currentTab === "tomorrow" || currentTab === "weekly") {
+    // Tomorrow only (not multi-day weekly). Same tip cards as today.
+    if (hint) hint.style.display = "";
+    if (hint) hint.textContent = "Tomorrow's tips · updates each morning · same format as today";
+    el.innerHTML = renderLeaguesAll(tomorrowData);
     return;
   }
   el.innerHTML = renderLeagues(todayData, currentTab);
@@ -1345,12 +1347,9 @@ document.getElementById("main-tabs").addEventListener("click", e => {
     tomorrowData = await loadJSON("tips-" + isoTomorrow() + ".json");
     upcomingCupsData = await loadJSON("upcoming-cups.json");
     leaderboardData = await loadJSON("leaderboard.json");
-    // Load full week of tip files for Weekly tabs
-    const wdates = weekDates();
-    const weekFiles = await Promise.all(wdates.map(d => loadJSON("tips-" + d + ".json")));
-    window.weekTipFiles = weekFiles.filter(Boolean);
-    const weekFix = await Promise.all(wdates.map(d => loadJSON("fixtures-" + d + ".json")));
-    window.weekFixtureFiles = weekFix.filter(Boolean);
+    // Tomorrow tab uses tips-YYYY-MM-DD for tomorrow only (loaded above as tomorrowData)
+    window.weekTipFiles = [];
+    window.weekFixtureFiles = [];
     if ((!todayData || !(todayData.leagues || []).length) && window.weekTipFiles.length) {
       todayData = window.weekTipFiles.find(f => f && (f.leagues || []).length) || todayData;
     }
