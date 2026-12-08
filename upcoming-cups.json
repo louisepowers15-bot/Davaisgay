@@ -1,35 +1,15 @@
 {
-  "generated_at": "2026-12-07T20:45:03.027967+00:00",
-  "from": "2026-12-07",
-  "to": "2026-12-27",
+  "generated_at": "2026-12-08T09:22:08.456079+00:00",
+  "from": "2026-12-08",
+  "to": "2026-12-28",
   "competitions": {
     "FA Cup": {
       "code": "eng.fa",
       "name": "FA Cup",
       "region": "UK",
       "group": "UK",
-      "matches": [
-        {
-          "id": "401933801",
-          "date": "2026-12-07",
-          "kickoff": "19:30",
-          "kickoff_iso": "2026-12-07T19:30Z",
-          "status": "STATUS_SECOND_HALF",
-          "home": {
-            "name": "Guiseley"
-          },
-          "away": {
-            "name": "Notts County"
-          },
-          "name": "Guiseley vs Notts County",
-          "venue": "Nethermoor Park",
-          "league": "FA Cup",
-          "league_code": "eng.fa",
-          "region": "UK",
-          "group": "UK"
-        }
-      ],
-      "count": 1
+      "matches": [],
+      "count": 0
     },
     "EFL Cup": {
       "code": "eng.league_cup",
@@ -616,25 +596,6 @@
           "group": "Europe"
         },
         {
-          "id": "401938073",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "FC Andorra"
-          },
-          "away": {
-            "name": "Tenerife"
-          },
-          "name": "FC Andorra vs Tenerife",
-          "venue": "Estadi Nacional d'Andorra",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
           "id": "401938084",
           "date": "2026-12-16",
           "kickoff": "20:00",
@@ -705,6 +666,25 @@
           },
           "name": "C\u00e1diz vs Sporting Gij\u00f3n",
           "venue": "Nuevo Mirandilla",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401938073",
+          "date": "2026-12-17",
+          "kickoff": "18:00",
+          "kickoff_iso": "2026-12-17T18:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "FC Andorra"
+          },
+          "away": {
+            "name": "Tenerife"
+          },
+          "name": "FC Andorra vs Tenerife",
+          "venue": "Estadi Nacional d'Andorra",
           "league": "Copa del Rey",
           "league_code": "esp.copa_del_rey",
           "region": "Europe",
@@ -813,6 +793,25 @@
       "group": "Europe",
       "matches": [
         {
+          "id": "401937565",
+          "date": "2026-12-18",
+          "kickoff": "17:00",
+          "kickoff_iso": "2026-12-18T17:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Nice"
+          },
+          "away": {
+            "name": "Toulouse"
+          },
+          "name": "Nice vs Toulouse",
+          "venue": "Allianz Riviera",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
           "id": "401937569",
           "date": "2026-12-18",
           "kickoff": "19:45",
@@ -845,25 +844,6 @@
           },
           "name": "Clermont Foot vs Red Star FC 93",
           "venue": "Stade Gabriel-Montpied",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937565",
-          "date": "2026-12-18",
-          "kickoff": "19:45",
-          "kickoff_iso": "2026-12-18T19:45Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Nice"
-          },
-          "away": {
-            "name": "Toulouse"
-          },
-          "name": "Nice vs Toulouse",
-          "venue": "Allianz Riviera",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
@@ -2825,28 +2805,8 @@
       "name": "FA Cup",
       "region": "UK",
       "group": "UK",
-      "matches": [
-        {
-          "id": "401933801",
-          "date": "2026-12-07",
-          "kickoff": "19:30",
-          "kickoff_iso": "2026-12-07T19:30Z",
-          "status": "STATUS_SECOND_HALF",
-          "home": {
-            "name": "Guiseley"
-          },
-          "away": {
-            "name": "Notts County"
-          },
-          "name": "Guiseley vs Notts County",
-          "venue": "Nethermoor Park",
-          "league": "FA Cup",
-          "league_code": "eng.fa",
-          "region": "UK",
-          "group": "UK"
-        }
-      ],
-      "count": 1
+      "matches": [],
+      "count": 0
     },
     {
       "code": "eng.league_cup",
@@ -3433,25 +3393,6 @@
           "group": "Europe"
         },
         {
-          "id": "401938073",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "FC Andorra"
-          },
-          "away": {
-            "name": "Tenerife"
-          },
-          "name": "FC Andorra vs Tenerife",
-          "venue": "Estadi Nacional d'Andorra",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
           "id": "401938084",
           "date": "2026-12-16",
           "kickoff": "20:00",
@@ -3522,6 +3463,25 @@
           },
           "name": "C\u00e1diz vs Sporting Gij\u00f3n",
           "venue": "Nuevo Mirandilla",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401938073",
+          "date": "2026-12-17",
+          "kickoff": "18:00",
+          "kickoff_iso": "2026-12-17T18:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "FC Andorra"
+          },
+          "away": {
+            "name": "Tenerife"
+          },
+          "name": "FC Andorra vs Tenerife",
+          "venue": "Estadi Nacional d'Andorra",
           "league": "Copa del Rey",
           "league_code": "esp.copa_del_rey",
           "region": "Europe",
@@ -3630,6 +3590,25 @@
       "group": "Europe",
       "matches": [
         {
+          "id": "401937565",
+          "date": "2026-12-18",
+          "kickoff": "17:00",
+          "kickoff_iso": "2026-12-18T17:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Nice"
+          },
+          "away": {
+            "name": "Toulouse"
+          },
+          "name": "Nice vs Toulouse",
+          "venue": "Allianz Riviera",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
           "id": "401937569",
           "date": "2026-12-18",
           "kickoff": "19:45",
@@ -3662,25 +3641,6 @@
           },
           "name": "Clermont Foot vs Red Star FC 93",
           "venue": "Stade Gabriel-Montpied",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937565",
-          "date": "2026-12-18",
-          "kickoff": "19:45",
-          "kickoff_iso": "2026-12-18T19:45Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Nice"
-          },
-          "away": {
-            "name": "Toulouse"
-          },
-          "name": "Nice vs Toulouse",
-          "venue": "Allianz Riviera",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
