@@ -849,7 +849,7 @@ function renderWeekly() {
 function renderLeaguesAll(data) {
   // Tomorrow tab: all leagues, Premier League first and open
   if (!data || !(data.leagues || []).length) {
-    return '<p class="empty">No tips for tomorrow yet — morning job builds them after today's tips.<br>Expected file: tips-' + isoTomorrow() + '.json or run the morning workflow.</p>';
+    return '<p class="empty">No tips for tomorrow yet — morning job builds them after today\'s tips.<br>Expected file: tips-' + isoTomorrow() + '.json or run the morning workflow.</p>';
   }
   let html = '<p class="hint">Tomorrow · ' + (data.date || isoTomorrow()) + ' · all leagues</p>';
   const preferred = ["Premier League", "Championship", "League One", "League Two", "Scottish Premiership",
