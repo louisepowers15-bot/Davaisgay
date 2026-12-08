@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T10:20:51.510168+00:00",
+  "generated_at": "2026-12-08T19:33:17.806893+00:00",
   "from": "2026-12-08",
   "to": "2026-12-28",
   "competitions": {
@@ -107,7 +107,7 @@
           "date": "2026-12-08",
           "kickoff": "19:00",
           "kickoff_iso": "2026-12-08T19:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FIRST_HALF",
           "home": {
             "name": "Accrington Stanley"
           },
@@ -126,7 +126,7 @@
           "date": "2026-12-08",
           "kickoff": "19:00",
           "kickoff_iso": "2026-12-08T19:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FIRST_HALF",
           "home": {
             "name": "Cambridge United"
           },
@@ -145,7 +145,7 @@
           "date": "2026-12-08",
           "kickoff": "19:00",
           "kickoff_iso": "2026-12-08T19:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FIRST_HALF",
           "home": {
             "name": "Chesterfield"
           },
@@ -164,7 +164,7 @@
           "date": "2026-12-08",
           "kickoff": "19:00",
           "kickoff_iso": "2026-12-08T19:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FIRST_HALF",
           "home": {
             "name": "Huddersfield Town"
           },
@@ -183,7 +183,7 @@
           "date": "2026-12-08",
           "kickoff": "19:00",
           "kickoff_iso": "2026-12-08T19:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FIRST_HALF",
           "home": {
             "name": "Milton Keynes Dons"
           },
@@ -202,7 +202,7 @@
           "date": "2026-12-08",
           "kickoff": "19:00",
           "kickoff_iso": "2026-12-08T19:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FIRST_HALF",
           "home": {
             "name": "Oxford United"
           },
@@ -221,7 +221,7 @@
           "date": "2026-12-08",
           "kickoff": "19:00",
           "kickoff_iso": "2026-12-08T19:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FIRST_HALF",
           "home": {
             "name": "Stevenage"
           },
@@ -240,7 +240,7 @@
           "date": "2026-12-08",
           "kickoff": "19:00",
           "kickoff_iso": "2026-12-08T19:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FIRST_HALF",
           "home": {
             "name": "Stockport County"
           },
@@ -259,7 +259,7 @@
           "date": "2026-12-08",
           "kickoff": "19:00",
           "kickoff_iso": "2026-12-08T19:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FIRST_HALF",
           "home": {
             "name": "Wigan Athletic"
           },
@@ -278,7 +278,7 @@
           "date": "2026-12-08",
           "kickoff": "19:30",
           "kickoff_iso": "2026-12-08T19:30Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FIRST_HALF",
           "home": {
             "name": "Bradford City"
           },
@@ -812,6 +812,25 @@
           "group": "Europe"
         },
         {
+          "id": "401937562",
+          "date": "2026-12-18",
+          "kickoff": "17:00",
+          "kickoff_iso": "2026-12-18T17:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Nimes"
+          },
+          "away": {
+            "name": "AS Cannes"
+          },
+          "name": "Nimes vs AS Cannes",
+          "venue": "Stade des Antonins",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
           "id": "401937569",
           "date": "2026-12-18",
           "kickoff": "19:45",
@@ -1015,25 +1034,6 @@
           },
           "name": "Montpellier vs La Tamponnaise",
           "venue": "Stade de la Mosson",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937562",
-          "date": "2026-12-19",
-          "kickoff": "14:30",
-          "kickoff_iso": "2026-12-19T14:30Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Nimes"
-          },
-          "away": {
-            "name": "AS Cannes"
-          },
-          "name": "Nimes vs AS Cannes",
-          "venue": "Stade des Antonins",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
@@ -1414,7 +1414,7 @@
           "date": "2026-12-08",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-08T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_IN_PROGRESS",
           "home": {
             "name": "Viking FK"
           },
@@ -1433,7 +1433,7 @@
           "date": "2026-12-08",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-08T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_SECOND_HALF",
           "home": {
             "name": "Villarreal"
           },
@@ -2904,7 +2904,7 @@
           "date": "2026-12-08",
           "kickoff": "19:00",
           "kickoff_iso": "2026-12-08T19:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FIRST_HALF",
           "home": {
             "name": "Accrington Stanley"
           },
@@ -2923,7 +2923,7 @@
           "date": "2026-12-08",
           "kickoff": "19:00",
           "kickoff_iso": "2026-12-08T19:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FIRST_HALF",
           "home": {
             "name": "Cambridge United"
           },
@@ -2942,7 +2942,7 @@
           "date": "2026-12-08",
           "kickoff": "19:00",
           "kickoff_iso": "2026-12-08T19:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FIRST_HALF",
           "home": {
             "name": "Chesterfield"
           },
@@ -2961,7 +2961,7 @@
           "date": "2026-12-08",
           "kickoff": "19:00",
           "kickoff_iso": "2026-12-08T19:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FIRST_HALF",
           "home": {
             "name": "Huddersfield Town"
           },
@@ -2980,7 +2980,7 @@
           "date": "2026-12-08",
           "kickoff": "19:00",
           "kickoff_iso": "2026-12-08T19:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FIRST_HALF",
           "home": {
             "name": "Milton Keynes Dons"
           },
@@ -2999,7 +2999,7 @@
           "date": "2026-12-08",
           "kickoff": "19:00",
           "kickoff_iso": "2026-12-08T19:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FIRST_HALF",
           "home": {
             "name": "Oxford United"
           },
@@ -3018,7 +3018,7 @@
           "date": "2026-12-08",
           "kickoff": "19:00",
           "kickoff_iso": "2026-12-08T19:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FIRST_HALF",
           "home": {
             "name": "Stevenage"
           },
@@ -3037,7 +3037,7 @@
           "date": "2026-12-08",
           "kickoff": "19:00",
           "kickoff_iso": "2026-12-08T19:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FIRST_HALF",
           "home": {
             "name": "Stockport County"
           },
@@ -3056,7 +3056,7 @@
           "date": "2026-12-08",
           "kickoff": "19:00",
           "kickoff_iso": "2026-12-08T19:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FIRST_HALF",
           "home": {
             "name": "Wigan Athletic"
           },
@@ -3075,7 +3075,7 @@
           "date": "2026-12-08",
           "kickoff": "19:30",
           "kickoff_iso": "2026-12-08T19:30Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FIRST_HALF",
           "home": {
             "name": "Bradford City"
           },
@@ -3609,6 +3609,25 @@
           "group": "Europe"
         },
         {
+          "id": "401937562",
+          "date": "2026-12-18",
+          "kickoff": "17:00",
+          "kickoff_iso": "2026-12-18T17:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Nimes"
+          },
+          "away": {
+            "name": "AS Cannes"
+          },
+          "name": "Nimes vs AS Cannes",
+          "venue": "Stade des Antonins",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
           "id": "401937569",
           "date": "2026-12-18",
           "kickoff": "19:45",
@@ -3812,25 +3831,6 @@
           },
           "name": "Montpellier vs La Tamponnaise",
           "venue": "Stade de la Mosson",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937562",
-          "date": "2026-12-19",
-          "kickoff": "14:30",
-          "kickoff_iso": "2026-12-19T14:30Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Nimes"
-          },
-          "away": {
-            "name": "AS Cannes"
-          },
-          "name": "Nimes vs AS Cannes",
-          "venue": "Stade des Antonins",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
@@ -4213,7 +4213,7 @@
           "date": "2026-12-08",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-08T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_IN_PROGRESS",
           "home": {
             "name": "Viking FK"
           },
@@ -4232,7 +4232,7 @@
           "date": "2026-12-08",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-08T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_SECOND_HALF",
           "home": {
             "name": "Villarreal"
           },
