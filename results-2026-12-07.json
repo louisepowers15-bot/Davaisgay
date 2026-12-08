@@ -1,8 +1,441 @@
 {
   "date": "2026-12-07",
-  "generated_at": "2026-12-07T03:58:43.848092+00:00",
+  "generated_at": "2026-12-08T07:13:23.521635+00:00",
   "source": "espn_scoreboard",
-  "leagues": [],
-  "matches": [],
-  "match_count": 0
+  "leagues": [
+    {
+      "name": "FA Cup",
+      "code": "eng.fa",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401933801",
+          "league": "FA Cup",
+          "league_code": "eng.fa",
+          "region": "UK",
+          "kickoff": "19:30",
+          "kickoff_iso": "2026-12-07T19:30Z",
+          "home": {
+            "name": "Guiseley",
+            "id": "2588",
+            "score": 2,
+            "winner": false
+          },
+          "away": {
+            "name": "Notts County",
+            "id": "340",
+            "score": 4,
+            "winner": true
+          },
+          "home_score": 2,
+          "away_score": 4,
+          "outcome": "away",
+          "name": "Guiseley vs Notts County",
+          "ft": "2-4",
+          "yellow_home": 1,
+          "yellow_away": 0,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 7,
+          "fouls_away": 11,
+          "corners_home": 1,
+          "corners_away": 8
+        }
+      ]
+    },
+    {
+      "name": "Scottish Premiership",
+      "code": "sco.1",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401878317",
+          "league": "Scottish Premiership",
+          "league_code": "sco.1",
+          "region": "UK",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-07T20:00Z",
+          "home": {
+            "name": "Hibernian",
+            "id": "258",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Rangers",
+            "id": "257",
+            "score": 2,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 2,
+          "outcome": "away",
+          "name": "Hibernian vs Rangers",
+          "ft": "1-2",
+          "yellow_home": 4,
+          "yellow_away": 0,
+          "red_home": 0,
+          "red_away": 1,
+          "fouls_home": 12,
+          "fouls_away": 11,
+          "corners_home": 6,
+          "corners_away": 6
+        }
+      ]
+    },
+    {
+      "name": "La Liga",
+      "code": "esp.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401882778",
+          "league": "La Liga",
+          "league_code": "esp.1",
+          "region": "Europe",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-07T20:00Z",
+          "home": {
+            "name": "Sevilla",
+            "id": "243",
+            "score": 6,
+            "winner": true
+          },
+          "away": {
+            "name": "M\u00e1laga",
+            "id": "99",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 6,
+          "away_score": 1,
+          "outcome": "home",
+          "name": "Sevilla vs M\u00e1laga",
+          "ft": "6-1",
+          "yellow_home": 2,
+          "yellow_away": 3,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 18,
+          "fouls_away": 11,
+          "corners_home": 5,
+          "corners_away": 4
+        }
+      ]
+    },
+    {
+      "name": "Serie A",
+      "code": "ita.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401875011",
+          "league": "Serie A",
+          "league_code": "ita.1",
+          "region": "Europe",
+          "kickoff": "17:30",
+          "kickoff_iso": "2026-12-07T17:30Z",
+          "home": {
+            "name": "Venezia",
+            "id": "17530",
+            "score": 2,
+            "winner": true
+          },
+          "away": {
+            "name": "Sassuolo",
+            "id": "3997",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 2,
+          "away_score": 1,
+          "outcome": "home",
+          "name": "Venezia vs Sassuolo",
+          "ft": "2-1",
+          "yellow_home": 5,
+          "yellow_away": 2,
+          "red_home": 0,
+          "red_away": 1,
+          "fouls_home": 15,
+          "fouls_away": 10,
+          "corners_home": 8,
+          "corners_away": 3
+        },
+        {
+          "id": "401875107",
+          "league": "Serie A",
+          "league_code": "ita.1",
+          "region": "Europe",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-07T19:45Z",
+          "home": {
+            "name": "Fiorentina",
+            "id": "109",
+            "score": 3,
+            "winner": true
+          },
+          "away": {
+            "name": "Cagliari",
+            "id": "2925",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 3,
+          "away_score": 1,
+          "outcome": "home",
+          "name": "Fiorentina vs Cagliari",
+          "ft": "3-1",
+          "yellow_home": 1,
+          "yellow_away": 2,
+          "red_home": 0,
+          "red_away": 1,
+          "fouls_home": 13,
+          "fouls_away": 11,
+          "corners_home": 8,
+          "corners_away": 3
+        }
+      ]
+    },
+    {
+      "name": "Primeira Liga",
+      "code": "por.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401885384",
+          "league": "Primeira Liga",
+          "league_code": "por.1",
+          "region": "Europe",
+          "kickoff": "20:15",
+          "kickoff_iso": "2026-12-07T20:15Z",
+          "home": {
+            "name": "Alverca",
+            "id": "21613",
+            "score": 4,
+            "winner": true
+          },
+          "away": {
+            "name": "Moreirense",
+            "id": "3696",
+            "score": 2,
+            "winner": false
+          },
+          "home_score": 4,
+          "away_score": 2,
+          "outcome": "home",
+          "name": "Alverca vs Moreirense",
+          "ft": "4-2",
+          "yellow_home": 3,
+          "yellow_away": 3,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 15,
+          "fouls_away": 20,
+          "corners_home": 0,
+          "corners_away": 4
+        }
+      ]
+    }
+  ],
+  "matches": [
+    {
+      "id": "401933801",
+      "league": "FA Cup",
+      "league_code": "eng.fa",
+      "region": "UK",
+      "kickoff": "19:30",
+      "kickoff_iso": "2026-12-07T19:30Z",
+      "home": {
+        "name": "Guiseley",
+        "id": "2588",
+        "score": 2,
+        "winner": false
+      },
+      "away": {
+        "name": "Notts County",
+        "id": "340",
+        "score": 4,
+        "winner": true
+      },
+      "home_score": 2,
+      "away_score": 4,
+      "outcome": "away",
+      "name": "Guiseley vs Notts County",
+      "ft": "2-4",
+      "yellow_home": 1,
+      "yellow_away": 0,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 7,
+      "fouls_away": 11,
+      "corners_home": 1,
+      "corners_away": 8
+    },
+    {
+      "id": "401878317",
+      "league": "Scottish Premiership",
+      "league_code": "sco.1",
+      "region": "UK",
+      "kickoff": "20:00",
+      "kickoff_iso": "2026-12-07T20:00Z",
+      "home": {
+        "name": "Hibernian",
+        "id": "258",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Rangers",
+        "id": "257",
+        "score": 2,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 2,
+      "outcome": "away",
+      "name": "Hibernian vs Rangers",
+      "ft": "1-2",
+      "yellow_home": 4,
+      "yellow_away": 0,
+      "red_home": 0,
+      "red_away": 1,
+      "fouls_home": 12,
+      "fouls_away": 11,
+      "corners_home": 6,
+      "corners_away": 6
+    },
+    {
+      "id": "401882778",
+      "league": "La Liga",
+      "league_code": "esp.1",
+      "region": "Europe",
+      "kickoff": "20:00",
+      "kickoff_iso": "2026-12-07T20:00Z",
+      "home": {
+        "name": "Sevilla",
+        "id": "243",
+        "score": 6,
+        "winner": true
+      },
+      "away": {
+        "name": "M\u00e1laga",
+        "id": "99",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 6,
+      "away_score": 1,
+      "outcome": "home",
+      "name": "Sevilla vs M\u00e1laga",
+      "ft": "6-1",
+      "yellow_home": 2,
+      "yellow_away": 3,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 18,
+      "fouls_away": 11,
+      "corners_home": 5,
+      "corners_away": 4
+    },
+    {
+      "id": "401875011",
+      "league": "Serie A",
+      "league_code": "ita.1",
+      "region": "Europe",
+      "kickoff": "17:30",
+      "kickoff_iso": "2026-12-07T17:30Z",
+      "home": {
+        "name": "Venezia",
+        "id": "17530",
+        "score": 2,
+        "winner": true
+      },
+      "away": {
+        "name": "Sassuolo",
+        "id": "3997",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 2,
+      "away_score": 1,
+      "outcome": "home",
+      "name": "Venezia vs Sassuolo",
+      "ft": "2-1",
+      "yellow_home": 5,
+      "yellow_away": 2,
+      "red_home": 0,
+      "red_away": 1,
+      "fouls_home": 15,
+      "fouls_away": 10,
+      "corners_home": 8,
+      "corners_away": 3
+    },
+    {
+      "id": "401875107",
+      "league": "Serie A",
+      "league_code": "ita.1",
+      "region": "Europe",
+      "kickoff": "19:45",
+      "kickoff_iso": "2026-12-07T19:45Z",
+      "home": {
+        "name": "Fiorentina",
+        "id": "109",
+        "score": 3,
+        "winner": true
+      },
+      "away": {
+        "name": "Cagliari",
+        "id": "2925",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 3,
+      "away_score": 1,
+      "outcome": "home",
+      "name": "Fiorentina vs Cagliari",
+      "ft": "3-1",
+      "yellow_home": 1,
+      "yellow_away": 2,
+      "red_home": 0,
+      "red_away": 1,
+      "fouls_home": 13,
+      "fouls_away": 11,
+      "corners_home": 8,
+      "corners_away": 3
+    },
+    {
+      "id": "401885384",
+      "league": "Primeira Liga",
+      "league_code": "por.1",
+      "region": "Europe",
+      "kickoff": "20:15",
+      "kickoff_iso": "2026-12-07T20:15Z",
+      "home": {
+        "name": "Alverca",
+        "id": "21613",
+        "score": 4,
+        "winner": true
+      },
+      "away": {
+        "name": "Moreirense",
+        "id": "3696",
+        "score": 2,
+        "winner": false
+      },
+      "home_score": 4,
+      "away_score": 2,
+      "outcome": "home",
+      "name": "Alverca vs Moreirense",
+      "ft": "4-2",
+      "yellow_home": 3,
+      "yellow_away": 3,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 15,
+      "fouls_away": 20,
+      "corners_home": 0,
+      "corners_away": 4
+    }
+  ],
+  "match_count": 6
 }
