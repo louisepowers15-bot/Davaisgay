@@ -893,10 +893,14 @@ function renderLeagues(data, tab) {
     return '<p class="empty">Nothing scheduled in this section for this date.<br>Cups & UEFA open the upcoming schedule when no games tip today.</p>';
   }
   let html = "";
+  // Open the first league that actually has games (PL often empty midweek)
+  let opened = false;
   leagues.forEach(lg => {
     const tipped = lg.tipped_count != null ? lg.tipped_count : (lg.matches || []).filter(m => m.tippable !== false && (m.consensus || {}).pick).length;
     const total = (lg.matches || []).length;
-    html += '<div class="league">';
+    const openCls = (!opened && total > 0) ? " open" : "";
+    if (total > 0) opened = true;
+    html += '<div class="league' + openCls + '">';
     html += '<div class="league-head" onclick="this.parentElement.classList.toggle(\'open\')">';
     html += "<span>" + lg.name + "</span>";
     html += '<span class="count">' + tipped + " tipped · " + total + " games <span class=\"chev\">▶</span></span>";
@@ -1353,9 +1357,9 @@ document.getElementById("main-tabs").addEventListener("click", e => {
     if ((!todayData || !(todayData.leagues || []).length) && window.weekTipFiles.length) {
       todayData = window.weekTipFiles.find(f => f && (f.leagues || []).length) || todayData;
     }
-    if (!todayData && !(window.weekTipFiles || []).length) {
+    if (!todayData || !(todayData.leagues || []).length) {
       document.getElementById("content").innerHTML =
-        '<p class="empty">No tips files found for this week.<br>Run the morning workflow or upload tips-YYYY-MM-DD.json</p>';
+        '<p class="empty">No tips for today yet (tips-' + day + '.json).<br>Hard-refresh, or run Actions → force-tips.</p>';
       return;
     }
     render();
