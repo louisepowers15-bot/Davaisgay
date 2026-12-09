@@ -21,9 +21,10 @@ except ImportError:
     history_store = None
 
 ROOT = Path(__file__).resolve().parent
-BOTS = ["FormFox", "HomeStrong", "AwayHunter", "TrendSpotter", "GoalsGuru"]
+BOTS = ["MatchMind", "GoalsGuru"]
 # GoalsGuru value role starts here — ignore all earlier settled rows for that bot
-GOALSGURU_FROM = date(2026, 12, 2)
+GOALSGURU_FROM = date(2026, 12, 9)
+LEADERBOARD_FROM = date(2026, 12, 9)  # reset: MatchMind era
 
 
 def parse_date(arg: str) -> date:
@@ -94,7 +95,13 @@ def settle_day(d: date) -> dict | None:
     idx = result_lookup(results)
     settled_tips = []
     bot_day = {b: {"tips": 0, "wins": 0, "stake": 0.0, "returns": 0.0, "odds_sum": 0.0} for b in BOTS}
-    consensus_day = {"tips": 0, "wins": 0, "stake": 0.0, "returns": 0.0}
+    hot_day = {"tips": 0, "wins": 0, "stake": 0.0, "returns": 0.0}
+    hot_names = set()
+    for hp in (tips.get("hot_picks") or []):
+        if isinstance(hp, dict) and hp.get("match"):
+            hot_names.add(hp["match"])
+        elif isinstance(hp, str):
+            hot_names.add(hp)
 
     for lg in tips.get("leagues") or []:
         for match in lg.get("matches") or []:
@@ -193,9 +200,10 @@ def settle_day(d: date) -> dict | None:
                     "kind": "1x2",
                 })
 
-            # consensus (3+ bots)
+            # Hot pick of the day (MatchMind's top selection)
             cons = match.get("consensus") or {}
-            if int(cons.get("bot_count") or 0) >= 3 and cons.get("pick") in ("home", "draw", "away"):
+            mname = match.get("name") or ""
+            if mname in hot_names and cons.get("pick") in ("home", "draw", "away"):
                 pick = cons["pick"]
                 try:
                     odds = float(cons.get("odds") or (match.get("odds") or {}).get(pick) or 2.5)
@@ -204,23 +212,23 @@ def settle_day(d: date) -> dict | None:
                 odds = max(1.01, odds)
                 win = pick == outcome
                 ret = odds if win else 0.0
-                consensus_day["tips"] += 1
-                consensus_day["stake"] += 1.0
-                consensus_day["returns"] += ret
+                hot_day["tips"] += 1
+                hot_day["stake"] += 1.0
+                hot_day["returns"] += ret
                 if win:
-                    consensus_day["wins"] += 1
+                    hot_day["wins"] += 1
 
     payload = {
         "date": d.isoformat(),
         "settled_at": datetime.now(timezone.utc).isoformat(),
         "tips": settled_tips,
         "bots": bot_day,
-        "consensus": consensus_day,
+        "hot_pick": hot_day,
         "n_settled": len(settled_tips),
     }
     out = ROOT / f"settled-{d.isoformat()}.json"
     out.write_text(json.dumps(payload, indent=2), encoding="utf-8")
-    print(f"Settled {d}: {len(settled_tips)} tip rows, consensus tips={consensus_day['tips']}")
+    print(f"Settled {d}: {len(settled_tips)} tip rows, hot_pick tips={hot_day['tips']}")
     return payload
 
 
@@ -239,11 +247,11 @@ def rebuild_leaderboard() -> dict:
         "odds_sum": 0.0, "win_pct": 0.0, "roi": 0.0, "avg_odds": 0.0, "pnl": 0.0,
     }
     bots = {b: empty() for b in BOTS}
-    consensus = empty()
+    hot_pick = empty()
     last = None
     # per-bot tip history (newest first), for click-through UI
     history = {b: [] for b in BOTS}
-    history["Consensus"] = []
+    history["HotPick"] = []
 
     reset_from = None
     try:
@@ -259,6 +267,13 @@ def rebuild_leaderboard() -> dict:
         except Exception:
             continue
         day = data.get("date") or path.stem.replace("settled-", "")
+        try:
+            day_d = datetime.strptime(str(day)[:10], "%Y-%m-%d").date()
+            rf = reset_from or LEADERBOARD_FROM.isoformat()
+            if day_d < datetime.strptime(str(rf)[:10], "%Y-%m-%d").date():
+                continue
+        except Exception:
+            pass
         last = day
         for b, st_b in (data.get("bots") or {}).items():
             if b not in bots:
@@ -270,11 +285,11 @@ def rebuild_leaderboard() -> dict:
             bots[b]["stake"] += float(st_b.get("stake") or 0)
             bots[b]["returns"] += float(st_b.get("returns") or 0)
             bots[b]["odds_sum"] += float(st_b.get("odds_sum") or 0)
-        c = data.get("consensus") or {}
-        consensus["tips"] += int(c.get("tips") or 0)
-        consensus["wins"] += int(c.get("wins") or 0)
-        consensus["stake"] += float(c.get("stake") or 0)
-        consensus["returns"] += float(c.get("returns") or 0)
+        c = data.get("hot_pick") or data.get("consensus") or {}
+        hot_pick["tips"] += int(c.get("tips") or 0)
+        hot_pick["wins"] += int(c.get("wins") or 0)
+        hot_pick["stake"] += float(c.get("stake") or 0)
+        hot_pick["returns"] += float(c.get("returns") or 0)
 
         for row in data.get("tips") or []:
             bot = row.get("bot") or ""
@@ -323,7 +338,7 @@ def rebuild_leaderboard() -> dict:
 
     for b in list(bots.keys()):
         bots[b] = finalise(bots[b])
-    consensus = finalise(consensus)
+    hot_pick = finalise(hot_pick)
 
     # newest first, keep last 40 per bot
     for b in history:
@@ -339,7 +354,7 @@ def rebuild_leaderboard() -> dict:
         "last_settled": last,
         "stake_unit": 1.0,
         "bots": bots,
-        "consensus": consensus,
+        "hot_pick": consensus,
         "best_roi": best_roi,
         "best_strike": best_sr,
         "history": history,

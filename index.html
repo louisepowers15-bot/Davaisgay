@@ -913,11 +913,12 @@ function renderLeagues(data, tab) {
 
 function botStyle(name) {
   const map = {
-    "FormFox": "Form & season quality · 1X2",
-    "HomeStrong": "Home advantage · 1X2",
-    "AwayHunter": "Away form / travel · 1X2",
-    "TrendSpotter": "Momentum + mild value · 1X2",
+    "MatchMind": "All-factor 1X2 — home edge, form, season, momentum",
     "GoalsGuru": "Value 1X2 — long draws & underdogs when price > chance",
+    "FormFox": "Retired → MatchMind",
+    "HomeStrong": "Retired → MatchMind",
+    "AwayHunter": "Retired → MatchMind",
+    "TrendSpotter": "Retired → MatchMind",
   };
   return map[name] || "Tipster";
 }
@@ -1072,10 +1073,10 @@ function renderLeaderboard(lb) {
     html += '</div>';
   }
 
-  const cons = lb.consensus || {};
+  const cons = lb.hot_pick || lb.consensus || {};
   if (cons.tips) {
     html += '<div class="lb-consensus">';
-    html += '<div class="ttl">Consensus track record</div>';
+    html += '<div class="ttl">Hot Pick track record</div>';
     html += '<div class="lb-stats-row">';
     html += '<div><div class="n">' + cons.tips + '</div><div class="l">Settled</div></div>';
     html += '<div><div class="n">' + (cons.win_pct != null ? cons.win_pct + "%" : "—") + '</div><div class="l">Win%</div></div>';
@@ -1084,7 +1085,7 @@ function renderLeaderboard(lb) {
     html += '<div><div class="n ' + ((cons.pnl||0) >= 0 ? "pos" : "neg") + '">' +
       (cons.pnl != null ? ((cons.pnl>=0?"+":"")+cons.pnl) : "—") + '</div><div class="l">P&L</div></div>';
     html += '</div>';
-    html += '<div class="sub">Games where bots agreed · £1 stakes</div></div>';
+    html += '<div class="sub">MatchMind day hot pick · £1 stakes</div></div>';
   }
 
   html += '<p class="sub" style="margin:0.2rem 0 0.75rem;color:var(--muted)">Showing: All time · Updated ' +

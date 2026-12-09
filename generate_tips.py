@@ -46,15 +46,16 @@ LEAGUE_CATEGORY = {
     "Conference League": "uefa",
 }
 
-BOT_NAMES_1X2 = ["FormFox", "HomeStrong", "AwayHunter", "TrendSpotter"]
+BOT_NAMES_1X2 = ["MatchMind"]
 BOT_GOALS = "GoalsGuru"
 BOT_NAMES = BOT_NAMES_1X2 + [BOT_GOALS]
 
+# Single main 1X2 bot: HomeStrong core + form + away + mild value (ex-FormFox/AwayHunter/TrendSpotter)
 WEIGHTS = {
-    "FormFox":      {"home_form": 0.32, "away_form": 0.32, "home_adv": 0.08, "value": 0.08, "goals": 0.10, "upset": 0.10},
-    "HomeStrong":   {"home_form": 0.20, "away_form": 0.10, "home_adv": 0.42, "value": 0.08, "goals": 0.10, "upset": 0.10},
-    "AwayHunter":   {"home_form": 0.10, "away_form": 0.36, "home_adv": 0.05, "value": 0.18, "goals": 0.16, "upset": 0.15},
-    "TrendSpotter": {"home_form": 0.22, "away_form": 0.22, "home_adv": 0.10, "value": 0.26, "goals": 0.10, "upset": 0.10},
+    "MatchMind": {
+        "home_form": 0.26, "away_form": 0.22, "home_adv": 0.28,
+        "value": 0.10, "goals": 0.08, "upset": 0.06,
+    },
 }
 
 
@@ -637,21 +638,23 @@ def reason_for(bot: str, match: dict, factors: dict, pick: str, conf: int, dec_o
     sentences = []
 
     openers = {
+        "MatchMind": (
+            f"MatchMind blends home edge, both boxes' form and season shape before landing on {outcome_label(pick, match)}."
+        ),
+        "GoalsGuru": (
+            f"GoalsGuru only speaks when the price looks long versus the model — here {outcome_label(pick, match)}."
+        ),
         "FormFox": (
-            f"FormFox starts from season quality and last-5 shape, not the market. "
-            f"Here that process lands on {outcome_label(pick, match)}."
+            f"MatchMind (legacy FormFox line) lands on {outcome_label(pick, match)}."
         ),
         "HomeStrong": (
-            f"HomeStrong only leans into home advantage when the numbers support it at {home}. "
-            f"Selection: {outcome_label(pick, match)}."
+            f"MatchMind (legacy HomeStrong line) lands on {outcome_label(pick, match)}."
         ),
         "AwayHunter": (
-            f"AwayHunter asks whether {away} travel with enough away-form punch. "
-            f"Selection: {outcome_label(pick, match)}."
+            f"MatchMind (legacy AwayHunter line) lands on {outcome_label(pick, match)}."
         ),
         "TrendSpotter": (
-            f"TrendSpotter weighs momentum and whether the price still has value. "
-            f"Selection: {outcome_label(pick, match)}."
+            f"MatchMind (legacy TrendSpotter line) lands on {outcome_label(pick, match)}."
         ),
     }
     sentences.append(openers.get(bot, f"Selection: {outcome_label(pick, match)}."))
@@ -1034,13 +1037,12 @@ def build_tips(d: date, fixtures: dict) -> dict:
             counts = Counter(t["pick"] for t in tips_1x2)
             top_pick, n = counts.most_common(1)[0]
             avg_conf = sum(t["conf"] for t in tips_1x2 if t["pick"] == top_pick) / max(1, n)
-            strength = "strong" if n >= 4 else ("solid" if n >= 3 and avg_conf >= 62 else ("lean" if n >= 3 else "split"))
+            strength = "strong" if avg_conf >= 68 else ("solid" if avg_conf >= 62 else ("lean" if avg_conf >= 56 else "split"))
             # Horse-style selectivity: skip thin edges / short prices as singles
             top_odds = float(dec.get(top_pick) or 99)
             skip_reason = None
-            if n < 3 or strength == "split":
-                skip_reason = "bots split — no forced tip"
-            elif avg_conf < 58:
+            # Single main bot (MatchMind): tip when confident enough
+            if avg_conf < 56:
                 skip_reason = "confidence too low — skip"
             # short odds intentionally NOT skipped — user decides
             tippable = skip_reason is None
@@ -1207,7 +1209,7 @@ def build_tips(d: date, fixtures: dict) -> dict:
         "meta": {
             "bots": BOT_NAMES,
             "freeze_policy": "first_write_wins",
-            "note": "4×1X2 (FormFox, HomeStrong, AwayHunter, TrendSpotter) + GoalsGuru value 1X2 (long draws / underdogs). Not betting advice.",
+            "note": "MatchMind (all-factor 1X2) + GoalsGuru value 1X2 (long draws / underdogs). Not betting advice.",
         },
     }
 
