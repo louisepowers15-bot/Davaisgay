@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T22:20:04.476657+00:00",
-  "from": "2026-12-09",
-  "to": "2026-12-29",
+  "generated_at": "2026-12-10T23:59:08.124089+00:00",
+  "from": "2026-12-10",
+  "to": "2026-12-30",
   "competitions": {
     "FA Cup": {
       "code": "eng.fa",
@@ -103,25 +103,6 @@
       "group": "UK",
       "matches": [
         {
-          "id": "401936579",
-          "date": "2026-12-09",
-          "kickoff": "19:00",
-          "kickoff_iso": "2026-12-09T19:00Z",
-          "status": "STATUS_FINAL_PEN",
-          "home": {
-            "name": "Plymouth Argyle"
-          },
-          "away": {
-            "name": "Peterborough United"
-          },
-          "name": "Plymouth Argyle vs Peterborough United",
-          "venue": "Home Park",
-          "league": "EFL Trophy",
-          "league_code": "eng.trophy",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
           "id": "401936562",
           "date": "2026-12-22",
           "kickoff": "19:00",
@@ -198,7 +179,7 @@
           "group": "UK"
         }
       ],
-      "count": 5
+      "count": 4
     },
     "Scottish League Cup": {
       "code": "sco.cis",
@@ -1218,180 +1199,8 @@
       "name": "Champions League",
       "region": "Europe",
       "group": "UEFA",
-      "matches": [
-        {
-          "id": "401915283",
-          "date": "2026-12-09",
-          "kickoff": "17:45",
-          "kickoff_iso": "2026-12-09T17:45Z",
-          "status": "STATUS_FULL_TIME",
-          "home": {
-            "name": "Real Betis"
-          },
-          "away": {
-            "name": "Como"
-          },
-          "name": "Real Betis vs Como",
-          "venue": "Estadio La Cartuja",
-          "league": "Champions League",
-          "league_code": "uefa.champions",
-          "region": "Europe",
-          "group": "UEFA"
-        },
-        {
-          "id": "401915282",
-          "date": "2026-12-09",
-          "kickoff": "17:45",
-          "kickoff_iso": "2026-12-09T17:45Z",
-          "status": "STATUS_FULL_TIME",
-          "home": {
-            "name": "Slovan Bratislava"
-          },
-          "away": {
-            "name": "Shakhtar Donetsk"
-          },
-          "name": "Slovan Bratislava vs Shakhtar Donetsk",
-          "venue": "N\u00e1rodny Futbalovy Stadi\u00f3n",
-          "league": "Champions League",
-          "league_code": "uefa.champions",
-          "region": "Europe",
-          "group": "UEFA"
-        },
-        {
-          "id": "401915367",
-          "date": "2026-12-09",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-09T20:00Z",
-          "status": "STATUS_FULL_TIME",
-          "home": {
-            "name": "Arsenal"
-          },
-          "away": {
-            "name": "Real Madrid"
-          },
-          "name": "Arsenal vs Real Madrid",
-          "venue": "Emirates Stadium",
-          "league": "Champions League",
-          "league_code": "uefa.champions",
-          "region": "Europe",
-          "group": "UEFA"
-        },
-        {
-          "id": "401915368",
-          "date": "2026-12-09",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-09T20:00Z",
-          "status": "STATUS_FULL_TIME",
-          "home": {
-            "name": "Borussia Dortmund"
-          },
-          "away": {
-            "name": "Internazionale"
-          },
-          "name": "Borussia Dortmund vs Internazionale",
-          "venue": "Signal Iduna Park",
-          "league": "Champions League",
-          "league_code": "uefa.champions",
-          "region": "Europe",
-          "group": "UEFA"
-        },
-        {
-          "id": "401915281",
-          "date": "2026-12-09",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-09T20:00Z",
-          "status": "STATUS_FULL_TIME",
-          "home": {
-            "name": "LASK Linz"
-          },
-          "away": {
-            "name": "Fenerbahce"
-          },
-          "name": "LASK Linz vs Fenerbahce",
-          "venue": "Raiffeisen Arena (Linz)",
-          "league": "Champions League",
-          "league_code": "uefa.champions",
-          "region": "Europe",
-          "group": "UEFA"
-        },
-        {
-          "id": "401915370",
-          "date": "2026-12-09",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-09T20:00Z",
-          "status": "STATUS_FULL_TIME",
-          "home": {
-            "name": "Lens"
-          },
-          "away": {
-            "name": "Bodo/Glimt"
-          },
-          "name": "Lens vs Bodo/Glimt",
-          "venue": "Stade Bollaert-Delelis",
-          "league": "Champions League",
-          "league_code": "uefa.champions",
-          "region": "Europe",
-          "group": "UEFA"
-        },
-        {
-          "id": "401915369",
-          "date": "2026-12-09",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-09T20:00Z",
-          "status": "STATUS_FULL_TIME",
-          "home": {
-            "name": "Liverpool"
-          },
-          "away": {
-            "name": "FC Porto"
-          },
-          "name": "Liverpool vs FC Porto",
-          "venue": "Anfield",
-          "league": "Champions League",
-          "league_code": "uefa.champions",
-          "region": "Europe",
-          "group": "UEFA"
-        },
-        {
-          "id": "401915366",
-          "date": "2026-12-09",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-09T20:00Z",
-          "status": "STATUS_FULL_TIME",
-          "home": {
-            "name": "PSV Eindhoven"
-          },
-          "away": {
-            "name": "Atl\u00e9tico Madrid"
-          },
-          "name": "PSV Eindhoven vs Atl\u00e9tico Madrid",
-          "venue": "Philips Stadion",
-          "league": "Champions League",
-          "league_code": "uefa.champions",
-          "region": "Europe",
-          "group": "UEFA"
-        },
-        {
-          "id": "401915365",
-          "date": "2026-12-09",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-09T20:00Z",
-          "status": "STATUS_FULL_TIME",
-          "home": {
-            "name": "VfB Stuttgart"
-          },
-          "away": {
-            "name": "Lille"
-          },
-          "name": "VfB Stuttgart vs Lille",
-          "venue": "MHPArena",
-          "league": "Champions League",
-          "league_code": "uefa.champions",
-          "region": "Europe",
-          "group": "UEFA"
-        }
-      ],
-      "count": 9
+      "matches": [],
+      "count": 0
     },
     "Europa League": {
       "code": "uefa.europa",
@@ -1404,7 +1213,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Anderlecht"
           },
@@ -1423,7 +1232,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Ararat-Armenia"
           },
@@ -1442,7 +1251,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "AZ Alkmaar"
           },
@@ -1461,7 +1270,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Hapoel Be'er"
           },
@@ -1480,7 +1289,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Jagiellonia Bialystok"
           },
@@ -1499,7 +1308,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Marseille"
           },
@@ -1518,7 +1327,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "NK Celje"
           },
@@ -1537,7 +1346,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Omonia Nicosia"
           },
@@ -1556,7 +1365,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Stade Rennais"
           },
@@ -1575,7 +1384,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "AC Milan"
           },
@@ -1594,7 +1403,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "AFC Bournemouth"
           },
@@ -1613,7 +1422,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Bayer Leverkusen"
           },
@@ -1632,7 +1441,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Benfica"
           },
@@ -1651,7 +1460,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Lech Poznan"
           },
@@ -1670,7 +1479,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Levski Sofia"
           },
@@ -1689,7 +1498,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Lyon"
           },
@@ -1708,7 +1517,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "RB Salzburg"
           },
@@ -1727,7 +1536,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Real Sociedad"
           },
@@ -1755,7 +1564,7 @@
           "date": "2026-12-10",
           "kickoff": "15:30",
           "kickoff_iso": "2026-12-10T15:30Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Kairat Almaty"
           },
@@ -1774,7 +1583,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "F.C. K\u00f8benhavn"
           },
@@ -1793,7 +1602,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Getafe"
           },
@@ -1812,7 +1621,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Iberia 1999"
           },
@@ -1831,7 +1640,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "KuPS Kuopio"
           },
@@ -1850,7 +1659,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Lincoln Red Imps"
           },
@@ -1869,7 +1678,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Riga FC"
           },
@@ -1888,7 +1697,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "SC Freiburg"
           },
@@ -1907,7 +1716,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "SK Brann"
           },
@@ -1926,7 +1735,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Trabzonspor"
           },
@@ -1945,7 +1754,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "AGF"
           },
@@ -1964,7 +1773,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Brighton & Hove Albion"
           },
@@ -1983,7 +1792,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Egnatia"
           },
@@ -2002,7 +1811,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "FC Thun"
           },
@@ -2021,7 +1830,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Hajduk Split"
           },
@@ -2040,7 +1849,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Heart of Midlothian"
           },
@@ -2059,7 +1868,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Mj\u00e4llby AIF"
           },
@@ -2078,7 +1887,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Sint-Truidense"
           },
@@ -2539,25 +2348,6 @@
       "group": "UK",
       "matches": [
         {
-          "id": "401936579",
-          "date": "2026-12-09",
-          "kickoff": "19:00",
-          "kickoff_iso": "2026-12-09T19:00Z",
-          "status": "STATUS_FINAL_PEN",
-          "home": {
-            "name": "Plymouth Argyle"
-          },
-          "away": {
-            "name": "Peterborough United"
-          },
-          "name": "Plymouth Argyle vs Peterborough United",
-          "venue": "Home Park",
-          "league": "EFL Trophy",
-          "league_code": "eng.trophy",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
           "id": "401936562",
           "date": "2026-12-22",
           "kickoff": "19:00",
@@ -2634,7 +2424,7 @@
           "group": "UK"
         }
       ],
-      "count": 5
+      "count": 4
     },
     {
       "code": "sco.cis",
@@ -3656,180 +3446,8 @@
       "name": "Champions League",
       "region": "Europe",
       "group": "UEFA",
-      "matches": [
-        {
-          "id": "401915283",
-          "date": "2026-12-09",
-          "kickoff": "17:45",
-          "kickoff_iso": "2026-12-09T17:45Z",
-          "status": "STATUS_FULL_TIME",
-          "home": {
-            "name": "Real Betis"
-          },
-          "away": {
-            "name": "Como"
-          },
-          "name": "Real Betis vs Como",
-          "venue": "Estadio La Cartuja",
-          "league": "Champions League",
-          "league_code": "uefa.champions",
-          "region": "Europe",
-          "group": "UEFA"
-        },
-        {
-          "id": "401915282",
-          "date": "2026-12-09",
-          "kickoff": "17:45",
-          "kickoff_iso": "2026-12-09T17:45Z",
-          "status": "STATUS_FULL_TIME",
-          "home": {
-            "name": "Slovan Bratislava"
-          },
-          "away": {
-            "name": "Shakhtar Donetsk"
-          },
-          "name": "Slovan Bratislava vs Shakhtar Donetsk",
-          "venue": "N\u00e1rodny Futbalovy Stadi\u00f3n",
-          "league": "Champions League",
-          "league_code": "uefa.champions",
-          "region": "Europe",
-          "group": "UEFA"
-        },
-        {
-          "id": "401915367",
-          "date": "2026-12-09",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-09T20:00Z",
-          "status": "STATUS_FULL_TIME",
-          "home": {
-            "name": "Arsenal"
-          },
-          "away": {
-            "name": "Real Madrid"
-          },
-          "name": "Arsenal vs Real Madrid",
-          "venue": "Emirates Stadium",
-          "league": "Champions League",
-          "league_code": "uefa.champions",
-          "region": "Europe",
-          "group": "UEFA"
-        },
-        {
-          "id": "401915368",
-          "date": "2026-12-09",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-09T20:00Z",
-          "status": "STATUS_FULL_TIME",
-          "home": {
-            "name": "Borussia Dortmund"
-          },
-          "away": {
-            "name": "Internazionale"
-          },
-          "name": "Borussia Dortmund vs Internazionale",
-          "venue": "Signal Iduna Park",
-          "league": "Champions League",
-          "league_code": "uefa.champions",
-          "region": "Europe",
-          "group": "UEFA"
-        },
-        {
-          "id": "401915281",
-          "date": "2026-12-09",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-09T20:00Z",
-          "status": "STATUS_FULL_TIME",
-          "home": {
-            "name": "LASK Linz"
-          },
-          "away": {
-            "name": "Fenerbahce"
-          },
-          "name": "LASK Linz vs Fenerbahce",
-          "venue": "Raiffeisen Arena (Linz)",
-          "league": "Champions League",
-          "league_code": "uefa.champions",
-          "region": "Europe",
-          "group": "UEFA"
-        },
-        {
-          "id": "401915370",
-          "date": "2026-12-09",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-09T20:00Z",
-          "status": "STATUS_FULL_TIME",
-          "home": {
-            "name": "Lens"
-          },
-          "away": {
-            "name": "Bodo/Glimt"
-          },
-          "name": "Lens vs Bodo/Glimt",
-          "venue": "Stade Bollaert-Delelis",
-          "league": "Champions League",
-          "league_code": "uefa.champions",
-          "region": "Europe",
-          "group": "UEFA"
-        },
-        {
-          "id": "401915369",
-          "date": "2026-12-09",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-09T20:00Z",
-          "status": "STATUS_FULL_TIME",
-          "home": {
-            "name": "Liverpool"
-          },
-          "away": {
-            "name": "FC Porto"
-          },
-          "name": "Liverpool vs FC Porto",
-          "venue": "Anfield",
-          "league": "Champions League",
-          "league_code": "uefa.champions",
-          "region": "Europe",
-          "group": "UEFA"
-        },
-        {
-          "id": "401915366",
-          "date": "2026-12-09",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-09T20:00Z",
-          "status": "STATUS_FULL_TIME",
-          "home": {
-            "name": "PSV Eindhoven"
-          },
-          "away": {
-            "name": "Atl\u00e9tico Madrid"
-          },
-          "name": "PSV Eindhoven vs Atl\u00e9tico Madrid",
-          "venue": "Philips Stadion",
-          "league": "Champions League",
-          "league_code": "uefa.champions",
-          "region": "Europe",
-          "group": "UEFA"
-        },
-        {
-          "id": "401915365",
-          "date": "2026-12-09",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-09T20:00Z",
-          "status": "STATUS_FULL_TIME",
-          "home": {
-            "name": "VfB Stuttgart"
-          },
-          "away": {
-            "name": "Lille"
-          },
-          "name": "VfB Stuttgart vs Lille",
-          "venue": "MHPArena",
-          "league": "Champions League",
-          "league_code": "uefa.champions",
-          "region": "Europe",
-          "group": "UEFA"
-        }
-      ],
-      "count": 9
+      "matches": [],
+      "count": 0
     },
     {
       "code": "uefa.europa",
@@ -3842,7 +3460,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Anderlecht"
           },
@@ -3861,7 +3479,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Ararat-Armenia"
           },
@@ -3880,7 +3498,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "AZ Alkmaar"
           },
@@ -3899,7 +3517,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Hapoel Be'er"
           },
@@ -3918,7 +3536,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Jagiellonia Bialystok"
           },
@@ -3937,7 +3555,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Marseille"
           },
@@ -3956,7 +3574,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "NK Celje"
           },
@@ -3975,7 +3593,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Omonia Nicosia"
           },
@@ -3994,7 +3612,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Stade Rennais"
           },
@@ -4013,7 +3631,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "AC Milan"
           },
@@ -4032,7 +3650,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "AFC Bournemouth"
           },
@@ -4051,7 +3669,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Bayer Leverkusen"
           },
@@ -4070,7 +3688,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Benfica"
           },
@@ -4089,7 +3707,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Lech Poznan"
           },
@@ -4108,7 +3726,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Levski Sofia"
           },
@@ -4127,7 +3745,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Lyon"
           },
@@ -4146,7 +3764,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "RB Salzburg"
           },
@@ -4165,7 +3783,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Real Sociedad"
           },
@@ -4193,7 +3811,7 @@
           "date": "2026-12-10",
           "kickoff": "15:30",
           "kickoff_iso": "2026-12-10T15:30Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Kairat Almaty"
           },
@@ -4212,7 +3830,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "F.C. K\u00f8benhavn"
           },
@@ -4231,7 +3849,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Getafe"
           },
@@ -4250,7 +3868,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Iberia 1999"
           },
@@ -4269,7 +3887,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "KuPS Kuopio"
           },
@@ -4288,7 +3906,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Lincoln Red Imps"
           },
@@ -4307,7 +3925,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Riga FC"
           },
@@ -4326,7 +3944,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "SC Freiburg"
           },
@@ -4345,7 +3963,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "SK Brann"
           },
@@ -4364,7 +3982,7 @@
           "date": "2026-12-10",
           "kickoff": "17:45",
           "kickoff_iso": "2026-12-10T17:45Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Trabzonspor"
           },
@@ -4383,7 +4001,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "AGF"
           },
@@ -4402,7 +4020,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Brighton & Hove Albion"
           },
@@ -4421,7 +4039,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Egnatia"
           },
@@ -4440,7 +4058,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "FC Thun"
           },
@@ -4459,7 +4077,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Hajduk Split"
           },
@@ -4478,7 +4096,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Heart of Midlothian"
           },
@@ -4497,7 +4115,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Mj\u00e4llby AIF"
           },
@@ -4516,7 +4134,7 @@
           "date": "2026-12-10",
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-10T20:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_FULL_TIME",
           "home": {
             "name": "Sint-Truidense"
           },
