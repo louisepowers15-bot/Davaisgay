@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T13:12:39.810379+00:00",
+  "source": "espn_scoreboard",
+  "leagues": [
+    {
+      "name": "Premier League",
+      "code": "eng.1",
+      "region": "UK",
+      "priority": 1,
+      "matches": [
+        {
+          "id": "401878749",
+          "league": "Premier League",
+          "league_code": "eng.1",
+          "region": "UK",
+          "priority": 1,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-03T20:00Z",
+          "status": "pre",
+          "venue": "Tottenham Hotspur Stadium",
+          "home": {
+            "name": "Tottenham Hotspur",
+            "short": "TOT",
+            "id": "367",
+            "record": "5-3-4",
+            "form": "WWLWW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Fulham",
+            "short": "FUL",
+            "id": "370",
+            "record": "2-5-5",
+            "form": "LDDDL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.77,
+            "draw": 3.8,
+            "away": 4.6,
+            "raw": "TOT -130",
+            "source": "espn-summary"
+          },
+          "name": "Tottenham Hotspur vs Fulham"
+        }
+      ]
+    }
+  ],
+  "match_count": 1
+}

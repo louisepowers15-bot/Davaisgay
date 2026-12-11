@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-03",
+  "settled_at": "2026-12-04T11:25:22.958842+00:00",
+  "tips": [
+    {
+      "bot": "FormFox",
+      "match": "Tottenham Hotspur vs Fulham",
+      "league": "Premier League",
+      "pick": "home",
+      "pick_label": "Tottenham Hotspur win",
+      "odds": 1.77,
+      "conf": 66,
+      "outcome": "draw",
+      "ft": "1-1",
+      "won": false,
+      "return": 0.0,
+      "kind": "1x2"
+    },
+    {
+      "bot": "HomeStrong",
+      "match": "Tottenham Hotspur vs Fulham",
+      "league": "Premier League",
+      "pick": "home",
+      "pick_label": "Tottenham Hotspur win",
+      "odds": 1.77,
+      "conf": 67,
+      "outcome": "draw",
+      "ft": "1-1",
+      "won": false,
+      "return": 0.0,
+      "kind": "1x2"
+    },
+    {
+      "bot": "AwayHunter",
+      "match": "Tottenham Hotspur vs Fulham",
+      "league": "Premier League",
+      "pick": "home",
+      "pick_label": "Tottenham Hotspur win",
+      "odds": 1.77,
+      "conf": 63,
+      "outcome": "draw",
+      "ft": "1-1",
+      "won": false,
+      "return": 0.0,
+      "kind": "1x2"
+    },
+    {
+      "bot": "TrendSpotter",
+      "match": "Tottenham Hotspur vs Fulham",
+      "league": "Premier League",
+      "pick": "home",
+      "pick_label": "Tottenham Hotspur win",
+      "odds": 1.77,
+      "conf": 64,
+      "outcome": "draw",
+      "ft": "1-1",
+      "won": false,
+      "return": 0.0,
+      "kind": "1x2"
+    },
+    {
+      "bot": "GoalsGuru",
+      "match": "Tottenham Hotspur vs Fulham",
+      "league": "Premier League",
+      "pick": "away",
+      "pick_label": "Fulham win @ 4.60 (value)",
+      "odds": 4.6,
+      "conf": 65,
+      "outcome": "draw",
+      "ft": "1-1",
+      "won": false,
+      "return": 0.0,
+      "kind": "value"
+    }
+  ],
+  "bots": {
+    "FormFox": {
+      "tips": 1,
+      "wins": 0,
+      "stake": 1.0,
+      "returns": 0.0,
+      "odds_sum": 1.77
+    },
+    "HomeStrong": {
+      "tips": 1,
+      "wins": 0,
+      "stake": 1.0,
+      "returns": 0.0,
+      "odds_sum": 1.77
+    },
+    "AwayHunter": {
+      "tips": 1,
+      "wins": 0,
+      "stake": 1.0,
+      "returns": 0.0,
+      "odds_sum": 1.77
+    },
+    "TrendSpotter": {
+      "tips": 1,
+      "wins": 0,
+      "stake": 1.0,
+      "returns": 0.0,
+      "odds_sum": 1.77
+    },
+    "GoalsGuru": {
+      "tips": 1,
+      "wins": 0,
+      "stake": 1.0,
+      "returns": 0.0,
+      "odds_sum": 4.6
+    }
+  },
+  "consensus": {
+    "tips": 1,
+    "wins": 0,
+    "stake": 1.0,
+    "returns": 0.0
+  },
+  "n_settled": 5
+}
