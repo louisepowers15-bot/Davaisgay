@@ -352,9 +352,10 @@ def rebuild_leaderboard() -> dict:
     out = {
         "updated_at": datetime.now(timezone.utc).isoformat(),
         "last_settled": last,
+        "reset_from": (reset_from or LEADERBOARD_FROM.isoformat()),
         "stake_unit": 1.0,
         "bots": bots,
-        "hot_pick": consensus,
+        "hot_pick": hot_pick,
         "best_roi": best_roi,
         "best_strike": best_sr,
         "history": history,
