@@ -639,10 +639,14 @@ def reason_for(bot: str, match: dict, factors: dict, pick: str, conf: int, dec_o
 
     openers = {
         "MatchMind": (
-            f"MatchMind blends home edge, both boxes' form and season shape before landing on {outcome_label(pick, match)}."
+            f"TIP: {outcome_label(pick, match)}. "
+            f"MatchMind weighs home advantage, recent form in both boxes and season quality before committing — "
+            f"this is the side (or draw) the numbers support today."
         ),
         "GoalsGuru": (
-            f"GoalsGuru only speaks when the price looks long versus the model — here {outcome_label(pick, match)}."
+            f"VALUE TIP: {outcome_label(pick, match)}. "
+            f"GoalsGuru only fires when the book price looks long against the model chance — "
+            f"this is a price play, not a safety first selection."
         ),
         "FormFox": (
             f"MatchMind (legacy FormFox line) lands on {outcome_label(pick, match)}."
@@ -708,8 +712,12 @@ def reason_for(bot: str, match: dict, factors: dict, pick: str, conf: int, dec_o
         )
     if factors.get("is_derby"):
         sentences.append("Derby caution: rivalry games often ignore league form; treated as higher variance.")
-    sentences.append(f"Confidence {conf}%.")
-    return " ".join(" ".join(sentences).split())
+    sentences.append(f"Confidence in this selection: {conf}%.")
+    if bot == "GoalsGuru":
+        sentences.append("Stake mindset: small stake — variance is high when chasing long prices.")
+    else:
+        sentences.append("Stake mindset: standard win stake if the price still matches the card.")
+    return "\n\n".join(s.strip() for s in sentences if s and str(s).strip())
 
 
 
@@ -1085,7 +1093,7 @@ def build_tips(d: date, fixtures: dict) -> dict:
                 "stats": stats,
                 "tippable": tippable,
                 "value_flags": value_flags,
-                "tips": tips if tippable else [],
+                "tips": tips,
             })
             if tippable:
                 hot.append({
