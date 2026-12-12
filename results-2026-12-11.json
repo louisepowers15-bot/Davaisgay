@@ -1,8 +1,521 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T11:54:07.682331+00:00",
+  "generated_at": "2026-12-12T11:20:21.841179+00:00",
   "source": "espn_scoreboard",
-  "leagues": [],
-  "matches": [],
-  "match_count": 0
+  "leagues": [
+    {
+      "name": "Championship",
+      "code": "eng.2",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401880099",
+          "league": "Championship",
+          "league_code": "eng.2",
+          "region": "UK",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-11T20:00Z",
+          "home": {
+            "name": "Bolton Wanderers",
+            "id": "358",
+            "score": 1,
+            "winner": true
+          },
+          "away": {
+            "name": "Wrexham",
+            "id": "352",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "Bolton Wanderers vs Wrexham",
+          "ft": "1-0",
+          "yellow_home": 1,
+          "yellow_away": 0,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 7,
+          "fouls_away": 12,
+          "corners_home": 2,
+          "corners_away": 5
+        }
+      ]
+    },
+    {
+      "name": "Scottish Championship",
+      "code": "sco.2",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401878511",
+          "league": "Scottish Championship",
+          "league_code": "sco.2",
+          "region": "UK",
+          "kickoff": "19:30",
+          "kickoff_iso": "2026-12-11T19:30Z",
+          "home": {
+            "name": "Arbroath",
+            "id": "252",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Partick Thistle",
+            "id": "247",
+            "score": 4,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 4,
+          "outcome": "away",
+          "name": "Arbroath vs Partick Thistle",
+          "ft": "1-4",
+          "yellow_home": 0,
+          "yellow_away": 2,
+          "red_home": 1,
+          "red_away": 0,
+          "fouls_home": 11,
+          "fouls_away": 10,
+          "corners_home": 2,
+          "corners_away": 7
+        }
+      ]
+    },
+    {
+      "name": "La Liga",
+      "code": "esp.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401882773",
+          "league": "La Liga",
+          "league_code": "esp.1",
+          "region": "Europe",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-11T20:00Z",
+          "home": {
+            "name": "Elche",
+            "id": "3751",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "Sevilla",
+            "id": "243",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 0,
+          "away_score": 0,
+          "outcome": "draw",
+          "name": "Elche vs Sevilla",
+          "ft": "0-0",
+          "yellow_home": 2,
+          "yellow_away": 1,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 16,
+          "fouls_away": 13,
+          "corners_home": 6,
+          "corners_away": 1
+        }
+      ]
+    },
+    {
+      "name": "Serie A",
+      "code": "ita.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401874775",
+          "league": "Serie A",
+          "league_code": "ita.1",
+          "region": "Europe",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-11T19:45Z",
+          "home": {
+            "name": "Udinese",
+            "id": "118",
+            "score": 2,
+            "winner": false
+          },
+          "away": {
+            "name": "Frosinone",
+            "id": "4057",
+            "score": 3,
+            "winner": true
+          },
+          "home_score": 2,
+          "away_score": 3,
+          "outcome": "away",
+          "name": "Udinese vs Frosinone",
+          "ft": "2-3",
+          "yellow_home": 2,
+          "yellow_away": 5,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 11,
+          "fouls_away": 18,
+          "corners_home": 6,
+          "corners_away": 6
+        }
+      ]
+    },
+    {
+      "name": "Bundesliga",
+      "code": "ger.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401884704",
+          "league": "Bundesliga",
+          "league_code": "ger.1",
+          "region": "Europe",
+          "kickoff": "19:30",
+          "kickoff_iso": "2026-12-11T19:30Z",
+          "home": {
+            "name": "Hamburg SV",
+            "id": "127",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Schalke 04",
+            "id": "133",
+            "score": 3,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 3,
+          "outcome": "away",
+          "name": "Hamburg SV vs Schalke 04",
+          "ft": "1-3",
+          "yellow_home": 3,
+          "yellow_away": 2,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 10,
+          "fouls_away": 21,
+          "corners_home": 7,
+          "corners_away": 1
+        }
+      ]
+    },
+    {
+      "name": "Ligue 1",
+      "code": "fra.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401876375",
+          "league": "Ligue 1",
+          "league_code": "fra.1",
+          "region": "Europe",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-11T19:45Z",
+          "home": {
+            "name": "AJ Auxerre",
+            "id": "172",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Toulouse",
+            "id": "179",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 1,
+          "outcome": "draw",
+          "name": "AJ Auxerre vs Toulouse",
+          "ft": "1-1",
+          "yellow_home": 1,
+          "yellow_away": 3,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 17,
+          "fouls_away": 15,
+          "corners_home": 4,
+          "corners_away": 8
+        }
+      ]
+    },
+    {
+      "name": "Primeira Liga",
+      "code": "por.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401885375",
+          "league": "Primeira Liga",
+          "league_code": "por.1",
+          "region": "Europe",
+          "kickoff": "20:15",
+          "kickoff_iso": "2026-12-11T20:15Z",
+          "home": {
+            "name": "Acad\u00e9mico de Viseu",
+            "id": "21607",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Arouca",
+            "id": "15784",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 1,
+          "outcome": "draw",
+          "name": "Acad\u00e9mico de Viseu vs Arouca",
+          "ft": "1-1",
+          "yellow_home": 3,
+          "yellow_away": 1,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 10,
+          "fouls_away": 12,
+          "corners_home": 11,
+          "corners_away": 3
+        }
+      ]
+    }
+  ],
+  "matches": [
+    {
+      "id": "401880099",
+      "league": "Championship",
+      "league_code": "eng.2",
+      "region": "UK",
+      "kickoff": "20:00",
+      "kickoff_iso": "2026-12-11T20:00Z",
+      "home": {
+        "name": "Bolton Wanderers",
+        "id": "358",
+        "score": 1,
+        "winner": true
+      },
+      "away": {
+        "name": "Wrexham",
+        "id": "352",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "Bolton Wanderers vs Wrexham",
+      "ft": "1-0",
+      "yellow_home": 1,
+      "yellow_away": 0,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 7,
+      "fouls_away": 12,
+      "corners_home": 2,
+      "corners_away": 5
+    },
+    {
+      "id": "401878511",
+      "league": "Scottish Championship",
+      "league_code": "sco.2",
+      "region": "UK",
+      "kickoff": "19:30",
+      "kickoff_iso": "2026-12-11T19:30Z",
+      "home": {
+        "name": "Arbroath",
+        "id": "252",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Partick Thistle",
+        "id": "247",
+        "score": 4,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 4,
+      "outcome": "away",
+      "name": "Arbroath vs Partick Thistle",
+      "ft": "1-4",
+      "yellow_home": 0,
+      "yellow_away": 2,
+      "red_home": 1,
+      "red_away": 0,
+      "fouls_home": 11,
+      "fouls_away": 10,
+      "corners_home": 2,
+      "corners_away": 7
+    },
+    {
+      "id": "401882773",
+      "league": "La Liga",
+      "league_code": "esp.1",
+      "region": "Europe",
+      "kickoff": "20:00",
+      "kickoff_iso": "2026-12-11T20:00Z",
+      "home": {
+        "name": "Elche",
+        "id": "3751",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Sevilla",
+        "id": "243",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 0,
+      "away_score": 0,
+      "outcome": "draw",
+      "name": "Elche vs Sevilla",
+      "ft": "0-0",
+      "yellow_home": 2,
+      "yellow_away": 1,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 16,
+      "fouls_away": 13,
+      "corners_home": 6,
+      "corners_away": 1
+    },
+    {
+      "id": "401874775",
+      "league": "Serie A",
+      "league_code": "ita.1",
+      "region": "Europe",
+      "kickoff": "19:45",
+      "kickoff_iso": "2026-12-11T19:45Z",
+      "home": {
+        "name": "Udinese",
+        "id": "118",
+        "score": 2,
+        "winner": false
+      },
+      "away": {
+        "name": "Frosinone",
+        "id": "4057",
+        "score": 3,
+        "winner": true
+      },
+      "home_score": 2,
+      "away_score": 3,
+      "outcome": "away",
+      "name": "Udinese vs Frosinone",
+      "ft": "2-3",
+      "yellow_home": 2,
+      "yellow_away": 5,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 11,
+      "fouls_away": 18,
+      "corners_home": 6,
+      "corners_away": 6
+    },
+    {
+      "id": "401884704",
+      "league": "Bundesliga",
+      "league_code": "ger.1",
+      "region": "Europe",
+      "kickoff": "19:30",
+      "kickoff_iso": "2026-12-11T19:30Z",
+      "home": {
+        "name": "Hamburg SV",
+        "id": "127",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Schalke 04",
+        "id": "133",
+        "score": 3,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 3,
+      "outcome": "away",
+      "name": "Hamburg SV vs Schalke 04",
+      "ft": "1-3",
+      "yellow_home": 3,
+      "yellow_away": 2,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 10,
+      "fouls_away": 21,
+      "corners_home": 7,
+      "corners_away": 1
+    },
+    {
+      "id": "401876375",
+      "league": "Ligue 1",
+      "league_code": "fra.1",
+      "region": "Europe",
+      "kickoff": "19:45",
+      "kickoff_iso": "2026-12-11T19:45Z",
+      "home": {
+        "name": "AJ Auxerre",
+        "id": "172",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Toulouse",
+        "id": "179",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 1,
+      "outcome": "draw",
+      "name": "AJ Auxerre vs Toulouse",
+      "ft": "1-1",
+      "yellow_home": 1,
+      "yellow_away": 3,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 17,
+      "fouls_away": 15,
+      "corners_home": 4,
+      "corners_away": 8
+    },
+    {
+      "id": "401885375",
+      "league": "Primeira Liga",
+      "league_code": "por.1",
+      "region": "Europe",
+      "kickoff": "20:15",
+      "kickoff_iso": "2026-12-11T20:15Z",
+      "home": {
+        "name": "Acad\u00e9mico de Viseu",
+        "id": "21607",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Arouca",
+        "id": "15784",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 1,
+      "outcome": "draw",
+      "name": "Acad\u00e9mico de Viseu vs Arouca",
+      "ft": "1-1",
+      "yellow_home": 3,
+      "yellow_away": 1,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 10,
+      "fouls_away": 12,
+      "corners_home": 11,
+      "corners_away": 3
+    }
+  ],
+  "match_count": 7
 }
