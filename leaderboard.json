@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T17:26:23.677061+00:00",
+  "updated_at": "2026-12-12T17:33:20.318208+00:00",
   "last_settled": "2026-12-11",
   "reset_from": "2026-12-09",
   "stake_unit": 1.0,
@@ -1005,7 +1005,20 @@
         "pnl": -1.0
       }
     ],
-    "HotPick": []
+    "HotPick": [
+      {
+        "date": "2026-12-10",
+        "match": "RB Salzburg vs Sparta Prague",
+        "league": "Europa League",
+        "pick": "RB Salzburg win",
+        "odds": 2.1,
+        "conf": 68.0,
+        "outcome": "home",
+        "ft": "1-0",
+        "won": true,
+        "pnl": 1.1
+      }
+    ]
   },
   "note": "Win tips \u00a31 stake \u00b7 click a bot for recent settled tips"
 }

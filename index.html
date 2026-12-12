@@ -980,6 +980,7 @@ function botStyle(name) {
   const map = {
     "MatchMind": "All-factor 1X2 — home edge, form, season, momentum",
     "GoalsGuru": "Value 1X2 — long draws & underdogs when price > chance",
+    "HotPick": "Day's top MatchMind selection · tracked separately",
     "FormFox": "Retired → MatchMind",
     "HomeStrong": "Retired → MatchMind",
     "AwayHunter": "Retired → MatchMind",
@@ -1030,7 +1031,10 @@ function collectBotTips(botName) {
 }
 
 function renderBotWeek(botName) {
-  const st = ((leaderboardData || {}).bots || {})[botName] || {};
+  let st = ((leaderboardData || {}).bots || {})[botName] || {};
+  if (botName === "HotPick") {
+    st = (leaderboardData || {}).hot_pick || (leaderboardData || {}).consensus || st;
+  }
   const tips = collectBotTips(botName);
   let html = '<div style="margin-bottom:0.75rem">';
   html += '<div onclick="render()" style="cursor:pointer;color:var(--gold);font-size:0.9rem;margin-bottom:0.85rem">← Back to summary</div>';
@@ -1140,8 +1144,8 @@ function renderLeaderboard(lb) {
 
   const cons = lb.hot_pick || lb.consensus || {};
   if (cons.tips) {
-    html += '<div class="lb-consensus">';
-    html += '<div class="ttl">Hot Pick track record</div>';
+    html += '<div class="lb-consensus" style="cursor:pointer" onclick="showBotTips(\'HotPick\')" title="Click for hot pick history">';
+    html += '<div class="ttl">Hot Pick track record <span style="font-weight:500;font-size:0.75rem;color:var(--muted)">· tap for history</span></div>';
     html += '<div class="lb-stats-row">';
     html += '<div><div class="n">' + cons.tips + '</div><div class="l">Settled</div></div>';
     html += '<div><div class="n">' + (cons.win_pct != null ? cons.win_pct + "%" : "—") + '</div><div class="l">Win%</div></div>';
@@ -1156,7 +1160,7 @@ function renderLeaderboard(lb) {
   html += '<p class="sub" style="margin:0.2rem 0 0.75rem;color:var(--muted)">Showing: All time · Updated ' +
     (lb.updated_at || "").replace("T", " ").slice(0, 19) +
     (lb.last_settled ? " · Last settled " + lb.last_settled : "") +
-    " · Win tips £1 · Click a bot for their tips</p>";
+    " · Win tips £1 · Click a bot or Hot Pick for history</p>";
 
   html += '<div class="lb-table-wrap"><table class="lb-table"><thead><tr>';
   html += '<th>Bot</th><th>Tips</th><th>Win %</th><th>ROI</th><th>P&L</th><th>Avg odds</th><th>Style</th>';

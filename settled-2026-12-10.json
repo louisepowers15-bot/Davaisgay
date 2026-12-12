@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "settled_at": "2026-12-11T11:54:00.830629+00:00",
+  "settled_at": "2026-12-12T17:33:20.247190+00:00",
   "tips": [
     {
       "bot": "MatchMind",
@@ -421,6 +421,20 @@
       "won": true,
       "return": 2.1,
       "kind": "1x2"
+    },
+    {
+      "bot": "HotPick",
+      "match": "RB Salzburg vs Sparta Prague",
+      "league": "Europa League",
+      "pick": "home",
+      "pick_label": "RB Salzburg win",
+      "odds": 2.1,
+      "conf": 68.0,
+      "outcome": "home",
+      "ft": "1-0",
+      "won": true,
+      "return": 2.1,
+      "kind": "hot_pick"
     },
     {
       "bot": "MatchMind",
@@ -921,5 +935,5 @@
     "stake": 1.0,
     "returns": 2.1
   },
-  "n_settled": 64
+  "n_settled": 65
 }

@@ -200,7 +200,7 @@ def settle_day(d: date) -> dict | None:
                     "kind": "1x2",
                 })
 
-            # Hot pick of the day (MatchMind's top selection)
+            # Hot pick of the day (MatchMind's top selection) — also store tip row for history
             cons = match.get("consensus") or {}
             mname = match.get("name") or ""
             if mname in hot_names and cons.get("pick") in ("home", "draw", "away"):
@@ -217,6 +217,20 @@ def settle_day(d: date) -> dict | None:
                 hot_day["returns"] += ret
                 if win:
                     hot_day["wins"] += 1
+                settled_tips.append({
+                    "bot": "HotPick",
+                    "match": mname,
+                    "league": lg.get("name") or "",
+                    "pick": pick,
+                    "pick_label": cons.get("pick_label") or pick,
+                    "odds": round(odds, 3),
+                    "conf": cons.get("avg_conf") or cons.get("conf"),
+                    "outcome": outcome,
+                    "ft": res.get("ft") or "",
+                    "won": win,
+                    "return": round(ret, 3),
+                    "kind": "hot_pick",
+                })
 
     payload = {
         "date": d.isoformat(),
@@ -316,7 +330,9 @@ def rebuild_leaderboard() -> dict:
                 "won": bool(row.get("won")),
                 "pnl": round(float(row.get("return") or 0) - 1.0, 2) if row.get("won") else -1.0,
             }
-            if bot in history:
+            if bot == "HotPick":
+                history.setdefault("HotPick", []).append(entry)
+            elif bot in history:
                 history[bot].append(entry)
             if bot == "GoalsGuru" and bot in bots:
                 bots[bot]["tips"] += 1
@@ -343,6 +359,8 @@ def rebuild_leaderboard() -> dict:
     # newest first, keep last 40 per bot
     for b in history:
         history[b] = list(reversed(history[b]))[:40]
+    if "HotPick" in history:
+        history["HotPick"] = list(reversed(history["HotPick"]))[:40]
 
     ranked = sorted(bots.items(), key=lambda x: (x[1]["roi"], x[1]["pnl"]), reverse=True)
     best_roi = ranked[0][0] if ranked else None
@@ -352,7 +370,7 @@ def rebuild_leaderboard() -> dict:
     out = {
         "updated_at": datetime.now(timezone.utc).isoformat(),
         "last_settled": last,
-        "reset_from": (reset_from or LEADERBOARD_FROM.isoformat()),
+        "reset_from": (reset_from or (LEADERBOARD_FROM.isoformat() if "LEADERBOARD_FROM" in dir() else None)),
         "stake_unit": 1.0,
         "bots": bots,
         "hot_pick": hot_pick,
