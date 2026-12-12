@@ -393,6 +393,28 @@
     }
     .scoreline-mini strong { color: var(--gold2); font-size: 0.95rem; }
 
+  
+    .bots-panel { margin: 0.75rem 0 1rem; }
+    .bots-panel h4 { color: var(--gold); font-size: 0.85rem; margin: 0 0 0.5rem; letter-spacing: 0.04em; text-transform: uppercase; }
+    .bot-tip {
+      border: 1px solid #333; border-radius: 10px; padding: 0.65rem 0.8rem;
+      margin: 0.45rem 0; background: #121212; cursor: pointer; transition: border-color 0.15s;
+    }
+    .bot-tip:hover { border-color: #555; }
+    .bot-tip.open { border-color: var(--gold); background: #16140c; }
+    .bot-tip .bot-head { display: flex; flex-wrap: wrap; gap: 0.35rem 0.7rem; align-items: center; }
+    .bot-tip .bot-name { color: var(--gold); font-weight: 700; }
+    .bot-tip .bot-pick { font-weight: 600; color: #f5f5f5; }
+    .bot-tip .bot-meta { color: var(--muted); font-size: 0.82rem; }
+    .bot-tip .reason {
+      display: none; margin-top: 0.65rem; padding-top: 0.55rem;
+      border-top: 1px solid #2a2a2a; color: #e8e8e8; font-size: 0.9rem; line-height: 1.5;
+      white-space: pre-wrap;
+    }
+    .bot-tip.open .reason { display: block; }
+    .bot-tip .tap-hint { color: var(--muted); font-size: 0.75rem; margin-left: auto; }
+    .bot-tip.no-tip { opacity: 0.8; border-style: dashed; }
+
   </style>
 </head>
 <body>
@@ -488,6 +510,54 @@ function leaguesForTab(data, tab) {
 function toggleMatch(e, el) {
   if (e) e.stopPropagation();
   el.classList.toggle("open");
+}
+
+
+function escapeHtml(s) {
+  return String(s || "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+}
+function renderBotTipsPanel(m) {
+  const tips = m.tips || [];
+  const by = {};
+  tips.forEach(t => { if (t && t.bot) by[t.bot] = t; });
+  const order = ["MatchMind", "GoalsGuru"];
+  // include any other bots after
+  Object.keys(by).forEach(b => { if (order.indexOf(b) < 0) order.push(b); });
+  let html = '<div class="bots-panel"><h4>Bot tips — tap for full write-up</h4>';
+  order.forEach(name => {
+    const t = by[name];
+    if (t) {
+      const odds = t.odds != null ? (" @ " + t.odds) : "";
+      const kind = t.kind === "value" ? " · value" : "";
+      html += '<div class="bot-tip" onclick="event.stopPropagation(); this.classList.toggle(\'open\')">';
+      html += '<div class="bot-head">';
+      html += '<span class="bot-name">' + escapeHtml(t.bot) + '</span>';
+      html += '<span class="bot-pick">' + escapeHtml(t.pick_label || t.pick || "") + odds + '</span>';
+      html += '<span class="bot-meta">' + (t.conf != null ? t.conf + "%" : "") + kind + '</span>';
+      html += '<span class="tap-hint">tap for write-up</span>';
+      html += '</div>';
+      html += '<div class="reason">' + escapeHtml(t.reason || "No write-up for this tip.") + '</div>';
+      html += '</div>';
+    } else if (name === "GoalsGuru") {
+      html += '<div class="bot-tip no-tip" onclick="event.stopPropagation(); this.classList.toggle(\'open\')">';
+      html += '<div class="bot-head">';
+      html += '<span class="bot-name">GoalsGuru</span>';
+      html += '<span class="bot-pick">No value tip</span>';
+      html += '<span class="tap-hint">tap</span></div>';
+      html += '<div class="reason">GoalsGuru only tips when a long price looks bigger than the model chance (draws / underdogs). Nothing cleared the value bar in this match.</div>';
+      html += '</div>';
+    } else if (name === "MatchMind") {
+      html += '<div class="bot-tip no-tip" onclick="event.stopPropagation(); this.classList.toggle(\'open\')">';
+      html += '<div class="bot-head">';
+      html += '<span class="bot-name">MatchMind</span>';
+      html += '<span class="bot-pick">No tip — too tight</span>';
+      html += '<span class="tap-hint">tap</span></div>';
+      html += '<div class="reason">MatchMind sat this one out — sides too close or confidence below the bar for a forced 1X2 pick.</div>';
+      html += '</div>';
+    }
+  });
+  html += '</div>';
+  return html;
 }
 
 function renderMatch(m) {
@@ -665,12 +735,7 @@ function renderMatch(m) {
       if (bb.disclaimer) html += '<div class="disc">' + bb.disclaimer + "</div>";
       html += "</div>";
     }
-    (m.tips || []).forEach(t => {
-      html += '<div class="bot-tip" onclick="this.classList.toggle(\'open\')">';
-      html += '<span class="bot-name">' + t.bot + "</span> · " + (t.pick_label || t.pick) +
-        " · " + (t.conf || "") + "%";
-      html += '<div class="reason">' + (t.reason || "") + "</div></div>";
-    });
+    /* bot tips: renderBotTipsPanel above */
   } else {
     html += '<p style="color:var(--skip);font-size:0.88rem">Bots are split or confidence is too low — no forced tip on this game.</p>';
   }
