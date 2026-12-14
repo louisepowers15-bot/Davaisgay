@@ -614,7 +614,18 @@ def bot_pick(bot: str, match: dict, factors: dict, dec_odds: dict, rng: random.R
     a += rng.uniform(-0.015, 0.015)
     total = max(0.01, h + d + a)
     probs = {"home": h / total, "draw": d / total, "away": a / total}
+    # Close games: prefer draw over a thin side (many "wrong" 1-0 / 0-1 losses were coin-flip sides)
+    side_gap = abs(probs["home"] - probs["away"])
+    if side_gap < 0.07 and probs["draw"] >= 0.26:
+        probs["draw"] = min(0.42, probs["draw"] + 0.04)
+        probs["home"] *= 0.97
+        probs["away"] *= 0.97
+        s = sum(probs.values()) or 1.0
+        probs = {k: v / s for k, v in probs.items()}
     pick = max(probs, key=probs.get)
+    # If still a side but draw is within 3pts, take the draw — football variance
+    if pick in ("home", "away") and probs["draw"] >= probs[pick] - 0.03 and side_gap < 0.09:
+        pick = "draw"
     conf = int(round(42 + probs[pick] * 48))
     conf = max(44, min(84, conf))
     return {"pick": pick, "probs": probs, "conf": conf}
@@ -1040,20 +1051,24 @@ def build_tips(d: date, fixtures: dict) -> dict:
             n_bots = max(1, len(tips_1x2))
             blend = {k: v / n_bots for k, v in blend.items()}
             value_flags = value_scan(blend, dec, match)
-            goals = goals_tip(match, factors, dec, blend, rng)
-            tips = tips_1x2 + ([goals] if goals else [])
             counts = Counter(t["pick"] for t in tips_1x2)
             top_pick, n = counts.most_common(1)[0]
             avg_conf = sum(t["conf"] for t in tips_1x2 if t["pick"] == top_pick) / max(1, n)
-            strength = "strong" if avg_conf >= 68 else ("solid" if avg_conf >= 62 else ("lean" if avg_conf >= 56 else "split"))
-            # Horse-style selectivity: skip thin edges / short prices as singles
+            # Extra caution on away tips (home edge is MatchMind's strength)
+            if top_pick == "away" and avg_conf < 60:
+                avg_conf = avg_conf  # keep; raise skip bar below
+            strength = "strong" if avg_conf >= 68 else ("solid" if avg_conf >= 62 else ("lean" if avg_conf >= 58 else "split"))
             top_odds = float(dec.get(top_pick) or 99)
             skip_reason = None
-            # Single main bot (MatchMind): tip when confident enough
-            if avg_conf < 56:
+            # MatchMind only in the main list — skip rather than force a weak side
+            if avg_conf < 58:
                 skip_reason = "confidence too low — skip"
-            # short odds intentionally NOT skipped — user decides
+            elif top_pick == "away" and avg_conf < 60:
+                skip_reason = "away edge too thin — skip"
             tippable = skip_reason is None
+            # GoalsGuru only when MatchMind actually tips (never fills the main dropdown alone)
+            goals = goals_tip(match, factors, dec, blend, rng) if tippable else None
+            tips = tips_1x2 + ([goals] if goals else [])
             odds_raw = match.get("odds")
             odds_est = not odds_raw or not any(
                 (odds_raw or {}).get(k) for k in ("home", "draw", "away")
