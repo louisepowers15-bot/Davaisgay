@@ -773,6 +773,15 @@ def yellow_avg(rows: list, n: int = 5) -> dict:
     avg = round(total / len(use), 2)
     return {"n": len(use), "avg": avg, "total": total, "label": f"{avg:.1f}/game ({len(use)})"}
 
+def red_avg(rows: list, n: int = 5) -> dict:
+    """Average red cards per game over last n team-POV rows."""
+    use = [r for r in (rows or [])[:n] if r.get("red_cards") is not None]
+    if not use:
+        return {"n": 0, "avg": None, "total": 0, "label": "—"}
+    total = sum(int(r.get("red_cards") or 0) for r in use)
+    avg = round(total / len(use), 2)
+    return {"n": len(use), "avg": avg, "total": total, "label": f"{avg:.1f}/game ({len(use)})"}
+
 
 def btts_rate(rows: list, n: int | None = None) -> dict:
     """Both teams scored rate in last n results (team POV rows with gf/ga)."""
@@ -920,11 +929,20 @@ def team_form_pack(matches: list, team: str) -> dict:
     yellow_last5 = yellow_avg(all_rows, 5)
     yellow_home_last5 = yellow_avg(home_rows, 5)
     yellow_away_last5 = yellow_avg(away_rows, 5)
+    red_last5 = red_avg(all_rows, 5)
+    red_home_last5 = red_avg(home_rows, 5)
+    red_away_last5 = red_avg(away_rows, 5)
+    red_last10 = red_avg(all_rows, 10)
     fouls_last5 = yellow_avg([{**r, "yellow_cards": r.get("fouls")} for r in all_rows], 5)  # reuse helper on fouls
 
     # Highlight flags for notable runs (not full-season averages)
     flags = []
+    if (red_last5.get("avg") or 0) >= 0.4:
+        flags.append(f"High reds L5 ({red_last5['avg']}/game)")
+    if (red_last10.get("total") or 0) >= 3:
+        flags.append(f"{red_last10['total']} reds in last {red_last10['n']} games")
     if streaks["unbeaten"] >= 5:
+
         flags.append(f"Unbeaten in last {streaks['unbeaten']} (league)")
     if streaks["wins"] >= 4:
         flags.append(f"Won last {streaks['wins']} (league)")
@@ -975,6 +993,10 @@ def team_form_pack(matches: list, team: str) -> dict:
         "yellow_last5": yellow_last5,
         "yellow_home_last5": yellow_home_last5,
         "yellow_away_last5": yellow_away_last5,
+        "red_last5": red_last5,
+        "red_home_last5": red_home_last5,
+        "red_away_last5": red_away_last5,
+        "red_last10": red_last10,
         "fouls_last5": fouls_last5,
         "flags": flags,
         "played": len(all_rows),

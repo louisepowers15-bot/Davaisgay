@@ -939,6 +939,9 @@ def match_stats(match: dict, factors: dict) -> dict:
             "btts_venue_last5": None,
             "yellow_l5_avg": None,
             "yellow_venue_l5_avg": None,
+            "red_l5_avg": None,
+            "red_venue_l5_avg": None,
+            "red_l10_total": None,
             "note": "",
         }
         if not hist or hist.get("played", 0) <= 0:
@@ -970,6 +973,9 @@ def match_stats(match: dict, factors: dict) -> dict:
             "btts_venue_last5": hist.get("btts_home_last5" if side == "home" else "btts_away_last5"),
             "yellow_l5_avg": (hist.get("yellow_last5") or {}).get("avg"),
             "yellow_venue_l5_avg": (hist.get("yellow_home_last5" if side == "home" else "yellow_away_last5") or {}).get("avg"),
+            "red_l5_avg": (hist.get("red_last5") or {}).get("avg"),
+            "red_venue_l5_avg": (hist.get("red_home_last5" if side == "home" else "red_away_last5") or {}).get("avg"),
+            "red_l10_total": (hist.get("red_last10") or {}).get("total"),
         })
         # position from history if available
         if history_store and factors.get("_hist_matches") is not None:

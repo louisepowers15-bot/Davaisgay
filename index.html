@@ -645,6 +645,15 @@ function renderMatch(m) {
     if (s.yellow_venue_l5_avg != null) {
       html += '<div class="row"><span>Yellows L5 (venue)</span><span>' + s.yellow_venue_l5_avg + "/game</span></div>";
     }
+    if (s.red_l5_avg != null) {
+      html += '<div class="row"><span>Reds L5 avg</span><span style="color:#f87171">' + s.red_l5_avg + "/game</span></div>";
+    }
+    if (s.red_venue_l5_avg != null) {
+      html += '<div class="row"><span>Reds L5 (venue)</span><span style="color:#f87171">' + s.red_venue_l5_avg + "/game</span></div>";
+    }
+    if (s.red_l10_total != null && s.red_l10_total > 0) {
+      html += '<div class="row"><span>Reds last 10</span><span style="color:#f87171">' + s.red_l10_total + "</span></div>";
+    }
     // BTTS rates from history
     function bttsLabel(b) {
       if (!b || b.n == null || b.n === 0) return null;
