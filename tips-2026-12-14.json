@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-13T22:51:03.228412+00:00",
+  "generated_at": "2026-12-14T18:25:21.108571+00:00",
   "frozen": true,
   "leagues": [
     {
@@ -37,8 +37,8 @@
           },
           "odds": {
             "home": 4.4,
-            "draw": 3.65,
-            "away": 1.83,
+            "draw": 3.55,
+            "away": 1.87,
             "_est": false,
             "_missing": false
           },
@@ -53,7 +53,7 @@
               "MatchMind",
               "GoalsGuru"
             ],
-            "odds": 3.65,
+            "odds": 3.55,
             "tippable": true
           },
           "bet_builder": {
@@ -286,6 +286,9 @@
               },
               "yellow_l5_avg": 2.8,
               "yellow_venue_l5_avg": 2.0,
+              "red_l5_avg": 0.0,
+              "red_venue_l5_avg": 0.0,
+              "red_l10_total": 0,
               "note": "",
               "overall5_matches": [
                 {
@@ -567,6 +570,9 @@
               },
               "yellow_l5_avg": 2.2,
               "yellow_venue_l5_avg": 2.4,
+              "red_l5_avg": 0.0,
+              "red_venue_l5_avg": 0.2,
+              "red_l10_total": 1,
               "note": "",
               "overall5_matches": [
                 {
@@ -670,10 +676,10 @@
               "outcome": "draw",
               "label": "Draw",
               "model_pct": 43,
-              "implied_pct": 26,
-              "odds": 3.65,
-              "edge": 0.167,
-              "note": "Draw at 3.65 (~26% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long."
+              "implied_pct": 27,
+              "odds": 3.55,
+              "edge": 0.161,
+              "note": "Draw at 3.55 (~27% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long."
             },
             {
               "outcome": "home",
@@ -681,7 +687,7 @@
               "model_pct": 29,
               "implied_pct": 22,
               "odds": 4.4,
-              "edge": 0.074,
+              "edge": 0.072,
               "note": "Hull City win at 4.40 looks overpriced vs model 29% (market ~22%)."
             }
           ],
@@ -691,38 +697,38 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 63,
-              "odds": 3.65,
+              "odds": 3.55,
               "probs": {
-                "home": 0.291,
-                "draw": 0.429,
-                "away": 0.281
+                "home": 0.29,
+                "draw": 0.431,
+                "away": 0.279
               },
-              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nHull City last 5 overall: DWDDD (1-4-0 in that run, unbeaten).\n\nTottenham Hotspur last 5 overall: WLWDD (2-2-1).\n\nHull City season record is 5-6-3 (wins-draws-losses overall), 36% wins, 1.50 pts/game.\n\nTottenham Hotspur season record is 5-5-4 (W-D-L overall), 36% wins, 1.43 pts/game.\n\nLast-5 form is close (gap +0.02), so the draw at about 3.65 is preferred over forcing a side.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nHull City last 5 overall: DWDDD (1-4-0 in that run, unbeaten).\n\nTottenham Hotspur last 5 overall: WLWDD (2-2-1).\n\nHull City season record is 5-6-3 (wins-draws-losses overall), 36% wins, 1.50 pts/game.\n\nTottenham Hotspur season record is 5-5-4 (W-D-L overall), 36% wins, 1.43 pts/game.\n\nLast-5 form is close (gap +0.02), so the draw at about 3.55 is preferred over forcing a side.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
             {
               "bot": "GoalsGuru",
               "pick": "draw",
-              "pick_label": "Draw @ 3.65 (value)",
+              "pick_label": "Draw @ 3.55 (value)",
               "market": "1X2 value",
               "selection": "Draw",
-              "conf": 80,
-              "odds": 3.65,
+              "conf": 79,
+              "odds": 3.55,
               "probs": {
-                "home": 0.291,
-                "draw": 0.429,
-                "away": 0.281
+                "home": 0.29,
+                "draw": 0.431,
+                "away": 0.279
               },
               "value_flags": [
                 {
                   "outcome": "draw",
                   "label": "Draw",
                   "model_pct": 43,
-                  "implied_pct": 26,
-                  "odds": 3.65,
-                  "edge": 0.167,
-                  "note": "Draw at 3.65 (~26% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long."
+                  "implied_pct": 27,
+                  "odds": 3.55,
+                  "edge": 0.161,
+                  "note": "Draw at 3.55 (~27% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long."
                 },
                 {
                   "outcome": "home",
@@ -730,15 +736,15 @@
                   "model_pct": 29,
                   "implied_pct": 22,
                   "odds": 4.4,
-                  "edge": 0.074,
+                  "edge": 0.072,
                   "note": "Hull City win at 4.40 looks overpriced vs model 29% (market ~22%)."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.65 (~26% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long. Model 43% vs market ~26% \u2014 edge ~17%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.55 (~27% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long. Model 43% vs market ~27% \u2014 edge ~16%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
               "kind": "value",
-              "edge": 0.167,
+              "edge": 0.161,
               "model_pct": 43,
-              "implied_pct": 26,
+              "implied_pct": 27,
               "stars": 1
             }
           ]
@@ -779,9 +785,9 @@
             "winner": false
           },
           "odds": {
-            "home": 2.55,
+            "home": 2.65,
             "draw": 3.15,
-            "away": 2.95,
+            "away": 2.85,
             "_est": false,
             "_missing": false
           },
@@ -795,7 +801,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 2.55,
+            "odds": 2.65,
             "tippable": true
           },
           "bet_builder": {
@@ -1027,6 +1033,9 @@
               },
               "yellow_l5_avg": 2.4,
               "yellow_venue_l5_avg": 2.4,
+              "red_l5_avg": 0.2,
+              "red_venue_l5_avg": 0.0,
+              "red_l10_total": 2,
               "note": "",
               "overall5_matches": [
                 {
@@ -1228,6 +1237,9 @@
               },
               "yellow_l5_avg": 3.0,
               "yellow_venue_l5_avg": 5.0,
+              "red_l5_avg": 0.0,
+              "red_venue_l5_avg": 0.0,
+              "red_l10_total": 0,
               "note": "",
               "overall5_matches": [
                 {
@@ -1282,13 +1294,13 @@
               "pick": "home",
               "pick_label": "Espanyol win",
               "conf": 63,
-              "odds": 2.55,
+              "odds": 2.65,
               "probs": {
                 "home": 0.43,
                 "draw": 0.324,
                 "away": 0.246
               },
-              "reason": "TIP: Espanyol win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nEspanyol last 5 overall: DDLLD (0-3-2 in that run).\n\nCelta Vigo last 5 overall: LL (0-0-2).\n\nEspanyol season record is 4-5-6 (wins-draws-losses overall), 27% wins, 1.13 pts/game.\n\nCelta Vigo season record is 2-7-6 (W-D-L overall), 13% wins, 0.87 pts/game.\n\nRecent form edges toward Espanyol in La Liga (price about 2.55).\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Espanyol win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nEspanyol last 5 overall: DDLLD (0-3-2 in that run).\n\nCelta Vigo last 5 overall: LL (0-0-2).\n\nEspanyol season record is 4-5-6 (wins-draws-losses overall), 27% wins, 1.13 pts/game.\n\nCelta Vigo season record is 2-7-6 (W-D-L overall), 13% wins, 0.87 pts/game.\n\nRecent form edges toward Espanyol in La Liga (price about 2.65).\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             }
@@ -1330,9 +1342,9 @@
             "winner": false
           },
           "odds": {
-            "home": 2.6,
-            "draw": 3.25,
-            "away": 2.75,
+            "home": 2.65,
+            "draw": 3.2,
+            "away": 2.7,
             "_est": false,
             "_missing": false
           },
@@ -1346,7 +1358,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 2.6,
+            "odds": 2.65,
             "tippable": true
           },
           "bet_builder": {
@@ -1578,6 +1590,9 @@
               },
               "yellow_l5_avg": 3.8,
               "yellow_venue_l5_avg": 2.6,
+              "red_l5_avg": 0.0,
+              "red_venue_l5_avg": 0.0,
+              "red_l10_total": 0,
               "note": "",
               "overall5_matches": [
                 {
@@ -1831,6 +1846,8 @@
                 "winless": 5
               },
               "flags": [
+                "High reds L5 (0.8/game)",
+                "4 reds in last 10 games",
                 "Winless in last 6 (league)",
                 "High cards \u2014 ~3.4 yellows/game last 5"
               ],
@@ -1860,6 +1877,9 @@
               },
               "yellow_l5_avg": 3.4,
               "yellow_venue_l5_avg": 3.8,
+              "red_l5_avg": 0.8,
+              "red_venue_l5_avg": 0.6,
+              "red_l10_total": 4,
               "note": "",
               "overall5_matches": [
                 {
@@ -1963,13 +1983,13 @@
               "pick": "home",
               "pick_label": "Eldense win",
               "conf": 65,
-              "odds": 2.6,
+              "odds": 2.65,
               "probs": {
                 "home": 0.477,
                 "draw": 0.264,
                 "away": 0.259
               },
-              "reason": "TIP: Eldense win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nEldense last 5 overall: WWLWW (4-0-1 in that run).\n\nFC Andorra last 5 overall: LLDLD (0-2-3).\n\nEldense season record is 6-3-8 (wins-draws-losses overall), 35% wins, 1.24 pts/game.\n\nFC Andorra season record is 5-2-10 (W-D-L overall), 29% wins, 1.00 pts/game.\n\nRecent form edges toward Eldense in La Liga 2 (price about 2.60).\n\nConfidence in this selection: 65%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Eldense win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nEldense last 5 overall: WWLWW (4-0-1 in that run).\n\nFC Andorra last 5 overall: LLDLD (0-2-3).\n\nEldense season record is 6-3-8 (wins-draws-losses overall), 35% wins, 1.24 pts/game.\n\nFC Andorra season record is 5-2-10 (W-D-L overall), 29% wins, 1.00 pts/game.\n\nRecent form edges toward Eldense in La Liga 2 (price about 2.65).\n\nConfidence in this selection: 65%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             }
@@ -1990,7 +2010,7 @@
           "name": "Atalanta vs Genoa",
           "kickoff": "17:30",
           "kickoff_iso": "2026-12-14T17:30Z",
-          "status": "pre",
+          "status": "in",
           "venue": "New Balance Arena",
           "home": {
             "name": "Atalanta",
@@ -1998,7 +2018,7 @@
             "id": "105",
             "record": "5-4-5",
             "form": "WDWWD",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
@@ -2011,9 +2031,9 @@
             "winner": false
           },
           "odds": {
-            "home": 1.8,
+            "home": 1.74,
             "draw": 3.75,
-            "away": 3.95,
+            "away": 4.2,
             "_est": false,
             "_missing": false
           },
@@ -2260,6 +2280,9 @@
               },
               "yellow_l5_avg": 1.8,
               "yellow_venue_l5_avg": 0.6,
+              "red_l5_avg": 0.0,
+              "red_venue_l5_avg": 0.2,
+              "red_l10_total": 1,
               "note": "",
               "overall5_matches": [
                 {
@@ -2539,6 +2562,9 @@
               },
               "yellow_l5_avg": 1.0,
               "yellow_venue_l5_avg": 1.6,
+              "red_l5_avg": 0.0,
+              "red_venue_l5_avg": 0.0,
+              "red_l10_total": 0,
               "note": "",
               "overall5_matches": [
                 {
@@ -2701,7 +2727,7 @@
               "model_pct": 44,
               "implied_pct": 25,
               "odds": 3.75,
-              "edge": 0.194,
+              "edge": 0.19,
               "note": "Draw at 3.75 (~25% implied) but model ~44%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
@@ -2713,9 +2739,9 @@
               "conf": 63,
               "odds": 3.75,
               "probs": {
-                "home": 0.303,
-                "draw": 0.442,
-                "away": 0.255
+                "home": 0.306,
+                "draw": 0.437,
+                "away": 0.257
               },
               "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nAtalanta last 5 overall: DLDWL (1-2-2 in that run).\n\nGenoa last 5 overall: LWWLL (2-0-3).\n\nAtalanta season record is 5-4-5 (wins-draws-losses overall), 36% wins, 1.36 pts/game.\n\nGenoa season record is 5-2-7 (W-D-L overall), 36% wins, 1.21 pts/game.\n\nLast-5 form is close (gap +0.02), so the draw at about 3.75 is preferred over forcing a side.\n\nH2H last 4 (mild factor only): DWWW from Atalanta's view \u2014 form still leads.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
@@ -2730,9 +2756,9 @@
               "conf": 85,
               "odds": 3.75,
               "probs": {
-                "home": 0.303,
-                "draw": 0.442,
-                "away": 0.255
+                "home": 0.306,
+                "draw": 0.437,
+                "away": 0.257
               },
               "value_flags": [
                 {
@@ -2741,13 +2767,13 @@
                   "model_pct": 44,
                   "implied_pct": 25,
                   "odds": 3.75,
-                  "edge": 0.194,
+                  "edge": 0.19,
                   "note": "Draw at 3.75 (~25% implied) but model ~44%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
               "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.75 (~25% implied) but model ~44%. League draws land ~22\u201328% \u2014 this price may be long. Model 44% vs market ~25% \u2014 edge ~19%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
               "kind": "value",
-              "edge": 0.194,
+              "edge": 0.19,
               "model_pct": 44,
               "implied_pct": 25,
               "stars": 1
@@ -2781,8 +2807,8 @@
           },
           "odds": {
             "home": 1.37,
-            "draw": 4.7,
-            "away": 7.0,
+            "draw": 4.6,
+            "away": 7.5,
             "_est": false,
             "_missing": false
           },
@@ -3028,6 +3054,9 @@
               },
               "yellow_l5_avg": 1.2,
               "yellow_venue_l5_avg": 0.8,
+              "red_l5_avg": 0.2,
+              "red_venue_l5_avg": 0.0,
+              "red_l10_total": 1,
               "note": "",
               "overall5_matches": [
                 {
@@ -3307,6 +3336,9 @@
               },
               "yellow_l5_avg": 1.8,
               "yellow_venue_l5_avg": 1.0,
+              "red_l5_avg": 0.0,
+              "red_venue_l5_avg": 0.2,
+              "red_l10_total": 1,
               "note": "",
               "overall5_matches": [
                 {
@@ -3437,10 +3469,10 @@
               "outcome": "away",
               "label": "Monza win",
               "model_pct": 27,
-              "implied_pct": 13,
-              "odds": 7.0,
-              "edge": 0.134,
-              "note": "Monza win at 7.00 (~13% implied) vs model ~27%. If that edge holds, the price is bigger than the chance."
+              "implied_pct": 12,
+              "odds": 7.5,
+              "edge": 0.143,
+              "note": "Monza win at 7.50 (~12% implied) vs model ~27%. If that edge holds, the price is bigger than the chance."
             }
           ],
           "tips": [
@@ -3462,11 +3494,11 @@
             {
               "bot": "GoalsGuru",
               "pick": "away",
-              "pick_label": "Monza win @ 7.00 (value)",
+              "pick_label": "Monza win @ 7.50 (value)",
               "market": "1X2 value",
               "selection": "Monza win",
-              "conf": 81,
-              "odds": 7.0,
+              "conf": 84,
+              "odds": 7.5,
               "probs": {
                 "home": 0.503,
                 "draw": 0.232,
@@ -3477,17 +3509,17 @@
                   "outcome": "away",
                   "label": "Monza win",
                   "model_pct": 27,
-                  "implied_pct": 13,
-                  "odds": 7.0,
-                  "edge": 0.134,
-                  "note": "Monza win at 7.00 (~13% implied) vs model ~27%. If that edge holds, the price is bigger than the chance."
+                  "implied_pct": 12,
+                  "odds": 7.5,
+                  "edge": 0.143,
+                  "note": "Monza win at 7.50 (~12% implied) vs model ~27%. If that edge holds, the price is bigger than the chance."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Monza win at 7.00 (~13% implied) vs model ~27%. If that edge holds, the price is bigger than the chance. Model 27% vs market ~13% \u2014 edge ~13%. Only tips when the odds look longer than the real chance (long draws / underdogs). Monza are priced as outsiders; model still gives them a realistic shot.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Monza win at 7.50 (~12% implied) vs model ~27%. If that edge holds, the price is bigger than the chance. Model 27% vs market ~12% \u2014 edge ~14%. Only tips when the odds look longer than the real chance (long draws / underdogs). Monza are priced as outsiders; model still gives them a realistic shot.",
               "kind": "value",
-              "edge": 0.134,
+              "edge": 0.143,
               "model_pct": 27,
-              "implied_pct": 13,
+              "implied_pct": 12,
               "stars": 0
             }
           ]
@@ -3528,8 +3560,8 @@
             "winner": false
           },
           "odds": {
-            "home": 3.7,
-            "draw": 3.4,
+            "home": 3.9,
+            "draw": 3.35,
             "away": 2.0,
             "_est": false,
             "_missing": false
@@ -3776,6 +3808,9 @@
               },
               "yellow_l5_avg": 2.0,
               "yellow_venue_l5_avg": 1.4,
+              "red_l5_avg": 0.0,
+              "red_venue_l5_avg": 0.0,
+              "red_l10_total": 1,
               "note": "",
               "overall5_matches": [
                 {
@@ -4055,6 +4090,9 @@
               },
               "yellow_l5_avg": 1.8,
               "yellow_venue_l5_avg": 1.6,
+              "red_l5_avg": 0.0,
+              "red_venue_l5_avg": 0.0,
+              "red_l10_total": 0,
               "note": "",
               "overall5_matches": [
                 {
@@ -4161,8 +4199,8 @@
               "odds": 2.0,
               "probs": {
                 "home": 0.289,
-                "draw": 0.276,
-                "away": 0.435
+                "draw": 0.275,
+                "away": 0.436
               },
               "reason": "TIP: Montpellier win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nSochaux last 5 overall: LLDWW (2-1-2 in that run).\n\nMontpellier last 5 overall: LWWDL (2-1-2).\n\nSochaux season record is 2-6-6 (wins-draws-losses overall), 14% wins, 0.86 pts/game.\n\nMontpellier season record is 7-4-3 (W-D-L overall), 50% wins, 1.79 pts/game.\n\nRecent form edges toward Montpellier away from home (price about 2.00).\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
@@ -4206,9 +4244,9 @@
             "winner": false
           },
           "odds": {
-            "home": 1.45,
-            "draw": 4.8,
-            "away": 6.0,
+            "home": 1.38,
+            "draw": 5.25,
+            "away": 7.0,
             "_est": false,
             "_missing": false
           },
@@ -4222,7 +4260,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 1.45,
+            "odds": 1.38,
             "tippable": true
           },
           "bet_builder": {
@@ -4291,8 +4329,8 @@
                   "yellow_cards": 3,
                   "fouls": 9,
                   "penalties": null,
-                  "opp_strength": "",
-                  "opp_label": ""
+                  "opp_strength": "top",
+                  "opp_label": "vs stronger side"
                 },
                 {
                   "date": "2026-11-30",
@@ -4457,6 +4495,9 @@
               },
               "yellow_l5_avg": 1.8,
               "yellow_venue_l5_avg": 1.0,
+              "red_l5_avg": 0.2,
+              "red_venue_l5_avg": 0.0,
+              "red_l10_total": 2,
               "note": "",
               "overall5_matches": [
                 {
@@ -4472,8 +4513,8 @@
                   "yellow_cards": 3,
                   "fouls": 9,
                   "penalties": null,
-                  "opp_strength": "",
-                  "opp_label": ""
+                  "opp_strength": "top",
+                  "opp_label": "vs stronger side"
                 },
                 {
                   "date": "2026-11-30",
@@ -4709,7 +4750,9 @@
                 "scoring": 2,
                 "winless": 1
               },
-              "flags": [],
+              "flags": [
+                "High reds L5 (0.4/game)"
+              ],
               "btts_last3": {
                 "n": 3,
                 "yes": 2,
@@ -4736,6 +4779,9 @@
               },
               "yellow_l5_avg": 2.2,
               "yellow_venue_l5_avg": 1.8,
+              "red_l5_avg": 0.4,
+              "red_venue_l5_avg": 0.2,
+              "red_l10_total": 2,
               "note": "",
               "overall5_matches": [
                 {
@@ -4894,10 +4940,19 @@
               "outcome": "away",
               "label": "Braga win",
               "model_pct": 28,
-              "implied_pct": 16,
-              "odds": 6.0,
-              "edge": 0.126,
-              "note": "Braga win at 6.00 (~16% implied) vs model ~28%. If that edge holds, the price is bigger than the chance."
+              "implied_pct": 14,
+              "odds": 7.0,
+              "edge": 0.148,
+              "note": "Braga win at 7.00 (~14% implied) vs model ~28%. If that edge holds, the price is bigger than the chance."
+            },
+            {
+              "outcome": "draw",
+              "label": "Draw",
+              "model_pct": 22,
+              "implied_pct": 18,
+              "odds": 5.25,
+              "edge": 0.044,
+              "note": "Draw at 5.25 (~18% implied) but model ~22%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
           "tips": [
@@ -4906,27 +4961,27 @@
               "pick": "home",
               "pick_label": "Benfica win",
               "conf": 66,
-              "odds": 1.45,
+              "odds": 1.38,
               "probs": {
                 "home": 0.493,
-                "draw": 0.225,
+                "draw": 0.224,
                 "away": 0.283
               },
-              "reason": "TIP: Benfica win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBenfica last 5 overall: WWWWW (5-0-0 in that run, unbeaten).\n\nBraga last 5 overall: DWLDL (1-2-2).\n\nBenfica season record is 11-1-1 (wins-draws-losses overall), 85% wins, 2.62 pts/game.\n\nBraga season record is 6-3-4 (W-D-L overall), 46% wins, 1.62 pts/game.\n\nRecent form edges toward Benfica in Primeira Liga (price about 1.45).\n\nH2H last 4 (mild factor only): DDDL from Benfica's view \u2014 form still leads.\n\nConfidence in this selection: 66%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Benfica win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBenfica last 5 overall: WWWWW (5-0-0 in that run, unbeaten).\n\nBraga last 5 overall: DWLDL (1-2-2).\n\nBenfica season record is 11-1-1 (wins-draws-losses overall), 85% wins, 2.62 pts/game.\n\nBraga season record is 6-3-4 (W-D-L overall), 46% wins, 1.62 pts/game.\n\nRecent form edges toward Benfica in Primeira Liga (price about 1.38).\n\nH2H last 4 (mild factor only): DDDL from Benfica's view \u2014 form still leads.\n\nConfidence in this selection: 66%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
             {
               "bot": "GoalsGuru",
               "pick": "away",
-              "pick_label": "Braga win @ 6.00 (value)",
+              "pick_label": "Braga win @ 7.00 (value)",
               "market": "1X2 value",
               "selection": "Braga win",
-              "conf": 78,
-              "odds": 6.0,
+              "conf": 84,
+              "odds": 7.0,
               "probs": {
                 "home": 0.493,
-                "draw": 0.225,
+                "draw": 0.224,
                 "away": 0.283
               },
               "value_flags": [
@@ -4934,17 +4989,26 @@
                   "outcome": "away",
                   "label": "Braga win",
                   "model_pct": 28,
-                  "implied_pct": 16,
-                  "odds": 6.0,
-                  "edge": 0.126,
-                  "note": "Braga win at 6.00 (~16% implied) vs model ~28%. If that edge holds, the price is bigger than the chance."
+                  "implied_pct": 14,
+                  "odds": 7.0,
+                  "edge": 0.148,
+                  "note": "Braga win at 7.00 (~14% implied) vs model ~28%. If that edge holds, the price is bigger than the chance."
+                },
+                {
+                  "outcome": "draw",
+                  "label": "Draw",
+                  "model_pct": 22,
+                  "implied_pct": 18,
+                  "odds": 5.25,
+                  "edge": 0.044,
+                  "note": "Draw at 5.25 (~18% implied) but model ~22%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Braga win at 6.00 (~16% implied) vs model ~28%. If that edge holds, the price is bigger than the chance. Model 28% vs market ~16% \u2014 edge ~13%. Only tips when the odds look longer than the real chance (long draws / underdogs). Braga are priced as outsiders; model still gives them a realistic shot.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Braga win at 7.00 (~14% implied) vs model ~28%. If that edge holds, the price is bigger than the chance. Model 28% vs market ~14% \u2014 edge ~15%. Only tips when the odds look longer than the real chance (long draws / underdogs). Braga are priced as outsiders; model still gives them a realistic shot.",
               "kind": "value",
-              "edge": 0.126,
+              "edge": 0.148,
               "model_pct": 28,
-              "implied_pct": 16,
+              "implied_pct": 14,
               "stars": 0
             }
           ]
@@ -4964,7 +5028,7 @@
           "name": "Gaziantep FK vs Besiktas",
           "kickoff": "17:00",
           "kickoff_iso": "2026-12-14T17:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Gaziantep Stadium",
           "home": {
             "name": "Gaziantep FK",
@@ -4985,9 +5049,9 @@
             "winner": false
           },
           "odds": {
-            "home": 5.5,
-            "draw": 4.6,
-            "away": 1.51,
+            "home": 6.0,
+            "draw": 4.8,
+            "away": 1.47,
             "_est": false,
             "_missing": false
           },
@@ -5001,7 +5065,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 1.51,
+            "odds": 1.47,
             "tippable": true
           },
           "bet_builder": {
@@ -5233,6 +5297,9 @@
               },
               "yellow_l5_avg": 1.4,
               "yellow_venue_l5_avg": 2.0,
+              "red_l5_avg": 0.0,
+              "red_venue_l5_avg": 0.0,
+              "red_l10_total": 0,
               "note": "",
               "overall5_matches": [
                 {
@@ -5514,6 +5581,9 @@
               },
               "yellow_l5_avg": 2.0,
               "yellow_venue_l5_avg": 3.2,
+              "red_l5_avg": 0.0,
+              "red_venue_l5_avg": 0.0,
+              "red_l10_total": 0,
               "note": "",
               "overall5_matches": [
                 {
@@ -5672,19 +5742,19 @@
               "outcome": "home",
               "label": "Gaziantep FK win",
               "model_pct": 26,
-              "implied_pct": 17,
-              "odds": 5.5,
-              "edge": 0.091,
-              "note": "Gaziantep FK win at 5.50 looks overpriced vs model 26% (market ~17%)."
+              "implied_pct": 16,
+              "odds": 6.0,
+              "edge": 0.104,
+              "note": "Gaziantep FK win at 6.00 (~16% implied) vs model ~26%. If that edge holds, the price is bigger than the chance."
             },
             {
               "outcome": "draw",
               "label": "Draw",
               "model_pct": 24,
               "implied_pct": 20,
-              "odds": 4.6,
-              "edge": 0.04,
-              "note": "Draw at 4.60 (~20% implied) but model ~24%. League draws land ~22\u201328% \u2014 this price may be long."
+              "odds": 4.8,
+              "edge": 0.048,
+              "note": "Draw at 4.80 (~20% implied) but model ~24%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
           "tips": [
@@ -5693,24 +5763,24 @@
               "pick": "away",
               "pick_label": "Besiktas win",
               "conf": 66,
-              "odds": 1.51,
+              "odds": 1.47,
               "probs": {
                 "home": 0.262,
                 "draw": 0.245,
                 "away": 0.493
               },
-              "reason": "TIP: Besiktas win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nGaziantep FK last 5 overall: LLLLD (0-1-4 in that run).\n\nBesiktas last 5 overall: WDLLW (2-1-2).\n\nGaziantep FK season record is 2-2-10 (wins-draws-losses overall), 14% wins, 0.57 pts/game.\n\nBesiktas season record is 9-2-3 (W-D-L overall), 64% wins, 2.07 pts/game.\n\nRecent form edges toward Besiktas away from home (price about 1.51).\n\nH2H last 4 (mild factor only): LDWD from Gaziantep FK's view \u2014 form still leads.\n\nConfidence in this selection: 66%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Besiktas win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nGaziantep FK last 5 overall: LLLLD (0-1-4 in that run).\n\nBesiktas last 5 overall: WDLLW (2-1-2).\n\nGaziantep FK season record is 2-2-10 (wins-draws-losses overall), 14% wins, 0.57 pts/game.\n\nBesiktas season record is 9-2-3 (W-D-L overall), 64% wins, 2.07 pts/game.\n\nRecent form edges toward Besiktas away from home (price about 1.47).\n\nH2H last 4 (mild factor only): LDWD from Gaziantep FK's view \u2014 form still leads.\n\nConfidence in this selection: 66%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
             {
               "bot": "GoalsGuru",
               "pick": "home",
-              "pick_label": "Gaziantep FK win @ 5.50 (value)",
+              "pick_label": "Gaziantep FK win @ 6.00 (value)",
               "market": "1X2 value",
               "selection": "Gaziantep FK win",
-              "conf": 70,
-              "odds": 5.5,
+              "conf": 74,
+              "odds": 6.0,
               "probs": {
                 "home": 0.262,
                 "draw": 0.245,
@@ -5721,26 +5791,26 @@
                   "outcome": "home",
                   "label": "Gaziantep FK win",
                   "model_pct": 26,
-                  "implied_pct": 17,
-                  "odds": 5.5,
-                  "edge": 0.091,
-                  "note": "Gaziantep FK win at 5.50 looks overpriced vs model 26% (market ~17%)."
+                  "implied_pct": 16,
+                  "odds": 6.0,
+                  "edge": 0.104,
+                  "note": "Gaziantep FK win at 6.00 (~16% implied) vs model ~26%. If that edge holds, the price is bigger than the chance."
                 },
                 {
                   "outcome": "draw",
                   "label": "Draw",
                   "model_pct": 24,
                   "implied_pct": 20,
-                  "odds": 4.6,
-                  "edge": 0.04,
-                  "note": "Draw at 4.60 (~20% implied) but model ~24%. League draws land ~22\u201328% \u2014 this price may be long."
+                  "odds": 4.8,
+                  "edge": 0.048,
+                  "note": "Draw at 4.80 (~20% implied) but model ~24%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Gaziantep FK win at 5.50 looks overpriced vs model 26% (market ~17%). Model 26% vs market ~17% \u2014 edge ~9%. Only tips when the odds look longer than the real chance (long draws / underdogs). Gaziantep FK are not short; model still likes their chance more than the book.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Gaziantep FK win at 6.00 (~16% implied) vs model ~26%. If that edge holds, the price is bigger than the chance. Model 26% vs market ~16% \u2014 edge ~10%. Only tips when the odds look longer than the real chance (long draws / underdogs). Gaziantep FK are not short; model still likes their chance more than the book.",
               "kind": "value",
-              "edge": 0.091,
+              "edge": 0.104,
               "model_pct": 26,
-              "implied_pct": 17,
+              "implied_pct": 16,
               "stars": 0
             }
           ]
@@ -5760,7 +5830,7 @@
           "name": "Kifisia vs OFI Crete",
           "kickoff": "17:00",
           "kickoff_iso": "2026-12-14T17:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Apostolos Nikolaidis",
           "home": {
             "name": "Kifisia",
@@ -5768,7 +5838,7 @@
             "id": "21969",
             "record": "5-3-5",
             "form": "WDLWL",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "away": {
@@ -5781,9 +5851,9 @@
             "winner": false
           },
           "odds": {
-            "home": 2.0,
-            "draw": 3.4,
-            "away": 3.75,
+            "home": 1.95,
+            "draw": 3.35,
+            "away": 3.95,
             "_est": false,
             "_missing": false
           },
@@ -5791,14 +5861,13 @@
             "pick": "draw",
             "pick_label": "Draw",
             "bot_count": 1,
-            "avg_conf": 60.0,
-            "strength": "lean",
+            "avg_conf": 62.0,
+            "strength": "solid",
             "odds_est": false,
             "bots": [
-              "MatchMind",
-              "GoalsGuru"
+              "MatchMind"
             ],
-            "odds": 3.4,
+            "odds": 3.35,
             "tippable": true
           },
           "bet_builder": {
@@ -6002,6 +6071,8 @@
                 "winless": 3
               },
               "flags": [
+                "High reds L5 (0.4/game)",
+                "3 reds in last 10 games",
                 "High cards \u2014 ~2.8 yellows/game last 5"
               ],
               "btts_last3": {
@@ -6030,6 +6101,9 @@
               },
               "yellow_l5_avg": 2.8,
               "yellow_venue_l5_avg": 3.4,
+              "red_l5_avg": 0.4,
+              "red_venue_l5_avg": 0.0,
+              "red_l10_total": 3,
               "note": "",
               "overall5_matches": [
                 {
@@ -6311,6 +6385,9 @@
               },
               "yellow_l5_avg": 2.4,
               "yellow_venue_l5_avg": 1.2,
+              "red_l5_avg": 0.0,
+              "red_venue_l5_avg": 0.2,
+              "red_l10_total": 1,
               "note": "",
               "overall5_matches": [
                 {
@@ -6450,62 +6527,21 @@
             "card_flags": []
           },
           "tippable": true,
-          "value_flags": [
-            {
-              "outcome": "draw",
-              "label": "Draw",
-              "model_pct": 38,
-              "implied_pct": 28,
-              "odds": 3.4,
-              "edge": 0.099,
-              "note": "Draw at 3.40 (~28% implied) but model ~38%. League draws land ~22\u201328% \u2014 this price may be long."
-            }
-          ],
+          "value_flags": [],
           "tips": [
             {
               "bot": "MatchMind",
               "pick": "draw",
               "pick_label": "Draw",
-              "conf": 60,
-              "odds": 3.4,
+              "conf": 62,
+              "odds": 3.35,
               "probs": {
-                "home": 0.306,
-                "draw": 0.376,
-                "away": 0.318
+                "home": 0.291,
+                "draw": 0.407,
+                "away": 0.302
               },
-              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nKifisia last 5 overall: DLLWD (1-2-2 in that run).\n\nOFI Crete last 5 overall: LWLLW (2-0-3).\n\nKifisia season record is 5-3-5 (wins-draws-losses overall), 38% wins, 1.38 pts/game.\n\nOFI Crete season record is 7-2-4 (W-D-L overall), 54% wins, 1.77 pts/game.\n\nLast-5 form is close (gap -0.11), so the draw at about 3.40 is preferred over forcing a side.\n\nH2H last 3 (mild factor only): LDW from Kifisia's view \u2014 form still leads.\n\nConfidence in this selection: 60%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nKifisia last 5 overall: DLLWD (1-2-2 in that run).\n\nOFI Crete last 5 overall: LWLLW (2-0-3).\n\nKifisia season record is 5-3-5 (wins-draws-losses overall), 38% wins, 1.38 pts/game.\n\nOFI Crete season record is 7-2-4 (W-D-L overall), 54% wins, 1.77 pts/game.\n\nLast-5 form is close (gap -0.11), so the draw at about 3.35 is preferred over forcing a side.\n\nH2H last 3 (mild factor only): LDW from Kifisia's view \u2014 form still leads.\n\nConfidence in this selection: 62%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
-              "stars": 1
-            },
-            {
-              "bot": "GoalsGuru",
-              "pick": "draw",
-              "pick_label": "Draw @ 3.40 (value)",
-              "market": "1X2 value",
-              "selection": "Draw",
-              "conf": 68,
-              "odds": 3.4,
-              "probs": {
-                "home": 0.306,
-                "draw": 0.376,
-                "away": 0.318
-              },
-              "value_flags": [
-                {
-                  "outcome": "draw",
-                  "label": "Draw",
-                  "model_pct": 38,
-                  "implied_pct": 28,
-                  "odds": 3.4,
-                  "edge": 0.099,
-                  "note": "Draw at 3.40 (~28% implied) but model ~38%. League draws land ~22\u201328% \u2014 this price may be long."
-                }
-              ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.40 (~28% implied) but model ~38%. League draws land ~22\u201328% \u2014 this price may be long. Model 38% vs market ~28% \u2014 edge ~10%. Only tips when the odds look longer than the real chance (long draws / underdogs).",
-              "kind": "value",
-              "edge": 0.099,
-              "model_pct": 38,
-              "implied_pct": 28,
               "stars": 1
             }
           ]
@@ -6564,12 +6600,12 @@
           "league": "Primeira Liga",
           "kickoff": "20:15",
           "pick_label": "Benfica win",
-          "odds": 1.45,
+          "odds": 1.38,
           "avg_conf": 66.0,
           "bot_count": 1
         }
       ],
-      "combined_odds": 1.99,
+      "combined_odds": 1.89,
       "avg_conf": 66.0,
       "bot_agree": 1
     }
@@ -6592,7 +6628,7 @@
           "league": "Super Lig",
           "kickoff": "17:00",
           "pick_label": "Besiktas win",
-          "odds": 1.51,
+          "odds": 1.47,
           "avg_conf": 66.0,
           "bot_count": 1
         },
@@ -6601,12 +6637,12 @@
           "league": "La Liga 2",
           "kickoff": "19:30",
           "pick_label": "Eldense win",
-          "odds": 2.6,
+          "odds": 2.65,
           "avg_conf": 65.0,
           "bot_count": 1
         }
       ],
-      "combined_odds": 5.38,
+      "combined_odds": 5.34,
       "avg_conf": 65.7,
       "bot_agree": 1,
       "note": "Does not use both legs from today's double"
@@ -6645,12 +6681,12 @@
           "league": "Primeira Liga",
           "kickoff": "20:15",
           "pick_label": "Benfica win",
-          "odds": 1.45,
+          "odds": 1.38,
           "avg_conf": 66.0,
           "bot_count": 1
         }
       ],
-      "combined_odds": 1.99,
+      "combined_odds": 1.89,
       "avg_conf": 66.0,
       "bot_agree": 1
     },
@@ -6671,7 +6707,7 @@
           "league": "Super Lig",
           "kickoff": "17:00",
           "pick_label": "Besiktas win",
-          "odds": 1.51,
+          "odds": 1.47,
           "avg_conf": 66.0,
           "bot_count": 1
         },
@@ -6680,12 +6716,12 @@
           "league": "La Liga 2",
           "kickoff": "19:30",
           "pick_label": "Eldense win",
-          "odds": 2.6,
+          "odds": 2.65,
           "avg_conf": 65.0,
           "bot_count": 1
         }
       ],
-      "combined_odds": 5.38,
+      "combined_odds": 5.34,
       "avg_conf": 65.7,
       "bot_agree": 1,
       "note": "Does not use both legs from today's double"

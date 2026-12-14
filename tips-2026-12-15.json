@@ -1,0 +1,4938 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-14T18:26:23.330949+00:00",
+  "frozen": true,
+  "leagues": [
+    {
+      "name": "League One",
+      "code": "eng.3",
+      "region": "UK",
+      "category": "uk",
+      "priority": 3,
+      "matches": [
+        {
+          "id": "401880825",
+          "name": "Barnsley vs Milton Keynes Dons",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-15T19:45Z",
+          "status": "pre",
+          "venue": "Oakwell",
+          "home": {
+            "name": "Barnsley",
+            "short": "BAR",
+            "id": "397",
+            "record": "2-5-11",
+            "form": "DLDLL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Milton Keynes Dons",
+            "short": "MKD",
+            "id": "390",
+            "record": "6-9-3",
+            "form": "WWWDD",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 2.8,
+            "draw": 3.75,
+            "away": 2.25,
+            "_est": false,
+            "_missing": false
+          },
+          "consensus": {
+            "pick": "away",
+            "pick_label": "Milton Keynes Dons win",
+            "bot_count": 1,
+            "avg_conf": 63.0,
+            "strength": "solid",
+            "odds_est": false,
+            "bots": [
+              "MatchMind"
+            ],
+            "odds": 2.25,
+            "tippable": true
+          },
+          "bet_builder": {
+            "legs": [
+              {
+                "market": "Match result",
+                "selection": "Milton Keynes Dons to win",
+                "note": "Consensus 1X2"
+              },
+              {
+                "market": "Total goals",
+                "selection": "Under 2.5",
+                "note": "Form proxy"
+              },
+              {
+                "market": "Total corners",
+                "selection": "Under 10.5",
+                "note": "Proxy only \u2014 free feed has no corner averages yet"
+              },
+              {
+                "market": "Total cards",
+                "selection": "Under 4.5",
+                "note": "Lower card profile"
+              },
+              {
+                "market": "Scoreline",
+                "selection": "0-2",
+                "note": "Model scoreline"
+              }
+            ],
+            "scoreline": "0-2",
+            "safer": "Milton Keynes Dons win or draw (X2)",
+            "note": "Scoreline & totals aligned with GoalsGuru Over 2.5 when available. Corners/cards are proxies. Not betting advice."
+          },
+          "stats": {
+            "home": {
+              "name": "Barnsley",
+              "side": "home",
+              "record": "2-5-11",
+              "wins": 2,
+              "draws": 5,
+              "losses": 11,
+              "win_pct": 11.1,
+              "overall_form_last3": "DDL",
+              "overall_form_last3_record": "0-2-1",
+              "venue_form_last5": "DLDLD",
+              "venue_form_record": "0-3-2",
+              "venue_form_label": "Last 5 at home",
+              "l3_gf": 2,
+              "l3_ga": 4,
+              "l3_cs": 1,
+              "venue_l5_gf": 6,
+              "venue_l5_ga": 8,
+              "venue_l5_cs": 0,
+              "overall3_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "A",
+                  "opponent": "Peterborough United",
+                  "gf": 0,
+                  "ga": 0,
+                  "ft": "0-0",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": 15,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-12-01",
+                  "venue": "H",
+                  "opponent": "Wycombe Wanderers",
+                  "gf": 2,
+                  "ga": 2,
+                  "ft": "2-2",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": 13,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-28",
+                  "venue": "A",
+                  "opponent": "AFC Wimbledon",
+                  "gf": 0,
+                  "ga": 2,
+                  "ft": "0-2",
+                  "result": "L",
+                  "league": "League One",
+                  "red_cards": 1,
+                  "yellow_cards": 3,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "venue_matches": [
+                {
+                  "date": "2026-12-01",
+                  "venue": "H",
+                  "opponent": "Wycombe Wanderers",
+                  "gf": 2,
+                  "ga": 2,
+                  "ft": "2-2",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": 13,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-20",
+                  "venue": "H",
+                  "opponent": "Sheffield Weds",
+                  "gf": 1,
+                  "ga": 2,
+                  "ft": "1-2",
+                  "result": "L",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-10-31",
+                  "venue": "H",
+                  "opponent": "Oxford",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 1,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-17",
+                  "venue": "H",
+                  "opponent": "Cambridge",
+                  "gf": 1,
+                  "ga": 2,
+                  "ft": "1-2",
+                  "result": "L",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 5,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-09-19",
+                  "venue": "H",
+                  "opponent": "Leicester",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 1,
+                  "yellow_cards": 4,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                }
+              ],
+              "position": 24,
+              "position_label": "24/24",
+              "streaks": {
+                "unbeaten": 2,
+                "wins": 0,
+                "clean_sheets": 1,
+                "scoring": 0,
+                "winless": 14
+              },
+              "streaks_venue": {
+                "unbeaten": 1,
+                "wins": 0,
+                "clean_sheets": 0,
+                "scoring": 7,
+                "winless": 6
+              },
+              "flags": [
+                "Winless in last 14 (league)"
+              ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 7,
+                "pct": 70,
+                "label": "7/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 5,
+                "pct": 100,
+                "label": "5/5"
+              },
+              "yellow_l5_avg": 2.4,
+              "yellow_venue_l5_avg": 2.8,
+              "red_l5_avg": 0.2,
+              "red_venue_l5_avg": 0.4,
+              "red_l10_total": 2,
+              "note": "",
+              "overall5_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "A",
+                  "opponent": "Peterborough United",
+                  "gf": 0,
+                  "ga": 0,
+                  "ft": "0-0",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": 15,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-12-01",
+                  "venue": "H",
+                  "opponent": "Wycombe Wanderers",
+                  "gf": 2,
+                  "ga": 2,
+                  "ft": "2-2",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": 13,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-28",
+                  "venue": "A",
+                  "opponent": "AFC Wimbledon",
+                  "gf": 0,
+                  "ga": 2,
+                  "ft": "0-2",
+                  "result": "L",
+                  "league": "League One",
+                  "red_cards": 1,
+                  "yellow_cards": 3,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-24",
+                  "venue": "A",
+                  "opponent": "Bradford",
+                  "gf": 0,
+                  "ga": 3,
+                  "ft": "0-3",
+                  "result": "L",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-20",
+                  "venue": "H",
+                  "opponent": "Sheffield Weds",
+                  "gf": 1,
+                  "ga": 2,
+                  "ft": "1-2",
+                  "result": "L",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                }
+              ],
+              "position_band": "bottom"
+            },
+            "away": {
+              "name": "Milton Keynes Dons",
+              "side": "away",
+              "record": "6-9-3",
+              "wins": 6,
+              "draws": 9,
+              "losses": 3,
+              "win_pct": 33.3,
+              "overall_form_last3": "WDD",
+              "overall_form_last3_record": "1-2-0",
+              "venue_form_last5": "DDWLD",
+              "venue_form_record": "1-3-1",
+              "venue_form_label": "Last 5 away",
+              "l3_gf": 5,
+              "l3_ga": 2,
+              "l3_cs": 1,
+              "venue_l5_gf": 3,
+              "venue_l5_ga": 4,
+              "venue_l5_cs": 2,
+              "overall3_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "H",
+                  "opponent": "Cambridge United",
+                  "gf": 4,
+                  "ga": 1,
+                  "ft": "4-1",
+                  "result": "W",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": 8,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-01",
+                  "venue": "A",
+                  "opponent": "Bradford City",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": 10,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-28",
+                  "venue": "H",
+                  "opponent": "Notts County",
+                  "gf": 0,
+                  "ga": 0,
+                  "ft": "0-0",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "venue_matches": [
+                {
+                  "date": "2026-12-01",
+                  "venue": "A",
+                  "opponent": "Bradford City",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": 10,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-21",
+                  "venue": "A",
+                  "opponent": "Mansfield",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-24",
+                  "venue": "A",
+                  "opponent": "Stevenage",
+                  "gf": 1,
+                  "ga": 0,
+                  "ft": "1-0",
+                  "result": "W",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-20",
+                  "venue": "A",
+                  "opponent": "Blackpool",
+                  "gf": 0,
+                  "ga": 2,
+                  "ft": "0-2",
+                  "result": "L",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-09-17",
+                  "venue": "A",
+                  "opponent": "AFC Wimbledon",
+                  "gf": 0,
+                  "ga": 0,
+                  "ft": "0-0",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "position": 11,
+              "position_label": "11/24",
+              "streaks": {
+                "unbeaten": 8,
+                "wins": 1,
+                "clean_sheets": 0,
+                "scoring": 2,
+                "winless": 0
+              },
+              "streaks_venue": {
+                "unbeaten": 3,
+                "wins": 0,
+                "clean_sheets": 0,
+                "scoring": 3,
+                "winless": 2
+              },
+              "flags": [
+                "Unbeaten in last 8 (league)",
+                "Unbeaten in last 6 at home",
+                "Unbeaten in last 10 all comps (cups included)"
+              ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 7,
+                "pct": 70,
+                "label": "7/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
+              "yellow_l5_avg": 1.2,
+              "yellow_venue_l5_avg": 1.6,
+              "red_l5_avg": 0.0,
+              "red_venue_l5_avg": 0.0,
+              "red_l10_total": 0,
+              "note": "",
+              "overall5_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "H",
+                  "opponent": "Cambridge United",
+                  "gf": 4,
+                  "ga": 1,
+                  "ft": "4-1",
+                  "result": "W",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": 8,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-01",
+                  "venue": "A",
+                  "opponent": "Bradford City",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": 10,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-28",
+                  "venue": "H",
+                  "opponent": "Notts County",
+                  "gf": 0,
+                  "ga": 0,
+                  "ft": "0-0",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-21",
+                  "venue": "A",
+                  "opponent": "Mansfield",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-14",
+                  "venue": "H",
+                  "opponent": "Burton",
+                  "gf": 6,
+                  "ga": 2,
+                  "ft": "6-2",
+                  "result": "W",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                }
+              ],
+              "position_band": "mid"
+            },
+            "h2h": {
+              "n": 0,
+              "record": "0-0-0",
+              "chars": "",
+              "label": "H2H (from Barnsley view)",
+              "matches": []
+            },
+            "is_derby": false,
+            "card_flags": []
+          },
+          "tippable": true,
+          "value_flags": [],
+          "tips": [
+            {
+              "bot": "MatchMind",
+              "pick": "away",
+              "pick_label": "Milton Keynes Dons win",
+              "conf": 63,
+              "odds": 2.25,
+              "probs": {
+                "home": 0.277,
+                "draw": 0.284,
+                "away": 0.439
+              },
+              "reason": "TIP: Milton Keynes Dons win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBarnsley last 5 overall: DLDLD (0-3-2 in that run).\n\nMilton Keynes Dons last 5 overall: DDWLD (1-3-1).\n\nBarnsley season record is 2-5-11 (wins-draws-losses overall), 11% wins, 0.61 pts/game.\n\nMilton Keynes Dons season record is 6-9-3 (W-D-L overall), 33% wins, 1.50 pts/game.\n\nRecent form edges toward Milton Keynes Dons away from home (price about 2.25).\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "kind": "1x2",
+              "stars": 1
+            }
+          ]
+        },
+        {
+          "id": "401880836",
+          "name": "Doncaster Rovers vs Oxford United",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-15T19:45Z",
+          "status": "pre",
+          "venue": "Eco-Power Stadium",
+          "home": {
+            "name": "Doncaster Rovers",
+            "short": "DON",
+            "id": "279",
+            "record": "4-5-8",
+            "form": "DWWLD",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Oxford United",
+            "short": "OXF",
+            "id": "311",
+            "record": "10-7-1",
+            "form": "DWDWD",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 2.85,
+            "draw": 3.65,
+            "away": 2.25,
+            "_est": false,
+            "_missing": false
+          },
+          "consensus": {
+            "pick": "away",
+            "pick_label": "Oxford United win",
+            "bot_count": 1,
+            "avg_conf": 63.0,
+            "strength": "solid",
+            "odds_est": false,
+            "bots": [
+              "MatchMind"
+            ],
+            "odds": 2.25,
+            "tippable": true
+          },
+          "bet_builder": {
+            "legs": [
+              {
+                "market": "Match result",
+                "selection": "Oxford United to win",
+                "note": "Consensus 1X2"
+              },
+              {
+                "market": "Total goals",
+                "selection": "Over 2.5",
+                "note": "Form proxy"
+              },
+              {
+                "market": "Total corners",
+                "selection": "Over 9.5",
+                "note": "Proxy only \u2014 free feed has no corner averages yet"
+              },
+              {
+                "market": "Total cards",
+                "selection": "Under 4.5",
+                "note": "Lower card profile"
+              },
+              {
+                "market": "Scoreline",
+                "selection": "1-2",
+                "note": "Model scoreline"
+              }
+            ],
+            "scoreline": "1-2",
+            "safer": "Oxford United win or draw (X2)",
+            "note": "Scoreline & totals aligned with GoalsGuru Over 2.5 when available. Corners/cards are proxies. Not betting advice."
+          },
+          "stats": {
+            "home": {
+              "name": "Doncaster Rovers",
+              "side": "home",
+              "record": "4-5-8",
+              "wins": 4,
+              "draws": 5,
+              "losses": 8,
+              "win_pct": 23.5,
+              "overall_form_last3": "DWL",
+              "overall_form_last3_record": "1-1-1",
+              "venue_form_last5": "DLWLW",
+              "venue_form_record": "2-1-2",
+              "venue_form_label": "Last 5 at home",
+              "l3_gf": 5,
+              "l3_ga": 5,
+              "l3_cs": 0,
+              "venue_l5_gf": 6,
+              "venue_l5_ga": 6,
+              "venue_l5_cs": 2,
+              "overall3_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "H",
+                  "opponent": "Bromley",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": 13,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-01",
+                  "venue": "A",
+                  "opponent": "Reading",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": 15,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-26",
+                  "venue": "H",
+                  "opponent": "Huddersfield Town",
+                  "gf": 2,
+                  "ga": 3,
+                  "ft": "2-3",
+                  "result": "L",
+                  "league": "League One",
+                  "red_cards": null,
+                  "yellow_cards": null,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "top",
+                  "opp_label": "vs stronger side"
+                }
+              ],
+              "venue_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "H",
+                  "opponent": "Bromley",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": 13,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-26",
+                  "venue": "H",
+                  "opponent": "Huddersfield Town",
+                  "gf": 2,
+                  "ga": 3,
+                  "ft": "2-3",
+                  "result": "L",
+                  "league": "League One",
+                  "red_cards": null,
+                  "yellow_cards": null,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "top",
+                  "opp_label": "vs stronger side"
+                },
+                {
+                  "date": "2026-10-24",
+                  "venue": "H",
+                  "opponent": "Sheffield Weds",
+                  "gf": 2,
+                  "ga": 0,
+                  "ft": "2-0",
+                  "result": "W",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-10-20",
+                  "venue": "H",
+                  "opponent": "Stockport",
+                  "gf": 0,
+                  "ga": 2,
+                  "ft": "0-2",
+                  "result": "L",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-10",
+                  "venue": "H",
+                  "opponent": "Burton",
+                  "gf": 1,
+                  "ga": 0,
+                  "ft": "1-0",
+                  "result": "W",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                }
+              ],
+              "position": 23,
+              "position_label": "23/24",
+              "streaks": {
+                "unbeaten": 2,
+                "wins": 0,
+                "clean_sheets": 0,
+                "scoring": 7,
+                "winless": 1
+              },
+              "streaks_venue": {
+                "unbeaten": 1,
+                "wins": 0,
+                "clean_sheets": 0,
+                "scoring": 3,
+                "winless": 2
+              },
+              "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 3,
+                "pct": 100,
+                "label": "3/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 5,
+                "pct": 100,
+                "label": "5/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 7,
+                "pct": 70,
+                "label": "7/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
+              "yellow_l5_avg": 2.0,
+              "yellow_venue_l5_avg": 2.0,
+              "red_l5_avg": 0.0,
+              "red_venue_l5_avg": 0.0,
+              "red_l10_total": 0,
+              "note": "",
+              "overall5_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "H",
+                  "opponent": "Bromley",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": 13,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-01",
+                  "venue": "A",
+                  "opponent": "Reading",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": 15,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-26",
+                  "venue": "H",
+                  "opponent": "Huddersfield Town",
+                  "gf": 2,
+                  "ga": 3,
+                  "ft": "2-3",
+                  "result": "L",
+                  "league": "League One",
+                  "red_cards": null,
+                  "yellow_cards": null,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "top",
+                  "opp_label": "vs stronger side"
+                },
+                {
+                  "date": "2026-11-21",
+                  "venue": "A",
+                  "opponent": "Bradford",
+                  "gf": 2,
+                  "ga": 2,
+                  "ft": "2-2",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-31",
+                  "venue": "A",
+                  "opponent": "Milton Keynes Dons",
+                  "gf": 1,
+                  "ga": 6,
+                  "ft": "1-6",
+                  "result": "L",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "position_band": "bottom"
+            },
+            "away": {
+              "name": "Oxford United",
+              "side": "away",
+              "record": "10-7-1",
+              "wins": 10,
+              "draws": 7,
+              "losses": 1,
+              "win_pct": 55.6,
+              "overall_form_last3": "WDW",
+              "overall_form_last3_record": "2-1-0",
+              "venue_form_last5": "DDDDW",
+              "venue_form_record": "1-4-0",
+              "venue_form_label": "Last 5 away",
+              "l3_gf": 6,
+              "l3_ga": 3,
+              "l3_cs": 0,
+              "venue_l5_gf": 7,
+              "venue_l5_ga": 6,
+              "venue_l5_cs": 0,
+              "overall3_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "H",
+                  "opponent": "Blackpool",
+                  "gf": 3,
+                  "ga": 1,
+                  "ft": "3-1",
+                  "result": "W",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": 14,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-05",
+                  "venue": "A",
+                  "opponent": "Peterborough United",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": 19,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-12-01",
+                  "venue": "H",
+                  "opponent": "Sheffield Wednesday",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": 8,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                }
+              ],
+              "venue_matches": [
+                {
+                  "date": "2026-12-05",
+                  "venue": "A",
+                  "opponent": "Peterborough United",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": 19,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-11-28",
+                  "venue": "A",
+                  "opponent": "Luton Town",
+                  "gf": 2,
+                  "ga": 2,
+                  "ft": "2-2",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": null,
+                  "yellow_cards": null,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-31",
+                  "venue": "A",
+                  "opponent": "Barnsley",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 1,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-15",
+                  "venue": "A",
+                  "opponent": "Mansfield",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 2,
+                  "yellow_cards": 4,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-10",
+                  "venue": "A",
+                  "opponent": "Notts County",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "position": 3,
+              "position_label": "3/24",
+              "streaks": {
+                "unbeaten": 15,
+                "wins": 1,
+                "clean_sheets": 0,
+                "scoring": 8,
+                "winless": 0
+              },
+              "streaks_venue": {
+                "unbeaten": 6,
+                "wins": 0,
+                "clean_sheets": 0,
+                "scoring": 8,
+                "winless": 4
+              },
+              "flags": [
+                "Unbeaten in last 15 (league)",
+                "Unbeaten in last 11 at home",
+                "Unbeaten in last 6 away",
+                "Unbeaten in last 16 all comps (cups included)"
+              ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 3,
+                "pct": 100,
+                "label": "3/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 5,
+                "pct": 100,
+                "label": "5/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 7,
+                "pct": 70,
+                "label": "7/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 5,
+                "pct": 100,
+                "label": "5/5"
+              },
+              "yellow_l5_avg": 1.0,
+              "yellow_venue_l5_avg": 2.75,
+              "red_l5_avg": 0.0,
+              "red_venue_l5_avg": 0.75,
+              "red_l10_total": 1,
+              "note": "",
+              "overall5_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "H",
+                  "opponent": "Blackpool",
+                  "gf": 3,
+                  "ga": 1,
+                  "ft": "3-1",
+                  "result": "W",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": 14,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-05",
+                  "venue": "A",
+                  "opponent": "Peterborough United",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": 19,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-12-01",
+                  "venue": "H",
+                  "opponent": "Sheffield Wednesday",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": 8,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-11-28",
+                  "venue": "A",
+                  "opponent": "Luton Town",
+                  "gf": 2,
+                  "ga": 2,
+                  "ft": "2-2",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": null,
+                  "yellow_cards": null,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-21",
+                  "venue": "H",
+                  "opponent": "Wycombe",
+                  "gf": 4,
+                  "ga": 3,
+                  "ft": "4-3",
+                  "result": "W",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "position_band": "top"
+            },
+            "h2h": {
+              "n": 0,
+              "record": "0-0-0",
+              "chars": "",
+              "label": "H2H (from Doncaster Rovers view)",
+              "matches": []
+            },
+            "is_derby": false,
+            "card_flags": []
+          },
+          "tippable": true,
+          "value_flags": [],
+          "tips": [
+            {
+              "bot": "MatchMind",
+              "pick": "away",
+              "pick_label": "Oxford United win",
+              "conf": 63,
+              "odds": 2.25,
+              "probs": {
+                "home": 0.285,
+                "draw": 0.268,
+                "away": 0.447
+              },
+              "reason": "TIP: Oxford United win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nDoncaster Rovers last 5 overall: DLWLW (2-1-2 in that run).\n\nOxford United last 5 overall: DDDDW (1-4-0, unbeaten).\n\nDoncaster Rovers season record is 4-5-8 (wins-draws-losses overall), 24% wins, 1.00 pts/game.\n\nOxford United season record is 10-7-1 (W-D-L overall), 56% wins, 2.06 pts/game.\n\nRecent form edges toward Oxford United away from home (price about 2.25).\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "kind": "1x2",
+              "stars": 1
+            }
+          ]
+        },
+        {
+          "id": "401880818",
+          "name": "Peterborough United vs Notts County",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-15T19:45Z",
+          "status": "pre",
+          "venue": "London Road Stadium",
+          "home": {
+            "name": "Peterborough United",
+            "short": "PET",
+            "id": "342",
+            "record": "3-6-9",
+            "form": "DWDLL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Notts County",
+            "short": "NCO",
+            "id": "340",
+            "record": "4-7-5",
+            "form": "DWDDL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 2.2,
+            "draw": 3.55,
+            "away": 2.95,
+            "_est": false,
+            "_missing": false
+          },
+          "consensus": {
+            "pick": "draw",
+            "pick_label": "Draw",
+            "bot_count": 1,
+            "avg_conf": 62.0,
+            "strength": "solid",
+            "odds_est": false,
+            "bots": [
+              "MatchMind",
+              "GoalsGuru"
+            ],
+            "odds": 3.55,
+            "tippable": true
+          },
+          "bet_builder": {
+            "legs": [
+              {
+                "market": "Match result",
+                "selection": "Draw",
+                "note": "Consensus 1X2"
+              },
+              {
+                "market": "Total goals",
+                "selection": "Under 2.5",
+                "note": "Form proxy"
+              },
+              {
+                "market": "Total corners",
+                "selection": "Under 10.5",
+                "note": "Proxy only \u2014 free feed has no corner averages yet"
+              },
+              {
+                "market": "Total cards",
+                "selection": "Under 4.5",
+                "note": "Lower card profile"
+              },
+              {
+                "market": "Scoreline",
+                "selection": "0-0",
+                "note": "Model scoreline"
+              }
+            ],
+            "scoreline": "0-0",
+            "safer": "Draw or under 3.5 goals",
+            "note": "Scoreline & totals aligned with GoalsGuru Over 2.5 when available. Corners/cards are proxies. Not betting advice."
+          },
+          "stats": {
+            "home": {
+              "name": "Peterborough United",
+              "side": "home",
+              "record": "3-6-9",
+              "wins": 3,
+              "draws": 6,
+              "losses": 9,
+              "win_pct": 16.7,
+              "overall_form_last3": "DDL",
+              "overall_form_last3_record": "0-2-1",
+              "venue_form_last5": "DDLLD",
+              "venue_form_record": "0-3-2",
+              "venue_form_label": "Last 5 at home",
+              "l3_gf": 2,
+              "l3_ga": 3,
+              "l3_cs": 1,
+              "venue_l5_gf": 4,
+              "venue_l5_ga": 7,
+              "venue_l5_cs": 1,
+              "overall3_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "H",
+                  "opponent": "Barnsley",
+                  "gf": 0,
+                  "ga": 0,
+                  "ft": "0-0",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": 10,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-05",
+                  "venue": "H",
+                  "opponent": "Oxford United",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": 12,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-01",
+                  "venue": "A",
+                  "opponent": "Leyton Orient",
+                  "gf": 1,
+                  "ga": 2,
+                  "ft": "1-2",
+                  "result": "L",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": 16,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "venue_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "H",
+                  "opponent": "Barnsley",
+                  "gf": 0,
+                  "ga": 0,
+                  "ft": "0-0",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": 10,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-05",
+                  "venue": "H",
+                  "opponent": "Oxford United",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": 12,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-28",
+                  "venue": "H",
+                  "opponent": "Cambridge",
+                  "gf": 1,
+                  "ga": 2,
+                  "ft": "1-2",
+                  "result": "L",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-31",
+                  "venue": "H",
+                  "opponent": "Luton",
+                  "gf": 0,
+                  "ga": 2,
+                  "ft": "0-2",
+                  "result": "L",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-17",
+                  "venue": "H",
+                  "opponent": "Burton",
+                  "gf": 2,
+                  "ga": 2,
+                  "ft": "2-2",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                }
+              ],
+              "position": 22,
+              "position_label": "22/24",
+              "streaks": {
+                "unbeaten": 2,
+                "wins": 0,
+                "clean_sheets": 1,
+                "scoring": 0,
+                "winless": 4
+              },
+              "streaks_venue": {
+                "unbeaten": 2,
+                "wins": 0,
+                "clean_sheets": 1,
+                "scoring": 0,
+                "winless": 8
+              },
+              "flags": [
+                "High cards \u2014 ~2.8 yellows/game last 5"
+              ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 7,
+                "pct": 70,
+                "label": "7/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "yellow_l5_avg": 2.8,
+              "yellow_venue_l5_avg": 2.2,
+              "red_l5_avg": 0.0,
+              "red_venue_l5_avg": 0.0,
+              "red_l10_total": 0,
+              "note": "",
+              "overall5_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "H",
+                  "opponent": "Barnsley",
+                  "gf": 0,
+                  "ga": 0,
+                  "ft": "0-0",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": 10,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-05",
+                  "venue": "H",
+                  "opponent": "Oxford United",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": 12,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-01",
+                  "venue": "A",
+                  "opponent": "Leyton Orient",
+                  "gf": 1,
+                  "ga": 2,
+                  "ft": "1-2",
+                  "result": "L",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": 16,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-28",
+                  "venue": "H",
+                  "opponent": "Cambridge",
+                  "gf": 1,
+                  "ga": 2,
+                  "ft": "1-2",
+                  "result": "L",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-21",
+                  "venue": "A",
+                  "opponent": "Plymouth",
+                  "gf": 2,
+                  "ga": 0,
+                  "ft": "2-0",
+                  "result": "W",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "position_band": "bottom"
+            },
+            "away": {
+              "name": "Notts County",
+              "side": "away",
+              "record": "4-7-5",
+              "wins": 4,
+              "draws": 7,
+              "losses": 5,
+              "win_pct": 25.0,
+              "overall_form_last3": "WDD",
+              "overall_form_last3_record": "1-2-0",
+              "venue_form_last5": "DWLLD",
+              "venue_form_record": "1-2-2",
+              "venue_form_label": "Last 5 away",
+              "l3_gf": 2,
+              "l3_ga": 1,
+              "l3_cs": 2,
+              "venue_l5_gf": 3,
+              "venue_l5_ga": 5,
+              "venue_l5_cs": 2,
+              "overall3_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "H",
+                  "opponent": "Plymouth Argyle",
+                  "gf": 1,
+                  "ga": 0,
+                  "ft": "1-0",
+                  "result": "W",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": 17,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-01",
+                  "venue": "H",
+                  "opponent": "AFC Wimbledon",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": 10,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-28",
+                  "venue": "A",
+                  "opponent": "Milton Keynes Dons",
+                  "gf": 0,
+                  "ga": 0,
+                  "ft": "0-0",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 1,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "venue_matches": [
+                {
+                  "date": "2026-11-28",
+                  "venue": "A",
+                  "opponent": "Milton Keynes Dons",
+                  "gf": 0,
+                  "ga": 0,
+                  "ft": "0-0",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 1,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-31",
+                  "venue": "A",
+                  "opponent": "Mansfield",
+                  "gf": 2,
+                  "ga": 0,
+                  "ft": "2-0",
+                  "result": "W",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-17",
+                  "venue": "A",
+                  "opponent": "Wycombe",
+                  "gf": 0,
+                  "ga": 2,
+                  "ft": "0-2",
+                  "result": "L",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-09-19",
+                  "venue": "A",
+                  "opponent": "Reading",
+                  "gf": 0,
+                  "ga": 2,
+                  "ft": "0-2",
+                  "result": "L",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-09-05",
+                  "venue": "A",
+                  "opponent": "Huddersfield",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "position": 19,
+              "position_label": "19/24",
+              "streaks": {
+                "unbeaten": 3,
+                "wins": 1,
+                "clean_sheets": 1,
+                "scoring": 2,
+                "winless": 0
+              },
+              "streaks_venue": {
+                "unbeaten": 2,
+                "wins": 0,
+                "clean_sheets": 2,
+                "scoring": 0,
+                "winless": 1
+              },
+              "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 1,
+                "pct": 20,
+                "label": "1/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 3,
+                "pct": 30,
+                "label": "3/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 1,
+                "pct": 20,
+                "label": "1/5"
+              },
+              "yellow_l5_avg": 1.6,
+              "yellow_venue_l5_avg": 2.0,
+              "red_l5_avg": 0.2,
+              "red_venue_l5_avg": 0.2,
+              "red_l10_total": 1,
+              "note": "",
+              "overall5_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "H",
+                  "opponent": "Plymouth Argyle",
+                  "gf": 1,
+                  "ga": 0,
+                  "ft": "1-0",
+                  "result": "W",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": 17,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-01",
+                  "venue": "H",
+                  "opponent": "AFC Wimbledon",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": 10,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-28",
+                  "venue": "A",
+                  "opponent": "Milton Keynes Dons",
+                  "gf": 0,
+                  "ga": 0,
+                  "ft": "0-0",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 1,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-21",
+                  "venue": "H",
+                  "opponent": "Stevenage",
+                  "gf": 0,
+                  "ga": 1,
+                  "ft": "0-1",
+                  "result": "L",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-31",
+                  "venue": "A",
+                  "opponent": "Mansfield",
+                  "gf": 2,
+                  "ga": 0,
+                  "ft": "2-0",
+                  "result": "W",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "position_band": "bottom"
+            },
+            "h2h": {
+              "n": 0,
+              "record": "0-0-0",
+              "chars": "",
+              "label": "H2H (from Peterborough United view)",
+              "matches": []
+            },
+            "is_derby": false,
+            "card_flags": []
+          },
+          "tippable": true,
+          "value_flags": [
+            {
+              "outcome": "draw",
+              "label": "Draw",
+              "model_pct": 41,
+              "implied_pct": 26,
+              "odds": 3.55,
+              "edge": 0.152,
+              "note": "Draw at 3.55 (~26% implied) but model ~41%. League draws land ~22\u201328% \u2014 this price may be long."
+            }
+          ],
+          "tips": [
+            {
+              "bot": "MatchMind",
+              "pick": "draw",
+              "pick_label": "Draw",
+              "conf": 62,
+              "odds": 3.55,
+              "probs": {
+                "home": 0.291,
+                "draw": 0.414,
+                "away": 0.294
+              },
+              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nPeterborough United last 5 overall: DDLLD (0-3-2 in that run).\n\nNotts County last 5 overall: DWLLD (1-2-2).\n\nPeterborough United season record is 3-6-9 (wins-draws-losses overall), 17% wins, 0.83 pts/game.\n\nNotts County season record is 4-7-5 (W-D-L overall), 25% wins, 1.19 pts/game.\n\nLast-5 form is close (gap -0.12), so the draw at about 3.55 is preferred over forcing a side.\n\nConfidence in this selection: 62%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "kind": "1x2",
+              "stars": 1
+            },
+            {
+              "bot": "GoalsGuru",
+              "pick": "draw",
+              "pick_label": "Draw @ 3.55 (value)",
+              "market": "1X2 value",
+              "selection": "Draw",
+              "conf": 77,
+              "odds": 3.55,
+              "probs": {
+                "home": 0.291,
+                "draw": 0.414,
+                "away": 0.294
+              },
+              "value_flags": [
+                {
+                  "outcome": "draw",
+                  "label": "Draw",
+                  "model_pct": 41,
+                  "implied_pct": 26,
+                  "odds": 3.55,
+                  "edge": 0.152,
+                  "note": "Draw at 3.55 (~26% implied) but model ~41%. League draws land ~22\u201328% \u2014 this price may be long."
+                }
+              ],
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.55 (~26% implied) but model ~41%. League draws land ~22\u201328% \u2014 this price may be long. Model 41% vs market ~26% \u2014 edge ~15%. Only tips when the odds look longer than the real chance (long draws / underdogs).",
+              "kind": "value",
+              "edge": 0.152,
+              "model_pct": 41,
+              "implied_pct": 26,
+              "stars": 1
+            }
+          ]
+        }
+      ],
+      "tipped_count": 3
+    },
+    {
+      "name": "League Two",
+      "code": "eng.4",
+      "region": "UK",
+      "category": "uk",
+      "priority": 4,
+      "matches": [
+        {
+          "id": "401881345",
+          "name": "Colchester United vs Port Vale",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-15T19:45Z",
+          "status": "pre",
+          "venue": "JobServe Community Stadium",
+          "home": {
+            "name": "Colchester United",
+            "short": "COL",
+            "id": "339",
+            "record": "4-6-8",
+            "form": "LLLWL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Port Vale",
+            "short": "PTV",
+            "id": "348",
+            "record": "8-4-6",
+            "form": "DLLWW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 3.0,
+            "draw": 3.25,
+            "away": 2.3,
+            "_est": false,
+            "_missing": false
+          },
+          "consensus": {
+            "pick": "away",
+            "pick_label": "Port Vale win",
+            "bot_count": 1,
+            "avg_conf": 61.0,
+            "strength": "lean",
+            "odds_est": false,
+            "bots": [
+              "MatchMind"
+            ],
+            "odds": 2.3,
+            "tippable": true
+          },
+          "bet_builder": {
+            "legs": [
+              {
+                "market": "Match result",
+                "selection": "Port Vale to win",
+                "note": "Consensus 1X2"
+              },
+              {
+                "market": "Total goals",
+                "selection": "Over 2.5",
+                "note": "Form proxy"
+              },
+              {
+                "market": "Total corners",
+                "selection": "Over 9.5",
+                "note": "Proxy only \u2014 free feed has no corner averages yet"
+              },
+              {
+                "market": "Total cards",
+                "selection": "Under 4.5",
+                "note": "Lower card profile"
+              },
+              {
+                "market": "Scoreline",
+                "selection": "1-2",
+                "note": "Model scoreline"
+              }
+            ],
+            "scoreline": "1-2",
+            "safer": "Port Vale win or draw (X2)",
+            "note": "Scoreline & totals aligned with GoalsGuru Over 2.5 when available. Corners/cards are proxies. Not betting advice."
+          },
+          "stats": {
+            "home": {
+              "name": "Colchester United",
+              "side": "home",
+              "record": "4-6-8",
+              "wins": 4,
+              "draws": 6,
+              "losses": 8,
+              "win_pct": 22.2,
+              "overall_form_last3": "LLW",
+              "overall_form_last3_record": "1-0-2",
+              "venue_form_last5": "WWLDD",
+              "venue_form_record": "2-2-1",
+              "venue_form_label": "Last 5 at home",
+              "l3_gf": 3,
+              "l3_ga": 4,
+              "l3_cs": 0,
+              "venue_l5_gf": 6,
+              "venue_l5_ga": 5,
+              "venue_l5_cs": 2,
+              "overall3_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "A",
+                  "opponent": "Salford City",
+                  "gf": 0,
+                  "ga": 1,
+                  "ft": "0-1",
+                  "result": "L",
+                  "league": "League Two",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": 10,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-01",
+                  "venue": "A",
+                  "opponent": "Grimsby Town",
+                  "gf": 1,
+                  "ga": 2,
+                  "ft": "1-2",
+                  "result": "L",
+                  "league": "League Two",
+                  "red_cards": 1,
+                  "yellow_cards": 4,
+                  "fouls": 12,
+                  "penalties": null,
+                  "opp_strength": "top",
+                  "opp_label": "vs stronger side"
+                },
+                {
+                  "date": "2026-11-28",
+                  "venue": "H",
+                  "opponent": "York City",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "League Two",
+                  "red_cards": null,
+                  "yellow_cards": null,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "venue_matches": [
+                {
+                  "date": "2026-11-28",
+                  "venue": "H",
+                  "opponent": "York City",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "League Two",
+                  "red_cards": null,
+                  "yellow_cards": null,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-14",
+                  "venue": "H",
+                  "opponent": "Gillingham",
+                  "gf": 2,
+                  "ga": 0,
+                  "ft": "2-0",
+                  "result": "W",
+                  "league": "League Two",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-31",
+                  "venue": "H",
+                  "opponent": "Walsall",
+                  "gf": 1,
+                  "ga": 3,
+                  "ft": "1-3",
+                  "result": "L",
+                  "league": "League Two",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-17",
+                  "venue": "H",
+                  "opponent": "Exeter",
+                  "gf": 0,
+                  "ga": 0,
+                  "ft": "0-0",
+                  "result": "D",
+                  "league": "League Two",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-09-19",
+                  "venue": "H",
+                  "opponent": "Cheltenham",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "League Two",
+                  "red_cards": 1,
+                  "yellow_cards": 3,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "position": 21,
+              "position_label": "21/24",
+              "streaks": {
+                "unbeaten": 0,
+                "wins": 0,
+                "clean_sheets": 0,
+                "scoring": 0,
+                "winless": 2
+              },
+              "streaks_venue": {
+                "unbeaten": 2,
+                "wins": 2,
+                "clean_sheets": 0,
+                "scoring": 3,
+                "winless": 0
+              },
+              "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 5,
+                "pct": 50,
+                "label": "5/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "yellow_l5_avg": 2.0,
+              "yellow_venue_l5_avg": 1.75,
+              "red_l5_avg": 0.25,
+              "red_venue_l5_avg": 0.25,
+              "red_l10_total": 1,
+              "note": "",
+              "overall5_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "A",
+                  "opponent": "Salford City",
+                  "gf": 0,
+                  "ga": 1,
+                  "ft": "0-1",
+                  "result": "L",
+                  "league": "League Two",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": 10,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-01",
+                  "venue": "A",
+                  "opponent": "Grimsby Town",
+                  "gf": 1,
+                  "ga": 2,
+                  "ft": "1-2",
+                  "result": "L",
+                  "league": "League Two",
+                  "red_cards": 1,
+                  "yellow_cards": 4,
+                  "fouls": 12,
+                  "penalties": null,
+                  "opp_strength": "top",
+                  "opp_label": "vs stronger side"
+                },
+                {
+                  "date": "2026-11-28",
+                  "venue": "H",
+                  "opponent": "York City",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "League Two",
+                  "red_cards": null,
+                  "yellow_cards": null,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-21",
+                  "venue": "A",
+                  "opponent": "Tranmere",
+                  "gf": 1,
+                  "ga": 2,
+                  "ft": "1-2",
+                  "result": "L",
+                  "league": "League Two",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-11-14",
+                  "venue": "H",
+                  "opponent": "Gillingham",
+                  "gf": 2,
+                  "ga": 0,
+                  "ft": "2-0",
+                  "result": "W",
+                  "league": "League Two",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "position_band": "bottom"
+            },
+            "away": {
+              "name": "Port Vale",
+              "side": "away",
+              "record": "8-4-6",
+              "wins": 8,
+              "draws": 4,
+              "losses": 6,
+              "win_pct": 44.4,
+              "overall_form_last3": "WWW",
+              "overall_form_last3_record": "3-0-0",
+              "venue_form_last5": "WWLLD",
+              "venue_form_record": "2-1-2",
+              "venue_form_label": "Last 5 away",
+              "l3_gf": 9,
+              "l3_ga": 4,
+              "l3_cs": 1,
+              "venue_l5_gf": 8,
+              "venue_l5_ga": 7,
+              "venue_l5_cs": 1,
+              "overall3_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "A",
+                  "opponent": "Shrewsbury Town",
+                  "gf": 3,
+                  "ga": 2,
+                  "ft": "3-2",
+                  "result": "W",
+                  "league": "League Two",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": 9,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-12-01",
+                  "venue": "A",
+                  "opponent": "Crawley Town",
+                  "gf": 3,
+                  "ga": 0,
+                  "ft": "3-0",
+                  "result": "W",
+                  "league": "League Two",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": 14,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-11-28",
+                  "venue": "H",
+                  "opponent": "Newport County",
+                  "gf": 3,
+                  "ga": 2,
+                  "ft": "3-2",
+                  "result": "W",
+                  "league": "League Two",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                }
+              ],
+              "venue_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "A",
+                  "opponent": "Shrewsbury Town",
+                  "gf": 3,
+                  "ga": 2,
+                  "ft": "3-2",
+                  "result": "W",
+                  "league": "League Two",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": 9,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-12-01",
+                  "venue": "A",
+                  "opponent": "Crawley Town",
+                  "gf": 3,
+                  "ga": 0,
+                  "ft": "3-0",
+                  "result": "W",
+                  "league": "League Two",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": 14,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-11-21",
+                  "venue": "A",
+                  "opponent": "Barnet",
+                  "gf": 1,
+                  "ga": 2,
+                  "ft": "1-2",
+                  "result": "L",
+                  "league": "League Two",
+                  "red_cards": 1,
+                  "yellow_cards": 3,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "top",
+                  "opp_label": "vs stronger side"
+                },
+                {
+                  "date": "2026-10-24",
+                  "venue": "A",
+                  "opponent": "York",
+                  "gf": 0,
+                  "ga": 2,
+                  "ft": "0-2",
+                  "result": "L",
+                  "league": "League Two",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "top",
+                  "opp_label": "vs stronger side"
+                },
+                {
+                  "date": "2026-10-20",
+                  "venue": "A",
+                  "opponent": "Gillingham",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "League Two",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "position": 13,
+              "position_label": "13/24",
+              "streaks": {
+                "unbeaten": 4,
+                "wins": 3,
+                "clean_sheets": 0,
+                "scoring": 7,
+                "winless": 0
+              },
+              "streaks_venue": {
+                "unbeaten": 2,
+                "wins": 2,
+                "clean_sheets": 0,
+                "scoring": 3,
+                "winless": 0
+              },
+              "flags": [
+                "Unbeaten in last 9 at home"
+              ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 7,
+                "pct": 70,
+                "label": "7/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "yellow_l5_avg": 2.0,
+              "yellow_venue_l5_avg": 1.8,
+              "red_l5_avg": 0.2,
+              "red_venue_l5_avg": 0.2,
+              "red_l10_total": 1,
+              "note": "",
+              "overall5_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "A",
+                  "opponent": "Shrewsbury Town",
+                  "gf": 3,
+                  "ga": 2,
+                  "ft": "3-2",
+                  "result": "W",
+                  "league": "League Two",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": 9,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-12-01",
+                  "venue": "A",
+                  "opponent": "Crawley Town",
+                  "gf": 3,
+                  "ga": 0,
+                  "ft": "3-0",
+                  "result": "W",
+                  "league": "League Two",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": 14,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-11-28",
+                  "venue": "H",
+                  "opponent": "Newport County",
+                  "gf": 3,
+                  "ga": 2,
+                  "ft": "3-2",
+                  "result": "W",
+                  "league": "League Two",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-11-24",
+                  "venue": "H",
+                  "opponent": "Northampton",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "League Two",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-11-21",
+                  "venue": "A",
+                  "opponent": "Barnet",
+                  "gf": 1,
+                  "ga": 2,
+                  "ft": "1-2",
+                  "result": "L",
+                  "league": "League Two",
+                  "red_cards": 1,
+                  "yellow_cards": 3,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "top",
+                  "opp_label": "vs stronger side"
+                }
+              ],
+              "position_band": "mid"
+            },
+            "h2h": {
+              "n": 2,
+              "record": "1-1-0",
+              "chars": "WD",
+              "label": "H2H (from Colchester United view)",
+              "matches": [
+                {
+                  "date": "2025-03-11",
+                  "venue": "H",
+                  "opponent": "Port Vale",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "League Two",
+                  "home_name": "Colchester",
+                  "away_name": "Port Vale",
+                  "score_home": 2,
+                  "score_away": 1
+                },
+                {
+                  "date": "2024-10-01",
+                  "venue": "A",
+                  "opponent": "Port Vale",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "League Two",
+                  "home_name": "Port Vale",
+                  "away_name": "Colchester",
+                  "score_home": 1,
+                  "score_away": 1
+                }
+              ]
+            },
+            "is_derby": false,
+            "card_flags": []
+          },
+          "tippable": true,
+          "value_flags": [],
+          "tips": [
+            {
+              "bot": "MatchMind",
+              "pick": "away",
+              "pick_label": "Port Vale win",
+              "conf": 61,
+              "odds": 2.3,
+              "probs": {
+                "home": 0.299,
+                "draw": 0.303,
+                "away": 0.398
+              },
+              "reason": "TIP: Port Vale win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nColchester United last 5 overall: WWLDD (2-2-1 in that run).\n\nPort Vale last 5 overall: WWLLD (2-1-2).\n\nColchester United season record is 4-6-8 (wins-draws-losses overall), 22% wins, 1.00 pts/game.\n\nPort Vale season record is 8-4-6 (W-D-L overall), 44% wins, 1.56 pts/game.\n\nRecent form edges toward Port Vale away from home (price about 2.30).\n\nH2H last 2 (mild factor only): WD from Colchester United's view \u2014 form still leads.\n\nConfidence in this selection: 61%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "kind": "1x2",
+              "stars": 1
+            }
+          ]
+        }
+      ],
+      "tipped_count": 1
+    },
+    {
+      "name": "National League",
+      "code": "eng.5",
+      "region": "UK",
+      "category": "uk",
+      "priority": 5,
+      "matches": [
+        {
+          "id": "401889241",
+          "name": "Barrow vs Forest Green Rovers",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-15T19:45Z",
+          "status": "pre",
+          "venue": "SO Legal Stadium",
+          "home": {
+            "name": "Barrow",
+            "short": "BRW",
+            "id": "642",
+            "record": "11-4-5",
+            "form": "WWWWL",
+            "score": "1",
+            "winner": false
+          },
+          "away": {
+            "name": "Forest Green Rovers",
+            "short": "FGR",
+            "id": "282",
+            "record": "7-5-7",
+            "form": "DWWLL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 2.05,
+            "draw": 3.55,
+            "away": 3.2,
+            "_est": false,
+            "_missing": false
+          },
+          "consensus": {
+            "pick": "home",
+            "pick_label": "Barrow win",
+            "bot_count": 1,
+            "avg_conf": 63.0,
+            "strength": "solid",
+            "odds_est": false,
+            "bots": [
+              "MatchMind"
+            ],
+            "odds": 2.05,
+            "tippable": true
+          },
+          "bet_builder": {
+            "legs": [
+              {
+                "market": "Match result",
+                "selection": "Barrow to win",
+                "note": "Consensus 1X2"
+              },
+              {
+                "market": "Total goals",
+                "selection": "Over 2.5",
+                "note": "Form proxy"
+              },
+              {
+                "market": "Total corners",
+                "selection": "Over 9.5",
+                "note": "Proxy only \u2014 free feed has no corner averages yet"
+              },
+              {
+                "market": "Total cards",
+                "selection": "Under 4.5",
+                "note": "Lower card profile"
+              },
+              {
+                "market": "Scoreline",
+                "selection": "2-1",
+                "note": "Model scoreline"
+              }
+            ],
+            "scoreline": "2-1",
+            "safer": "Barrow win or draw (1X)",
+            "note": "Scoreline & totals aligned with GoalsGuru Over 2.5 when available. Corners/cards are proxies. Not betting advice."
+          },
+          "stats": {
+            "home": {
+              "name": "Barrow",
+              "side": "home",
+              "record": "11-4-5",
+              "wins": 11,
+              "draws": 4,
+              "losses": 5,
+              "win_pct": 55.0,
+              "overall_form_last3": "WWW",
+              "overall_form_last3_record": "3-0-0",
+              "venue_form_last5": "WLDWW",
+              "venue_form_record": "3-1-1",
+              "venue_form_label": "Last 5 at home",
+              "l3_gf": 6,
+              "l3_ga": 1,
+              "l3_cs": 2,
+              "venue_l5_gf": 9,
+              "venue_l5_ga": 4,
+              "venue_l5_cs": 2,
+              "overall3_matches": [
+                {
+                  "date": "2026-12-09",
+                  "venue": "H",
+                  "opponent": "Tamworth",
+                  "gf": 3,
+                  "ga": 0,
+                  "ft": "3-0",
+                  "result": "W",
+                  "league": "National League",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-28",
+                  "venue": "A",
+                  "opponent": "Woking",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "National League",
+                  "red_cards": 0,
+                  "yellow_cards": 5,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-24",
+                  "venue": "A",
+                  "opponent": "Boston Utd",
+                  "gf": 1,
+                  "ga": 0,
+                  "ft": "1-0",
+                  "result": "W",
+                  "league": "National League",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "venue_matches": [
+                {
+                  "date": "2026-12-09",
+                  "venue": "H",
+                  "opponent": "Tamworth",
+                  "gf": 3,
+                  "ga": 0,
+                  "ft": "3-0",
+                  "result": "W",
+                  "league": "National League",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-21",
+                  "venue": "H",
+                  "opponent": "Carlisle",
+                  "gf": 0,
+                  "ga": 2,
+                  "ft": "0-2",
+                  "result": "L",
+                  "league": "National League",
+                  "red_cards": 0,
+                  "yellow_cards": 4,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-31",
+                  "venue": "H",
+                  "opponent": "Eastleigh",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "National League",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-03",
+                  "venue": "H",
+                  "opponent": "Wealdstone",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "National League",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-09-29",
+                  "venue": "H",
+                  "opponent": "Scunthorpe",
+                  "gf": 3,
+                  "ga": 0,
+                  "ft": "3-0",
+                  "result": "W",
+                  "league": "National League",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "position": 6,
+              "position_label": "6/24",
+              "streaks": {
+                "unbeaten": 3,
+                "wins": 3,
+                "clean_sheets": 1,
+                "scoring": 3,
+                "winless": 0
+              },
+              "streaks_venue": {
+                "unbeaten": 1,
+                "wins": 1,
+                "clean_sheets": 1,
+                "scoring": 1,
+                "winless": 0
+              },
+              "flags": [
+                "Unbeaten in last 6 away",
+                "High cards \u2014 ~3.6 yellows/game last 5"
+              ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 1,
+                "pct": 20,
+                "label": "1/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 5,
+                "pct": 50,
+                "label": "5/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
+              "yellow_l5_avg": 3.6,
+              "yellow_venue_l5_avg": 3.2,
+              "red_l5_avg": 0.0,
+              "red_venue_l5_avg": 0.0,
+              "red_l10_total": 0,
+              "note": "",
+              "overall5_matches": [
+                {
+                  "date": "2026-12-09",
+                  "venue": "H",
+                  "opponent": "Tamworth",
+                  "gf": 3,
+                  "ga": 0,
+                  "ft": "3-0",
+                  "result": "W",
+                  "league": "National League",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-28",
+                  "venue": "A",
+                  "opponent": "Woking",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "National League",
+                  "red_cards": 0,
+                  "yellow_cards": 5,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-24",
+                  "venue": "A",
+                  "opponent": "Boston Utd",
+                  "gf": 1,
+                  "ga": 0,
+                  "ft": "1-0",
+                  "result": "W",
+                  "league": "National League",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-21",
+                  "venue": "H",
+                  "opponent": "Carlisle",
+                  "gf": 0,
+                  "ga": 2,
+                  "ft": "0-2",
+                  "result": "L",
+                  "league": "National League",
+                  "red_cards": 0,
+                  "yellow_cards": 4,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-14",
+                  "venue": "A",
+                  "opponent": "Gateshead",
+                  "gf": 3,
+                  "ga": 0,
+                  "ft": "3-0",
+                  "result": "W",
+                  "league": "National League",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "position_band": "top"
+            },
+            "away": {
+              "name": "Forest Green Rovers",
+              "side": "away",
+              "record": "7-5-7",
+              "wins": 7,
+              "draws": 5,
+              "losses": 7,
+              "win_pct": 36.8,
+              "overall_form_last3": "DWW",
+              "overall_form_last3_record": "2-1-0",
+              "venue_form_last5": "DWLDD",
+              "venue_form_record": "1-3-1",
+              "venue_form_label": "Last 5 away",
+              "l3_gf": 9,
+              "l3_ga": 4,
+              "l3_cs": 0,
+              "venue_l5_gf": 12,
+              "venue_l5_ga": 10,
+              "venue_l5_cs": 0,
+              "overall3_matches": [
+                {
+                  "date": "2026-12-08",
+                  "venue": "A",
+                  "opponent": "Hartlepool United",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "National League",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-05",
+                  "venue": "A",
+                  "opponent": "Aldershot Town",
+                  "gf": 5,
+                  "ga": 2,
+                  "ft": "5-2",
+                  "result": "W",
+                  "league": "National League",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-28",
+                  "venue": "H",
+                  "opponent": "Tamworth",
+                  "gf": 3,
+                  "ga": 1,
+                  "ft": "3-1",
+                  "result": "W",
+                  "league": "National League",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "venue_matches": [
+                {
+                  "date": "2026-12-08",
+                  "venue": "A",
+                  "opponent": "Hartlepool United",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "National League",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-05",
+                  "venue": "A",
+                  "opponent": "Aldershot Town",
+                  "gf": 5,
+                  "ga": 2,
+                  "ft": "5-2",
+                  "result": "W",
+                  "league": "National League",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-21",
+                  "venue": "A",
+                  "opponent": "Yeovil",
+                  "gf": 2,
+                  "ga": 3,
+                  "ft": "2-3",
+                  "result": "L",
+                  "league": "National League",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-09-26",
+                  "venue": "A",
+                  "opponent": "Sutton",
+                  "gf": 3,
+                  "ga": 3,
+                  "ft": "3-3",
+                  "result": "D",
+                  "league": "National League",
+                  "red_cards": 1,
+                  "yellow_cards": 5,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-09-15",
+                  "venue": "A",
+                  "opponent": "Carlisle",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "National League",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "position": 19,
+              "position_label": "19/24",
+              "streaks": {
+                "unbeaten": 3,
+                "wins": 0,
+                "clean_sheets": 0,
+                "scoring": 3,
+                "winless": 1
+              },
+              "streaks_venue": {
+                "unbeaten": 2,
+                "wins": 0,
+                "clean_sheets": 0,
+                "scoring": 6,
+                "winless": 1
+              },
+              "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 3,
+                "pct": 100,
+                "label": "3/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 8,
+                "pct": 80,
+                "label": "8/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 5,
+                "pct": 100,
+                "label": "5/5"
+              },
+              "yellow_l5_avg": 2.0,
+              "yellow_venue_l5_avg": 3.2,
+              "red_l5_avg": 0.0,
+              "red_venue_l5_avg": 0.2,
+              "red_l10_total": 1,
+              "note": "",
+              "overall5_matches": [
+                {
+                  "date": "2026-12-08",
+                  "venue": "A",
+                  "opponent": "Hartlepool United",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "National League",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-05",
+                  "venue": "A",
+                  "opponent": "Aldershot Town",
+                  "gf": 5,
+                  "ga": 2,
+                  "ft": "5-2",
+                  "result": "W",
+                  "league": "National League",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": 0,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-28",
+                  "venue": "H",
+                  "opponent": "Tamworth",
+                  "gf": 3,
+                  "ga": 1,
+                  "ft": "3-1",
+                  "result": "W",
+                  "league": "National League",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-24",
+                  "venue": "H",
+                  "opponent": "Southend",
+                  "gf": 0,
+                  "ga": 2,
+                  "ft": "0-2",
+                  "result": "L",
+                  "league": "National League",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-21",
+                  "venue": "A",
+                  "opponent": "Yeovil",
+                  "gf": 2,
+                  "ga": 3,
+                  "ft": "2-3",
+                  "result": "L",
+                  "league": "National League",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "position_band": "bottom"
+            },
+            "h2h": {
+              "n": 0,
+              "record": "0-0-0",
+              "chars": "",
+              "label": "H2H (from Barrow view)",
+              "matches": []
+            },
+            "is_derby": false,
+            "card_flags": []
+          },
+          "tippable": true,
+          "value_flags": [],
+          "tips": [
+            {
+              "bot": "MatchMind",
+              "pick": "home",
+              "pick_label": "Barrow win",
+              "conf": 63,
+              "odds": 2.05,
+              "probs": {
+                "home": 0.446,
+                "draw": 0.275,
+                "away": 0.279
+              },
+              "reason": "TIP: Barrow win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBarrow last 5 overall: WLDWW (3-1-1 in that run).\n\nForest Green Rovers last 5 overall: DWLDD (1-3-1).\n\nBarrow season record is 11-4-5 (wins-draws-losses overall), 55% wins, 1.85 pts/game.\n\nForest Green Rovers season record is 7-5-7 (W-D-L overall), 37% wins, 1.37 pts/game.\n\nRecent form edges toward Barrow in National League (price about 2.05).\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "kind": "1x2",
+              "stars": 1
+            }
+          ]
+        }
+      ],
+      "tipped_count": 1
+    },
+    {
+      "name": "EFL Cup",
+      "code": "eng.league_cup",
+      "region": "UK",
+      "category": "cups",
+      "priority": 7,
+      "matches": [
+        {
+          "id": "401932185",
+          "name": "Manchester City vs Bradford City",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-15T20:00Z",
+          "status": "pre",
+          "venue": "Etihad Stadium",
+          "home": {
+            "name": "Manchester City",
+            "short": "MNC",
+            "id": "382",
+            "record": "",
+            "form": "DLDWD",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Bradford City",
+            "short": "BRA",
+            "id": "387",
+            "record": "",
+            "form": "WWWDD",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.1,
+            "draw": 10.0,
+            "away": 15.0,
+            "_est": false,
+            "_missing": false
+          },
+          "consensus": {
+            "pick": "draw",
+            "pick_label": "Draw",
+            "bot_count": 1,
+            "avg_conf": 61.0,
+            "strength": "lean",
+            "odds_est": false,
+            "bots": [
+              "MatchMind",
+              "GoalsGuru"
+            ],
+            "odds": 10.0,
+            "tippable": true
+          },
+          "bet_builder": {
+            "legs": [
+              {
+                "market": "Match result",
+                "selection": "Draw",
+                "note": "Consensus 1X2"
+              },
+              {
+                "market": "Total goals",
+                "selection": "Over 2.5",
+                "note": "Form proxy"
+              },
+              {
+                "market": "Total corners",
+                "selection": "Over 9.5",
+                "note": "Proxy only \u2014 free feed has no corner averages yet"
+              },
+              {
+                "market": "Total cards",
+                "selection": "Over 3.5",
+                "note": "tight game \u2014 more fouls/cards likely"
+              },
+              {
+                "market": "Scoreline",
+                "selection": "2-2",
+                "note": "Model scoreline"
+              }
+            ],
+            "scoreline": "2-2",
+            "safer": "Draw or under 3.5 goals",
+            "note": "Scoreline & totals aligned with GoalsGuru Over 2.5 when available. Corners/cards are proxies. Not betting advice."
+          },
+          "stats": {
+            "home": {
+              "name": "Manchester City",
+              "side": "home",
+              "record": "0-0-0",
+              "wins": 0,
+              "draws": 0,
+              "losses": 0,
+              "win_pct": 33.0,
+              "overall_form_last3": "DDW",
+              "overall_form_last3_record": "1-2-0",
+              "venue_form_last5": "DWDLW",
+              "venue_form_record": "2-2-1",
+              "venue_form_label": "Last 5 at home",
+              "l3_gf": 6,
+              "l3_ga": 4,
+              "l3_cs": 1,
+              "venue_l5_gf": 9,
+              "venue_l5_ga": 7,
+              "venue_l5_cs": 1,
+              "overall3_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "H",
+                  "opponent": "Chelsea",
+                  "gf": 3,
+                  "ga": 3,
+                  "ft": "3-3",
+                  "result": "D",
+                  "league": "Premier League",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": 14,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-05",
+                  "venue": "A",
+                  "opponent": "Brentford",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "Premier League",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": 15,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-02",
+                  "venue": "H",
+                  "opponent": "Leeds United",
+                  "gf": 2,
+                  "ga": 0,
+                  "ft": "2-0",
+                  "result": "W",
+                  "league": "Premier League",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": 9,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "venue_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "H",
+                  "opponent": "Chelsea",
+                  "gf": 3,
+                  "ga": 3,
+                  "ft": "3-3",
+                  "result": "D",
+                  "league": "Premier League",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": 14,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-02",
+                  "venue": "H",
+                  "opponent": "Leeds United",
+                  "gf": 2,
+                  "ga": 0,
+                  "ft": "2-0",
+                  "result": "W",
+                  "league": "Premier League",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": 9,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-21",
+                  "venue": "H",
+                  "opponent": "Fulham",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "Premier League",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-31",
+                  "venue": "H",
+                  "opponent": "Brighton",
+                  "gf": 0,
+                  "ga": 1,
+                  "ft": "0-1",
+                  "result": "L",
+                  "league": "Premier League",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-17",
+                  "venue": "H",
+                  "opponent": "Ipswich",
+                  "gf": 3,
+                  "ga": 2,
+                  "ft": "3-2",
+                  "result": "W",
+                  "league": "Premier League",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "position": null,
+              "position_label": null,
+              "streaks": {
+                "unbeaten": 5,
+                "wins": 0,
+                "clean_sheets": 0,
+                "scoring": 6,
+                "winless": 2
+              },
+              "streaks_venue": {
+                "unbeaten": 3,
+                "wins": 0,
+                "clean_sheets": 0,
+                "scoring": 3,
+                "winless": 1
+              },
+              "flags": [
+                "Unbeaten in last 5 (league)"
+              ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 7,
+                "pct": 70,
+                "label": "7/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "yellow_l5_avg": 1.6,
+              "yellow_venue_l5_avg": 0.8,
+              "red_l5_avg": 0.0,
+              "red_venue_l5_avg": 0.0,
+              "red_l10_total": 0,
+              "note": "",
+              "overall5_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "H",
+                  "opponent": "Chelsea",
+                  "gf": 3,
+                  "ga": 3,
+                  "ft": "3-3",
+                  "result": "D",
+                  "league": "Premier League",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": 14,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-05",
+                  "venue": "A",
+                  "opponent": "Brentford",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "Premier League",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": 15,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-02",
+                  "venue": "H",
+                  "opponent": "Leeds United",
+                  "gf": 2,
+                  "ga": 0,
+                  "ft": "2-0",
+                  "result": "W",
+                  "league": "Premier League",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": 9,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-29",
+                  "venue": "A",
+                  "opponent": "Arsenal",
+                  "gf": 2,
+                  "ga": 2,
+                  "ft": "2-2",
+                  "result": "D",
+                  "league": "Premier League",
+                  "red_cards": 0,
+                  "yellow_cards": 4,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "top",
+                  "opp_label": "vs stronger side"
+                },
+                {
+                  "date": "2026-11-21",
+                  "venue": "H",
+                  "opponent": "Fulham",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "Premier League",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ]
+            },
+            "away": {
+              "name": "Bradford City",
+              "side": "away",
+              "record": "0-0-0",
+              "wins": 0,
+              "draws": 0,
+              "losses": 0,
+              "win_pct": 33.0,
+              "overall_form_last3": "WDD",
+              "overall_form_last3_record": "1-2-0",
+              "venue_form_last5": "D",
+              "venue_form_record": "0-1-0",
+              "venue_form_label": "Last 5 away",
+              "l3_gf": 5,
+              "l3_ga": 4,
+              "l3_cs": 0,
+              "venue_l5_gf": 2,
+              "venue_l5_ga": 2,
+              "venue_l5_cs": 0,
+              "overall3_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "H",
+                  "opponent": "AFC Wimbledon",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "League One",
+                  "red_cards": 1,
+                  "yellow_cards": 2,
+                  "fouls": 13,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-01",
+                  "venue": "H",
+                  "opponent": "Milton Keynes Dons",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": 5,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-28",
+                  "venue": "A",
+                  "opponent": "Wycombe Wanderers",
+                  "gf": 2,
+                  "ga": 2,
+                  "ft": "2-2",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": null,
+                  "yellow_cards": null,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "venue_matches": [
+                {
+                  "date": "2026-11-28",
+                  "venue": "A",
+                  "opponent": "Wycombe Wanderers",
+                  "gf": 2,
+                  "ga": 2,
+                  "ft": "2-2",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": null,
+                  "yellow_cards": null,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "position": null,
+              "position_label": null,
+              "streaks": {
+                "unbeaten": 3,
+                "wins": 1,
+                "clean_sheets": 0,
+                "scoring": 3,
+                "winless": 0
+              },
+              "streaks_venue": {
+                "unbeaten": 1,
+                "wins": 0,
+                "clean_sheets": 0,
+                "scoring": 1,
+                "winless": 1
+              },
+              "flags": [
+                "High reds L5 (0.5/game)",
+                "Unbeaten in last 5 all comps (cups included)"
+              ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 3,
+                "pct": 100,
+                "label": "3/3"
+              },
+              "btts_last5": {
+                "n": 3,
+                "yes": 3,
+                "pct": 100,
+                "label": "3/3"
+              },
+              "btts_last10": {
+                "n": 3,
+                "yes": 3,
+                "pct": 100,
+                "label": "3/3"
+              },
+              "btts_venue_last5": {
+                "n": 1,
+                "yes": 1,
+                "pct": 100,
+                "label": "1/1"
+              },
+              "yellow_l5_avg": 1.0,
+              "yellow_venue_l5_avg": null,
+              "red_l5_avg": 0.5,
+              "red_venue_l5_avg": null,
+              "red_l10_total": 1,
+              "note": "",
+              "overall5_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "H",
+                  "opponent": "AFC Wimbledon",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "League One",
+                  "red_cards": 1,
+                  "yellow_cards": 2,
+                  "fouls": 13,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-01",
+                  "venue": "H",
+                  "opponent": "Milton Keynes Dons",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": 5,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-28",
+                  "venue": "A",
+                  "opponent": "Wycombe Wanderers",
+                  "gf": 2,
+                  "ga": 2,
+                  "ft": "2-2",
+                  "result": "D",
+                  "league": "League One",
+                  "red_cards": null,
+                  "yellow_cards": null,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ]
+            },
+            "h2h": {
+              "n": 0,
+              "record": "0-0-0",
+              "chars": "",
+              "label": "H2H (from Manchester City view)",
+              "matches": []
+            },
+            "is_derby": false,
+            "card_flags": [
+              "Tight matchup \u2014 cards often rise"
+            ]
+          },
+          "tippable": true,
+          "value_flags": [
+            {
+              "outcome": "draw",
+              "label": "Draw",
+              "model_pct": 39,
+              "implied_pct": 9,
+              "odds": 10.0,
+              "edge": 0.295,
+              "note": "Draw at 10.00 (~9% implied) but model ~39%. League draws land ~22\u201328% \u2014 this price may be long."
+            },
+            {
+              "outcome": "away",
+              "label": "Bradford City win",
+              "model_pct": 32,
+              "implied_pct": 6,
+              "odds": 15.0,
+              "edge": 0.254,
+              "note": "Bradford City win at 15.00 (~6% implied) vs model ~32%. If that edge holds, the price is bigger than the chance."
+            }
+          ],
+          "tips": [
+            {
+              "bot": "MatchMind",
+              "pick": "draw",
+              "pick_label": "Draw",
+              "conf": 61,
+              "odds": 10.0,
+              "probs": {
+                "home": 0.295,
+                "draw": 0.388,
+                "away": 0.316
+              },
+              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nManchester City last 5 overall: DWDLW (2-2-1 in that run).\n\nBradford City last 5 overall: WDD (1-2-0, unbeaten).\n\nLast-5 form is close (gap -0.10), so the draw at about 10.00 is preferred over forcing a side.\n\nConfidence in this selection: 61%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "kind": "1x2",
+              "stars": 1
+            },
+            {
+              "bot": "GoalsGuru",
+              "pick": "draw",
+              "pick_label": "Draw @ 10.00 (value)",
+              "market": "1X2 value",
+              "selection": "Draw",
+              "conf": 86,
+              "odds": 10.0,
+              "probs": {
+                "home": 0.295,
+                "draw": 0.388,
+                "away": 0.316
+              },
+              "value_flags": [
+                {
+                  "outcome": "draw",
+                  "label": "Draw",
+                  "model_pct": 39,
+                  "implied_pct": 9,
+                  "odds": 10.0,
+                  "edge": 0.295,
+                  "note": "Draw at 10.00 (~9% implied) but model ~39%. League draws land ~22\u201328% \u2014 this price may be long."
+                },
+                {
+                  "outcome": "away",
+                  "label": "Bradford City win",
+                  "model_pct": 32,
+                  "implied_pct": 6,
+                  "odds": 15.0,
+                  "edge": 0.254,
+                  "note": "Bradford City win at 15.00 (~6% implied) vs model ~32%. If that edge holds, the price is bigger than the chance."
+                }
+              ],
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 10.00 (~9% implied) but model ~39%. League draws land ~22\u201328% \u2014 this price may be long. Model 39% vs market ~9% \u2014 edge ~30%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
+              "kind": "value",
+              "edge": 0.295,
+              "model_pct": 39,
+              "implied_pct": 9,
+              "stars": 1
+            }
+          ]
+        }
+      ],
+      "tipped_count": 1
+    },
+    {
+      "name": "Scottish Championship",
+      "code": "sco.2",
+      "region": "UK",
+      "category": "uk",
+      "priority": 10,
+      "matches": [
+        {
+          "id": "401878520",
+          "name": "Dunfermline Athletic vs Greenock Morton",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-15T19:45Z",
+          "status": "pre",
+          "venue": "KDM Group East End Park",
+          "home": {
+            "name": "Dunfermline Athletic",
+            "short": "DFA",
+            "id": "265",
+            "record": "8-8-1",
+            "form": "DDWWW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Greenock Morton",
+            "short": "MORT",
+            "id": "411",
+            "record": "5-1-10",
+            "form": "WLWLW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.29,
+            "draw": 5.25,
+            "away": 9.0,
+            "_est": false,
+            "_missing": false
+          },
+          "consensus": {
+            "pick": "home",
+            "pick_label": "Dunfermline Athletic win",
+            "bot_count": 1,
+            "avg_conf": 63.0,
+            "strength": "solid",
+            "odds_est": false,
+            "bots": [
+              "MatchMind"
+            ],
+            "odds": 1.29,
+            "tippable": true
+          },
+          "bet_builder": {
+            "legs": [
+              {
+                "market": "Match result",
+                "selection": "Dunfermline Athletic to win",
+                "note": "Consensus 1X2"
+              },
+              {
+                "market": "Total goals",
+                "selection": "Over 2.5",
+                "note": "Form proxy"
+              },
+              {
+                "market": "Total corners",
+                "selection": "Over 9.5",
+                "note": "Proxy only \u2014 free feed has no corner averages yet"
+              },
+              {
+                "market": "Total cards",
+                "selection": "Under 4.5",
+                "note": "Lower card profile"
+              },
+              {
+                "market": "Scoreline",
+                "selection": "2-1",
+                "note": "Model scoreline"
+              }
+            ],
+            "scoreline": "2-1",
+            "safer": "Dunfermline Athletic win or draw (1X)",
+            "note": "Scoreline & totals aligned with GoalsGuru Over 2.5 when available. Corners/cards are proxies. Not betting advice."
+          },
+          "stats": {
+            "home": {
+              "name": "Dunfermline Athletic",
+              "side": "home",
+              "record": "8-8-1",
+              "wins": 8,
+              "draws": 8,
+              "losses": 1,
+              "win_pct": 47.1,
+              "overall_form_last3": "WDW",
+              "overall_form_last3_record": "2-1-0",
+              "venue_form_last5": "WWWDD",
+              "venue_form_record": "3-2-0",
+              "venue_form_label": "Last 5 at home",
+              "l3_gf": 8,
+              "l3_ga": 1,
+              "l3_cs": 2,
+              "venue_l5_gf": 13,
+              "venue_l5_ga": 2,
+              "venue_l5_cs": 3,
+              "overall3_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "H",
+                  "opponent": "Stenhousemuir",
+                  "gf": 6,
+                  "ga": 0,
+                  "ft": "6-0",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": 8,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-05",
+                  "venue": "A",
+                  "opponent": "Partick Thistle",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": 16,
+                  "penalties": null,
+                  "opp_strength": "",
+                  "opp_label": ""
+                },
+                {
+                  "date": "2026-12-01",
+                  "venue": "H",
+                  "opponent": "Arbroath",
+                  "gf": 1,
+                  "ga": 0,
+                  "ft": "1-0",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": 12,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "venue_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "H",
+                  "opponent": "Stenhousemuir",
+                  "gf": 6,
+                  "ga": 0,
+                  "ft": "6-0",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": 8,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-01",
+                  "venue": "H",
+                  "opponent": "Arbroath",
+                  "gf": 1,
+                  "ga": 0,
+                  "ft": "1-0",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": 12,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-31",
+                  "venue": "H",
+                  "opponent": "Inverness C",
+                  "gf": 5,
+                  "ga": 1,
+                  "ft": "5-1",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-20",
+                  "venue": "H",
+                  "opponent": "Partick",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-17",
+                  "venue": "H",
+                  "opponent": "Livingston",
+                  "gf": 0,
+                  "ga": 0,
+                  "ft": "0-0",
+                  "result": "D",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "position": 5,
+              "position_label": "5/10",
+              "streaks": {
+                "unbeaten": 14,
+                "wins": 1,
+                "clean_sheets": 1,
+                "scoring": 3,
+                "winless": 0
+              },
+              "streaks_venue": {
+                "unbeaten": 9,
+                "wins": 3,
+                "clean_sheets": 2,
+                "scoring": 4,
+                "winless": 0
+              },
+              "flags": [
+                "Unbeaten in last 14 (league)",
+                "Unbeaten in last 9 at home",
+                "Unbeaten in last 7 away"
+              ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 4,
+                "pct": 40,
+                "label": "4/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
+              "yellow_l5_avg": 1.0,
+              "yellow_venue_l5_avg": 1.0,
+              "red_l5_avg": 0.0,
+              "red_venue_l5_avg": 0.0,
+              "red_l10_total": 0,
+              "note": "",
+              "overall5_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "H",
+                  "opponent": "Stenhousemuir",
+                  "gf": 6,
+                  "ga": 0,
+                  "ft": "6-0",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": 8,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-05",
+                  "venue": "A",
+                  "opponent": "Partick Thistle",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": 16,
+                  "penalties": null,
+                  "opp_strength": "",
+                  "opp_label": ""
+                },
+                {
+                  "date": "2026-12-01",
+                  "venue": "H",
+                  "opponent": "Arbroath",
+                  "gf": 1,
+                  "ga": 0,
+                  "ft": "1-0",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": 12,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-06",
+                  "venue": "A",
+                  "opponent": "Raith Rvs",
+                  "gf": 0,
+                  "ga": 0,
+                  "ft": "0-0",
+                  "result": "D",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-31",
+                  "venue": "H",
+                  "opponent": "Inverness C",
+                  "gf": 5,
+                  "ga": 1,
+                  "ft": "5-1",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "position_band": "mid"
+            },
+            "away": {
+              "name": "Greenock Morton",
+              "side": "away",
+              "record": "5-1-10",
+              "wins": 5,
+              "draws": 1,
+              "losses": 10,
+              "win_pct": 31.2,
+              "overall_form_last3": "WL",
+              "overall_form_last3_record": "1-0-1",
+              "venue_form_last5": "W",
+              "venue_form_record": "1-0-0",
+              "venue_form_label": "Last 5 away",
+              "l3_gf": 4,
+              "l3_ga": 4,
+              "l3_cs": 0,
+              "venue_l5_gf": 3,
+              "venue_l5_ga": 2,
+              "venue_l5_cs": 0,
+              "overall3_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "A",
+                  "opponent": "Raith Rovers",
+                  "gf": 3,
+                  "ga": 2,
+                  "ft": "3-2",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": 9,
+                  "penalties": null,
+                  "opp_strength": "",
+                  "opp_label": ""
+                },
+                {
+                  "date": "2026-12-05",
+                  "venue": "H",
+                  "opponent": "Inverness Caledonian Thistle",
+                  "gf": 1,
+                  "ga": 2,
+                  "ft": "1-2",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": 12,
+                  "penalties": null,
+                  "opp_strength": "",
+                  "opp_label": ""
+                }
+              ],
+              "venue_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "A",
+                  "opponent": "Raith Rovers",
+                  "gf": 3,
+                  "ga": 2,
+                  "ft": "3-2",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": 9,
+                  "penalties": null,
+                  "opp_strength": "",
+                  "opp_label": ""
+                }
+              ],
+              "position": null,
+              "position_label": null,
+              "streaks": {
+                "unbeaten": 1,
+                "wins": 1,
+                "clean_sheets": 0,
+                "scoring": 2,
+                "winless": 0
+              },
+              "streaks_venue": {
+                "unbeaten": 1,
+                "wins": 1,
+                "clean_sheets": 0,
+                "scoring": 1,
+                "winless": 0
+              },
+              "flags": [],
+              "btts_last3": {
+                "n": 2,
+                "yes": 2,
+                "pct": 100,
+                "label": "2/2"
+              },
+              "btts_last5": {
+                "n": 2,
+                "yes": 2,
+                "pct": 100,
+                "label": "2/2"
+              },
+              "btts_last10": {
+                "n": 2,
+                "yes": 2,
+                "pct": 100,
+                "label": "2/2"
+              },
+              "btts_venue_last5": {
+                "n": 1,
+                "yes": 1,
+                "pct": 100,
+                "label": "1/1"
+              },
+              "yellow_l5_avg": 1.5,
+              "yellow_venue_l5_avg": 0.0,
+              "red_l5_avg": 0.0,
+              "red_venue_l5_avg": 0.0,
+              "red_l10_total": 0,
+              "note": "",
+              "overall5_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "A",
+                  "opponent": "Raith Rovers",
+                  "gf": 3,
+                  "ga": 2,
+                  "ft": "3-2",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": 9,
+                  "penalties": null,
+                  "opp_strength": "",
+                  "opp_label": ""
+                },
+                {
+                  "date": "2026-12-05",
+                  "venue": "H",
+                  "opponent": "Inverness Caledonian Thistle",
+                  "gf": 1,
+                  "ga": 2,
+                  "ft": "1-2",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": 12,
+                  "penalties": null,
+                  "opp_strength": "",
+                  "opp_label": ""
+                }
+              ]
+            },
+            "h2h": {
+              "n": 0,
+              "record": "0-0-0",
+              "chars": "",
+              "label": "H2H (from Dunfermline Athletic view)",
+              "matches": []
+            },
+            "is_derby": false,
+            "card_flags": []
+          },
+          "tippable": true,
+          "value_flags": [
+            {
+              "outcome": "away",
+              "label": "Greenock Morton win",
+              "model_pct": 28,
+              "implied_pct": 10,
+              "odds": 9.0,
+              "edge": 0.173,
+              "note": "Greenock Morton win at 9.00 (~10% implied) vs model ~28%. If that edge holds, the price is bigger than the chance."
+            },
+            {
+              "outcome": "draw",
+              "label": "Draw",
+              "model_pct": 28,
+              "implied_pct": 18,
+              "odds": 5.25,
+              "edge": 0.101,
+              "note": "Draw at 5.25 (~18% implied) but model ~28%. League draws land ~22\u201328% \u2014 this price may be long."
+            }
+          ],
+          "tips": [
+            {
+              "bot": "MatchMind",
+              "pick": "home",
+              "pick_label": "Dunfermline Athletic win",
+              "conf": 63,
+              "odds": 1.29,
+              "probs": {
+                "home": 0.446,
+                "draw": 0.278,
+                "away": 0.276
+              },
+              "reason": "TIP: Dunfermline Athletic win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nDunfermline Athletic last 5 overall: WWWDD (3-2-0 in that run, unbeaten).\n\nGreenock Morton last 5 overall: WL (1-0-1).\n\nDunfermline Athletic season record is 8-8-1 (wins-draws-losses overall), 47% wins, 1.88 pts/game.\n\nGreenock Morton season record is 5-1-10 (W-D-L overall), 31% wins, 1.00 pts/game.\n\nRecent form edges toward Dunfermline Athletic in Scottish Championship (price about 1.29).\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "kind": "1x2",
+              "stars": 1
+            },
+            {
+              "bot": "GoalsGuru",
+              "pick": "away",
+              "pick_label": "Greenock Morton win @ 9.00 (value)",
+              "market": "1X2 value",
+              "selection": "Greenock Morton win",
+              "conf": 86,
+              "odds": 9.0,
+              "probs": {
+                "home": 0.446,
+                "draw": 0.278,
+                "away": 0.276
+              },
+              "value_flags": [
+                {
+                  "outcome": "away",
+                  "label": "Greenock Morton win",
+                  "model_pct": 28,
+                  "implied_pct": 10,
+                  "odds": 9.0,
+                  "edge": 0.173,
+                  "note": "Greenock Morton win at 9.00 (~10% implied) vs model ~28%. If that edge holds, the price is bigger than the chance."
+                },
+                {
+                  "outcome": "draw",
+                  "label": "Draw",
+                  "model_pct": 28,
+                  "implied_pct": 18,
+                  "odds": 5.25,
+                  "edge": 0.101,
+                  "note": "Draw at 5.25 (~18% implied) but model ~28%. League draws land ~22\u201328% \u2014 this price may be long."
+                }
+              ],
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Greenock Morton win at 9.00 (~10% implied) vs model ~28%. If that edge holds, the price is bigger than the chance. Model 28% vs market ~10% \u2014 edge ~17%. Only tips when the odds look longer than the real chance (long draws / underdogs). Greenock Morton are priced as outsiders; model still gives them a realistic shot.",
+              "kind": "value",
+              "edge": 0.173,
+              "model_pct": 28,
+              "implied_pct": 10,
+              "stars": 0
+            }
+          ]
+        }
+      ],
+      "tipped_count": 1
+    }
+  ],
+  "hot_picks": [
+    {
+      "league": "League One",
+      "category": "uk",
+      "match": "Barnsley vs Milton Keynes Dons",
+      "kickoff": "19:45",
+      "pick": "away",
+      "pick_label": "Milton Keynes Dons win",
+      "bot_count": 1,
+      "avg_conf": 63.0,
+      "odds": 2.25,
+      "strength": "solid",
+      "scoreline": "0-2"
+    }
+  ],
+  "singles": [
+    {
+      "league": "League One",
+      "category": "uk",
+      "match": "Barnsley vs Milton Keynes Dons",
+      "kickoff": "19:45",
+      "pick": "away",
+      "pick_label": "Milton Keynes Dons win",
+      "bot_count": 1,
+      "avg_conf": 63.0,
+      "odds": 2.25,
+      "strength": "solid",
+      "scoreline": "0-2",
+      "stake_label": "\u00a31 win",
+      "kind": "single"
+    }
+  ],
+  "doubles": [
+    {
+      "kind": "double",
+      "legs": [
+        {
+          "match": "Barnsley vs Milton Keynes Dons",
+          "league": "League One",
+          "kickoff": "19:45",
+          "pick_label": "Milton Keynes Dons win",
+          "odds": 2.25,
+          "avg_conf": 63.0,
+          "bot_count": 1
+        },
+        {
+          "match": "Doncaster Rovers vs Oxford United",
+          "league": "League One",
+          "kickoff": "19:45",
+          "pick_label": "Oxford United win",
+          "odds": 2.25,
+          "avg_conf": 63.0,
+          "bot_count": 1
+        }
+      ],
+      "combined_odds": 5.06,
+      "avg_conf": 63.0,
+      "bot_agree": 1
+    }
+  ],
+  "trebles": [
+    {
+      "kind": "treble",
+      "legs": [
+        {
+          "match": "Barnsley vs Milton Keynes Dons",
+          "league": "League One",
+          "kickoff": "19:45",
+          "pick_label": "Milton Keynes Dons win",
+          "odds": 2.25,
+          "avg_conf": 63.0,
+          "bot_count": 1
+        },
+        {
+          "match": "Barrow vs Forest Green Rovers",
+          "league": "National League",
+          "kickoff": "19:45",
+          "pick_label": "Barrow win",
+          "odds": 2.05,
+          "avg_conf": 63.0,
+          "bot_count": 1
+        },
+        {
+          "match": "Dunfermline Athletic vs Greenock Morton",
+          "league": "Scottish Championship",
+          "kickoff": "19:45",
+          "pick_label": "Dunfermline Athletic win",
+          "odds": 1.29,
+          "avg_conf": 63.0,
+          "bot_count": 1
+        }
+      ],
+      "combined_odds": 5.95,
+      "avg_conf": 63.0,
+      "bot_agree": 1,
+      "note": "Does not use both legs from today's double"
+    }
+  ],
+  "multi": {
+    "single": {
+      "league": "League One",
+      "category": "uk",
+      "match": "Barnsley vs Milton Keynes Dons",
+      "kickoff": "19:45",
+      "pick": "away",
+      "pick_label": "Milton Keynes Dons win",
+      "bot_count": 1,
+      "avg_conf": 63.0,
+      "odds": 2.25,
+      "strength": "solid",
+      "scoreline": "0-2",
+      "stake_label": "\u00a31 win",
+      "kind": "single"
+    },
+    "double": {
+      "kind": "double",
+      "legs": [
+        {
+          "match": "Barnsley vs Milton Keynes Dons",
+          "league": "League One",
+          "kickoff": "19:45",
+          "pick_label": "Milton Keynes Dons win",
+          "odds": 2.25,
+          "avg_conf": 63.0,
+          "bot_count": 1
+        },
+        {
+          "match": "Doncaster Rovers vs Oxford United",
+          "league": "League One",
+          "kickoff": "19:45",
+          "pick_label": "Oxford United win",
+          "odds": 2.25,
+          "avg_conf": 63.0,
+          "bot_count": 1
+        }
+      ],
+      "combined_odds": 5.06,
+      "avg_conf": 63.0,
+      "bot_agree": 1
+    },
+    "treble": {
+      "kind": "treble",
+      "legs": [
+        {
+          "match": "Barnsley vs Milton Keynes Dons",
+          "league": "League One",
+          "kickoff": "19:45",
+          "pick_label": "Milton Keynes Dons win",
+          "odds": 2.25,
+          "avg_conf": 63.0,
+          "bot_count": 1
+        },
+        {
+          "match": "Barrow vs Forest Green Rovers",
+          "league": "National League",
+          "kickoff": "19:45",
+          "pick_label": "Barrow win",
+          "odds": 2.05,
+          "avg_conf": 63.0,
+          "bot_count": 1
+        },
+        {
+          "match": "Dunfermline Athletic vs Greenock Morton",
+          "league": "Scottish Championship",
+          "kickoff": "19:45",
+          "pick_label": "Dunfermline Athletic win",
+          "odds": 1.29,
+          "avg_conf": 63.0,
+          "bot_count": 1
+        }
+      ],
+      "combined_odds": 5.95,
+      "avg_conf": 63.0,
+      "bot_agree": 1,
+      "note": "Does not use both legs from today's double"
+    }
+  },
+  "meta": {
+    "bots": [
+      "MatchMind",
+      "GoalsGuru"
+    ],
+    "freeze_policy": "first_write_wins",
+    "note": "MatchMind (all-factor 1X2) + GoalsGuru value 1X2 (long draws / underdogs). Not betting advice."
+  }
+}
