@@ -1,47 +1,107 @@
 {
-  "updated_at": "2026-12-14T10:26:07.713888+00:00",
-  "last_settled": "2026-12-13",
+  "updated_at": "2026-12-15T15:34:49.863175+00:00",
+  "last_settled": "2026-12-14",
   "reset_from": "2026-12-09",
   "stake_unit": 1.0,
   "bots": {
     "MatchMind": {
-      "tips": 161,
-      "wins": 80,
-      "stake": 161.0,
-      "returns": 190.07999999999998,
-      "odds_sum": 465.56000000000006,
-      "win_pct": 49.7,
-      "roi": 18.1,
-      "avg_odds": 2.89,
-      "pnl": 29.08
+      "tips": 166,
+      "wins": 81,
+      "stake": 166.0,
+      "returns": 191.45999999999998,
+      "odds_sum": 478.26000000000005,
+      "win_pct": 48.8,
+      "roi": 15.3,
+      "avg_odds": 2.88,
+      "pnl": 25.46
     },
     "GoalsGuru": {
-      "tips": 114,
-      "wins": 22,
-      "stake": 114.0,
-      "returns": 90.6,
-      "odds_sum": 624.1999999999999,
-      "win_pct": 19.3,
-      "roi": -20.5,
-      "avg_odds": 5.48,
-      "pnl": -23.4
+      "tips": 118,
+      "wins": 23,
+      "stake": 118.0,
+      "returns": 98.1,
+      "odds_sum": 645.9999999999999,
+      "win_pct": 19.5,
+      "roi": -16.9,
+      "avg_odds": 5.47,
+      "pnl": -19.9
     }
   },
   "hot_pick": {
-    "tips": 2,
+    "tips": 3,
     "wins": 2,
-    "stake": 2.0,
+    "stake": 3.0,
     "returns": 3.23,
     "odds_sum": 0.0,
-    "win_pct": 100.0,
-    "roi": 61.5,
+    "win_pct": 66.7,
+    "roi": 7.7,
     "avg_odds": 0.0,
-    "pnl": 1.23
+    "pnl": 0.23
   },
   "best_roi": "MatchMind",
   "best_strike": "MatchMind",
   "history": {
     "MatchMind": [
+      {
+        "date": "2026-12-14",
+        "match": "Benfica vs Braga",
+        "league": "Primeira Liga",
+        "pick": "Benfica win",
+        "odds": 1.38,
+        "conf": 66,
+        "outcome": "home",
+        "ft": "3-2",
+        "won": true,
+        "pnl": 0.38
+      },
+      {
+        "date": "2026-12-14",
+        "match": "Juventus vs Monza",
+        "league": "Serie A",
+        "pick": "Juventus win",
+        "odds": 1.37,
+        "conf": 66,
+        "outcome": "away",
+        "ft": "1-2",
+        "won": false,
+        "pnl": -1.0
+      },
+      {
+        "date": "2026-12-14",
+        "match": "Atalanta vs Genoa",
+        "league": "Serie A",
+        "pick": "Draw",
+        "odds": 3.75,
+        "conf": 63,
+        "outcome": "home",
+        "ft": "3-0",
+        "won": false,
+        "pnl": -1.0
+      },
+      {
+        "date": "2026-12-14",
+        "match": "Espanyol vs Celta Vigo",
+        "league": "La Liga",
+        "pick": "Espanyol win",
+        "odds": 2.65,
+        "conf": 63,
+        "outcome": "draw",
+        "ft": "1-1",
+        "won": false,
+        "pnl": -1.0
+      },
+      {
+        "date": "2026-12-14",
+        "match": "Hull City vs Tottenham Hotspur",
+        "league": "Premier League",
+        "pick": "Draw",
+        "odds": 3.55,
+        "conf": 63,
+        "outcome": "home",
+        "ft": "2-0",
+        "won": false,
+        "pnl": -1.0
+      },
       {
         "date": "2026-12-13",
         "match": "FC Porto vs Estrela",
@@ -461,69 +521,57 @@
         "ft": "0-2",
         "won": false,
         "pnl": -1.0
-      },
+      }
+    ],
+    "GoalsGuru": [
       {
-        "date": "2026-12-12",
-        "match": "Heerenveen vs Go Ahead Eagles",
-        "league": "Eredivisie",
-        "pick": "Heerenveen win",
-        "odds": 1.61,
-        "conf": 67,
+        "date": "2026-12-14",
+        "match": "Benfica vs Braga",
+        "league": "Primeira Liga",
+        "pick": "Braga win @ 7.00 (value)",
+        "odds": 7.0,
+        "conf": 84,
         "outcome": "home",
-        "ft": "3-0",
-        "won": true,
-        "pnl": 0.61
-      },
-      {
-        "date": "2026-12-12",
-        "match": "FC Utrecht vs Fortuna Sittard",
-        "league": "Eredivisie",
-        "pick": "Draw",
-        "odds": 4.1,
-        "conf": 64,
-        "outcome": "home",
-        "ft": "1-0",
+        "ft": "3-2",
         "won": false,
         "pnl": -1.0
       },
       {
-        "date": "2026-12-12",
-        "match": "Nice vs Lens",
-        "league": "Ligue 1",
-        "pick": "Draw",
-        "odds": 3.55,
-        "conf": 60,
+        "date": "2026-12-14",
+        "match": "Juventus vs Monza",
+        "league": "Serie A",
+        "pick": "Monza win @ 7.50 (value)",
+        "odds": 7.5,
+        "conf": 84,
         "outcome": "away",
         "ft": "1-2",
+        "won": true,
+        "pnl": 6.5
+      },
+      {
+        "date": "2026-12-14",
+        "match": "Atalanta vs Genoa",
+        "league": "Serie A",
+        "pick": "Draw @ 3.75 (value)",
+        "odds": 3.75,
+        "conf": 85,
+        "outcome": "home",
+        "ft": "3-0",
         "won": false,
         "pnl": -1.0
       },
       {
-        "date": "2026-12-12",
-        "match": "Le Havre AC vs Le Mans",
-        "league": "Ligue 1",
-        "pick": "Le Mans win",
-        "odds": 2.6,
-        "conf": 61,
+        "date": "2026-12-14",
+        "match": "Hull City vs Tottenham Hotspur",
+        "league": "Premier League",
+        "pick": "Draw @ 3.55 (value)",
+        "odds": 3.55,
+        "conf": 79,
         "outcome": "home",
         "ft": "2-0",
         "won": false,
         "pnl": -1.0
       },
-      {
-        "date": "2026-12-12",
-        "match": "Brest vs Troyes",
-        "league": "Ligue 1",
-        "pick": "Brest win",
-        "odds": 1.87,
-        "conf": 65,
-        "outcome": "away",
-        "ft": "0-1",
-        "won": false,
-        "pnl": -1.0
-      }
-    ],
-    "GoalsGuru": [
       {
         "date": "2026-12-13",
         "match": "FC Porto vs Estrela",
@@ -955,54 +1003,6 @@
         "ft": "2-3",
         "won": true,
         "pnl": 5.0
-      },
-      {
-        "date": "2026-12-12",
-        "match": "Inverness Caledonian Thistle vs Queen's Park",
-        "league": "Scottish Championship",
-        "pick": "Queen's Park win @ 10.50 (value)",
-        "odds": 10.5,
-        "conf": 86,
-        "outcome": "home",
-        "ft": "3-0",
-        "won": false,
-        "pnl": -1.0
-      },
-      {
-        "date": "2026-12-12",
-        "match": "Dunfermline Athletic vs Stenhousemuir",
-        "league": "Scottish Championship",
-        "pick": "Stenhousemuir win @ 9.00 (value)",
-        "odds": 9.0,
-        "conf": 86,
-        "outcome": "home",
-        "ft": "6-0",
-        "won": false,
-        "pnl": -1.0
-      },
-      {
-        "date": "2026-12-12",
-        "match": "Ayr United vs Livingston",
-        "league": "Scottish Championship",
-        "pick": "Ayr United win @ 4.20 (value)",
-        "odds": 4.2,
-        "conf": 64,
-        "outcome": "home",
-        "ft": "2-0",
-        "won": true,
-        "pnl": 3.2
-      },
-      {
-        "date": "2026-12-12",
-        "match": "Kilmarnock vs Dundee",
-        "league": "Scottish Premiership",
-        "pick": "Draw @ 3.80 (value)",
-        "odds": 3.8,
-        "conf": 86,
-        "outcome": "home",
-        "ft": "3-1",
-        "won": false,
-        "pnl": -1.0
       }
     ],
     "HotPick": [
@@ -1029,6 +1029,18 @@
         "ft": "0-6",
         "won": true,
         "pnl": 0.13
+      },
+      {
+        "date": "2026-12-14",
+        "match": "Juventus vs Monza",
+        "league": "Serie A",
+        "pick": "Juventus win",
+        "odds": 1.37,
+        "conf": 66.0,
+        "outcome": "away",
+        "ft": "1-2",
+        "won": false,
+        "pnl": -1.0
       }
     ]
   },
