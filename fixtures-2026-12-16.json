@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-15T03:24:18.318826+00:00",
+  "source": "espn_scoreboard",
+  "leagues": [
+    {
+      "name": "EFL Cup",
+      "code": "eng.league_cup",
+      "region": "UK",
+      "priority": 7,
+      "matches": [
+        {
+          "id": "401932163",
+          "league": "EFL Cup",
+          "league_code": "eng.league_cup",
+          "region": "UK",
+          "priority": 7,
+          "kickoff": "19:30",
+          "kickoff_iso": "2026-12-16T19:30Z",
+          "status": "pre",
+          "venue": "Selhurst Park",
+          "home": {
+            "name": "Crystal Palace",
+            "short": "CRY",
+            "id": "384",
+            "record": "",
+            "form": "WDDLL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Sunderland",
+            "short": "SUN",
+            "id": "366",
+            "record": "",
+            "form": "DLWLL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 2.0,
+            "draw": 3.35,
+            "away": 3.5,
+            "raw": "CRY +100",
+            "source": "espn-summary"
+          },
+          "name": "Crystal Palace vs Sunderland"
+        },
+        {
+          "id": "401932187",
+          "league": "EFL Cup",
+          "league_code": "eng.league_cup",
+          "region": "UK",
+          "priority": 7,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-16T20:00Z",
+          "status": "pre",
+          "venue": "Anfield",
+          "home": {
+            "name": "Liverpool",
+            "short": "LIV",
+            "id": "364",
+            "record": "",
+            "form": "DLLWD",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "AFC Bournemouth",
+            "short": "BOU",
+            "id": "349",
+            "record": "",
+            "form": "DLLDW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.83,
+            "draw": 3.8,
+            "away": 3.7,
+            "raw": "LIV -120",
+            "source": "espn-summary"
+          },
+          "name": "Liverpool vs AFC Bournemouth"
+        }
+      ]
+    },
+    {
+      "name": "Super League Greece",
+      "code": "gre.1",
+      "region": "Europe",
+      "priority": 33,
+      "matches": [
+        {
+          "id": "401896749",
+          "league": "Super League Greece",
+          "league_code": "gre.1",
+          "region": "Europe",
+          "priority": 33,
+          "kickoff": "17:00",
+          "kickoff_iso": "2026-12-16T17:00Z",
+          "status": "pre",
+          "venue": "Peristeri Stadium",
+          "home": {
+            "name": "Atromitos",
+            "short": "ATRO",
+            "id": "6790",
+            "record": "1-4-8",
+            "form": "LLLDD",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "AEK Athens",
+            "short": "AEK",
+            "id": "887",
+            "record": "9-2-1",
+            "form": "WDWLW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 5.75,
+            "draw": 4.3,
+            "away": 1.5,
+            "raw": "AEK -200",
+            "source": "espn-summary"
+          },
+          "name": "Atromitos vs AEK Athens"
+        }
+      ]
+    }
+  ],
+  "match_count": 3
+}
