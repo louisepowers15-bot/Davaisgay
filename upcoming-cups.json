@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T03:25:14.986233+00:00",
-  "from": "2026-12-15",
-  "to": "2027-01-04",
+  "generated_at": "2026-12-16T02:54:09.635984+00:00",
+  "from": "2026-12-16",
+  "to": "2027-01-05",
   "competitions": {
     "FA Cup": {
       "code": "eng.fa",
@@ -17,25 +17,6 @@
       "region": "UK",
       "group": "UK",
       "matches": [
-        {
-          "id": "401932185",
-          "date": "2026-12-15",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-15T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Manchester City"
-          },
-          "away": {
-            "name": "Bradford City"
-          },
-          "name": "Manchester City vs Bradford City",
-          "venue": "Etihad Stadium",
-          "league": "EFL Cup",
-          "league_code": "eng.league_cup",
-          "region": "UK",
-          "group": "UK"
-        },
         {
           "id": "401932163",
           "date": "2026-12-16",
@@ -94,7 +75,7 @@
           "group": "UK"
         }
       ],
-      "count": 4
+      "count": 3
     },
     "EFL Trophy": {
       "code": "eng.trophy",
@@ -177,9 +158,28 @@
           "league_code": "eng.trophy",
           "region": "UK",
           "group": "UK"
+        },
+        {
+          "id": "401936576",
+          "date": "2027-01-05",
+          "kickoff": "19:45",
+          "kickoff_iso": "2027-01-05T19:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Fleetwood Town"
+          },
+          "away": {
+            "name": "Sheffield Wednesday"
+          },
+          "name": "Fleetwood Town vs Sheffield Wednesday",
+          "venue": "Highbury Stadium",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "group": "UK"
         }
       ],
-      "count": 4
+      "count": 5
     },
     "Scottish League Cup": {
       "code": "sco.cis",
@@ -195,101 +195,6 @@
       "region": "Europe",
       "group": "Europe",
       "matches": [
-        {
-          "id": "401938086",
-          "date": "2026-12-15",
-          "kickoff": "18:00",
-          "kickoff_iso": "2026-12-15T18:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "CE Europa"
-          },
-          "away": {
-            "name": "M\u00e1laga"
-          },
-          "name": "CE Europa vs M\u00e1laga",
-          "venue": "Camp Municipal de Futbol Nou Sardenya",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938071",
-          "date": "2026-12-15",
-          "kickoff": "18:00",
-          "kickoff_iso": "2026-12-15T18:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Zamora CF"
-          },
-          "away": {
-            "name": "Real Betis"
-          },
-          "name": "Zamora CF vs Real Betis",
-          "venue": "Estadio Ruta de la Plata",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938087",
-          "date": "2026-12-15",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-15T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Antequera CF"
-          },
-          "away": {
-            "name": "Villarreal"
-          },
-          "name": "Antequera CF vs Villarreal",
-          "venue": "Estadio El Maul\u00ed",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938072",
-          "date": "2026-12-15",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-15T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "FC Cartagena"
-          },
-          "away": {
-            "name": "Sevilla"
-          },
-          "name": "FC Cartagena vs Sevilla",
-          "venue": "Estadio Cartagonova",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938080",
-          "date": "2026-12-15",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-15T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Real Zaragoza"
-          },
-          "away": {
-            "name": "Barcelona"
-          },
-          "name": "Real Zaragoza vs Barcelona",
-          "venue": "Ibercaja Estadio",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
         {
           "id": "401938088",
           "date": "2026-12-16",
@@ -500,7 +405,7 @@
           "group": "Europe"
         }
       ],
-      "count": 16
+      "count": 11
     },
     "Coppa Italia": {
       "code": "ita.coppa_italia",
@@ -508,25 +413,6 @@
       "region": "Europe",
       "group": "Europe",
       "matches": [
-        {
-          "id": "401912258",
-          "date": "2026-12-15",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-15T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Bologna"
-          },
-          "away": {
-            "name": "Palermo"
-          },
-          "name": "Bologna vs Palermo",
-          "venue": "Renato Dall'Ara",
-          "league": "Coppa Italia",
-          "league_code": "ita.coppa_italia",
-          "region": "Europe",
-          "group": "Europe"
-        },
         {
           "id": "401912251",
           "date": "2026-12-16",
@@ -547,7 +433,7 @@
           "group": "Europe"
         }
       ],
-      "count": 2
+      "count": 1
     },
     "DFB-Pokal": {
       "code": "ger.dfb_pokal",
@@ -596,6 +482,25 @@
           },
           "name": "Nimes vs AS Cannes",
           "venue": "Stade des Antonins",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937597",
+          "date": "2026-12-18",
+          "kickoff": "17:00",
+          "kickoff_iso": "2026-12-18T17:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Stade de Reims"
+          },
+          "away": {
+            "name": "Rouen"
+          },
+          "name": "Stade de Reims vs Rouen",
+          "venue": "Stade Auguste Delaune",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
@@ -716,25 +621,6 @@
           "group": "Europe"
         },
         {
-          "id": "401937594",
-          "date": "2026-12-19",
-          "kickoff": "12:00",
-          "kickoff_iso": "2026-12-19T12:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "ES Thaon"
-          },
-          "away": {
-            "name": "US Quevilly"
-          },
-          "name": "ES Thaon vs US Quevilly",
-          "venue": "Stade Robert Sayer",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
           "id": "401937598",
           "date": "2026-12-19",
           "kickoff": "12:00",
@@ -748,6 +634,25 @@
           },
           "name": "Les Ulis vs St-Ouen L'Aumone",
           "venue": "Stade Jean-Marc Salinier 1",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937594",
+          "date": "2026-12-19",
+          "kickoff": "14:30",
+          "kickoff_iso": "2026-12-19T14:30Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "ES Thaon"
+          },
+          "away": {
+            "name": "US Quevilly"
+          },
+          "name": "ES Thaon vs US Quevilly",
+          "venue": "Stade Robert Sayer",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
@@ -824,25 +729,6 @@
           },
           "name": "Saint-Pryv\u00e9 Saint Hilaire vs Orl\u00e9ans",
           "venue": "Stade du Grand Clos",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937597",
-          "date": "2026-12-19",
-          "kickoff": "14:30",
-          "kickoff_iso": "2026-12-19T14:30Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Stade de Reims"
-          },
-          "away": {
-            "name": "Rouen"
-          },
-          "name": "Stade de Reims vs Rouen",
-          "venue": "Stade Auguste Delaune",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
@@ -1558,25 +1444,6 @@
       "group": "UK",
       "matches": [
         {
-          "id": "401932185",
-          "date": "2026-12-15",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-15T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Manchester City"
-          },
-          "away": {
-            "name": "Bradford City"
-          },
-          "name": "Manchester City vs Bradford City",
-          "venue": "Etihad Stadium",
-          "league": "EFL Cup",
-          "league_code": "eng.league_cup",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
           "id": "401932163",
           "date": "2026-12-16",
           "kickoff": "19:30",
@@ -1634,7 +1501,7 @@
           "group": "UK"
         }
       ],
-      "count": 4
+      "count": 3
     },
     {
       "code": "eng.trophy",
@@ -1717,9 +1584,28 @@
           "league_code": "eng.trophy",
           "region": "UK",
           "group": "UK"
+        },
+        {
+          "id": "401936576",
+          "date": "2027-01-05",
+          "kickoff": "19:45",
+          "kickoff_iso": "2027-01-05T19:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Fleetwood Town"
+          },
+          "away": {
+            "name": "Sheffield Wednesday"
+          },
+          "name": "Fleetwood Town vs Sheffield Wednesday",
+          "venue": "Highbury Stadium",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "group": "UK"
         }
       ],
-      "count": 4
+      "count": 5
     },
     {
       "code": "sco.cis",
@@ -1735,101 +1621,6 @@
       "region": "Europe",
       "group": "Europe",
       "matches": [
-        {
-          "id": "401938086",
-          "date": "2026-12-15",
-          "kickoff": "18:00",
-          "kickoff_iso": "2026-12-15T18:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "CE Europa"
-          },
-          "away": {
-            "name": "M\u00e1laga"
-          },
-          "name": "CE Europa vs M\u00e1laga",
-          "venue": "Camp Municipal de Futbol Nou Sardenya",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938071",
-          "date": "2026-12-15",
-          "kickoff": "18:00",
-          "kickoff_iso": "2026-12-15T18:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Zamora CF"
-          },
-          "away": {
-            "name": "Real Betis"
-          },
-          "name": "Zamora CF vs Real Betis",
-          "venue": "Estadio Ruta de la Plata",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938087",
-          "date": "2026-12-15",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-15T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Antequera CF"
-          },
-          "away": {
-            "name": "Villarreal"
-          },
-          "name": "Antequera CF vs Villarreal",
-          "venue": "Estadio El Maul\u00ed",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938072",
-          "date": "2026-12-15",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-15T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "FC Cartagena"
-          },
-          "away": {
-            "name": "Sevilla"
-          },
-          "name": "FC Cartagena vs Sevilla",
-          "venue": "Estadio Cartagonova",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938080",
-          "date": "2026-12-15",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-15T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Real Zaragoza"
-          },
-          "away": {
-            "name": "Barcelona"
-          },
-          "name": "Real Zaragoza vs Barcelona",
-          "venue": "Ibercaja Estadio",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
         {
           "id": "401938088",
           "date": "2026-12-16",
@@ -2040,7 +1831,7 @@
           "group": "Europe"
         }
       ],
-      "count": 16
+      "count": 11
     },
     {
       "code": "ita.coppa_italia",
@@ -2048,25 +1839,6 @@
       "region": "Europe",
       "group": "Europe",
       "matches": [
-        {
-          "id": "401912258",
-          "date": "2026-12-15",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-15T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Bologna"
-          },
-          "away": {
-            "name": "Palermo"
-          },
-          "name": "Bologna vs Palermo",
-          "venue": "Renato Dall'Ara",
-          "league": "Coppa Italia",
-          "league_code": "ita.coppa_italia",
-          "region": "Europe",
-          "group": "Europe"
-        },
         {
           "id": "401912251",
           "date": "2026-12-16",
@@ -2087,7 +1859,7 @@
           "group": "Europe"
         }
       ],
-      "count": 2
+      "count": 1
     },
     {
       "code": "ger.dfb_pokal",
@@ -2136,6 +1908,25 @@
           },
           "name": "Nimes vs AS Cannes",
           "venue": "Stade des Antonins",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937597",
+          "date": "2026-12-18",
+          "kickoff": "17:00",
+          "kickoff_iso": "2026-12-18T17:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Stade de Reims"
+          },
+          "away": {
+            "name": "Rouen"
+          },
+          "name": "Stade de Reims vs Rouen",
+          "venue": "Stade Auguste Delaune",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
@@ -2256,25 +2047,6 @@
           "group": "Europe"
         },
         {
-          "id": "401937594",
-          "date": "2026-12-19",
-          "kickoff": "12:00",
-          "kickoff_iso": "2026-12-19T12:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "ES Thaon"
-          },
-          "away": {
-            "name": "US Quevilly"
-          },
-          "name": "ES Thaon vs US Quevilly",
-          "venue": "Stade Robert Sayer",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
           "id": "401937598",
           "date": "2026-12-19",
           "kickoff": "12:00",
@@ -2288,6 +2060,25 @@
           },
           "name": "Les Ulis vs St-Ouen L'Aumone",
           "venue": "Stade Jean-Marc Salinier 1",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401937594",
+          "date": "2026-12-19",
+          "kickoff": "14:30",
+          "kickoff_iso": "2026-12-19T14:30Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "ES Thaon"
+          },
+          "away": {
+            "name": "US Quevilly"
+          },
+          "name": "ES Thaon vs US Quevilly",
+          "venue": "Stade Robert Sayer",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
@@ -2364,25 +2155,6 @@
           },
           "name": "Saint-Pryv\u00e9 Saint Hilaire vs Orl\u00e9ans",
           "venue": "Stade du Grand Clos",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937597",
-          "date": "2026-12-19",
-          "kickoff": "14:30",
-          "kickoff_iso": "2026-12-19T14:30Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Stade de Reims"
-          },
-          "away": {
-            "name": "Rouen"
-          },
-          "name": "Stade de Reims vs Rouen",
-          "venue": "Stade Auguste Delaune",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
