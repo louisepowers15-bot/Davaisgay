@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T02:52:18.829160+00:00",
+  "generated_at": "2026-12-16T17:52:03.157042+00:00",
   "frozen": true,
   "leagues": [
     {
@@ -36,9 +36,9 @@
             "winner": false
           },
           "odds": {
-            "home": 2.0,
-            "draw": 3.35,
-            "away": 3.5,
+            "home": 2.1,
+            "draw": 3.45,
+            "away": 3.15,
             "_est": false,
             "_missing": false
           },
@@ -50,9 +50,10 @@
             "strength": "solid",
             "odds_est": false,
             "bots": [
-              "MatchMind"
+              "MatchMind",
+              "GoalsGuru"
             ],
-            "odds": 3.35,
+            "odds": 3.45,
             "tippable": true
           },
           "bet_builder": {
@@ -696,21 +697,62 @@
             ]
           },
           "tippable": true,
-          "value_flags": [],
+          "value_flags": [
+            {
+              "outcome": "draw",
+              "label": "Draw",
+              "model_pct": 44,
+              "implied_pct": 27,
+              "odds": 3.45,
+              "edge": 0.176,
+              "note": "Draw at 3.45 (~27% implied) but model ~44%. League draws land ~22\u201328% \u2014 this price may be long."
+            }
+          ],
           "tips": [
             {
               "bot": "MatchMind",
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 63,
-              "odds": 3.35,
+              "odds": 3.45,
               "probs": {
                 "home": 0.293,
                 "draw": 0.444,
                 "away": 0.263
               },
-              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nCrystal Palace last 5 overall: WLLLW (2-0-3 in that run).\n\nSunderland last 5 overall: WLDLL (1-1-3).\n\nLast-5 form is close (gap +0.02), so the draw at about 3.35 is preferred over forcing a side.\n\nH2H last 2 (mild factor only): LD from Crystal Palace's view \u2014 form still leads.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nCrystal Palace last 5 overall: WLLLW (2-0-3 in that run).\n\nSunderland last 5 overall: WLDLL (1-1-3).\n\nLast-5 form is close (gap +0.02), so the draw at about 3.45 is preferred over forcing a side.\n\nH2H last 2 (mild factor only): LD from Crystal Palace's view \u2014 form still leads.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
+              "stars": 1
+            },
+            {
+              "bot": "GoalsGuru",
+              "pick": "draw",
+              "pick_label": "Draw @ 3.45 (value)",
+              "market": "1X2 value",
+              "selection": "Draw",
+              "conf": 82,
+              "odds": 3.45,
+              "probs": {
+                "home": 0.293,
+                "draw": 0.444,
+                "away": 0.263
+              },
+              "value_flags": [
+                {
+                  "outcome": "draw",
+                  "label": "Draw",
+                  "model_pct": 44,
+                  "implied_pct": 27,
+                  "odds": 3.45,
+                  "edge": 0.176,
+                  "note": "Draw at 3.45 (~27% implied) but model ~44%. League draws land ~22\u201328% \u2014 this price may be long."
+                }
+              ],
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.45 (~27% implied) but model ~44%. League draws land ~22\u201328% \u2014 this price may be long. Model 44% vs market ~27% \u2014 edge ~18%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
+              "kind": "value",
+              "edge": 0.176,
+              "model_pct": 44,
+              "implied_pct": 27,
               "stars": 1
             }
           ]
@@ -741,9 +783,9 @@
             "winner": false
           },
           "odds": {
-            "home": 1.87,
-            "draw": 3.75,
-            "away": 3.6,
+            "home": 1.77,
+            "draw": 3.9,
+            "away": 3.9,
             "_est": false,
             "_missing": false
           },
@@ -758,7 +800,7 @@
               "MatchMind",
               "GoalsGuru"
             ],
-            "odds": 3.75,
+            "odds": 3.9,
             "tippable": true
           },
           "bet_builder": {
@@ -1443,10 +1485,10 @@
               "outcome": "draw",
               "label": "Draw",
               "model_pct": 40,
-              "implied_pct": 25,
-              "odds": 3.75,
-              "edge": 0.154,
-              "note": "Draw at 3.75 (~25% implied) but model ~40%. League draws land ~22\u201328% \u2014 this price may be long."
+              "implied_pct": 24,
+              "odds": 3.9,
+              "edge": 0.163,
+              "note": "Draw at 3.90 (~24% implied) but model ~40%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
           "tips": [
@@ -1455,24 +1497,24 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 61,
-              "odds": 3.75,
+              "odds": 3.9,
               "probs": {
                 "home": 0.325,
                 "draw": 0.401,
                 "away": 0.274
               },
-              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nLiverpool last 5 overall: DWWLW (3-1-1 in that run).\n\nAFC Bournemouth last 5 overall: LWWWL (3-0-2).\n\nLast-5 form is close (gap +0.11), so the draw at about 3.75 is preferred over forcing a side.\n\nH2H last 5 (mild factor only): WLWWW from Liverpool's view \u2014 form still leads.\n\nConfidence in this selection: 61%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nLiverpool last 5 overall: DWWLW (3-1-1 in that run).\n\nAFC Bournemouth last 5 overall: LWWWL (3-0-2).\n\nLast-5 form is close (gap +0.11), so the draw at about 3.90 is preferred over forcing a side.\n\nH2H last 5 (mild factor only): WLWWW from Liverpool's view \u2014 form still leads.\n\nConfidence in this selection: 61%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
             {
               "bot": "GoalsGuru",
               "pick": "draw",
-              "pick_label": "Draw @ 3.75 (value)",
+              "pick_label": "Draw @ 3.90 (value)",
               "market": "1X2 value",
               "selection": "Draw",
-              "conf": 78,
-              "odds": 3.75,
+              "conf": 80,
+              "odds": 3.9,
               "probs": {
                 "home": 0.325,
                 "draw": 0.401,
@@ -1483,17 +1525,17 @@
                   "outcome": "draw",
                   "label": "Draw",
                   "model_pct": 40,
-                  "implied_pct": 25,
-                  "odds": 3.75,
-                  "edge": 0.154,
-                  "note": "Draw at 3.75 (~25% implied) but model ~40%. League draws land ~22\u201328% \u2014 this price may be long."
+                  "implied_pct": 24,
+                  "odds": 3.9,
+                  "edge": 0.163,
+                  "note": "Draw at 3.90 (~24% implied) but model ~40%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.75 (~25% implied) but model ~40%. League draws land ~22\u201328% \u2014 this price may be long. Model 40% vs market ~25% \u2014 edge ~15%. Only tips when the odds look longer than the real chance (long draws / underdogs).",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.90 (~24% implied) but model ~40%. League draws land ~22\u201328% \u2014 this price may be long. Model 40% vs market ~24% \u2014 edge ~16%. Only tips when the odds look longer than the real chance (long draws / underdogs).",
               "kind": "value",
-              "edge": 0.154,
+              "edge": 0.163,
               "model_pct": 40,
-              "implied_pct": 25,
+              "implied_pct": 24,
               "stars": 1
             }
           ]
@@ -1513,7 +1555,7 @@
           "name": "Atromitos vs AEK Athens",
           "kickoff": "17:00",
           "kickoff_iso": "2026-12-16T17:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Peristeri Stadium",
           "home": {
             "name": "Atromitos",
@@ -1534,9 +1576,9 @@
             "winner": false
           },
           "odds": {
-            "home": 6.5,
-            "draw": 4.5,
-            "away": 1.48,
+            "home": 7.0,
+            "draw": 4.7,
+            "away": 1.43,
             "_est": false,
             "_missing": false
           },
@@ -1550,7 +1592,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 1.48,
+            "odds": 1.43,
             "tippable": true
           },
           "bet_builder": {
@@ -1923,10 +1965,10 @@
               "outcome": "home",
               "label": "Atromitos win",
               "model_pct": 28,
-              "implied_pct": 15,
-              "odds": 6.5,
-              "edge": 0.132,
-              "note": "Atromitos win at 6.50 (~15% implied) vs model ~28%. If that edge holds, the price is bigger than the chance."
+              "implied_pct": 14,
+              "odds": 7.0,
+              "edge": 0.143,
+              "note": "Atromitos win at 7.00 (~14% implied) vs model ~28%. If that edge holds, the price is bigger than the chance."
             }
           ],
           "tips": [
@@ -1935,24 +1977,24 @@
               "pick": "away",
               "pick_label": "AEK Athens win",
               "conf": 66,
-              "odds": 1.48,
+              "odds": 1.43,
               "probs": {
                 "home": 0.278,
                 "draw": 0.217,
                 "away": 0.505
               },
-              "reason": "TIP: AEK Athens win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nAtromitos last 5 overall: LWLDL (1-1-3 in that run).\n\nAEK Athens last 5 overall: WDWLW (3-1-1).\n\nAtromitos season record is 1-4-8 (wins-draws-losses overall), 8% wins, 0.54 pts/game.\n\nAEK Athens season record is 9-2-1 (W-D-L overall), 75% wins, 2.42 pts/game.\n\nRecent form edges toward AEK Athens away from home (price about 1.48).\n\nConfidence in this selection: 66%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: AEK Athens win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nAtromitos last 5 overall: LWLDL (1-1-3 in that run).\n\nAEK Athens last 5 overall: WDWLW (3-1-1).\n\nAtromitos season record is 1-4-8 (wins-draws-losses overall), 8% wins, 0.54 pts/game.\n\nAEK Athens season record is 9-2-1 (W-D-L overall), 75% wins, 2.42 pts/game.\n\nRecent form edges toward AEK Athens away from home (price about 1.43).\n\nConfidence in this selection: 66%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
             {
               "bot": "GoalsGuru",
               "pick": "home",
-              "pick_label": "Atromitos win @ 6.50 (value)",
+              "pick_label": "Atromitos win @ 7.00 (value)",
               "market": "1X2 value",
               "selection": "Atromitos win",
-              "conf": 80,
-              "odds": 6.5,
+              "conf": 83,
+              "odds": 7.0,
               "probs": {
                 "home": 0.278,
                 "draw": 0.217,
@@ -1963,17 +2005,17 @@
                   "outcome": "home",
                   "label": "Atromitos win",
                   "model_pct": 28,
-                  "implied_pct": 15,
-                  "odds": 6.5,
-                  "edge": 0.132,
-                  "note": "Atromitos win at 6.50 (~15% implied) vs model ~28%. If that edge holds, the price is bigger than the chance."
+                  "implied_pct": 14,
+                  "odds": 7.0,
+                  "edge": 0.143,
+                  "note": "Atromitos win at 7.00 (~14% implied) vs model ~28%. If that edge holds, the price is bigger than the chance."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Atromitos win at 6.50 (~15% implied) vs model ~28%. If that edge holds, the price is bigger than the chance. Model 28% vs market ~15% \u2014 edge ~13%. Only tips when the odds look longer than the real chance (long draws / underdogs). Atromitos are not short; model still likes their chance more than the book.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Atromitos win at 7.00 (~14% implied) vs model ~28%. If that edge holds, the price is bigger than the chance. Model 28% vs market ~14% \u2014 edge ~14%. Only tips when the odds look longer than the real chance (long draws / underdogs). Atromitos are not short; model still likes their chance more than the book.",
               "kind": "value",
-              "edge": 0.132,
+              "edge": 0.143,
               "model_pct": 28,
-              "implied_pct": 15,
+              "implied_pct": 14,
               "stars": 0
             }
           ]
@@ -1992,7 +2034,7 @@
       "pick_label": "AEK Athens win",
       "bot_count": 1,
       "avg_conf": 66.0,
-      "odds": 1.48,
+      "odds": 1.43,
       "strength": "solid",
       "scoreline": "1-2"
     }
@@ -2007,7 +2049,7 @@
       "pick_label": "AEK Athens win",
       "bot_count": 1,
       "avg_conf": 66.0,
-      "odds": 1.48,
+      "odds": 1.43,
       "strength": "solid",
       "scoreline": "1-2",
       "stake_label": "\u00a31 win",
@@ -2023,7 +2065,7 @@
           "league": "Super League Greece",
           "kickoff": "17:00",
           "pick_label": "AEK Athens win",
-          "odds": 1.48,
+          "odds": 1.43,
           "avg_conf": 66.0,
           "bot_count": 1
         },
@@ -2032,12 +2074,12 @@
           "league": "EFL Cup",
           "kickoff": "19:30",
           "pick_label": "Draw",
-          "odds": 3.35,
+          "odds": 3.45,
           "avg_conf": 63.0,
           "bot_count": 1
         }
       ],
-      "combined_odds": 4.96,
+      "combined_odds": 4.93,
       "avg_conf": 64.5,
       "bot_agree": 1
     }
@@ -2053,7 +2095,7 @@
       "pick_label": "AEK Athens win",
       "bot_count": 1,
       "avg_conf": 66.0,
-      "odds": 1.48,
+      "odds": 1.43,
       "strength": "solid",
       "scoreline": "1-2",
       "stake_label": "\u00a31 win",
@@ -2067,7 +2109,7 @@
           "league": "Super League Greece",
           "kickoff": "17:00",
           "pick_label": "AEK Athens win",
-          "odds": 1.48,
+          "odds": 1.43,
           "avg_conf": 66.0,
           "bot_count": 1
         },
@@ -2076,12 +2118,12 @@
           "league": "EFL Cup",
           "kickoff": "19:30",
           "pick_label": "Draw",
-          "odds": 3.35,
+          "odds": 3.45,
           "avg_conf": 63.0,
           "bot_count": 1
         }
       ],
-      "combined_odds": 4.96,
+      "combined_odds": 4.93,
       "avg_conf": 64.5,
       "bot_agree": 1
     },

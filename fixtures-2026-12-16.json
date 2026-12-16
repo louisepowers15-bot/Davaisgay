@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T04:58:42.145847+00:00",
+  "generated_at": "2026-12-16T17:51:42.423220+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -38,10 +38,10 @@
             "winner": false
           },
           "odds": {
-            "home": 2.05,
-            "draw": 3.3,
-            "away": 3.45,
-            "raw": "CRY +105",
+            "home": 2.1,
+            "draw": 3.45,
+            "away": 3.15,
+            "raw": "CRY +110",
             "source": "espn-summary"
           },
           "name": "Crystal Palace vs Sunderland"
@@ -75,10 +75,10 @@
             "winner": false
           },
           "odds": {
-            "home": 1.91,
-            "draw": 3.75,
-            "away": 3.5,
-            "raw": "LIV -110",
+            "home": 1.77,
+            "draw": 3.9,
+            "away": 3.9,
+            "raw": "LIV -130",
             "source": "espn-summary"
           },
           "name": "Liverpool vs AFC Bournemouth"
@@ -99,7 +99,7 @@
           "priority": 33,
           "kickoff": "17:00",
           "kickoff_iso": "2026-12-16T17:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Peristeri Stadium",
           "home": {
             "name": "Atromitos",
@@ -120,10 +120,10 @@
             "winner": false
           },
           "odds": {
-            "home": 6.5,
-            "draw": 4.5,
-            "away": 1.48,
-            "raw": "AEK -210",
+            "home": 7.0,
+            "draw": 4.7,
+            "away": 1.43,
+            "raw": "AEK -235",
             "source": "espn-summary"
           },
           "name": "Atromitos vs AEK Athens"
