@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T17:51:42.423220+00:00",
+  "generated_at": "2026-12-16T20:13:09.583704+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -17,7 +17,7 @@
           "priority": 7,
           "kickoff": "19:30",
           "kickoff_iso": "2026-12-16T19:30Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Selhurst Park",
           "home": {
             "name": "Crystal Palace",
@@ -25,7 +25,7 @@
             "id": "384",
             "record": "",
             "form": "WDDLL",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
@@ -39,8 +39,8 @@
           },
           "odds": {
             "home": 2.1,
-            "draw": 3.45,
-            "away": 3.15,
+            "draw": 3.35,
+            "away": 3.25,
             "raw": "CRY +110",
             "source": "espn-summary"
           },
@@ -54,7 +54,7 @@
           "priority": 7,
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Anfield",
           "home": {
             "name": "Liverpool",
@@ -75,10 +75,10 @@
             "winner": false
           },
           "odds": {
-            "home": 1.77,
-            "draw": 3.9,
-            "away": 3.9,
-            "raw": "LIV -130",
+            "home": 2.05,
+            "draw": 3.75,
+            "away": 3.1,
+            "raw": "LIV +105",
             "source": "espn-summary"
           },
           "name": "Liverpool vs AFC Bournemouth"
@@ -99,14 +99,14 @@
           "priority": 33,
           "kickoff": "17:00",
           "kickoff_iso": "2026-12-16T17:00Z",
-          "status": "in",
+          "status": "post",
           "venue": "Peristeri Stadium",
           "home": {
             "name": "Atromitos",
             "short": "ATRO",
             "id": "6790",
-            "record": "1-4-8",
-            "form": "LLLDD",
+            "record": "1-4-9",
+            "form": "LLLLD",
             "score": "0",
             "winner": false
           },
@@ -114,10 +114,10 @@
             "name": "AEK Athens",
             "short": "AEK",
             "id": "887",
-            "record": "9-2-1",
-            "form": "WDWLW",
-            "score": "0",
-            "winner": false
+            "record": "10-2-1",
+            "form": "WWDWL",
+            "score": "3",
+            "winner": true
           },
           "odds": {
             "home": 7.0,
