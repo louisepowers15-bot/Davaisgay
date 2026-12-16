@@ -1,47 +1,131 @@
 {
-  "updated_at": "2026-12-15T16:23:57.191704+00:00",
-  "last_settled": "2026-12-14",
+  "updated_at": "2026-12-16T09:34:48.809090+00:00",
+  "last_settled": "2026-12-15",
   "reset_from": "2026-12-09",
   "stake_unit": 1.0,
   "bots": {
     "MatchMind": {
-      "tips": 166,
-      "wins": 81,
-      "stake": 166.0,
-      "returns": 191.45999999999998,
-      "odds_sum": 478.26000000000005,
-      "win_pct": 48.8,
-      "roi": 15.3,
-      "avg_odds": 2.88,
-      "pnl": 25.46
+      "tips": 173,
+      "wins": 82,
+      "stake": 173.0,
+      "returns": 192.73999999999998,
+      "odds_sum": 501.19000000000005,
+      "win_pct": 47.4,
+      "roi": 11.4,
+      "avg_odds": 2.9,
+      "pnl": 19.74
     },
     "GoalsGuru": {
-      "tips": 118,
+      "tips": 121,
       "wins": 23,
-      "stake": 118.0,
+      "stake": 121.0,
       "returns": 98.1,
-      "odds_sum": 645.9999999999999,
-      "win_pct": 19.5,
-      "roi": -16.9,
-      "avg_odds": 5.47,
-      "pnl": -19.9
+      "odds_sum": 668.9999999999999,
+      "win_pct": 19.0,
+      "roi": -18.9,
+      "avg_odds": 5.53,
+      "pnl": -22.9
     }
   },
   "hot_pick": {
-    "tips": 3,
+    "tips": 4,
     "wins": 2,
-    "stake": 3.0,
+    "stake": 4.0,
     "returns": 3.23,
     "odds_sum": 0.0,
-    "win_pct": 66.7,
-    "roi": 7.7,
+    "win_pct": 50.0,
+    "roi": -19.2,
     "avg_odds": 0.0,
-    "pnl": 0.23
+    "pnl": -0.77
   },
   "best_roi": "MatchMind",
   "best_strike": "MatchMind",
   "history": {
     "MatchMind": [
+      {
+        "date": "2026-12-15",
+        "match": "Dunfermline Athletic vs Greenock Morton",
+        "league": "Scottish Championship",
+        "pick": "Dunfermline Athletic win",
+        "odds": 1.28,
+        "conf": 63,
+        "outcome": "home",
+        "ft": "1-0",
+        "won": true,
+        "pnl": 0.28
+      },
+      {
+        "date": "2026-12-15",
+        "match": "Manchester City vs Bradford City",
+        "league": "EFL Cup",
+        "pick": "Draw",
+        "odds": 9.5,
+        "conf": 61,
+        "outcome": "home",
+        "ft": "5-0",
+        "won": false,
+        "pnl": -1.0
+      },
+      {
+        "date": "2026-12-15",
+        "match": "Barrow vs Forest Green Rovers",
+        "league": "National League",
+        "pick": "Barrow win",
+        "odds": 2.05,
+        "conf": 63,
+        "outcome": "draw",
+        "ft": "0-0",
+        "won": false,
+        "pnl": -1.0
+      },
+      {
+        "date": "2026-12-15",
+        "match": "Colchester United vs Port Vale",
+        "league": "League Two",
+        "pick": "Port Vale win",
+        "odds": 2.25,
+        "conf": 61,
+        "outcome": "home",
+        "ft": "2-1",
+        "won": false,
+        "pnl": -1.0
+      },
+      {
+        "date": "2026-12-15",
+        "match": "Peterborough United vs Notts County",
+        "league": "League One",
+        "pick": "Draw",
+        "odds": 3.5,
+        "conf": 62,
+        "outcome": "away",
+        "ft": "1-4",
+        "won": false,
+        "pnl": -1.0
+      },
+      {
+        "date": "2026-12-15",
+        "match": "Doncaster Rovers vs Oxford United",
+        "league": "League One",
+        "pick": "Oxford United win",
+        "odds": 2.25,
+        "conf": 63,
+        "outcome": "home",
+        "ft": "1-0",
+        "won": false,
+        "pnl": -1.0
+      },
+      {
+        "date": "2026-12-15",
+        "match": "Barnsley vs Milton Keynes Dons",
+        "league": "League One",
+        "pick": "Milton Keynes Dons win",
+        "odds": 2.1,
+        "conf": 63,
+        "outcome": "draw",
+        "ft": "1-1",
+        "won": false,
+        "pnl": -1.0
+      },
       {
         "date": "2026-12-14",
         "match": "Benfica vs Braga",
@@ -437,93 +521,45 @@
         "ft": "0-6",
         "won": false,
         "pnl": -1.0
-      },
-      {
-        "date": "2026-12-13",
-        "match": "Sunderland vs Nottingham Forest",
-        "league": "Premier League",
-        "pick": "Draw",
-        "odds": 3.15,
-        "conf": 65,
-        "outcome": "draw",
-        "ft": "2-2",
-        "won": true,
-        "pnl": 2.15
-      },
-      {
-        "date": "2026-12-13",
-        "match": "Brighton & Hove Albion vs Everton",
-        "league": "Premier League",
-        "pick": "Brighton & Hove Albion win",
-        "odds": 1.71,
-        "conf": 63,
-        "outcome": "home",
-        "ft": "2-1",
-        "won": true,
-        "pnl": 0.71
-      },
-      {
-        "date": "2026-12-13",
-        "match": "Arsenal vs AFC Bournemouth",
-        "league": "Premier League",
-        "pick": "Arsenal win",
-        "odds": 1.59,
-        "conf": 59,
-        "outcome": "home",
-        "ft": "4-1",
-        "won": true,
-        "pnl": 0.59
-      },
-      {
-        "date": "2026-12-12",
-        "match": "Gil Vicente vs Sporting CP",
-        "league": "Primeira Liga",
-        "pick": "Sporting CP win",
-        "odds": 1.74,
-        "conf": 62,
-        "outcome": "away",
-        "ft": "0-4",
-        "won": true,
-        "pnl": 0.74
-      },
-      {
-        "date": "2026-12-12",
-        "match": "Maritimo vs Rio Ave",
-        "league": "Primeira Liga",
-        "pick": "Draw",
-        "odds": 3.3,
-        "conf": 63,
-        "outcome": "away",
-        "ft": "1-2",
-        "won": false,
-        "pnl": -1.0
-      },
-      {
-        "date": "2026-12-12",
-        "match": "Estoril vs Santa Clara",
-        "league": "Primeira Liga",
-        "pick": "Santa Clara win",
-        "odds": 2.55,
-        "conf": 66,
-        "outcome": "home",
-        "ft": "2-0",
-        "won": false,
-        "pnl": -1.0
-      },
-      {
-        "date": "2026-12-12",
-        "match": "PEC Zwolle vs Excelsior",
-        "league": "Eredivisie",
-        "pick": "Draw",
-        "odds": 3.4,
-        "conf": 62,
-        "outcome": "away",
-        "ft": "0-2",
-        "won": false,
-        "pnl": -1.0
       }
     ],
     "GoalsGuru": [
+      {
+        "date": "2026-12-15",
+        "match": "Dunfermline Athletic vs Greenock Morton",
+        "league": "Scottish Championship",
+        "pick": "Greenock Morton win @ 10.00 (value)",
+        "odds": 10.0,
+        "conf": 86,
+        "outcome": "home",
+        "ft": "1-0",
+        "won": false,
+        "pnl": -1.0
+      },
+      {
+        "date": "2026-12-15",
+        "match": "Manchester City vs Bradford City",
+        "league": "EFL Cup",
+        "pick": "Draw @ 9.50 (value)",
+        "odds": 9.5,
+        "conf": 86,
+        "outcome": "home",
+        "ft": "5-0",
+        "won": false,
+        "pnl": -1.0
+      },
+      {
+        "date": "2026-12-15",
+        "match": "Peterborough United vs Notts County",
+        "league": "League One",
+        "pick": "Draw @ 3.50 (value)",
+        "odds": 3.5,
+        "conf": 76,
+        "outcome": "away",
+        "ft": "1-4",
+        "won": false,
+        "pnl": -1.0
+      },
       {
         "date": "2026-12-14",
         "match": "Benfica vs Braga",
@@ -967,42 +1003,6 @@
         "ft": "1-1",
         "won": true,
         "pnl": 4.25
-      },
-      {
-        "date": "2026-12-12",
-        "match": "M\u00e1laga vs Barcelona",
-        "league": "La Liga",
-        "pick": "M\u00e1laga win @ 17.00 (value)",
-        "odds": 17.0,
-        "conf": 86,
-        "outcome": "away",
-        "ft": "0-6",
-        "won": false,
-        "pnl": -1.0
-      },
-      {
-        "date": "2026-12-12",
-        "match": "Villarreal vs Rayo Vallecano",
-        "league": "La Liga",
-        "pick": "Rayo Vallecano win @ 4.90 (value)",
-        "odds": 4.9,
-        "conf": 67,
-        "outcome": "home",
-        "ft": "2-0",
-        "won": false,
-        "pnl": -1.0
-      },
-      {
-        "date": "2026-12-12",
-        "match": "Raith Rovers vs Greenock Morton",
-        "league": "Scottish Championship",
-        "pick": "Greenock Morton win @ 6.00 (value)",
-        "odds": 6.0,
-        "conf": 86,
-        "outcome": "away",
-        "ft": "2-3",
-        "won": true,
-        "pnl": 5.0
       }
     ],
     "HotPick": [
@@ -1039,6 +1039,18 @@
         "conf": 66.0,
         "outcome": "away",
         "ft": "1-2",
+        "won": false,
+        "pnl": -1.0
+      },
+      {
+        "date": "2026-12-15",
+        "match": "Barnsley vs Milton Keynes Dons",
+        "league": "League One",
+        "pick": "Milton Keynes Dons win",
+        "odds": 2.1,
+        "conf": 63.0,
+        "outcome": "draw",
+        "ft": "1-1",
         "won": false,
         "pnl": -1.0
       }

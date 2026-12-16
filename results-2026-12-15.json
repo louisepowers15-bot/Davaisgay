@@ -1,8 +1,507 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T16:23:53.903185+00:00",
+  "generated_at": "2026-12-16T09:34:38.619111+00:00",
   "source": "espn_scoreboard",
-  "leagues": [],
-  "matches": [],
-  "match_count": 0
+  "leagues": [
+    {
+      "name": "League One",
+      "code": "eng.3",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401880825",
+          "league": "League One",
+          "league_code": "eng.3",
+          "region": "UK",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-15T19:45Z",
+          "home": {
+            "name": "Barnsley",
+            "id": "397",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Milton Keynes Dons",
+            "id": "390",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 1,
+          "outcome": "draw",
+          "name": "Barnsley vs Milton Keynes Dons",
+          "ft": "1-1",
+          "yellow_home": 2,
+          "yellow_away": 2,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 9,
+          "fouls_away": 8,
+          "corners_home": 7,
+          "corners_away": 6
+        },
+        {
+          "id": "401880836",
+          "league": "League One",
+          "league_code": "eng.3",
+          "region": "UK",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-15T19:45Z",
+          "home": {
+            "name": "Doncaster Rovers",
+            "id": "279",
+            "score": 1,
+            "winner": true
+          },
+          "away": {
+            "name": "Oxford United",
+            "id": "311",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "Doncaster Rovers vs Oxford United",
+          "ft": "1-0",
+          "yellow_home": 4,
+          "yellow_away": 5,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 12,
+          "fouls_away": 14,
+          "corners_home": 5,
+          "corners_away": 6
+        },
+        {
+          "id": "401880818",
+          "league": "League One",
+          "league_code": "eng.3",
+          "region": "UK",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-15T19:45Z",
+          "home": {
+            "name": "Peterborough United",
+            "id": "342",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Notts County",
+            "id": "340",
+            "score": 4,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 4,
+          "outcome": "away",
+          "name": "Peterborough United vs Notts County",
+          "ft": "1-4",
+          "yellow_home": 1,
+          "yellow_away": 2,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 10,
+          "fouls_away": 10,
+          "corners_home": 3,
+          "corners_away": 6
+        }
+      ]
+    },
+    {
+      "name": "League Two",
+      "code": "eng.4",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401881345",
+          "league": "League Two",
+          "league_code": "eng.4",
+          "region": "UK",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-15T19:45Z",
+          "home": {
+            "name": "Colchester United",
+            "id": "339",
+            "score": 2,
+            "winner": true
+          },
+          "away": {
+            "name": "Port Vale",
+            "id": "348",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 2,
+          "away_score": 1,
+          "outcome": "home",
+          "name": "Colchester United vs Port Vale",
+          "ft": "2-1",
+          "yellow_home": 0,
+          "yellow_away": 1,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 7,
+          "fouls_away": 12,
+          "corners_home": 2,
+          "corners_away": 8
+        }
+      ]
+    },
+    {
+      "name": "National League",
+      "code": "eng.5",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401889241",
+          "league": "National League",
+          "league_code": "eng.5",
+          "region": "UK",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-15T19:45Z",
+          "home": {
+            "name": "Barrow",
+            "id": "642",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "Forest Green Rovers",
+            "id": "282",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 0,
+          "away_score": 0,
+          "outcome": "draw",
+          "name": "Barrow vs Forest Green Rovers",
+          "ft": "0-0",
+          "yellow_home": 0,
+          "yellow_away": 0,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 0,
+          "fouls_away": 0,
+          "corners_home": 0,
+          "corners_away": 0
+        }
+      ]
+    },
+    {
+      "name": "EFL Cup",
+      "code": "eng.league_cup",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401932185",
+          "league": "EFL Cup",
+          "league_code": "eng.league_cup",
+          "region": "UK",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-15T20:00Z",
+          "home": {
+            "name": "Manchester City",
+            "id": "382",
+            "score": 5,
+            "winner": true
+          },
+          "away": {
+            "name": "Bradford City",
+            "id": "387",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 5,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "Manchester City vs Bradford City",
+          "ft": "5-0",
+          "yellow_home": 0,
+          "yellow_away": 0,
+          "red_home": 0,
+          "red_away": 1,
+          "fouls_home": 9,
+          "fouls_away": 7,
+          "corners_home": 7,
+          "corners_away": 1
+        }
+      ]
+    },
+    {
+      "name": "Scottish Championship",
+      "code": "sco.2",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401878520",
+          "league": "Scottish Championship",
+          "league_code": "sco.2",
+          "region": "UK",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-15T19:45Z",
+          "home": {
+            "name": "Dunfermline Athletic",
+            "id": "265",
+            "score": 1,
+            "winner": true
+          },
+          "away": {
+            "name": "Greenock Morton",
+            "id": "411",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "Dunfermline Athletic vs Greenock Morton",
+          "ft": "1-0",
+          "yellow_home": 2,
+          "yellow_away": 2,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 11,
+          "fouls_away": 6,
+          "corners_home": 9,
+          "corners_away": 3
+        }
+      ]
+    }
+  ],
+  "matches": [
+    {
+      "id": "401880825",
+      "league": "League One",
+      "league_code": "eng.3",
+      "region": "UK",
+      "kickoff": "19:45",
+      "kickoff_iso": "2026-12-15T19:45Z",
+      "home": {
+        "name": "Barnsley",
+        "id": "397",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Milton Keynes Dons",
+        "id": "390",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 1,
+      "outcome": "draw",
+      "name": "Barnsley vs Milton Keynes Dons",
+      "ft": "1-1",
+      "yellow_home": 2,
+      "yellow_away": 2,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 9,
+      "fouls_away": 8,
+      "corners_home": 7,
+      "corners_away": 6
+    },
+    {
+      "id": "401880836",
+      "league": "League One",
+      "league_code": "eng.3",
+      "region": "UK",
+      "kickoff": "19:45",
+      "kickoff_iso": "2026-12-15T19:45Z",
+      "home": {
+        "name": "Doncaster Rovers",
+        "id": "279",
+        "score": 1,
+        "winner": true
+      },
+      "away": {
+        "name": "Oxford United",
+        "id": "311",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "Doncaster Rovers vs Oxford United",
+      "ft": "1-0",
+      "yellow_home": 4,
+      "yellow_away": 5,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 12,
+      "fouls_away": 14,
+      "corners_home": 5,
+      "corners_away": 6
+    },
+    {
+      "id": "401880818",
+      "league": "League One",
+      "league_code": "eng.3",
+      "region": "UK",
+      "kickoff": "19:45",
+      "kickoff_iso": "2026-12-15T19:45Z",
+      "home": {
+        "name": "Peterborough United",
+        "id": "342",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Notts County",
+        "id": "340",
+        "score": 4,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 4,
+      "outcome": "away",
+      "name": "Peterborough United vs Notts County",
+      "ft": "1-4",
+      "yellow_home": 1,
+      "yellow_away": 2,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 10,
+      "fouls_away": 10,
+      "corners_home": 3,
+      "corners_away": 6
+    },
+    {
+      "id": "401881345",
+      "league": "League Two",
+      "league_code": "eng.4",
+      "region": "UK",
+      "kickoff": "19:45",
+      "kickoff_iso": "2026-12-15T19:45Z",
+      "home": {
+        "name": "Colchester United",
+        "id": "339",
+        "score": 2,
+        "winner": true
+      },
+      "away": {
+        "name": "Port Vale",
+        "id": "348",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 2,
+      "away_score": 1,
+      "outcome": "home",
+      "name": "Colchester United vs Port Vale",
+      "ft": "2-1",
+      "yellow_home": 0,
+      "yellow_away": 1,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 7,
+      "fouls_away": 12,
+      "corners_home": 2,
+      "corners_away": 8
+    },
+    {
+      "id": "401889241",
+      "league": "National League",
+      "league_code": "eng.5",
+      "region": "UK",
+      "kickoff": "19:45",
+      "kickoff_iso": "2026-12-15T19:45Z",
+      "home": {
+        "name": "Barrow",
+        "id": "642",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Forest Green Rovers",
+        "id": "282",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 0,
+      "away_score": 0,
+      "outcome": "draw",
+      "name": "Barrow vs Forest Green Rovers",
+      "ft": "0-0",
+      "yellow_home": 0,
+      "yellow_away": 0,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 0,
+      "fouls_away": 0,
+      "corners_home": 0,
+      "corners_away": 0
+    },
+    {
+      "id": "401932185",
+      "league": "EFL Cup",
+      "league_code": "eng.league_cup",
+      "region": "UK",
+      "kickoff": "20:00",
+      "kickoff_iso": "2026-12-15T20:00Z",
+      "home": {
+        "name": "Manchester City",
+        "id": "382",
+        "score": 5,
+        "winner": true
+      },
+      "away": {
+        "name": "Bradford City",
+        "id": "387",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 5,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "Manchester City vs Bradford City",
+      "ft": "5-0",
+      "yellow_home": 0,
+      "yellow_away": 0,
+      "red_home": 0,
+      "red_away": 1,
+      "fouls_home": 9,
+      "fouls_away": 7,
+      "corners_home": 7,
+      "corners_away": 1
+    },
+    {
+      "id": "401878520",
+      "league": "Scottish Championship",
+      "league_code": "sco.2",
+      "region": "UK",
+      "kickoff": "19:45",
+      "kickoff_iso": "2026-12-15T19:45Z",
+      "home": {
+        "name": "Dunfermline Athletic",
+        "id": "265",
+        "score": 1,
+        "winner": true
+      },
+      "away": {
+        "name": "Greenock Morton",
+        "id": "411",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "Dunfermline Athletic vs Greenock Morton",
+      "ft": "1-0",
+      "yellow_home": 2,
+      "yellow_away": 2,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 11,
+      "fouls_away": 6,
+      "corners_home": 9,
+      "corners_away": 3
+    }
+  ],
+  "match_count": 7
 }
