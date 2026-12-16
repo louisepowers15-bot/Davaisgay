@@ -723,6 +723,20 @@ def reason_for(bot: str, match: dict, factors: dict, pick: str, conf: int, dec_o
         )
     if factors.get("is_derby"):
         sentences.append("Derby caution: rivalry games often ignore league form; treated as higher variance.")
+    # Goals scored / conceded (what tipsters actually read)
+    hs = (match.get("stats") or {}).get("home") or {}
+    aws = (match.get("stats") or {}).get("away") or {}
+    bits = []
+    if hs.get("venue_l5_gf") is not None or hs.get("l3_gf") is not None:
+        gf = hs.get("venue_l5_gf") if hs.get("venue_l5_gf") is not None else hs.get("l3_gf")
+        ga = hs.get("venue_l5_ga") if hs.get("venue_l5_ga") is not None else hs.get("l3_ga")
+        bits.append(f"{home} recent goals for/against: {gf}/{ga}")
+    if aws.get("venue_l5_gf") is not None or aws.get("l3_gf") is not None:
+        gf = aws.get("venue_l5_gf") if aws.get("venue_l5_gf") is not None else aws.get("l3_gf")
+        ga = aws.get("venue_l5_ga") if aws.get("venue_l5_ga") is not None else aws.get("l3_ga")
+        bits.append(f"{away} recent goals for/against: {gf}/{ga}")
+    if bits:
+        sentences.append("Attack/defence snapshot: " + "; ".join(bits) + ".")
     sentences.append(f"Confidence in this selection: {conf}%.")
     if bot == "GoalsGuru":
         sentences.append("Stake mindset: small stake — variance is high when chasing long prices.")
@@ -740,169 +754,135 @@ def bet_builder(
     conf: float,
     goals: dict | None = None,
 ) -> dict:
-    """
-    Bet builder + scoreline aligned with GoalsGuru when present.
-    Total goals leg and scoreline must not contradict Over 2.5 Yes/No.
-    """
+    """Bet builder legs from MatchMind pick + recent GF/GA + yellow/red form."""
     home = match["home"]["name"]
     away = match["away"]["name"]
     legs = []
+    st_h = (match.get("stats") or {}).get("home") or {}
+    st_a = (match.get("stats") or {}).get("away") or {}
 
     if consensus_pick == "home":
-        legs.append({"market": "Match result", "selection": f"{home} to win", "note": "Consensus 1X2"})
+        legs.append({"market": "Match result", "selection": f"{home} to win", "note": "MatchMind 1X2"})
     elif consensus_pick == "away":
-        legs.append({"market": "Match result", "selection": f"{away} to win", "note": "Consensus 1X2"})
+        legs.append({"market": "Match result", "selection": f"{away} to win", "note": "MatchMind 1X2"})
     else:
-        legs.append({"market": "Match result", "selection": "Draw", "note": "Consensus 1X2"})
+        legs.append({"market": "Match result", "selection": "Draw", "note": "MatchMind 1X2"})
 
-    goals = goals or {}
-    over_sel = (goals.get("over25") or goals.get("selection") or "").title()  # Yes/No
-    exp = float(goals.get("exp_goals") or 0) or None
-    btts_sel = (goals.get("btts") or "").title()
-    over_p = float(goals.get("over25_prob") or 0) or None
-
-    # Totals: light form proxy only (GoalsGuru is value 1X2 now, not O/U)
-    if False and goals and (goals.get("selection") or goals.get("pick_label")):
-        sel = goals.get("selection") or goals.get("pick_label")
-        exp = goals.get("exp_goals")
-        exp_h = goals.get("exp_home")
-        exp_a = goals.get("exp_away")
-        lines = goals.get("lines") or {}
-        note_bits = [f"GoalsGuru {goals.get('conf', '')}%"]
-        if exp is not None:
-            note_bits.append(f"μ~{exp:.1f}")
-        if exp_h is not None and exp_a is not None:
-            note_bits.append(f"split {exp_h:.1f}-{exp_a:.1f}")
-        for key in ("over_1.5", "over_2.5", "over_3.5"):
-            if key in lines:
-                note_bits.append(f"{key.replace('_',' ')} {lines[key].get('p',0):.0%}")
-        legs.append({
-            "market": "Total goals",
-            "selection": str(sel),
-            "note": " · ".join(note_bits),
-        })
-        # keep over_sel for scoreline logic
-        over_sel = "Yes" if float(goals.get("over25_prob") or 0) >= 0.5 else "No"
-    else:
-        if factors["home_form"] + factors["away_form"] >= 1.05:
-            over_sel = "Yes"
-            legs.append({"market": "Total goals", "selection": "Over 2.5", "note": "Form proxy"})
-        else:
-            over_sel = "No"
-            legs.append({"market": "Total goals", "selection": "Under 2.5", "note": "Form proxy"})
-    btts_sel = "Yes" if over_sel == "Yes" else "No"  # scoreline helper only, not a published leg
-
-    # Corners / cards proxies (unchanged, soft)
-    if factors["home_form"] + factors["away_form"] >= 1.0:
-        legs.append({"market": "Total corners", "selection": "Over 9.5", "note": "Proxy only — free feed has no corner averages yet"})
-    else:
-        legs.append({"market": "Total corners", "selection": "Under 10.5", "note": "Proxy only — free feed has no corner averages yet"})
-    # Cards: yellow averages + derby/tight uplift
-    yh = (factors.get("yellow_home_avg") or 0) or 0
-    ya = (factors.get("yellow_away_avg") or 0) or 0
-    base_yc = yh + ya
-    card_note_bits = []
-    if yh or ya:
-        card_note_bits.append(f"L5 yellow avg H {yh:.1f} + A {ya:.1f} = {base_yc:.1f}")
-    uplift = 0.0
-    if factors.get("is_derby"):
-        uplift += 1.0
-        card_note_bits.append("DERBY — expect extra bookings")
-    gap = abs(factors.get("home_form", 0.5) - factors.get("away_form", 0.5))
-    if gap < 0.10:
-        uplift += 0.6
-        card_note_bits.append("tight game — more fouls/cards likely")
-    proj = base_yc + uplift if base_yc else (3.5 + uplift)
-    if proj >= 4.0 or factors.get("is_derby") or gap < 0.10:
-        legs.append({
-            "market": "Total cards",
-            "selection": "Over 3.5" if proj < 4.8 else "Over 4.5",
-            "note": "; ".join(card_note_bits) or "Card model",
-        })
-    else:
-        legs.append({
-            "market": "Total cards",
-            "selection": "Under 4.5",
-            "note": "; ".join(card_note_bits) or "Lower card profile",
-        })
-
-    # Scoreline consistent with 1X2 + Over/Under 2.5 + BTTS
-    gap = factors["home_form"] - factors["away_form"]
-    high = over_sel == "Yes"  # need 3+ goals
-    btts_yes = btts_sel == "Yes"
-
-    if consensus_pick == "draw":
-        if high and btts_yes:
-            scoreline = "2-2"
-        elif high:
-            scoreline = "2-1"  # still 3 goals, slight lean home in scoreline only as illustration
-        elif btts_yes:
-            scoreline = "1-1"
-        else:
-            scoreline = "0-0"
-    elif consensus_pick == "home":
-        if high and btts_yes:
-            scoreline = "2-1"
-        elif high and not btts_yes:
-            scoreline = "3-0" if gap >= 0.12 else "2-0"
-        elif not high and btts_yes:
-            scoreline = "1-1"  # 2 goals — under 2.5 still; prefer tight home lean via 1X2
-            # under 2.5 + BTTS yes max is 1-1
-        else:
-            scoreline = "1-0" if gap < 0.12 else "2-0"
-            # if 2-0 and under 2.5 required: 2 goals is under 2.5 OK
-            if high is False and scoreline == "2-0":
-                pass  # 2 goals = under 2.5
-    else:  # away
-        if high and btts_yes:
-            scoreline = "1-2"
-        elif high and not btts_yes:
-            scoreline = "0-3" if gap <= -0.12 else "0-2"
-            if scoreline == "0-2" and high:
-                scoreline = "0-3"  # need 3+ for over
-        elif not high and btts_yes:
-            scoreline = "1-1"
-        else:
-            scoreline = "0-1" if gap > -0.12 else "0-2"
-
-    # Final safety: force scoreline total to match over_sel
-    def goals_in(sl: str) -> int:
+    # --- Goals from recent form (GF/GA last 5 / last 3) ---
+    def _num(x, default=0.0):
         try:
-            a, b = sl.split("-")
-            return int(a) + int(b)
-        except Exception:
-            return 0
+            return float(x)
+        except (TypeError, ValueError):
+            return default
 
-    tg = goals_in(scoreline)
-    if over_sel == "Yes" and tg < 3:
-        # bump to 3+ preserving winner
-        if consensus_pick == "home":
-            scoreline = "2-1" if btts_yes else "3-0"
-        elif consensus_pick == "away":
-            scoreline = "1-2" if btts_yes else "0-3"
-        else:
-            scoreline = "2-2" if btts_yes else "2-1"
-    if over_sel == "No" and tg >= 3:
-        if consensus_pick == "home":
-            scoreline = "1-1" if btts_yes else "1-0"
-        elif consensus_pick == "away":
-            scoreline = "1-1" if btts_yes else "0-1"
-        else:
-            scoreline = "1-1" if btts_yes else "0-0"
+    h_gf = _num(st_h.get("venue_l5_gf") if st_h.get("venue_l5_gf") is not None else st_h.get("l3_gf"))
+    h_ga = _num(st_h.get("venue_l5_ga") if st_h.get("venue_l5_ga") is not None else st_h.get("l3_ga"))
+    a_gf = _num(st_a.get("venue_l5_gf") if st_a.get("venue_l5_gf") is not None else st_a.get("l3_gf"))
+    a_ga = _num(st_a.get("venue_l5_ga") if st_a.get("venue_l5_ga") is not None else st_a.get("l3_ga"))
+    # per-game if totals look like 5-game sums (heuristic: > 8 total in 5)
+    n_h = 5.0 if (h_gf + h_ga) >= 6 else max(1.0, 3.0)
+    n_a = 5.0 if (a_gf + a_ga) >= 6 else max(1.0, 3.0)
+    exp_h = (h_gf / n_h + a_ga / n_a) / 2.0 * 1.05  # slight home bump
+    exp_a = (a_gf / n_a + h_ga / n_h) / 2.0
+    if exp_h + exp_a < 0.4:
+        # fallback to form scores 0-1
+        exp_h = 0.9 + 0.8 * float(factors.get("home_form") or 0.45)
+        exp_a = 0.7 + 0.8 * float(factors.get("away_form") or 0.45)
+    exp_total = exp_h + exp_a
+
+    if exp_total >= 3.15:
+        legs.append({"market": "Total goals", "selection": "Over 2.5", "note": f"μ≈{exp_total:.1f} from recent GF/GA"})
+        over_sel = "Yes"
+    elif exp_total >= 2.55:
+        legs.append({"market": "Total goals", "selection": "Over 2.5", "note": f"μ≈{exp_total:.1f} lean over"})
+        over_sel = "Yes"
+    elif exp_total <= 2.0:
+        legs.append({"market": "Total goals", "selection": "Under 2.5", "note": f"μ≈{exp_total:.1f} low combined attack"})
+        over_sel = "No"
+    else:
+        legs.append({"market": "Total goals", "selection": "Under 2.5", "note": f"μ≈{exp_total:.1f} borderline — lean under"})
+        over_sel = "No"
+
+    # BTTS
+    both_score_rate = 0
+    for st in (st_h, st_a):
+        b = st.get("btts_last5") or st.get("btts_l5")
+        if isinstance(b, dict) and b.get("rate") is not None:
+            both_score_rate += float(b["rate"])
+        elif isinstance(b, str) and "/" in b:
+            try:
+                a, c = b.split("/")[0], b.split("/")[1].split()[0]
+                both_score_rate += int(a) / max(1, int(c))
+            except Exception:
+                pass
+    btts_yes = (exp_h >= 0.9 and exp_a >= 0.9) or both_score_rate >= 1.1
+    legs.append({
+        "market": "BTTS",
+        "selection": "Yes" if btts_yes else "No",
+        "note": f"exp {exp_h:.1f}-{exp_a:.1f}",
+    })
+
+    # --- Cards from yellow/red L5 ---
+    yh = _num(st_h.get("yellow_l5_avg"))
+    ya = _num(st_a.get("yellow_l5_avg"))
+    rh = _num(st_h.get("red_l5_avg"))
+    ra = _num(st_a.get("red_l5_avg"))
+    y_sum = yh + ya
+    if y_sum <= 0:
+        y_sum = 3.5 + (0.8 if factors.get("is_derby") else 0)
+        card_note = "no card history — default"
+    else:
+        card_note = f"L5 yellows H{yh:.1f}+A{ya:.1f}"
+    if factors.get("is_derby") or (match.get("stats") or {}).get("card_flags"):
+        y_sum *= 1.15
+        card_note += " · derby/tight uplift"
+    if y_sum >= 4.2:
+        legs.append({"market": "Total cards", "selection": "Over 4.5", "note": card_note})
+    elif y_sum >= 3.4:
+        legs.append({"market": "Total cards", "selection": "Over 3.5", "note": card_note})
+    else:
+        legs.append({"market": "Total cards", "selection": "Under 4.5", "note": card_note})
+    if (rh + ra) >= 0.35:
+        legs.append({"market": "Player sent off", "selection": "Yes (match)", "note": f"red avg H{rh:.2f} A{ra:.2f}"})
+
+    # Corners: still soft proxy (free feed rarely has corner averages)
+    if exp_total >= 2.8 and (float(factors.get("home_form") or 0) + float(factors.get("away_form") or 0)) >= 0.95:
+        legs.append({"market": "Total corners", "selection": "Over 9.5", "note": "proxy — open game expected"})
+    else:
+        legs.append({"market": "Total corners", "selection": "Under 10.5", "note": "proxy — no live corner feed"})
+
+    # Scoreline
+    sh = max(0, min(4, int(round(exp_h))))
+    sa = max(0, min(4, int(round(exp_a))))
+    if consensus_pick == "home" and sh <= sa:
+        sh, sa = max(sh, sa + 1), sa
+    elif consensus_pick == "away" and sa <= sh:
+        sa, sh = max(sa, sh + 1), sh
+    elif consensus_pick == "draw":
+        sh = sa = max(0, int(round((exp_h + exp_a) / 2)))
+        if over_sel == "No" and sh > 1:
+            sh = sa = 1
+        if over_sel == "Yes" and sh < 1:
+            sh = sa = 1
+    scoreline = f"{sh}-{sa}"
+    legs.append({"market": "Scoreline", "selection": scoreline, "note": "form GF/GA model"})
 
     safer = None
-    if consensus_pick == "home":
-        safer = f"{home} win or draw (1X)"
-    elif consensus_pick == "away":
-        safer = f"{away} win or draw (X2)"
-    else:
+    if consensus_pick == "draw":
         safer = "Draw or under 3.5 goals"
+    elif over_sel == "Yes":
+        safer = f"{legs[0]['selection']} or over 1.5 goals"
+    else:
+        safer = f"{legs[0]['selection']} or under 3.5 goals"
 
     return {
-        "legs": legs + ([{"market": "Scoreline", "selection": scoreline, "note": "Model scoreline"}] if scoreline else []),
+        "legs": legs,
         "scoreline": scoreline,
         "safer": safer,
-        "note": "Scoreline & totals aligned with GoalsGuru Over 2.5 when available. Corners/cards are proxies. Not betting advice.",
+        "exp_goals": round(exp_total, 2),
+        "exp_home": round(exp_h, 2),
+        "exp_away": round(exp_a, 2),
+        "note": "Goals/cards from recent form where available. Corners are proxies only. Not betting advice.",
     }
 
 

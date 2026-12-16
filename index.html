@@ -740,7 +740,7 @@ function renderMatch(m) {
           (leg.note ? ' <span style="color:var(--muted)">(' + leg.note + ")</span>" : "") + "</li>";
       });
       html += "</ul>";
-      if (bb.safer_alternative) html += '<div style="color:var(--muted);font-size:0.82rem">Safer: ' + bb.safer_alternative + "</div>";
+      if ((bb.safer || bb.safer_alternative)) html += '<div style="color:var(--muted);font-size:0.82rem">Safer: ' + (bb.safer || bb.safer_alternative) + "</div>";
       if (bb.disclaimer) html += '<div class="disc">' + bb.disclaimer + "</div>";
       html += "</div>";
     }
