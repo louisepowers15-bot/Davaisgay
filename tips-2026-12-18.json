@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-17T18:49:00.213447+00:00",
+  "generated_at": "2026-12-17T19:13:04.085315+00:00",
   "frozen": true,
   "leagues": [
     {
@@ -6588,7 +6588,7 @@
           },
           "odds": {
             "home": 1.74,
-            "draw": 3.95,
+            "draw": 4.0,
             "away": 4.2,
             "_est": false,
             "_missing": false
@@ -7232,7 +7232,7 @@
               "model_pct": 40,
               "implied_pct": 22,
               "odds": 4.2,
-              "edge": 0.173,
+              "edge": 0.172,
               "note": "Willem II win at 4.20 looks overpriced vs model 40% (market ~22%)."
             },
             {
@@ -7240,9 +7240,9 @@
               "label": "Draw",
               "model_pct": 34,
               "implied_pct": 24,
-              "odds": 3.95,
-              "edge": 0.099,
-              "note": "Draw at 3.95 (~24% implied) but model ~34%. League draws land ~22\u201328% \u2014 this price may be long."
+              "odds": 4.0,
+              "edge": 0.101,
+              "note": "Draw at 4.00 (~24% implied) but model ~34%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
           "tips": [
@@ -7267,7 +7267,7 @@
               "pick_label": "Willem II win @ 4.20 (value)",
               "market": "1X2 value",
               "selection": "Willem II win",
-              "conf": 83,
+              "conf": 82,
               "odds": 4.2,
               "probs": {
                 "home": 0.268,
@@ -7281,7 +7281,7 @@
                   "model_pct": 40,
                   "implied_pct": 22,
                   "odds": 4.2,
-                  "edge": 0.173,
+                  "edge": 0.172,
                   "note": "Willem II win at 4.20 looks overpriced vs model 40% (market ~22%)."
                 },
                 {
@@ -7289,14 +7289,14 @@
                   "label": "Draw",
                   "model_pct": 34,
                   "implied_pct": 24,
-                  "odds": 3.95,
-                  "edge": 0.099,
-                  "note": "Draw at 3.95 (~24% implied) but model ~34%. League draws land ~22\u201328% \u2014 this price may be long."
+                  "odds": 4.0,
+                  "edge": 0.101,
+                  "note": "Draw at 4.00 (~24% implied) but model ~34%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
               "reason": "GoalsGuru hunts prices that are too big, not favourites. Willem II win at 4.20 looks overpriced vs model 40% (market ~22%). Model 40% vs market ~22% \u2014 edge ~17%. Only tips when the odds look longer than the real chance (long draws / underdogs). Willem II are priced as outsiders; model still gives them a realistic shot.",
               "kind": "value",
-              "edge": 0.173,
+              "edge": 0.172,
               "model_pct": 40,
               "implied_pct": 22,
               "stars": 1
