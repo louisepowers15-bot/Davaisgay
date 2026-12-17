@@ -529,7 +529,7 @@ function renderBotTipsPanel(m) {
     if (t) {
       const odds = t.odds != null ? (" @ " + t.odds) : "";
       const kind = t.kind === "value" ? " · value" : "";
-      html += '<div class="bot-tip" onclick="event.stopPropagation(); this.classList.toggle(\'open\')">';
+      html += '<div class="bot-tip' + (name === 'MatchMind' ? ' open' : '') + '" onclick="event.stopPropagation(); this.classList.toggle(\'open\')">';
       html += '<div class="bot-head">';
       html += '<span class="bot-name">' + escapeHtml(t.bot) + '</span>';
       html += '<span class="bot-pick">' + escapeHtml(t.pick_label || t.pick || "") + odds + '</span>';
@@ -588,6 +588,8 @@ function renderMatch(m) {
     html += (m.is_derby ? "DERBY · " : "") + cardFlags.join(" · ");
     html += "</div>";
   }
+
+  html += renderBotTipsPanel(m);
 
   // stats
   const st = m.stats || {};
