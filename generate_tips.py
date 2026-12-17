@@ -74,6 +74,44 @@ def league_strength(name: str) -> float:
     return 0.62
 
 
+# Division tier for cups (1 = strongest). Fleetwood (L2) must not outrank Everton (PL) on form alone.
+CLUB_TIER_BY_LEAGUE = {
+    "Premier League": 1, "La Liga": 1, "Serie A": 1, "Bundesliga": 1, "Ligue 1": 1,
+    "Championship": 2, "Serie B": 2, "2. Bundesliga": 2, "Ligue 2": 2, "La Liga 2": 2,
+    "Eredivisie": 2, "Primeira Liga": 2, "Belgian Pro League": 2, "Super Lig": 2,
+    "Scottish Premiership": 2, "Austrian Bundesliga": 2, "Swiss Super League": 2,
+    "Danish Superliga": 2, "League One": 3, "Scottish Championship": 3, "Eerste Divisie": 3,
+    "1. Lig": 3, "2. Liga": 3, "League Two": 4, "National League": 5,
+    "Scottish League One": 4, "Scottish League Two": 5, "League of Ireland Premier": 4,
+    "1. Division": 3, "OBOS-ligaen": 3, "Superettan": 3, "Challenge League": 3,
+}
+
+def club_tier_from_history(hist_matches, team: str) -> int:
+    if not hist_matches or not team or not history_store:
+        return 3
+    try:
+        rows = history_store.team_results(hist_matches, team, league_only=True)
+    except Exception:
+        return 3
+    from collections import Counter
+    c = Counter()
+    for r in (rows or [])[:30]:
+        lg = r.get("league") or ""
+        t = CLUB_TIER_BY_LEAGUE.get(lg)
+        if t is None:
+            for k, v in CLUB_TIER_BY_LEAGUE.items():
+                if k.lower() in lg.lower():
+                    t = v
+                    break
+        if t is not None:
+            c[t] += 1
+    return c.most_common(1)[0][0] if c else 3
+
+def is_cup_comp(name: str) -> bool:
+    n = (name or "").lower()
+    return any(k in n for k in ("cup", "trophy", "pokal", "copa", "coppa", "coupe", "efl cup", "fa cup", "league cup"))
+
+
 BOT_NAMES_1X2 = ["MatchMind"]
 BOT_GOALS = "GoalsGuru"
 BOT_NAMES = BOT_NAMES_1X2 + [BOT_GOALS]
@@ -344,6 +382,24 @@ def score_match_sides(match: dict, hist_matches: list | None = None) -> dict:
     home_str = form_score(hf, h3, hr, venue_l5=hv)
     away_str = form_score(af, a3, ar, venue_l5=av)
 
+    # Cup / cross-division: PL side must dominate League Two form in EFL/FA Cup etc.
+    home_tier = club_tier_from_history(hist_matches or [], (home.get("name") if isinstance(home, dict) else "") or "")
+    away_tier = club_tier_from_history(hist_matches or [], (away.get("name") if isinstance(away, dict) else "") or "")
+    cup = is_cup_comp(match.get("league") or "")
+    tier_note = None
+    if cup and home_tier != away_tier:
+        if home_tier < away_tier:
+            # home plays higher division
+            gap = away_tier - home_tier
+            home_str = min(0.92, 0.40 * home_str + 0.50 + 0.06 * gap)
+            away_str = max(0.10, away_str * (0.45 - 0.05 * min(gap, 3)))
+            tier_note = f"Cup tier: home div {home_tier} vs away div {away_tier} — higher division favoured"
+        else:
+            gap = home_tier - away_tier
+            away_str = min(0.92, 0.40 * away_str + 0.52 + 0.06 * gap)
+            home_str = max(0.10, home_str * (0.42 - 0.05 * min(gap, 3)))
+            tier_note = f"Cup tier: away div {away_tier} vs home div {home_tier} — higher division (away) favoured"
+
     # League strength (esp. UEFA): scale form by domestic league quality
     # Match competition strength for context display; club strength from their usual league if known
     match_league = match.get("league") or ""
@@ -433,6 +489,9 @@ def score_match_sides(match: dict, hist_matches: list | None = None) -> dict:
                 else:
                     away_str = min(0.9, away_str + 0.03)
                 day_notes.append(f"{label} stronger at weekends")
+
+    if tier_note:
+        day_notes = list(day_notes or []) + [tier_note]
 
     return {
         "home_form": max(0.12, min(0.9, home_str)),
@@ -1192,6 +1251,24 @@ def build_tips(d: date, fixtures: dict) -> dict:
                 skip_reason = "confidence too low — skip"
             elif top_pick == "away" and avg_conf < 60:
                 skip_reason = "away edge too thin — skip"
+
+            # Cup upset veto: do not tip lower-division side to beat PL/Championship favourite
+            try:
+                ht = club_tier_from_history(hist_matches, match["home"]["name"])
+                at = club_tier_from_history(hist_matches, match["away"]["name"])
+                cup = is_cup_comp(match.get("league") or "")
+                if cup and skip_reason is None:
+                    if top_pick == "home" and ht - at >= 2 and float(dec.get("away") or 99) < 1.60:
+                        skip_reason = "cup tier veto — lower division home vs much stronger away"
+                    elif top_pick == "away" and at - ht >= 2 and float(dec.get("home") or 99) < 1.60:
+                        skip_reason = "cup tier veto — lower division away vs much stronger home"
+                    elif top_pick == "home" and ht > at and float(dec.get("home") or 0) >= 4.0 and float(dec.get("away") or 99) <= 1.45:
+                        skip_reason = "cup tier veto — long-shot lower/home vs short away favourite"
+                    elif top_pick == "away" and at > ht and float(dec.get("away") or 0) >= 4.0 and float(dec.get("home") or 99) <= 1.45:
+                        skip_reason = "cup tier veto — long-shot lower/away vs short home favourite"
+            except Exception:
+                pass
+
             tippable = skip_reason is None
             # GoalsGuru only when MatchMind actually tips (never fills the main dropdown alone)
             goals = goals_tip(match, factors, dec, blend, rng) if tippable else None
