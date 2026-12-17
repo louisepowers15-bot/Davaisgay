@@ -529,7 +529,7 @@ function renderBotTipsPanel(m) {
     if (t) {
       const odds = t.odds != null ? (" @ " + t.odds) : "";
       const kind = t.kind === "value" ? " · value" : "";
-      html += '<div class="bot-tip' + (name === 'MatchMind' ? ' open' : '') + '" onclick="event.stopPropagation(); this.classList.toggle(\'open\')">';
+      html += '<div class="bot-tip" onclick="event.stopPropagation(); this.classList.toggle(\'open\')">';
       html += '<div class="bot-head">';
       html += '<span class="bot-name">' + escapeHtml(t.bot) + '</span>';
       html += '<span class="bot-pick">' + escapeHtml(t.pick_label || t.pick || "") + odds + '</span>';
@@ -590,6 +590,15 @@ function renderMatch(m) {
   }
 
   html += renderBotTipsPanel(m);
+  if ((m.day_notes || []).length || m.league_strength != null) {
+    html += '<div style="margin:0.35rem 0 0.6rem;font-size:0.82rem;color:var(--muted)">';
+    if (m.league_strength != null && /Champions League|Europa League|Conference League/.test(m.league || (m.stats && m.stats.league) || '')) {
+      html += '<div>Competition grade: <b style="color:var(--gold)">' + Number(m.league_strength).toFixed(2) + '</b> (1.00 = elite European)</div>';
+    }
+    (m.day_notes || []).forEach(n => { html += '<div style="color:#fbbf24">⏱ ' + n + '</div>'; });
+    html += '</div>';
+  }
+
 
   // stats
   const st = m.stats || {};
@@ -937,8 +946,7 @@ function renderLeaguesAll(data) {
   leagues.forEach((lg, idx) => {
     const tipped = lg.tipped_count != null ? lg.tipped_count : (lg.matches || []).filter(m => m.tippable !== false && (m.consensus || {}).pick).length;
     const total = (lg.matches || []).length;
-    const open = (lg.name === "Premier League" || idx === 0) ? " open" : "";
-    html += '<div class="league' + open + '">';
+    html += '<div class="league">';
     html += '<div class="league-head" onclick="this.parentElement.classList.toggle(\'open\')">';
     html += "<span>" + lg.name + "</span>";
     html += '<span class="count">' + tipped + " tipped · " + total + " games <span class=\"chev\">▶</span></span>";
@@ -969,14 +977,11 @@ function renderLeagues(data, tab) {
     return '<p class="empty">Nothing scheduled in this section for this date.<br>Cups & UEFA open the upcoming schedule when no games tip today.</p>';
   }
   let html = "";
-  // Open the first league that actually has games (PL often empty midweek)
-  let opened = false;
+  // All leagues start collapsed — user opens them
   leagues.forEach(lg => {
     const tipped = lg.tipped_count != null ? lg.tipped_count : (lg.matches || []).filter(m => m.tippable !== false && (m.consensus || {}).pick).length;
     const total = (lg.matches || []).length;
-    const openCls = (!opened && total > 0) ? " open" : "";
-    if (total > 0) opened = true;
-    html += '<div class="league' + openCls + '">';
+    html += '<div class="league">';
     html += '<div class="league-head" onclick="this.parentElement.classList.toggle(\'open\')">';
     html += "<span>" + lg.name + "</span>";
     html += '<span class="count">' + tipped + " tipped · " + total + " games <span class=\"chev\">▶</span></span>";

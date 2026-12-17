@@ -46,6 +46,34 @@ LEAGUE_CATEGORY = {
     "Conference League": "uefa",
 }
 
+
+# Relative league strength (1.0 = top European). Used for UEFA cross-league and form context.
+LEAGUE_STRENGTH = {
+    "Premier League": 1.00, "La Liga": 0.96, "Serie A": 0.94, "Bundesliga": 0.93, "Ligue 1": 0.90,
+    "Champions League": 1.00, "Europa League": 0.88, "Conference League": 0.80,
+    "Eredivisie": 0.78, "Primeira Liga": 0.77, "Belgian Pro League": 0.74, "Super Lig": 0.72,
+    "Scottish Premiership": 0.70, "Austrian Bundesliga": 0.68, "Swiss Super League": 0.67,
+    "Danish Superliga": 0.66, "Super League Greece": 0.64, "Eliteserien": 0.60, "Allsvenskan": 0.58,
+    "Russian Premier League": 0.70, "Championship": 0.72, "Serie B": 0.68, "2. Bundesliga": 0.70,
+    "Ligue 2": 0.66, "La Liga 2": 0.68, "Eerste Divisie": 0.55, "1. Lig": 0.55, "2. Liga": 0.52,
+    "1. Division": 0.50, "OBOS-ligaen": 0.48, "Superettan": 0.48, "Challenge League": 0.50,
+    "League One": 0.58, "League Two": 0.50, "National League": 0.42,
+    "Scottish Championship": 0.55, "Scottish League One": 0.45, "Scottish League Two": 0.40,
+    "League of Ireland Premier": 0.48,
+}
+
+def league_strength(name: str) -> float:
+    if not name:
+        return 0.65
+    if name in LEAGUE_STRENGTH:
+        return LEAGUE_STRENGTH[name]
+    # fuzzy
+    for k, v in LEAGUE_STRENGTH.items():
+        if k.lower() in (name or "").lower() or (name or "").lower() in k.lower():
+            return v
+    return 0.62
+
+
 BOT_NAMES_1X2 = ["MatchMind"]
 BOT_GOALS = "GoalsGuru"
 BOT_NAMES = BOT_NAMES_1X2 + [BOT_GOALS]
@@ -290,25 +318,126 @@ def score_match_sides(match: dict, hist_matches: list | None = None) -> dict:
             home_pack = away_pack = None
 
     # Season quality matters more when we have a real sample (stops 18% sides beating 45% sides on home alone)
-    def blend(l5, rec):
-        season = 0.25 + 0.7 * rec.get("win_pct", 0.33)  # maps 0%→0.25, 50%→0.60
-        if rec.get("n", 0) >= 8:
-            season_w, form_w = 0.55, 0.45  # enough games: trust table more
-        elif rec.get("n", 0) >= 4:
-            season_w, form_w = 0.40, 0.60
-        else:
-            season_w, form_w = 0.25, 0.75
-        if l5.get("n"):
-            return form_w * l5["score"] + season_w * season
-        return season
+    def form_score(l5, l3, rec, venue_l5=None):
+        """Current form >> season. Home venue form extra weight when provided."""
+        season = 0.25 + 0.7 * float(rec.get("win_pct") or 0.33)
+        # weights: last-3 heaviest, then L5, then season, optional venue
+        parts = []
+        weights = []
+        if l3 and l3.get("n"):
+            parts.append(float(l3.get("score") or 0.45)); weights.append(0.40)
+        if l5 and l5.get("n"):
+            parts.append(float(l5.get("score") or 0.45)); weights.append(0.30)
+        if venue_l5 and venue_l5.get("n"):
+            parts.append(float(venue_l5.get("score") or 0.45)); weights.append(0.20)
+        # season always a small anchor
+        parts.append(season); weights.append(0.15 if parts else 1.0)
+        wsum = sum(weights) or 1.0
+        return sum(p * w for p, w in zip(parts, weights)) / wsum
 
-    home_str = blend(hf, hr)
-    away_str = blend(af, ar)
+    # L3 from hist packs when present
+    h3 = (home_pack or {}).get("overall3") or {}
+    a3 = (away_pack or {}).get("overall3") or {}
+    hv = (home_pack or {}).get("home") or {}  # home venue form
+    av = (away_pack or {}).get("away") or {}
+
+    home_str = form_score(hf, h3, hr, venue_l5=hv)
+    away_str = form_score(af, a3, ar, venue_l5=av)
+
+    # League strength (esp. UEFA): scale form by domestic league quality
+    # Match competition strength for context display; club strength from their usual league if known
+    match_league = match.get("league") or ""
+    ls_match = league_strength(match_league)
+    # Domestic strength from hist flags / default match league
+    ls_home = league_strength(match_league)
+    ls_away = league_strength(match_league)
+    # In UEFA, bump/drop by rough reputation via form only; apply relative league grade
+    if match_league in ("Champions League", "Europa League", "Conference League"):
+        # Soft prior: better leagues start slightly higher — form still dominates
+        home_str = 0.82 * home_str + 0.18 * (0.35 + 0.5 * ls_home)
+        away_str = 0.82 * away_str + 0.18 * (0.35 + 0.5 * ls_away)
+
+    # Midweek vs weekend patterns from recent results
+    def day_pattern(pack):
+        rows = []
+        for key in ("overall", "home", "away", "overall3"):
+            rows.extend((pack or {}).get(key, {}).get("matches") or [])
+        # unique by date+opp
+        seen = set(); mid_w = mid_n = wk_w = wk_n = 0
+        for r in rows:
+            d = r.get("date") or ""
+            if not d or d in seen:
+                continue
+            seen.add(d)
+            try:
+                from datetime import date as _date
+                wd = _date.fromisoformat(str(d)[:10]).weekday()  # 0=Mon
+            except Exception:
+                continue
+            win = 1 if r.get("result") == "W" else 0
+            if wd in (1, 2):  # Tue/Wed midweek Euro-ish
+                mid_w += win; mid_n += 1
+            elif wd >= 5:  # Sat/Sun
+                wk_w += win; wk_n += 1
+        return {
+            "midweek_wr": (mid_w / mid_n) if mid_n >= 3 else None,
+            "weekend_wr": (wk_w / wk_n) if wk_n >= 3 else None,
+            "midweek_n": mid_n,
+            "weekend_n": wk_n,
+        }
+
+    home_days = day_pattern(home_pack)
+    away_days = day_pattern(away_pack)
+    try:
+        kick_iso = match.get("kickoff_iso") or match.get("date") or ""
+        # fixtures often have date field on match
+        md = match.get("date") or ""
+    except Exception:
+        md = ""
+    # Adjust if this fixture is midweek and team has clear midweek edge/weakness
+    fixture_wd = None
+    for cand in (match.get("kickoff_iso"), match.get("date"), None):
+        if not cand:
+            continue
+        try:
+            from datetime import date as _date, datetime as _dt
+            if "T" in str(cand):
+                fixture_wd = _dt.fromisoformat(str(cand).replace("Z", "+00:00")).weekday()
+            else:
+                fixture_wd = _date.fromisoformat(str(cand)[:10]).weekday()
+            break
+        except Exception:
+            continue
+    day_notes = []
+    if fixture_wd is not None:
+        is_mid = fixture_wd in (1, 2, 3)  # Tue-Thu
+        for label, days, sref in (("Home", home_days, "home"), ("Away", away_days, "away")):
+            mw, ww = days.get("midweek_wr"), days.get("weekend_wr")
+            if mw is None or ww is None:
+                continue
+            if is_mid and mw >= ww + 0.20 and days.get("midweek_n", 0) >= 3:
+                if sref == "home":
+                    home_str = min(0.9, home_str + 0.04)
+                else:
+                    away_str = min(0.9, away_str + 0.04)
+                day_notes.append(f"{label} stronger midweek ({mw:.0%} vs weekend {ww:.0%})")
+            elif is_mid and mw <= ww - 0.20 and days.get("midweek_n", 0) >= 3:
+                if sref == "home":
+                    home_str = max(0.12, home_str - 0.04)
+                else:
+                    away_str = max(0.12, away_str - 0.04)
+                day_notes.append(f"{label} weaker midweek ({mw:.0%} vs weekend {ww:.0%})")
+            elif (not is_mid) and ww >= mw + 0.20 and days.get("weekend_n", 0) >= 3:
+                if sref == "home":
+                    home_str = min(0.9, home_str + 0.03)
+                else:
+                    away_str = min(0.9, away_str + 0.03)
+                day_notes.append(f"{label} stronger at weekends")
 
     return {
         "home_form": max(0.12, min(0.9, home_str)),
         "away_form": max(0.12, min(0.9, away_str)),
-        "home_adv": 0.52,  # mild — must not override a large quality gap
+        "home_adv": 0.56,  # home form matter more
         "home_rec": hr,
         "away_rec": ar,
         "home_l5": hf,
@@ -319,6 +448,10 @@ def score_match_sides(match: dict, hist_matches: list | None = None) -> dict:
         "is_derby": is_derby(home.get("name") or "", away.get("name") or ""),
         "_hist_matches": hist_matches or [],
         "goals": 0.5,
+        "league_strength": ls_match,
+        "day_notes": day_notes,
+        "home_day": home_days,
+        "away_day": away_days,
     }
 
 
@@ -737,6 +870,14 @@ def reason_for(bot: str, match: dict, factors: dict, pick: str, conf: int, dec_o
         bits.append(f"{away} recent goals for/against: {gf}/{ga}")
     if bits:
         sentences.append("Attack/defence snapshot: " + "; ".join(bits) + ".")
+    ls = factors.get("league_strength")
+    if ls is not None and (match.get("league") or "") in ("Champions League", "Europa League", "Conference League"):
+        sentences.append(
+            f"European context: competition grade {ls:.2f} (1.00 = elite). "
+            f"Domestic league strength still shapes how much pure form travels."
+        )
+    for note in (factors.get("day_notes") or []):
+        sentences.append(note + ".")
     sentences.append(f"Confidence in this selection: {conf}%.")
     if bot == "GoalsGuru":
         sentences.append("Stake mindset: small stake — variance is high when chasing long prices.")
