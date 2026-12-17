@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T17:53:42.108827+00:00",
-  "from": "2026-12-16",
-  "to": "2027-01-05",
+  "generated_at": "2026-12-17T10:35:32.904897+00:00",
+  "from": "2026-12-17",
+  "to": "2027-01-06",
   "competitions": {
     "FA Cup": {
       "code": "eng.fa",
@@ -17,44 +17,6 @@
       "region": "UK",
       "group": "UK",
       "matches": [
-        {
-          "id": "401932163",
-          "date": "2026-12-16",
-          "kickoff": "19:30",
-          "kickoff_iso": "2026-12-16T19:30Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Crystal Palace"
-          },
-          "away": {
-            "name": "Sunderland"
-          },
-          "name": "Crystal Palace vs Sunderland",
-          "venue": "Selhurst Park",
-          "league": "EFL Cup",
-          "league_code": "eng.league_cup",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
-          "id": "401932187",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Liverpool"
-          },
-          "away": {
-            "name": "AFC Bournemouth"
-          },
-          "name": "Liverpool vs AFC Bournemouth",
-          "venue": "Anfield",
-          "league": "EFL Cup",
-          "league_code": "eng.league_cup",
-          "region": "UK",
-          "group": "UK"
-        },
         {
           "id": "401932186",
           "date": "2026-12-17",
@@ -75,7 +37,7 @@
           "group": "UK"
         }
       ],
-      "count": 3
+      "count": 1
     },
     "EFL Trophy": {
       "code": "eng.trophy",
@@ -196,139 +158,6 @@
       "group": "Europe",
       "matches": [
         {
-          "id": "401938088",
-          "date": "2026-12-16",
-          "kickoff": "18:00",
-          "kickoff_iso": "2026-12-16T18:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Castell\u00f3n"
-          },
-          "away": {
-            "name": "Albacete"
-          },
-          "name": "Castell\u00f3n vs Albacete",
-          "venue": "Nou Estadi Castalia",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938085",
-          "date": "2026-12-16",
-          "kickoff": "18:00",
-          "kickoff_iso": "2026-12-16T18:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Girona"
-          },
-          "away": {
-            "name": "Alav\u00e9s"
-          },
-          "name": "Girona vs Alav\u00e9s",
-          "venue": "Estadi Montilivi",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938082",
-          "date": "2026-12-16",
-          "kickoff": "18:00",
-          "kickoff_iso": "2026-12-16T18:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Reus FC Reddis"
-          },
-          "away": {
-            "name": "Real Sociedad"
-          },
-          "name": "Reus FC Reddis vs Real Sociedad",
-          "venue": "Camp Nou Municipal",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938081",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Arosa"
-          },
-          "away": {
-            "name": "Atl\u00e9tico Madrid"
-          },
-          "name": "Arosa vs Atl\u00e9tico Madrid",
-          "venue": "Estadio de A Lomba",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938084",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Mirand\u00e9s"
-          },
-          "away": {
-            "name": "Deportivo"
-          },
-          "name": "Mirand\u00e9s vs Deportivo",
-          "venue": "Estadio Municipal de Anduva",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938067",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Rayo Majadahonda"
-          },
-          "away": {
-            "name": "Osasuna"
-          },
-          "name": "Rayo Majadahonda vs Osasuna",
-          "venue": "Cerro del Espino",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938069",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Sant Andreu"
-          },
-          "away": {
-            "name": "Valencia"
-          },
-          "name": "Sant Andreu vs Valencia",
-          "venue": "Narc\u00eds Sala",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
           "id": "401938068",
           "date": "2026-12-17",
           "kickoff": "18:00",
@@ -405,35 +234,15 @@
           "group": "Europe"
         }
       ],
-      "count": 11
+      "count": 4
     },
     "Coppa Italia": {
       "code": "ita.coppa_italia",
       "name": "Coppa Italia",
       "region": "Europe",
       "group": "Europe",
-      "matches": [
-        {
-          "id": "401912251",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Napoli"
-          },
-          "away": {
-            "name": "Fiorentina"
-          },
-          "name": "Napoli vs Fiorentina",
-          "venue": "Stadio Diego Armando Maradona",
-          "league": "Coppa Italia",
-          "league_code": "ita.coppa_italia",
-          "region": "Europe",
-          "group": "Europe"
-        }
-      ],
-      "count": 1
+      "matches": [],
+      "count": 0
     },
     "DFB-Pokal": {
       "code": "ger.dfb_pokal",
@@ -1013,7 +822,7 @@
             "name": "AS Monaco"
           },
           "name": "Riviera vs AS Monaco",
-          "venue": "",
+          "venue": "Stade Charles Ehrmann",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
@@ -1444,44 +1253,6 @@
       "group": "UK",
       "matches": [
         {
-          "id": "401932163",
-          "date": "2026-12-16",
-          "kickoff": "19:30",
-          "kickoff_iso": "2026-12-16T19:30Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Crystal Palace"
-          },
-          "away": {
-            "name": "Sunderland"
-          },
-          "name": "Crystal Palace vs Sunderland",
-          "venue": "Selhurst Park",
-          "league": "EFL Cup",
-          "league_code": "eng.league_cup",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
-          "id": "401932187",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Liverpool"
-          },
-          "away": {
-            "name": "AFC Bournemouth"
-          },
-          "name": "Liverpool vs AFC Bournemouth",
-          "venue": "Anfield",
-          "league": "EFL Cup",
-          "league_code": "eng.league_cup",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
           "id": "401932186",
           "date": "2026-12-17",
           "kickoff": "20:00",
@@ -1501,7 +1272,7 @@
           "group": "UK"
         }
       ],
-      "count": 3
+      "count": 1
     },
     {
       "code": "eng.trophy",
@@ -1622,139 +1393,6 @@
       "group": "Europe",
       "matches": [
         {
-          "id": "401938088",
-          "date": "2026-12-16",
-          "kickoff": "18:00",
-          "kickoff_iso": "2026-12-16T18:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Castell\u00f3n"
-          },
-          "away": {
-            "name": "Albacete"
-          },
-          "name": "Castell\u00f3n vs Albacete",
-          "venue": "Nou Estadi Castalia",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938085",
-          "date": "2026-12-16",
-          "kickoff": "18:00",
-          "kickoff_iso": "2026-12-16T18:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Girona"
-          },
-          "away": {
-            "name": "Alav\u00e9s"
-          },
-          "name": "Girona vs Alav\u00e9s",
-          "venue": "Estadi Montilivi",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938082",
-          "date": "2026-12-16",
-          "kickoff": "18:00",
-          "kickoff_iso": "2026-12-16T18:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Reus FC Reddis"
-          },
-          "away": {
-            "name": "Real Sociedad"
-          },
-          "name": "Reus FC Reddis vs Real Sociedad",
-          "venue": "Camp Nou Municipal",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938081",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Arosa"
-          },
-          "away": {
-            "name": "Atl\u00e9tico Madrid"
-          },
-          "name": "Arosa vs Atl\u00e9tico Madrid",
-          "venue": "Estadio de A Lomba",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938084",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Mirand\u00e9s"
-          },
-          "away": {
-            "name": "Deportivo"
-          },
-          "name": "Mirand\u00e9s vs Deportivo",
-          "venue": "Estadio Municipal de Anduva",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938067",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Rayo Majadahonda"
-          },
-          "away": {
-            "name": "Osasuna"
-          },
-          "name": "Rayo Majadahonda vs Osasuna",
-          "venue": "Cerro del Espino",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401938069",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Sant Andreu"
-          },
-          "away": {
-            "name": "Valencia"
-          },
-          "name": "Sant Andreu vs Valencia",
-          "venue": "Narc\u00eds Sala",
-          "league": "Copa del Rey",
-          "league_code": "esp.copa_del_rey",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
           "id": "401938068",
           "date": "2026-12-17",
           "kickoff": "18:00",
@@ -1831,35 +1469,15 @@
           "group": "Europe"
         }
       ],
-      "count": 11
+      "count": 4
     },
     {
       "code": "ita.coppa_italia",
       "name": "Coppa Italia",
       "region": "Europe",
       "group": "Europe",
-      "matches": [
-        {
-          "id": "401912251",
-          "date": "2026-12-16",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-16T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Napoli"
-          },
-          "away": {
-            "name": "Fiorentina"
-          },
-          "name": "Napoli vs Fiorentina",
-          "venue": "Stadio Diego Armando Maradona",
-          "league": "Coppa Italia",
-          "league_code": "ita.coppa_italia",
-          "region": "Europe",
-          "group": "Europe"
-        }
-      ],
-      "count": 1
+      "matches": [],
+      "count": 0
     },
     {
       "code": "ger.dfb_pokal",
@@ -2439,7 +2057,7 @@
             "name": "AS Monaco"
           },
           "name": "Riviera vs AS Monaco",
-          "venue": "",
+          "venue": "Stade Charles Ehrmann",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
