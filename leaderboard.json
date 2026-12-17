@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-16T10:03:59.943409+00:00",
-  "last_settled": "2026-12-15",
+  "updated_at": "2026-12-17T01:52:59.912979+00:00",
+  "last_settled": "2026-12-16",
   "reset_from": "2026-12-09",
   "stake_unit": 1.0,
   "bots": {
     "MatchMind": {
-      "tips": 173,
+      "tips": 175,
       "wins": 82,
-      "stake": 173.0,
+      "stake": 175.0,
       "returns": 192.73999999999998,
-      "odds_sum": 501.19000000000005,
-      "win_pct": 47.4,
-      "roi": 11.4,
-      "avg_odds": 2.9,
-      "pnl": 19.74
+      "odds_sum": 508.5400000000001,
+      "win_pct": 46.9,
+      "roi": 10.1,
+      "avg_odds": 2.91,
+      "pnl": 17.74
     },
     "GoalsGuru": {
-      "tips": 121,
+      "tips": 123,
       "wins": 23,
-      "stake": 121.0,
+      "stake": 123.0,
       "returns": 98.1,
-      "odds_sum": 668.9999999999999,
-      "win_pct": 19.0,
-      "roi": -18.9,
-      "avg_odds": 5.53,
-      "pnl": -22.9
+      "odds_sum": 676.3499999999999,
+      "win_pct": 18.7,
+      "roi": -20.2,
+      "avg_odds": 5.5,
+      "pnl": -24.9
     }
   },
   "hot_pick": {
@@ -42,6 +42,30 @@
   "best_strike": "MatchMind",
   "history": {
     "MatchMind": [
+      {
+        "date": "2026-12-16",
+        "match": "Liverpool vs AFC Bournemouth",
+        "league": "EFL Cup",
+        "pick": "Draw",
+        "odds": 3.9,
+        "conf": 61,
+        "outcome": "home",
+        "ft": "4-2",
+        "won": false,
+        "pnl": -1.0
+      },
+      {
+        "date": "2026-12-16",
+        "match": "Crystal Palace vs Sunderland",
+        "league": "EFL Cup",
+        "pick": "Draw",
+        "odds": 3.45,
+        "conf": 63,
+        "outcome": "home",
+        "ft": "1-0",
+        "won": false,
+        "pnl": -1.0
+      },
       {
         "date": "2026-12-15",
         "match": "Dunfermline Athletic vs Greenock Morton",
@@ -497,33 +521,33 @@
         "ft": "2-2",
         "won": true,
         "pnl": 2.5
-      },
-      {
-        "date": "2026-12-13",
-        "match": "Crystal Palace vs Manchester United",
-        "league": "Premier League",
-        "pick": "Draw",
-        "odds": 3.65,
-        "conf": 65,
-        "outcome": "home",
-        "ft": "2-1",
-        "won": false,
-        "pnl": -1.0
-      },
-      {
-        "date": "2026-12-13",
-        "match": "Coventry City vs Aston Villa",
-        "league": "Premier League",
-        "pick": "Draw",
-        "odds": 3.6,
-        "conf": 63,
-        "outcome": "away",
-        "ft": "0-6",
-        "won": false,
-        "pnl": -1.0
       }
     ],
     "GoalsGuru": [
+      {
+        "date": "2026-12-16",
+        "match": "Liverpool vs AFC Bournemouth",
+        "league": "EFL Cup",
+        "pick": "Draw @ 3.90 (value)",
+        "odds": 3.9,
+        "conf": 80,
+        "outcome": "home",
+        "ft": "4-2",
+        "won": false,
+        "pnl": -1.0
+      },
+      {
+        "date": "2026-12-16",
+        "match": "Crystal Palace vs Sunderland",
+        "league": "EFL Cup",
+        "pick": "Draw @ 3.45 (value)",
+        "odds": 3.45,
+        "conf": 82,
+        "outcome": "home",
+        "ft": "1-0",
+        "won": false,
+        "pnl": -1.0
+      },
       {
         "date": "2026-12-15",
         "match": "Dunfermline Athletic vs Greenock Morton",
@@ -979,30 +1003,6 @@
         "ft": "4-2",
         "won": false,
         "pnl": -1.0
-      },
-      {
-        "date": "2026-12-12",
-        "match": "Como vs Bologna",
-        "league": "Serie A",
-        "pick": "Draw @ 3.70 (value)",
-        "odds": 3.7,
-        "conf": 77,
-        "outcome": "home",
-        "ft": "2-1",
-        "won": false,
-        "pnl": -1.0
-      },
-      {
-        "date": "2026-12-12",
-        "match": "Real Betis vs Racing Santander",
-        "league": "La Liga",
-        "pick": "Draw @ 5.25 (value)",
-        "odds": 5.25,
-        "conf": 77,
-        "outcome": "draw",
-        "ft": "1-1",
-        "won": true,
-        "pnl": 4.25
       }
     ],
     "HotPick": [

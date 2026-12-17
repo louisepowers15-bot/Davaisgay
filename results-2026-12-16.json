@@ -1,8 +1,149 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T10:03:55.715195+00:00",
+  "generated_at": "2026-12-17T01:52:47.316711+00:00",
   "source": "espn_scoreboard",
-  "leagues": [],
-  "matches": [],
-  "match_count": 0
+  "leagues": [
+    {
+      "name": "EFL Cup",
+      "code": "eng.league_cup",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401932163",
+          "league": "EFL Cup",
+          "league_code": "eng.league_cup",
+          "region": "UK",
+          "kickoff": "19:30",
+          "kickoff_iso": "2026-12-16T19:30Z",
+          "home": {
+            "name": "Crystal Palace",
+            "id": "384",
+            "score": 1,
+            "winner": true
+          },
+          "away": {
+            "name": "Sunderland",
+            "id": "366",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "Crystal Palace vs Sunderland",
+          "ft": "1-0",
+          "yellow_home": 4,
+          "yellow_away": 1,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 14,
+          "fouls_away": 12,
+          "corners_home": 8,
+          "corners_away": 5
+        },
+        {
+          "id": "401932187",
+          "league": "EFL Cup",
+          "league_code": "eng.league_cup",
+          "region": "UK",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-16T20:00Z",
+          "home": {
+            "name": "Liverpool",
+            "id": "364",
+            "score": 4,
+            "winner": true
+          },
+          "away": {
+            "name": "AFC Bournemouth",
+            "id": "349",
+            "score": 2,
+            "winner": false
+          },
+          "home_score": 4,
+          "away_score": 2,
+          "outcome": "home",
+          "name": "Liverpool vs AFC Bournemouth",
+          "ft": "4-2",
+          "yellow_home": 3,
+          "yellow_away": 2,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 14,
+          "fouls_away": 6,
+          "corners_home": 3,
+          "corners_away": 6
+        }
+      ]
+    }
+  ],
+  "matches": [
+    {
+      "id": "401932163",
+      "league": "EFL Cup",
+      "league_code": "eng.league_cup",
+      "region": "UK",
+      "kickoff": "19:30",
+      "kickoff_iso": "2026-12-16T19:30Z",
+      "home": {
+        "name": "Crystal Palace",
+        "id": "384",
+        "score": 1,
+        "winner": true
+      },
+      "away": {
+        "name": "Sunderland",
+        "id": "366",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "Crystal Palace vs Sunderland",
+      "ft": "1-0",
+      "yellow_home": 4,
+      "yellow_away": 1,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 14,
+      "fouls_away": 12,
+      "corners_home": 8,
+      "corners_away": 5
+    },
+    {
+      "id": "401932187",
+      "league": "EFL Cup",
+      "league_code": "eng.league_cup",
+      "region": "UK",
+      "kickoff": "20:00",
+      "kickoff_iso": "2026-12-16T20:00Z",
+      "home": {
+        "name": "Liverpool",
+        "id": "364",
+        "score": 4,
+        "winner": true
+      },
+      "away": {
+        "name": "AFC Bournemouth",
+        "id": "349",
+        "score": 2,
+        "winner": false
+      },
+      "home_score": 4,
+      "away_score": 2,
+      "outcome": "home",
+      "name": "Liverpool vs AFC Bournemouth",
+      "ft": "4-2",
+      "yellow_home": 3,
+      "yellow_away": 2,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 14,
+      "fouls_away": 6,
+      "corners_home": 3,
+      "corners_away": 6
+    }
+  ],
+  "match_count": 2
 }

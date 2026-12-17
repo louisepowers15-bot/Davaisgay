@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-16",
+  "settled_at": "2026-12-17T01:52:47.382618+00:00",
+  "tips": [
+    {
+      "bot": "MatchMind",
+      "match": "Crystal Palace vs Sunderland",
+      "league": "EFL Cup",
+      "pick": "draw",
+      "pick_label": "Draw",
+      "odds": 3.45,
+      "conf": 63,
+      "outcome": "home",
+      "ft": "1-0",
+      "won": false,
+      "return": 0.0,
+      "kind": "1x2"
+    },
+    {
+      "bot": "GoalsGuru",
+      "match": "Crystal Palace vs Sunderland",
+      "league": "EFL Cup",
+      "pick": "draw",
+      "pick_label": "Draw @ 3.45 (value)",
+      "odds": 3.45,
+      "conf": 82,
+      "outcome": "home",
+      "ft": "1-0",
+      "won": false,
+      "return": 0.0,
+      "kind": "value"
+    },
+    {
+      "bot": "MatchMind",
+      "match": "Liverpool vs AFC Bournemouth",
+      "league": "EFL Cup",
+      "pick": "draw",
+      "pick_label": "Draw",
+      "odds": 3.9,
+      "conf": 61,
+      "outcome": "home",
+      "ft": "4-2",
+      "won": false,
+      "return": 0.0,
+      "kind": "1x2"
+    },
+    {
+      "bot": "GoalsGuru",
+      "match": "Liverpool vs AFC Bournemouth",
+      "league": "EFL Cup",
+      "pick": "draw",
+      "pick_label": "Draw @ 3.90 (value)",
+      "odds": 3.9,
+      "conf": 80,
+      "outcome": "home",
+      "ft": "4-2",
+      "won": false,
+      "return": 0.0,
+      "kind": "value"
+    }
+  ],
+  "bots": {
+    "MatchMind": {
+      "tips": 2,
+      "wins": 0,
+      "stake": 2.0,
+      "returns": 0.0,
+      "odds_sum": 7.35
+    },
+    "GoalsGuru": {
+      "tips": 2,
+      "wins": 0,
+      "stake": 2.0,
+      "returns": 0.0,
+      "odds_sum": 7.35
+    }
+  },
+  "hot_pick": {
+    "tips": 0,
+    "wins": 0,
+    "stake": 0.0,
+    "returns": 0.0
+  },
+  "n_settled": 4
+}
