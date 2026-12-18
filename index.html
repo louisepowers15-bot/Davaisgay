@@ -520,7 +520,7 @@ function renderBotTipsPanel(m) {
   const tips = m.tips || [];
   const by = {};
   tips.forEach(t => { if (t && t.bot) by[t.bot] = t; });
-  const order = ["MatchMind", "GoalsGuru"];
+  const order = ["MatchMind", "GoalsRun", "GoalsGuru"];
   // include any other bots after
   Object.keys(by).forEach(b => { if (order.indexOf(b) < 0) order.push(b); });
   let html = '<div class="bots-panel"><h4>Bot tips — tap for full write-up</h4>';
@@ -995,6 +995,7 @@ function renderLeagues(data, tab) {
 function botStyle(name) {
   const map = {
     "MatchMind": "All-factor 1X2 — home edge, form, season, momentum",
+    "GoalsRun": "Over/Under 2.5 — last-3 form first, then venue GF/GA",
     "GoalsGuru": "Value 1X2 — long draws & underdogs when price > chance",
     "HotPick": "Day's top MatchMind selection · tracked separately",
     "FormFox": "Retired → MatchMind",

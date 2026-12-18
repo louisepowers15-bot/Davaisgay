@@ -21,7 +21,7 @@ except ImportError:
     history_store = None
 
 ROOT = Path(__file__).resolve().parent
-BOTS = ["MatchMind", "GoalsGuru"]
+BOTS = ["MatchMind", "GoalsGuru", "GoalsRun"]
 # GoalsGuru value role starts here — ignore all earlier settled rows for that bot
 GOALSGURU_FROM = date(2026, 12, 9)
 LEADERBOARD_FROM = date(2026, 12, 9)  # reset: MatchMind era
@@ -123,11 +123,53 @@ def settle_day(d: date) -> dict | None:
             # per-bot tips
             for t in match.get("tips") or []:
                 bot = t.get("bot")
-                if bot not in bot_day:
+                if bot not in bot_day and bot != "GoalsRun":
                     continue
                 pick = t.get("pick")
                 kind = t.get("kind") or ""
                 pick_label = (t.get("pick_label") or "")
+
+                # GoalsRun — settle on total goals (Over/Under 2.5)
+                if bot == "GoalsRun" or kind == "goals":
+                    total_g = hs + ags
+                    pl = str(pick or pick_label).lower()
+                    if "over" in pl:
+                        win = total_g >= 3
+                    elif "under" in pl:
+                        win = total_g <= 2
+                    else:
+                        continue
+                    try:
+                        odds = float(t.get("odds") or 1.85)
+                    except (TypeError, ValueError):
+                        odds = 1.85
+                    odds = max(1.01, odds)
+                    ret = odds if win else 0.0
+                    bot_day.setdefault("GoalsRun", {"tips": 0, "wins": 0, "stake": 0.0, "returns": 0.0, "odds_sum": 0.0})
+                    # actually bot_day structure may differ - append to settled only
+                    if "GoalsRun" in bot_day:
+                        bot_day["GoalsRun"]["tips"] += 1
+                        bot_day["GoalsRun"]["stake"] += 1.0
+                        bot_day["GoalsRun"]["returns"] += ret
+                        bot_day["GoalsRun"]["odds_sum"] += odds
+                        if win:
+                            bot_day["GoalsRun"]["wins"] += 1
+                    settled_tips.append({
+                        "bot": "GoalsRun",
+                        "match": match.get("name") or "",
+                        "league": lg.get("name") or "",
+                        "pick": pick,
+                        "pick_label": t.get("pick_label") or pick,
+                        "odds": round(odds, 3),
+                        "conf": t.get("conf"),
+                        "outcome": outcome,
+                        "ft": res.get("ft") or f"{hs}-{ags}",
+                        "won": win,
+                        "return": round(ret, 3),
+                        "kind": "goals",
+                        "total_goals": total_g,
+                    })
+                    continue
 
                 if bot == "GoalsGuru":
                     # Value 1X2 only (long draws / underdogs). Skip legacy goals lines.

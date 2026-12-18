@@ -114,7 +114,8 @@ def is_cup_comp(name: str) -> bool:
 
 BOT_NAMES_1X2 = ["MatchMind"]
 BOT_GOALS = "GoalsGuru"
-BOT_NAMES = BOT_NAMES_1X2 + [BOT_GOALS]
+BOT_GOALS_RUN = "GoalsRun"
+BOT_NAMES = BOT_NAMES_1X2 + [BOT_GOALS, BOT_GOALS_RUN]
 
 # Single main 1X2 bot: HomeStrong core + form + away + mild value (ex-FormFox/AwayHunter/TrendSpotter)
 WEIGHTS = {
@@ -535,6 +536,135 @@ def draw_miss_rate() -> float:
     if total < 8:
         return 0.12  # prior: football draws are common
     return miss / total
+
+
+
+def goals_run_tip(match: dict, factors: dict) -> dict | None:
+    """
+    GoalsRun — Over/Under 2.5 only.
+    Weights: last-3 overall strongest, then venue L5 GF/GA, season soft.
+    Opponent tier soft-adjusts recent goal bursts. Skips grey zone.
+    """
+    home = (match.get("home") or {}).get("name") or "Home"
+    away = (match.get("away") or {}).get("name") or "Away"
+    st_h = (match.get("stats") or {}).get("home") or {}
+    st_a = (match.get("stats") or {}).get("away") or {}
+
+    def _n(x):
+        try:
+            return float(x) if x is not None else None
+        except (TypeError, ValueError):
+            return None
+
+    def rate(total, games):
+        t = _n(total)
+        if t is None or games <= 0:
+            return None
+        return t / float(games)
+
+    # Venue L5 totals → per game
+    h_v_gf = rate(st_h.get("venue_l5_gf"), 5)
+    h_v_ga = rate(st_h.get("venue_l5_ga"), 5)
+    a_v_gf = rate(st_a.get("venue_l5_gf"), 5)
+    a_v_ga = rate(st_a.get("venue_l5_ga"), 5)
+    # L3 overall totals → per game
+    h_l3_gf = rate(st_h.get("l3_gf"), 3)
+    h_l3_ga = rate(st_h.get("l3_ga"), 3)
+    a_l3_gf = rate(st_a.get("l3_gf"), 3)
+    a_l3_ga = rate(st_a.get("l3_ga"), 3)
+
+    # Need at least some goal data
+    have = [x for x in (h_v_gf, h_v_ga, a_v_gf, a_v_ga, h_l3_gf, h_l3_ga, a_l3_gf, a_l3_ga) if x is not None]
+    if len(have) < 4:
+        return None
+
+    def blend(venue, l3, default=1.1):
+        """Current form (L3) dominates venue L5."""
+        if l3 is not None and venue is not None:
+            return 0.55 * l3 + 0.45 * venue
+        if l3 is not None:
+            return l3
+        if venue is not None:
+            return venue
+        return default
+
+    # Attack/defence blend then cross
+    h_att = blend(h_v_gf, h_l3_gf, 1.15)
+    h_def = blend(h_v_ga, h_l3_ga, 1.15)
+    a_att = blend(a_v_gf, a_l3_gf, 1.05)
+    a_def = blend(a_v_ga, a_l3_ga, 1.15)
+
+    # Expected goals: face each other's defence
+    exp_h = 0.52 * h_att + 0.48 * a_def
+    exp_a = 0.50 * a_att + 0.50 * h_def
+    # Slight home bump for totals
+    exp_h *= 1.05
+    mu = exp_h + exp_a
+
+    # Soft opponent-quality: if L3 scoring is way above venue, could be soft schedule — mild shrink
+    if h_l3_gf is not None and h_v_gf is not None and h_l3_gf > h_v_gf + 0.8:
+        mu -= 0.12
+    if a_l3_gf is not None and a_v_gf is not None and a_l3_gf > a_v_gf + 0.8:
+        mu -= 0.12
+    # Defence collapse signal (L3 conceding much more than venue) → more goals
+    if h_l3_ga is not None and h_v_ga is not None and h_l3_ga > h_v_ga + 0.6:
+        mu += 0.15
+    if a_l3_ga is not None and a_v_ga is not None and a_l3_ga > a_v_ga + 0.6:
+        mu += 0.15
+
+    # Cup lower-tier inflation: don't trust huge lower-league totals as much in cups
+    lg = match.get("league") or ""
+    if any(k in lg.lower() for k in ("cup", "trophy", "pokal", "copa", "coppa", "coupe")):
+        try:
+            ht = club_tier_from_history(factors.get("_hist_matches") or [], home)
+            at = club_tier_from_history(factors.get("_hist_matches") or [], away)
+            if max(ht, at) >= 4:
+                mu *= 0.92
+        except Exception:
+            pass
+
+    # Thresholds — skip grey zone
+    if mu >= 2.85:
+        pick = "over_2.5"
+        label = "Over 2.5 goals"
+        conf = int(min(84, 58 + (mu - 2.85) * 28))
+    elif mu <= 2.15:
+        pick = "under_2.5"
+        label = "Under 2.5 goals"
+        conf = int(min(82, 56 + (2.15 - mu) * 30))
+    else:
+        return None  # skip — too close
+
+    bits = [
+        f"GoalsRun μ≈{mu:.2f} (exp {exp_h:.2f}-{exp_a:.2f}).",
+        "Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.",
+    ]
+    if h_l3_gf is not None:
+        bits.append(f"{home} L3 overall GF/GA rate {h_l3_gf:.2f}/{h_l3_ga or 0:.2f}.")
+    if a_l3_gf is not None:
+        bits.append(f"{away} L3 overall GF/GA rate {a_l3_gf:.2f}/{a_l3_ga or 0:.2f}.")
+    if h_v_gf is not None:
+        bits.append(f"{home} home L5 rate {h_v_gf:.2f}/{h_v_ga or 0:.2f}.")
+    if a_v_gf is not None:
+        bits.append(f"{away} away L5 rate {a_v_gf:.2f}/{a_v_ga or 0:.2f}.")
+    bits.append(f"Confidence {conf}%. Stake: goals market only.")
+
+    # Typical Over/Under prices when feed has no totals odds
+    odds_est = 1.85 if pick == "over_2.5" else 1.95
+
+    return {
+        "bot": "GoalsRun",
+        "pick": pick,
+        "pick_label": label,
+        "conf": conf,
+        "odds": odds_est,
+        "reason": "\n\n".join(bits),
+        "kind": "goals",
+        "mu": round(mu, 3),
+        "exp_home": round(exp_h, 3),
+        "exp_away": round(exp_a, 3),
+    }
+
 
 
 def goals_tip(match: dict, factors: dict, dec_odds: dict, model_probs: dict | None, rng: random.Random) -> dict | None:
@@ -1272,7 +1402,8 @@ def build_tips(d: date, fixtures: dict) -> dict:
             tippable = skip_reason is None
             # GoalsGuru only when MatchMind actually tips (never fills the main dropdown alone)
             goals = goals_tip(match, factors, dec, blend, rng) if tippable else None
-            tips = tips_1x2 + ([goals] if goals else [])
+            goals_run = goals_run_tip(match, factors)
+            tips = tips_1x2 + ([goals] if goals else []) + ([goals_run] if goals_run else [])
             odds_raw = match.get("odds")
             odds_est = not odds_raw or not any(
                 (odds_raw or {}).get(k) for k in ("home", "draw", "away")
