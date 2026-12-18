@@ -415,6 +415,24 @@
     .bot-tip .tap-hint { color: var(--muted); font-size: 0.75rem; margin-left: auto; }
     .bot-tip.no-tip { opacity: 0.8; border-style: dashed; }
 
+  
+    .pred.goals {
+      display: inline-block;
+      margin-left: 0.4rem;
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      background: #0c1a12;
+      border: 1px solid #166534;
+      color: #86efac;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+    .pred.goals.under {
+      background: #1a1208;
+      border-color: #a16207;
+      color: #fcd34d;
+    }
+
   </style>
 </head>
 <body>
@@ -431,6 +449,7 @@
       <button class="main-tab" data-tab="cups">🏆 Cups</button>
       <button class="main-tab" data-tab="uefa">⭐ UEFA</button>
       <button class="main-tab" data-tab="hot">🔥 Hot Pick</button>
+      <button class="main-tab" data-tab="overs">⚽ Overs</button>
       <button class="main-tab" data-tab="accas">🎯 Single · Double · Treble</button>
       <button class="main-tab" data-tab="leaderboard">🏅 Leaderboard</button>
     </div>
@@ -521,44 +540,43 @@ function renderBotTipsPanel(m) {
   const by = {};
   tips.forEach(t => { if (t && t.bot) by[t.bot] = t; });
   const order = ["MatchMind", "GoalsRun", "GoalsGuru"];
-  // include any other bots after
   Object.keys(by).forEach(b => { if (order.indexOf(b) < 0) order.push(b); });
   let html = '<div class="bots-panel"><h4>Bot tips — tap for full write-up</h4>';
   order.forEach(name => {
     const t = by[name];
     if (t) {
       const odds = t.odds != null ? (" @ " + t.odds) : "";
-      const kind = t.kind === "value" ? " · value" : "";
+      let kind = "";
+      if (t.kind === "value") kind = " · value";
+      if (t.kind === "goals") kind = " · goals";
       html += '<div class="bot-tip" onclick="event.stopPropagation(); this.classList.toggle(\'open\')">';
       html += '<div class="bot-head">';
       html += '<span class="bot-name">' + escapeHtml(t.bot) + '</span>';
       html += '<span class="bot-pick">' + escapeHtml(t.pick_label || t.pick || "") + odds + '</span>';
       html += '<span class="bot-meta">' + (t.conf != null ? t.conf + "%" : "") + kind + '</span>';
-      html += '<span class="tap-hint">tap for write-up</span>';
-      html += '</div>';
-      html += '<div class="reason">' + escapeHtml(t.reason || "No write-up for this tip.") + '</div>';
-      html += '</div>';
+      html += '<span class="tap-hint">tap for write-up</span></div>';
+      html += '<div class="reason">' + escapeHtml(t.reason || "No write-up for this tip.") + '</div></div>';
+    } else if (name === "GoalsRun") {
+      html += '<div class="bot-tip no-tip" onclick="event.stopPropagation(); this.classList.toggle(\'open\')">';
+      html += '<div class="bot-head"><span class="bot-name">GoalsRun</span>';
+      html += '<span class="bot-pick">No Over/Under tip</span><span class="tap-hint">tap</span></div>';
+      html += '<div class="reason">GoalsRun only tips when μ is clearly high or low. Grey zone or thin GF/GA data = skip.</div></div>';
     } else if (name === "GoalsGuru") {
       html += '<div class="bot-tip no-tip" onclick="event.stopPropagation(); this.classList.toggle(\'open\')">';
-      html += '<div class="bot-head">';
-      html += '<span class="bot-name">GoalsGuru</span>';
-      html += '<span class="bot-pick">No value tip</span>';
-      html += '<span class="tap-hint">tap</span></div>';
-      html += '<div class="reason">GoalsGuru only tips when a long price looks bigger than the model chance (draws / underdogs). Nothing cleared the value bar in this match.</div>';
-      html += '</div>';
+      html += '<div class="bot-head"><span class="bot-name">GoalsGuru</span>';
+      html += '<span class="bot-pick">No value tip</span><span class="tap-hint">tap</span></div>';
+      html += '<div class="reason">No long-price value 1X2 cleared the bar in this match.</div></div>';
     } else if (name === "MatchMind") {
       html += '<div class="bot-tip no-tip" onclick="event.stopPropagation(); this.classList.toggle(\'open\')">';
-      html += '<div class="bot-head">';
-      html += '<span class="bot-name">MatchMind</span>';
-      html += '<span class="bot-pick">No tip — too tight</span>';
-      html += '<span class="tap-hint">tap</span></div>';
-      html += '<div class="reason">MatchMind sat this one out — sides too close or confidence below the bar for a forced 1X2 pick.</div>';
-      html += '</div>';
+      html += '<div class="bot-head"><span class="bot-name">MatchMind</span>';
+      html += '<span class="bot-pick">No tip — too tight</span><span class="tap-hint">tap</span></div>';
+      html += '<div class="reason">MatchMind sat this one out.</div></div>';
     }
   });
   html += '</div>';
   return html;
 }
+
 
 function renderMatch(m) {
   const cons = m.consensus || {};
@@ -569,13 +587,24 @@ function renderMatch(m) {
     ? (cons.pick_label || "—") + (cons.odds != null ? "  ·  " + cons.odds : "")
     : "No tip — too tight";
 
+  // GoalsRun Over/Under on the match header
+  const gr = (m.tips || []).find(t => t && t.bot === "GoalsRun");
+  let goalsBadge = "";
+  if (gr) {
+    const isUnder = String(gr.pick || gr.pick_label || "").toLowerCase().indexOf("under") >= 0;
+    const gLabel = gr.pick_label || (isUnder ? "Under 2.5" : "Over 2.5");
+    goalsBadge = '<span class="pred goals' + (isUnder ? " under" : "") + '">' + gLabel +
+      (gr.conf != null ? " · " + gr.conf + "%" : "") + "</span>";
+  }
+
   let html = '<div class="match" onclick="toggleMatch(event, this)">';
   html += '<div class="match-row">';
   html += '<span class="kick">' + (m.kickoff || "") + "</span>";
   html += '<span class="vs-name">' + (m.name || "") + "</span>";
   html += '<span class="' + predCls + '">' + predText + "</span>";
+  html += goalsBadge;
   if (tippable && cons.avg_conf) {
-    html += '<span class="conf-mini">' + cons.avg_conf + "% · " + (cons.bot_count || 0) + " bots</span>";
+    html += '<span class="conf-mini">' + cons.avg_conf + "% · MatchMind</span>";
   }
   html += "</div>";
 
@@ -1310,6 +1339,77 @@ function renderUpcomingComp(c) {
     });
   }
   html += '</div></div>';
+  return html;
+}
+
+
+function collectGoalsRunTips(data) {
+  const out = [];
+  if (!data) return out;
+  (data.leagues || []).forEach(lg => {
+    (lg.matches || []).forEach(m => {
+      (m.tips || []).forEach(t => {
+        if (t && t.bot === "GoalsRun") {
+          out.push({
+            league: lg.name,
+            match: m.name,
+            kickoff: m.kickoff,
+            pick: t.pick_label || t.pick,
+            conf: t.conf,
+            odds: t.odds,
+            mu: t.mu,
+            reason: t.reason || "",
+            tippable: m.tippable,
+            consensus: (m.consensus || {}).pick_label,
+          });
+        }
+      });
+    });
+  });
+  // Over first, then under; higher conf first
+  out.sort((a, b) => {
+    const ao = String(a.pick).toLowerCase().indexOf("over") >= 0 ? 0 : 1;
+    const bo = String(b.pick).toLowerCase().indexOf("over") >= 0 ? 0 : 1;
+    if (ao !== bo) return ao - bo;
+    return (b.conf || 0) - (a.conf || 0);
+  });
+  return out;
+}
+
+function renderOvers(data) {
+  const list = collectGoalsRunTips(data);
+  if (!list.length) {
+    return '<p class="empty">No Over/Under 2.5 tips from GoalsRun today — grey zone or thin goal data.</p>';
+  }
+  const overs = list.filter(t => String(t.pick).toLowerCase().indexOf("over") >= 0);
+  const unders = list.filter(t => String(t.pick).toLowerCase().indexOf("under") >= 0);
+  let html = '<div class="section-title">⚽ GoalsRun · Over / Under 2.5</div>';
+  html += '<p class="meta" style="margin-bottom:0.85rem">Last-3 form weighted highest · venue GF/GA · skips middling μ · ' +
+    list.length + ' tip' + (list.length === 1 ? '' : 's') + ' today</p>';
+
+  function block(title, arr, cls) {
+    if (!arr.length) return '';
+    let h = '<div class="section-title" style="font-size:0.95rem;margin-top:1rem">' + title + ' (' + arr.length + ')</div>';
+    arr.forEach(t => {
+      h += '<div class="pick-card' + (cls ? ' ' + cls : '') + '">';
+      h += '<div class="pick-line" style="color:var(--gold);font-weight:700">' + escapeHtml(t.pick) +
+        (t.conf != null ? ' · ' + t.conf + '%' : '') +
+        (t.odds != null ? ' @ ' + t.odds : '') + '</div>';
+      h += '<div class="match-name">' + escapeHtml(t.match) + '</div>';
+      h += '<div class="meta">' + escapeHtml(t.league || '') +
+        (t.kickoff ? ' · ' + t.kickoff : '') +
+        (t.mu != null ? ' · μ ' + t.mu : '') +
+        (t.consensus ? ' · 1X2: ' + escapeHtml(t.consensus) : '') + '</div>';
+      if (t.reason) {
+        h += '<div class="meta" style="margin-top:0.4rem;white-space:pre-wrap;color:#ccc">' +
+          escapeHtml(String(t.reason).slice(0, 280)) + (String(t.reason).length > 280 ? '…' : '') + '</div>';
+      }
+      h += '</div>';
+    });
+    return h;
+  }
+  html += block('Over 2.5', overs, 'hot');
+  html += block('Under 2.5', unders, '');
   return html;
 }
 
