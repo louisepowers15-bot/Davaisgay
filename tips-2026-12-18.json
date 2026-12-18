@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T11:31:57.172355+00:00",
+  "generated_at": "2026-12-18T13:44:50.945714+00:00",
   "frozen": true,
   "leagues": [
     {
@@ -37,7 +37,7 @@
           },
           "odds": {
             "home": 2.15,
-            "draw": 3.4,
+            "draw": 3.3,
             "away": 3.55,
             "_est": false,
             "_missing": false
@@ -50,10 +50,9 @@
             "strength": "solid",
             "odds_est": false,
             "bots": [
-              "MatchMind",
-              "GoalsGuru"
+              "MatchMind"
             ],
-            "odds": 3.4,
+            "odds": 3.3,
             "tippable": true
           },
           "bet_builder": {
@@ -737,62 +736,21 @@
             ]
           },
           "tippable": true,
-          "value_flags": [
-            {
-              "outcome": "draw",
-              "label": "Draw",
-              "model_pct": 43,
-              "implied_pct": 28,
-              "odds": 3.4,
-              "edge": 0.15,
-              "note": "Draw at 3.40 (~28% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long."
-            }
-          ],
+          "value_flags": [],
           "tips": [
             {
               "bot": "MatchMind",
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 63,
-              "odds": 3.4,
+              "odds": 3.3,
               "probs": {
                 "home": 0.292,
                 "draw": 0.433,
                 "away": 0.274
               },
-              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nWest Bromwich Albion last 5 overall: DWWDW (3-2-0 in that run, unbeaten).\n\nSheffield United last 5 overall: DDLWW (2-2-1).\n\nWest Bromwich Albion season record is 11-6-4 (wins-draws-losses overall), 52% wins, 1.86 pts/game.\n\nSheffield United season record is 8-8-5 (W-D-L overall), 38% wins, 1.52 pts/game.\n\nLast-5 form is close (gap -0.03), so the draw at about 3.40 is preferred over forcing a side.\n\nH2H last 4 (mild factor only): DWDD from West Bromwich Albion's view \u2014 form still leads.\n\nHome stronger at weekends.\n\nAway stronger at weekends.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nWest Bromwich Albion last 5 overall: DWWDW (3-2-0 in that run, unbeaten).\n\nSheffield United last 5 overall: DDLWW (2-2-1).\n\nWest Bromwich Albion season record is 11-6-4 (wins-draws-losses overall), 52% wins, 1.86 pts/game.\n\nSheffield United season record is 8-8-5 (W-D-L overall), 38% wins, 1.52 pts/game.\n\nLast-5 form is close (gap -0.03), so the draw at about 3.30 is preferred over forcing a side.\n\nH2H last 4 (mild factor only): DWDD from West Bromwich Albion's view \u2014 form still leads.\n\nHome stronger at weekends.\n\nAway stronger at weekends.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
-              "stars": 1
-            },
-            {
-              "bot": "GoalsGuru",
-              "pick": "draw",
-              "pick_label": "Draw @ 3.40 (value)",
-              "market": "1X2 value",
-              "selection": "Draw",
-              "conf": 77,
-              "odds": 3.4,
-              "probs": {
-                "home": 0.292,
-                "draw": 0.433,
-                "away": 0.274
-              },
-              "value_flags": [
-                {
-                  "outcome": "draw",
-                  "label": "Draw",
-                  "model_pct": 43,
-                  "implied_pct": 28,
-                  "odds": 3.4,
-                  "edge": 0.15,
-                  "note": "Draw at 3.40 (~28% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long."
-                }
-              ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.40 (~28% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long. Model 43% vs market ~28% \u2014 edge ~15%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
-              "kind": "value",
-              "edge": 0.15,
-              "model_pct": 43,
-              "implied_pct": 28,
               "stars": 1
             }
           ]
@@ -833,9 +791,9 @@
             "winner": false
           },
           "odds": {
-            "home": 2.1,
-            "draw": 3.35,
-            "away": 3.5,
+            "home": 2.15,
+            "draw": 3.3,
+            "away": 3.4,
             "_est": false,
             "_missing": false
           },
@@ -849,7 +807,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 2.1,
+            "odds": 2.15,
             "tippable": true
           },
           "bet_builder": {
@@ -1504,13 +1462,13 @@
               "pick": "home",
               "pick_label": "Cambridge United win",
               "conf": 63,
-              "odds": 2.1,
+              "odds": 2.15,
               "probs": {
                 "home": 0.446,
                 "draw": 0.292,
                 "away": 0.262
               },
-              "reason": "TIP: Cambridge United win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nCambridge United last 5 overall: WLLDW (2-1-2 in that run).\n\nStevenage last 5 overall: LWDLL (1-1-3).\n\nCambridge United season record is 7-6-5 (wins-draws-losses overall), 39% wins, 1.50 pts/game.\n\nStevenage season record is 5-7-5 (W-D-L overall), 29% wins, 1.29 pts/game.\n\nRecent form edges toward Cambridge United in League One (price about 2.10).\n\nH2H last 2 (mild factor only): LW from Cambridge United's view \u2014 form still leads.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Cambridge United win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nCambridge United last 5 overall: WLLDW (2-1-2 in that run).\n\nStevenage last 5 overall: LWDLL (1-1-3).\n\nCambridge United season record is 7-6-5 (wins-draws-losses overall), 39% wins, 1.50 pts/game.\n\nStevenage season record is 5-7-5 (W-D-L overall), 29% wins, 1.29 pts/game.\n\nRecent form edges toward Cambridge United in League One (price about 2.15).\n\nH2H last 2 (mild factor only): LW from Cambridge United's view \u2014 form still leads.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             }
@@ -2927,9 +2885,9 @@
             "winner": false
           },
           "odds": {
-            "home": 3.05,
+            "home": 3.1,
             "draw": 3.8,
-            "away": 2.05,
+            "away": 2.0,
             "_est": false,
             "_missing": false
           },
@@ -3578,7 +3536,7 @@
               "model_pct": 40,
               "implied_pct": 24,
               "odds": 3.8,
-              "edge": 0.16,
+              "edge": 0.162,
               "note": "Draw at 3.80 (~24% implied) but model ~40%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
@@ -3604,7 +3562,7 @@
               "pick_label": "Draw @ 3.80 (value)",
               "market": "1X2 value",
               "selection": "Draw",
-              "conf": 79,
+              "conf": 80,
               "odds": 3.8,
               "probs": {
                 "home": 0.297,
@@ -3618,13 +3576,13 @@
                   "model_pct": 40,
                   "implied_pct": 24,
                   "odds": 3.8,
-                  "edge": 0.16,
+                  "edge": 0.162,
                   "note": "Draw at 3.80 (~24% implied) but model ~40%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
               "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.80 (~24% implied) but model ~40%. League draws land ~22\u201328% \u2014 this price may be long. Model 40% vs market ~24% \u2014 edge ~16%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
               "kind": "value",
-              "edge": 0.16,
+              "edge": 0.162,
               "model_pct": 40,
               "implied_pct": 24,
               "stars": 1
@@ -4492,9 +4450,9 @@
             "winner": false
           },
           "odds": {
-            "home": 1.95,
-            "draw": 3.45,
-            "away": 3.95,
+            "home": 1.87,
+            "draw": 3.55,
+            "away": 4.1,
             "_est": false,
             "_missing": false
           },
@@ -4509,7 +4467,7 @@
               "MatchMind",
               "GoalsGuru"
             ],
-            "odds": 3.45,
+            "odds": 3.55,
             "tippable": true
           },
           "bet_builder": {
@@ -4893,9 +4851,9 @@
               "label": "Draw",
               "model_pct": 43,
               "implied_pct": 27,
-              "odds": 3.45,
-              "edge": 0.156,
-              "note": "Draw at 3.45 (~27% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long."
+              "odds": 3.55,
+              "edge": 0.165,
+              "note": "Draw at 3.55 (~27% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
           "tips": [
@@ -4904,24 +4862,24 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 63,
-              "odds": 3.45,
+              "odds": 3.55,
               "probs": {
                 "home": 0.294,
                 "draw": 0.431,
                 "away": 0.274
               },
-              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nHellas Verona last 5 overall: DWDDL (1-3-1 in that run).\n\nCremonese last 5 overall: WLWWL (3-0-2).\n\nHellas Verona season record is 5-6-6 (wins-draws-losses overall), 29% wins, 1.24 pts/game.\n\nCremonese season record is 5-6-6 (W-D-L overall), 29% wins, 1.24 pts/game.\n\nLast-5 form is close (gap -0.03), so the draw at about 3.45 is preferred over forcing a side.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nHellas Verona last 5 overall: DWDDL (1-3-1 in that run).\n\nCremonese last 5 overall: WLWWL (3-0-2).\n\nHellas Verona season record is 5-6-6 (wins-draws-losses overall), 29% wins, 1.24 pts/game.\n\nCremonese season record is 5-6-6 (W-D-L overall), 29% wins, 1.24 pts/game.\n\nLast-5 form is close (gap -0.03), so the draw at about 3.55 is preferred over forcing a side.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
             {
               "bot": "GoalsGuru",
               "pick": "draw",
-              "pick_label": "Draw @ 3.45 (value)",
+              "pick_label": "Draw @ 3.55 (value)",
               "market": "1X2 value",
               "selection": "Draw",
-              "conf": 78,
-              "odds": 3.45,
+              "conf": 80,
+              "odds": 3.55,
               "probs": {
                 "home": 0.294,
                 "draw": 0.431,
@@ -4933,14 +4891,14 @@
                   "label": "Draw",
                   "model_pct": 43,
                   "implied_pct": 27,
-                  "odds": 3.45,
-                  "edge": 0.156,
-                  "note": "Draw at 3.45 (~27% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long."
+                  "odds": 3.55,
+                  "edge": 0.165,
+                  "note": "Draw at 3.55 (~27% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.45 (~27% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long. Model 43% vs market ~27% \u2014 edge ~16%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.55 (~27% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long. Model 43% vs market ~27% \u2014 edge ~16%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
               "kind": "value",
-              "edge": 0.156,
+              "edge": 0.165,
               "model_pct": 43,
               "implied_pct": 27,
               "stars": 1
@@ -4983,8 +4941,8 @@
             "winner": false
           },
           "odds": {
-            "home": 1.32,
-            "draw": 5.5,
+            "home": 1.31,
+            "draw": 5.75,
             "away": 7.0,
             "_est": false,
             "_missing": false
@@ -4999,7 +4957,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 1.32,
+            "odds": 1.31,
             "tippable": true
           },
           "bet_builder": {
@@ -5691,10 +5649,10 @@
               "outcome": "draw",
               "label": "Draw",
               "model_pct": 23,
-              "implied_pct": 17,
-              "odds": 5.5,
-              "edge": 0.061,
-              "note": "Draw at 5.50 (~17% implied) but model ~23%. League draws land ~22\u201328% \u2014 this price may be long."
+              "implied_pct": 16,
+              "odds": 5.75,
+              "edge": 0.068,
+              "note": "Draw at 5.75 (~16% implied) but model ~23%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
           "tips": [
@@ -5703,13 +5661,13 @@
               "pick": "home",
               "pick_label": "Bayern Munich win",
               "conf": 67,
-              "odds": 1.32,
+              "odds": 1.31,
               "probs": {
                 "home": 0.52,
                 "draw": 0.229,
                 "away": 0.251
               },
-              "reason": "TIP: Bayern Munich win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBayern Munich last 5 overall: WDDWW (3-2-0 in that run, unbeaten).\n\nWerder Bremen last 5 overall: LLWDD (1-2-2).\n\nBayern Munich season record is 7-5-1 (wins-draws-losses overall), 54% wins, 2.00 pts/game.\n\nWerder Bremen season record is 5-4-4 (W-D-L overall), 38% wins, 1.46 pts/game.\n\nRecent form edges toward Bayern Munich in Bundesliga (price about 1.32).\n\nH2H last 4 (mild factor only): WWWW from Bayern Munich's view \u2014 form still leads.\n\nConfidence in this selection: 67%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Bayern Munich win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBayern Munich last 5 overall: WDDWW (3-2-0 in that run, unbeaten).\n\nWerder Bremen last 5 overall: LLWDD (1-2-2).\n\nBayern Munich season record is 7-5-1 (wins-draws-losses overall), 54% wins, 2.00 pts/game.\n\nWerder Bremen season record is 5-4-4 (W-D-L overall), 38% wins, 1.46 pts/game.\n\nRecent form edges toward Bayern Munich in Bundesliga (price about 1.31).\n\nH2H last 4 (mild factor only): WWWW from Bayern Munich's view \u2014 form still leads.\n\nConfidence in this selection: 67%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
@@ -5740,10 +5698,10 @@
                   "outcome": "draw",
                   "label": "Draw",
                   "model_pct": 23,
-                  "implied_pct": 17,
-                  "odds": 5.5,
-                  "edge": 0.061,
-                  "note": "Draw at 5.50 (~17% implied) but model ~23%. League draws land ~22\u201328% \u2014 this price may be long."
+                  "implied_pct": 16,
+                  "odds": 5.75,
+                  "edge": 0.068,
+                  "note": "Draw at 5.75 (~16% implied) but model ~23%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
               "reason": "GoalsGuru hunts prices that are too big, not favourites. Werder Bremen win at 7.00 (~13% implied) vs model ~25%. If that edge holds, the price is bigger than the chance. Model 25% vs market ~13% \u2014 edge ~12%. Only tips when the odds look longer than the real chance (long draws / underdogs). Werder Bremen are priced as outsiders; model still gives them a realistic shot.",
@@ -5804,9 +5762,9 @@
             "winner": false
           },
           "odds": {
-            "home": 1.87,
+            "home": 1.83,
             "draw": 3.9,
-            "away": 3.9,
+            "away": 3.95,
             "_est": false,
             "_missing": false
           },
@@ -6202,7 +6160,7 @@
               "model_pct": 41,
               "implied_pct": 24,
               "odds": 3.9,
-              "edge": 0.168,
+              "edge": 0.17,
               "note": "Draw at 3.90 (~24% implied) but model ~41%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
@@ -6242,13 +6200,13 @@
                   "model_pct": 41,
                   "implied_pct": 24,
                   "odds": 3.9,
-                  "edge": 0.168,
+                  "edge": 0.17,
                   "note": "Draw at 3.90 (~24% implied) but model ~41%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
               "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.90 (~24% implied) but model ~41%. League draws land ~22\u201328% \u2014 this price may be long. Model 41% vs market ~24% \u2014 edge ~17%. Only tips when the odds look longer than the real chance (long draws / underdogs).",
               "kind": "value",
-              "edge": 0.168,
+              "edge": 0.17,
               "model_pct": 41,
               "implied_pct": 24,
               "stars": 1
@@ -6294,9 +6252,9 @@
             "winner": false
           },
           "odds": {
-            "home": 3.7,
-            "draw": 4.0,
-            "away": 1.87,
+            "home": 4.1,
+            "draw": 4.1,
+            "away": 1.74,
             "_est": false,
             "_missing": false
           },
@@ -6311,7 +6269,7 @@
               "MatchMind",
               "GoalsGuru"
             ],
-            "odds": 4.0,
+            "odds": 4.1,
             "tippable": true
           },
           "bet_builder": {
@@ -6692,10 +6650,19 @@
               "outcome": "draw",
               "label": "Draw",
               "model_pct": 42,
-              "implied_pct": 24,
-              "odds": 4.0,
-              "edge": 0.185,
-              "note": "Draw at 4.00 (~24% implied) but model ~42%. League draws land ~22\u201328% \u2014 this price may be long."
+              "implied_pct": 23,
+              "odds": 4.1,
+              "edge": 0.192,
+              "note": "Draw at 4.10 (~23% implied) but model ~42%. League draws land ~22\u201328% \u2014 this price may be long."
+            },
+            {
+              "outcome": "home",
+              "label": "Energie Cottbus win",
+              "model_pct": 31,
+              "implied_pct": 23,
+              "odds": 4.1,
+              "edge": 0.077,
+              "note": "Energie Cottbus win at 4.10 looks overpriced vs model 31% (market ~23%)."
             }
           ],
           "tips": [
@@ -6704,24 +6671,24 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 62,
-              "odds": 4.0,
+              "odds": 4.1,
               "probs": {
                 "home": 0.307,
                 "draw": 0.422,
                 "away": 0.271
               },
-              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nEnergie Cottbus last 5 overall: DWLLD (1-2-2 in that run).\n\nHolstein Kiel last 5 overall: LLLLL (0-0-5).\n\nEnergie Cottbus season record is 3-5-7 (wins-draws-losses overall), 20% wins, 0.93 pts/game.\n\nHolstein Kiel season record is 4-5-6 (W-D-L overall), 27% wins, 1.13 pts/game.\n\nLast-5 form is close (gap +0.09), so the draw at about 4.00 is preferred over forcing a side.\n\nConfidence in this selection: 62%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nEnergie Cottbus last 5 overall: DWLLD (1-2-2 in that run).\n\nHolstein Kiel last 5 overall: LLLLL (0-0-5).\n\nEnergie Cottbus season record is 3-5-7 (wins-draws-losses overall), 20% wins, 0.93 pts/game.\n\nHolstein Kiel season record is 4-5-6 (W-D-L overall), 27% wins, 1.13 pts/game.\n\nLast-5 form is close (gap +0.09), so the draw at about 4.10 is preferred over forcing a side.\n\nConfidence in this selection: 62%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
             {
               "bot": "GoalsGuru",
               "pick": "draw",
-              "pick_label": "Draw @ 4.00 (value)",
+              "pick_label": "Draw @ 4.10 (value)",
               "market": "1X2 value",
               "selection": "Draw",
-              "conf": 84,
-              "odds": 4.0,
+              "conf": 86,
+              "odds": 4.1,
               "probs": {
                 "home": 0.307,
                 "draw": 0.422,
@@ -6732,17 +6699,26 @@
                   "outcome": "draw",
                   "label": "Draw",
                   "model_pct": 42,
-                  "implied_pct": 24,
-                  "odds": 4.0,
-                  "edge": 0.185,
-                  "note": "Draw at 4.00 (~24% implied) but model ~42%. League draws land ~22\u201328% \u2014 this price may be long."
+                  "implied_pct": 23,
+                  "odds": 4.1,
+                  "edge": 0.192,
+                  "note": "Draw at 4.10 (~23% implied) but model ~42%. League draws land ~22\u201328% \u2014 this price may be long."
+                },
+                {
+                  "outcome": "home",
+                  "label": "Energie Cottbus win",
+                  "model_pct": 31,
+                  "implied_pct": 23,
+                  "odds": 4.1,
+                  "edge": 0.077,
+                  "note": "Energie Cottbus win at 4.10 looks overpriced vs model 31% (market ~23%)."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 4.00 (~24% implied) but model ~42%. League draws land ~22\u201328% \u2014 this price may be long. Model 42% vs market ~24% \u2014 edge ~18%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 4.10 (~23% implied) but model ~42%. League draws land ~22\u201328% \u2014 this price may be long. Model 42% vs market ~23% \u2014 edge ~19%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
               "kind": "value",
-              "edge": 0.185,
+              "edge": 0.192,
               "model_pct": 42,
-              "implied_pct": 24,
+              "implied_pct": 23,
               "stars": 1
             },
             {
@@ -6796,9 +6772,9 @@
             "winner": false
           },
           "odds": {
-            "home": 1.62,
-            "draw": 4.1,
-            "away": 5.0,
+            "home": 1.65,
+            "draw": 4.0,
+            "away": 4.9,
             "_est": false,
             "_missing": false
           },
@@ -6813,7 +6789,7 @@
               "MatchMind",
               "GoalsGuru"
             ],
-            "odds": 5.0,
+            "odds": 4.9,
             "tippable": true
           },
           "bet_builder": {
@@ -7440,18 +7416,18 @@
               "label": "Willem II win",
               "model_pct": 40,
               "implied_pct": 19,
-              "odds": 5.0,
-              "edge": 0.208,
-              "note": "Willem II win at 5.00 looks overpriced vs model 40% (market ~19%)."
+              "odds": 4.9,
+              "edge": 0.203,
+              "note": "Willem II win at 4.90 looks overpriced vs model 40% (market ~19%)."
             },
             {
               "outcome": "draw",
               "label": "Draw",
               "model_pct": 34,
-              "implied_pct": 23,
-              "odds": 4.1,
-              "edge": 0.106,
-              "note": "Draw at 4.10 (~23% implied) but model ~34%. League draws land ~22\u201328% \u2014 this price may be long."
+              "implied_pct": 24,
+              "odds": 4.0,
+              "edge": 0.1,
+              "note": "Draw at 4.00 (~24% implied) but model ~34%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
           "tips": [
@@ -7460,24 +7436,24 @@
               "pick": "away",
               "pick_label": "Willem II win",
               "conf": 61,
-              "odds": 5.0,
+              "odds": 4.9,
               "probs": {
                 "home": 0.268,
                 "draw": 0.336,
                 "away": 0.396
               },
-              "reason": "TIP: Willem II win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nTelstar last 5 overall: DLWLD (1-2-2 in that run).\n\nWillem II last 5 overall: DLLLL (0-1-4).\n\nTelstar season record is 2-5-9 (wins-draws-losses overall), 12% wins, 0.69 pts/game.\n\nWillem II season record is 1-5-10 (W-D-L overall), 6% wins, 0.50 pts/game.\n\nRecent form edges toward Willem II away from home (price about 5.00).\n\nConfidence in this selection: 61%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Willem II win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nTelstar last 5 overall: DLWLD (1-2-2 in that run).\n\nWillem II last 5 overall: DLLLL (0-1-4).\n\nTelstar season record is 2-5-9 (wins-draws-losses overall), 12% wins, 0.69 pts/game.\n\nWillem II season record is 1-5-10 (W-D-L overall), 6% wins, 0.50 pts/game.\n\nRecent form edges toward Willem II away from home (price about 4.90).\n\nConfidence in this selection: 61%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
             {
               "bot": "GoalsGuru",
               "pick": "away",
-              "pick_label": "Willem II win @ 5.00 (value)",
+              "pick_label": "Willem II win @ 4.90 (value)",
               "market": "1X2 value",
               "selection": "Willem II win",
               "conf": 86,
-              "odds": 5.0,
+              "odds": 4.9,
               "probs": {
                 "home": 0.268,
                 "draw": 0.336,
@@ -7489,23 +7465,23 @@
                   "label": "Willem II win",
                   "model_pct": 40,
                   "implied_pct": 19,
-                  "odds": 5.0,
-                  "edge": 0.208,
-                  "note": "Willem II win at 5.00 looks overpriced vs model 40% (market ~19%)."
+                  "odds": 4.9,
+                  "edge": 0.203,
+                  "note": "Willem II win at 4.90 looks overpriced vs model 40% (market ~19%)."
                 },
                 {
                   "outcome": "draw",
                   "label": "Draw",
                   "model_pct": 34,
-                  "implied_pct": 23,
-                  "odds": 4.1,
-                  "edge": 0.106,
-                  "note": "Draw at 4.10 (~23% implied) but model ~34%. League draws land ~22\u201328% \u2014 this price may be long."
+                  "implied_pct": 24,
+                  "odds": 4.0,
+                  "edge": 0.1,
+                  "note": "Draw at 4.00 (~24% implied) but model ~34%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Willem II win at 5.00 looks overpriced vs model 40% (market ~19%). Model 40% vs market ~19% \u2014 edge ~21%. Only tips when the odds look longer than the real chance (long draws / underdogs). Willem II are priced as outsiders; model still gives them a realistic shot.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Willem II win at 4.90 looks overpriced vs model 40% (market ~19%). Model 40% vs market ~19% \u2014 edge ~20%. Only tips when the odds look longer than the real chance (long draws / underdogs). Willem II are priced as outsiders; model still gives them a realistic shot.",
               "kind": "value",
-              "edge": 0.208,
+              "edge": 0.203,
               "model_pct": 40,
               "implied_pct": 19,
               "stars": 1
@@ -9254,7 +9230,7 @@
       "pick_label": "Bayern Munich win",
       "bot_count": 1,
       "avg_conf": 67.0,
-      "odds": 1.32,
+      "odds": 1.31,
       "strength": "solid",
       "scoreline": "2-1"
     }
@@ -9269,7 +9245,7 @@
       "pick_label": "Bayern Munich win",
       "bot_count": 1,
       "avg_conf": 67.0,
-      "odds": 1.32,
+      "odds": 1.31,
       "strength": "solid",
       "scoreline": "2-1",
       "stake_label": "\u00a31 win",
@@ -9285,7 +9261,7 @@
           "league": "Bundesliga",
           "kickoff": "19:30",
           "pick_label": "Bayern Munich win",
-          "odds": 1.32,
+          "odds": 1.31,
           "avg_conf": 67.0,
           "bot_count": 1
         },
@@ -9299,7 +9275,7 @@
           "bot_count": 1
         }
       ],
-      "combined_odds": 2.64,
+      "combined_odds": 2.62,
       "avg_conf": 66.0,
       "bot_agree": 1
     }
@@ -9313,7 +9289,7 @@
           "league": "Bundesliga",
           "kickoff": "19:30",
           "pick_label": "Bayern Munich win",
-          "odds": 1.32,
+          "odds": 1.31,
           "avg_conf": 67.0,
           "bot_count": 1
         },
@@ -9336,7 +9312,7 @@
           "bot_count": 1
         }
       ],
-      "combined_odds": 5.99,
+      "combined_odds": 5.94,
       "avg_conf": 65.3,
       "bot_agree": 1,
       "note": "Does not use both legs from today's double"
@@ -9352,7 +9328,7 @@
       "pick_label": "Bayern Munich win",
       "bot_count": 1,
       "avg_conf": 67.0,
-      "odds": 1.32,
+      "odds": 1.31,
       "strength": "solid",
       "scoreline": "2-1",
       "stake_label": "\u00a31 win",
@@ -9366,7 +9342,7 @@
           "league": "Bundesliga",
           "kickoff": "19:30",
           "pick_label": "Bayern Munich win",
-          "odds": 1.32,
+          "odds": 1.31,
           "avg_conf": 67.0,
           "bot_count": 1
         },
@@ -9380,7 +9356,7 @@
           "bot_count": 1
         }
       ],
-      "combined_odds": 2.64,
+      "combined_odds": 2.62,
       "avg_conf": 66.0,
       "bot_agree": 1
     },
@@ -9392,7 +9368,7 @@
           "league": "Bundesliga",
           "kickoff": "19:30",
           "pick_label": "Bayern Munich win",
-          "odds": 1.32,
+          "odds": 1.31,
           "avg_conf": 67.0,
           "bot_count": 1
         },
@@ -9415,7 +9391,7 @@
           "bot_count": 1
         }
       ],
-      "combined_odds": 5.99,
+      "combined_odds": 5.94,
       "avg_conf": 65.3,
       "bot_agree": 1,
       "note": "Does not use both legs from today's double"

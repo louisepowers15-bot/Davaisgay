@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-18T11:32:21.180826+00:00",
+  "generated_at": "2026-12-18T13:45:07.733238+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -149,10 +149,10 @@
             "winner": false
           },
           "odds": {
-            "home": 1.24,
-            "draw": 7.0,
-            "away": 10.0,
-            "raw": "MNC -425",
+            "home": 1.26,
+            "draw": 6.5,
+            "away": 9.5,
+            "raw": "MNC -390",
             "source": "espn-summary"
           },
           "name": "Manchester City vs Hull City"
@@ -231,10 +231,10 @@
             "winner": false
           },
           "odds": {
-            "home": 2.9,
-            "draw": 3.6,
-            "away": 2.35,
-            "raw": "WHU +135",
+            "home": 2.8,
+            "draw": 3.5,
+            "away": 2.45,
+            "raw": "WHU +145",
             "source": "espn-summary"
           },
           "name": "Birmingham City vs West Ham United"
@@ -603,7 +603,7 @@
           "odds": {
             "home": 2.3,
             "draw": 3.35,
-            "away": 3.2,
+            "away": 3.15,
             "raw": "WXM +130",
             "source": "espn-summary"
           },
@@ -646,7 +646,7 @@
             "winner": false
           },
           "odds": {
-            "home": 4.2,
+            "home": 4.3,
             "draw": 4.2,
             "away": 1.69,
             "raw": "HUD -145",
@@ -684,7 +684,7 @@
           },
           "odds": {
             "home": 3.0,
-            "draw": 3.55,
+            "draw": 3.6,
             "away": 2.2,
             "raw": "LTN +120",
             "source": "espn-summary"
@@ -1062,8 +1062,8 @@
           },
           "odds": {
             "home": 2.25,
-            "draw": 3.0,
-            "away": 3.4,
+            "draw": 3.05,
+            "away": 3.45,
             "raw": "NHT +125",
             "source": "espn-summary"
           },
@@ -1245,7 +1245,13 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": 1.65,
+            "draw": 3.9,
+            "away": 4.9,
+            "raw": "PTV -155",
+            "source": "espn-summary"
+          },
           "name": "Port Vale vs Rotherham United"
         },
         {
@@ -1436,7 +1442,7 @@
             "home": 4.2,
             "draw": 3.65,
             "away": 1.71,
-            "raw": "HAR -140",
+            "raw": "HAR -135",
             "source": "espn-summary"
           },
           "name": "AFC Hornchurch vs Harrogate Town"
@@ -1471,9 +1477,9 @@
           },
           "odds": {
             "home": 2.3,
-            "draw": 3.5,
+            "draw": 3.55,
             "away": 2.65,
-            "raw": "BOST +130",
+            "raw": "BOST +140",
             "source": "espn-summary"
           },
           "name": "Boston United vs Yeovil Town"
@@ -1692,8 +1698,8 @@
             "winner": false
           },
           "odds": {
-            "home": 2.55,
-            "draw": 3.5,
+            "home": 2.65,
+            "draw": 3.45,
             "away": 2.35,
             "raw": "HAR +135",
             "source": "espn-summary"
@@ -1737,10 +1743,10 @@
             "winner": false
           },
           "odds": {
-            "home": 1.91,
-            "draw": 4.1,
-            "away": 3.35,
-            "raw": "DUN -110",
+            "home": 1.95,
+            "draw": 4.0,
+            "away": 3.25,
+            "raw": "DUN -105",
             "source": "espn-summary"
           },
           "name": "Dundee United vs Kilmarnock"
@@ -2206,7 +2212,7 @@
           },
           "odds": {
             "home": 1.91,
-            "draw": 3.4,
+            "draw": 3.45,
             "away": 4.0,
             "raw": "CDS -110",
             "source": "espn-summary"
@@ -2554,10 +2560,10 @@
             "winner": false
           },
           "odds": {
-            "home": 2.25,
-            "draw": 3.1,
-            "away": 3.35,
-            "raw": "CAR +125",
+            "home": 2.2,
+            "draw": 3.15,
+            "away": 3.45,
+            "raw": "CAR +120",
             "source": "espn-summary"
           },
           "name": "Carrarese vs US Avellino"
@@ -2978,7 +2984,7 @@
           },
           "odds": {
             "home": 2.65,
-            "draw": 3.55,
+            "draw": 3.6,
             "away": 2.45,
             "raw": "SGD +145",
             "source": "espn-summary"
@@ -3015,9 +3021,9 @@
           },
           "odds": {
             "home": 2.8,
-            "draw": 3.55,
-            "away": 2.3,
-            "raw": "BSC +130",
+            "draw": 3.6,
+            "away": 2.35,
+            "raw": "BSC +135",
             "source": "espn-summary"
           },
           "name": "St. Pauli vs Hertha Berlin"
@@ -3052,8 +3058,8 @@
           },
           "odds": {
             "home": 1.83,
-            "draw": 3.75,
-            "away": 3.95,
+            "draw": 3.8,
+            "away": 4.0,
             "raw": "WOB -120",
             "source": "espn-summary"
           },
@@ -3527,10 +3533,10 @@
             "winner": false
           },
           "odds": {
-            "home": 1.56,
-            "draw": 4.2,
+            "home": 1.57,
+            "draw": 4.3,
             "away": 5.25,
-            "raw": "IBFK -180",
+            "raw": "IBFK -175",
             "source": "espn-summary"
           },
           "name": "Istanbul Basaksehir vs Erzurum BB"
