@@ -573,9 +573,21 @@ def goals_run_tip(match: dict, factors: dict) -> dict | None:
     a_l3_gf = rate(st_a.get("l3_gf"), 3)
     a_l3_ga = rate(st_a.get("l3_ga"), 3)
 
-    # Need at least some goal data
     have = [x for x in (h_v_gf, h_v_ga, a_v_gf, a_v_ga, h_l3_gf, h_l3_ga, a_l3_gf, a_l3_ga) if x is not None]
     if len(have) < 2:
+        return None
+    def _sample_n(st):
+        for key in ("overall3_matches", "venue_matches", "overall5_matches"):
+            rows = st.get(key) or []
+            if isinstance(rows, list) and len(rows) >= 3:
+                return len(rows)
+        n = 0
+        for key in ("overall_form_last3", "venue_form_last5", "overall_form_last5"):
+            s = st.get(key) or ""
+            if isinstance(s, str):
+                n = max(n, len([c for c in s if c in "WDL"]))
+        return n
+    if _sample_n(st_h) < 3 or _sample_n(st_a) < 3:
         return None
 
     def blend(venue, l3, default=1.1):

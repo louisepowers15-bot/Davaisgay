@@ -236,6 +236,7 @@ ALIASES = {
 
 def norm(name: str) -> str:
     s = (name or "").lower().strip()
+    s = s.replace("'", "").replace("’", "").replace("`", "").replace("‘", "")
     s = ALIASES.get(s, s)
     s = ALIASES.get(s, s)
     # Word-boundary strip of common noise tokens

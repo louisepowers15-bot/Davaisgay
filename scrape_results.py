@@ -30,6 +30,8 @@ LEAGUES = [
     {"code": "eng.trophy", "name": "EFL Trophy", "region": "UK", "priority": 8},
     {"code": "sco.1", "name": "Scottish Premiership", "region": "UK", "priority": 9},
     {"code": "sco.2", "name": "Scottish Championship", "region": "UK", "priority": 10},
+    {"code": "sco.3", "name": "Scottish League One", "region": "UK", "priority": 11},
+    {"code": "sco.4", "name": "Scottish League Two", "region": "UK", "priority": 12},
     {"code": "sco.cis", "name": "Scottish League Cup", "region": "UK", "priority": 12},
     {"code": "esp.1", "name": "La Liga", "region": "Europe", "priority": 20},
     {"code": "ita.1", "name": "Serie A", "region": "Europe", "priority": 21},
