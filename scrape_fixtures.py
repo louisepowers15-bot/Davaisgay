@@ -116,9 +116,11 @@ def american_to_decimal(ml) -> float | None:
 
 
 def parse_espn_odds(odds_list) -> dict | None:
-    """Extract 1X2 decimal odds from ESPN scoreboard/summary odds objects."""
+    """Extract 1X2 + totals (Over/Under) decimal odds from ESPN odds objects."""
     if not odds_list:
         return None
+    if isinstance(odds_list, dict):
+        odds_list = [odds_list]
     for od in odds_list:
         if not isinstance(od, dict):
             continue
@@ -141,22 +143,74 @@ def parse_espn_odds(odds_list) -> dict | None:
         ad = american_to_decimal(a)
         dd = american_to_decimal(dr)
 
-        # Fallback: parse details like "RMA -235" when only favourite listed
-        if (hd is None or ad is None) and details:
-            m = re.search(r"([A-Z]{2,4})\s*([+-]?\d+)", str(details))
-            if m:
-                abr, ml = m.group(1), american_to_decimal(m.group(2))
-                # Without knowing home/away abbr mapping, leave for summary enrich
-                pass
+        # --- Totals (same feed as 1X2) ---
+        ou_line = od.get("overUnder")
+        over_px = od.get("overOdds")
+        under_px = od.get("underOdds")
+        total = od.get("total") if isinstance(od.get("total"), dict) else {}
+        if total:
+            over_block = (total.get("over") or {})
+            under_block = (total.get("under") or {})
+            over_c = over_block.get("close") or over_block.get("open") or {}
+            under_c = under_block.get("close") or under_block.get("open") or {}
+            if isinstance(over_c, dict) and over_c.get("odds") is not None:
+                over_px = over_c.get("odds")
+            if isinstance(under_c, dict) and under_c.get("odds") is not None:
+                under_px = under_c.get("odds")
+            for side in (over_c, under_c):
+                if not isinstance(side, dict):
+                    continue
+                ln = str(side.get("line") or "")
+                mline = re.search(r"([0-9]+\.?[0-9]*)", ln)
+                if mline and ou_line is None:
+                    try:
+                        ou_line = float(mline.group(1))
+                    except ValueError:
+                        pass
 
-        if hd is not None or ad is not None or dd is not None:
-            return {
+        over_dec = american_to_decimal(over_px) if over_px is not None else None
+        under_dec = american_to_decimal(under_px) if under_px is not None else None
+        # already decimal
+        if over_dec is None and over_px is not None:
+            try:
+                v = float(str(over_px).replace("+", ""))
+                if 1.01 < v < 50:
+                    over_dec = round(v, 2)
+            except (TypeError, ValueError):
+                pass
+        if under_dec is None and under_px is not None:
+            try:
+                v = float(str(under_px).replace("+", ""))
+                if 1.01 < v < 50:
+                    under_dec = round(v, 2)
+            except (TypeError, ValueError):
+                pass
+        try:
+            ou_line = float(ou_line) if ou_line is not None else None
+        except (TypeError, ValueError):
+            ou_line = None
+
+        if hd is not None or ad is not None or dd is not None or over_dec is not None or under_dec is not None:
+            out = {
                 "home": hd,
                 "draw": dd,
                 "away": ad,
                 "raw": details or None,
                 "source": "espn",
             }
+            if ou_line is not None:
+                out["ou_line"] = ou_line
+                out["over_under"] = ou_line
+            if over_dec is not None:
+                out["over"] = over_dec
+                # only label as 2.5 market when line is 2.5
+                if ou_line is not None and abs(ou_line - 2.5) < 0.05:
+                    out["over_2.5"] = over_dec
+            if under_dec is not None:
+                out["under"] = under_dec
+                if ou_line is not None and abs(ou_line - 2.5) < 0.05:
+                    out["under_2.5"] = under_dec
+            return out
     return None
 
 
@@ -182,7 +236,7 @@ def enrich_odds_from_summary(league_code: str, event_id: str, odds: dict | None,
         return assign_from_details(odds, home_abbr, away_abbr)
     if odds is None:
         odds = {}
-    for k in ("home", "draw", "away"):
+    for k in ("home", "draw", "away", "over", "under", "over_2.5", "under_2.5", "ou_line", "over_under"):
         if odds.get(k) is None and parsed.get(k) is not None:
             odds[k] = parsed[k]
     if not odds.get("raw") and parsed.get("raw"):

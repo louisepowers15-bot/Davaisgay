@@ -208,6 +208,31 @@ def form_score_from_string(form: str) -> float:
     return parse_form_last5(form)["score"]
 
 
+
+def extract_ou25_from_match(match: dict):
+    odds = match.get("odds") if isinstance(match.get("odds"), dict) else {}
+    line = odds.get("ou_line", odds.get("over_under"))
+    over = odds.get("over_2.5", odds.get("over"))
+    under = odds.get("under_2.5", odds.get("under"))
+    def _dec(x):
+        if x is None:
+            return None
+        try:
+            v = float(x)
+        except (TypeError, ValueError):
+            return None
+        if v <= -100 or v >= 100:
+            return american_to_decimal(v)
+        if v > 1.01:
+            return round(v, 2)
+        return None
+    try:
+        line = float(line) if line is not None else None
+    except (TypeError, ValueError):
+        line = None
+    return line, _dec(over), _dec(under)
+
+
 def american_to_decimal(a) -> float | None:
     try:
         a = float(a)
@@ -675,8 +700,39 @@ def goals_run_tip(match: dict, factors: dict) -> dict | None:
         bits.append(f"{away} away L5 rate {a_v_gf:.2f}/{a_v_ga or 0:.2f}.")
     bits.append(f"Confidence {conf}%. Stake: goals market only.")
 
-    # Typical Over/Under prices when feed has no totals odds
-    odds_est = 1.85 if pick == "over_2.5" else 1.95
+    # Real book odds only (same ESPN/DK feed as 1X2) — never fake 1.85 defaults
+    line, over_px, under_px = extract_ou25_from_match(match) if "extract_ou25_from_match" in dir() else (None, None, None)
+    # fallback inline read
+    _od = match.get("odds") if isinstance(match.get("odds"), dict) else {}
+    if line is None:
+        try:
+            line = float(_od["ou_line"]) if _od.get("ou_line") is not None else (float(_od["over_under"]) if _od.get("over_under") is not None else None)
+        except (TypeError, ValueError, KeyError):
+            line = None
+    if over_px is None:
+        over_px = _od.get("over_2.5") or _od.get("over")
+    if under_px is None:
+        under_px = _od.get("under_2.5") or _od.get("under")
+    try:
+        over_px = float(over_px) if over_px is not None else None
+    except (TypeError, ValueError):
+        over_px = None
+    try:
+        under_px = float(under_px) if under_px is not None else None
+    except (TypeError, ValueError):
+        under_px = None
+
+    odds_est = None
+    if line is not None and abs(line - 2.5) < 0.05:
+        if pick == "over_2.5" and over_px and over_px > 1.01:
+            odds_est = round(over_px, 2)
+        elif pick == "under_2.5" and under_px and under_px > 1.01:
+            odds_est = round(under_px, 2)
+    if odds_est is None:
+        # No real 2.5 price on feed — still tip selection but odds blank (like missing 1X2)
+        bits.append("No market O/U 2.5 price on feed yet (book may show 3.5 only).")
+    else:
+        bits.append(f"Market O/U 2.5 odds {odds_est} (ESPN/DraftKings feed, same as 1X2).")
 
     return {
         "bot": "GoalsRun",
@@ -684,7 +740,8 @@ def goals_run_tip(match: dict, factors: dict) -> dict | None:
         "pick_label": label,
         "conf": conf,
         "odds": odds_est,
-        "reason": "\n\n".join(bits),
+        "odds_source": "market" if odds_est else None,
+        "reason": " | ".join(bits),
         "kind": "goals",
         "mu": round(mu, 3),
         "exp_home": round(exp_h, 3),
