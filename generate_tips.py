@@ -575,7 +575,7 @@ def goals_run_tip(match: dict, factors: dict) -> dict | None:
 
     # Need at least some goal data
     have = [x for x in (h_v_gf, h_v_ga, a_v_gf, a_v_ga, h_l3_gf, h_l3_ga, a_l3_gf, a_l3_ga) if x is not None]
-    if len(have) < 4:
+    if len(have) < 2:
         return None
 
     def blend(venue, l3, default=1.1):
@@ -624,14 +624,14 @@ def goals_run_tip(match: dict, factors: dict) -> dict | None:
             pass
 
     # Thresholds — skip grey zone
-    if mu >= 2.85:
+    if mu >= 2.70:
         pick = "over_2.5"
         label = "Over 2.5 goals"
-        conf = int(min(84, 58 + (mu - 2.85) * 28))
-    elif mu <= 2.15:
+        conf = int(min(84, 56 + (mu - 2.70) * 30))
+    elif mu <= 2.25:
         pick = "under_2.5"
         label = "Under 2.5 goals"
-        conf = int(min(82, 56 + (2.15 - mu) * 30))
+        conf = int(min(82, 54 + (2.25 - mu) * 32))
     else:
         return None  # skip — too close
 
@@ -1402,8 +1402,7 @@ def build_tips(d: date, fixtures: dict) -> dict:
             tippable = skip_reason is None
             # GoalsGuru only when MatchMind actually tips (never fills the main dropdown alone)
             goals = goals_tip(match, factors, dec, blend, rng) if tippable else None
-            goals_run = goals_run_tip(match, factors)
-            tips = tips_1x2 + ([goals] if goals else []) + ([goals_run] if goals_run else [])
+            tips = tips_1x2 + ([goals] if goals else [])
             odds_raw = match.get("odds")
             odds_est = not odds_raw or not any(
                 (odds_raw or {}).get(k) for k in ("home", "draw", "away")
@@ -1426,8 +1425,18 @@ def build_tips(d: date, fixtures: dict) -> dict:
                 "disclaimer": "No builder — match skipped as too tight for a tip.",
             }
             stats = match_stats(match, factors)
+            # GoalsRun needs stats (GF/GA) — run after match_stats, not before
+            try:
+                goals_run = goals_run_tip({**match, "stats": stats}, factors)
+            except Exception:
+                goals_run = None
+            if goals_run:
+                tips = list(tips) + [goals_run]
             for t in tips:
-                t["stars"] = counts[t["pick"]]
+                if t.get("kind") == "goals":
+                    t["stars"] = 0
+                else:
+                    t["stars"] = counts.get(t.get("pick"), 1)
             matches_out.append({
                 "id": match.get("id"),
                 "name": match.get("name"),
