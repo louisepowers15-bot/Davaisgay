@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T09:52:52.747977+00:00",
+  "generated_at": "2026-12-18T11:31:57.172355+00:00",
   "frozen": true,
   "leagues": [
     {
@@ -2253,11 +2253,11 @@
               "bot": "GoalsRun",
               "pick": "over_2.5",
               "pick_label": "Over 2.5 goals",
-              "conf": 84,
+              "conf": 79,
               "odds": 1.85,
-              "reason": "GoalsRun \u03bc\u22483.69 (exp 1.63-1.91).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nAFC Fylde L3 overall GF/GA rate 1.67/2.33.\n\nSouthend United L3 overall GF/GA rate 2.00/1.33.\n\nAFC Fylde home L5 rate 1.60/1.00.\n\nSouthend United away L5 rate 2.20/1.60.\n\nConfidence 84%. Stake: goals market only.",
+              "reason": "GoalsRun \u03bc\u22483.48 (exp 1.63-1.91).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nAFC Fylde L3 overall GF/GA rate 1.67/2.33.\n\nSouthend United L3 overall GF/GA rate 2.00/1.33.\n\nAFC Fylde home L5 rate 1.60/1.00.\n\nSouthend United away L5 rate 2.20/1.60.\n\nConfidence 79%. Stake: goals market only.",
               "kind": "goals",
-              "mu": 3.688,
+              "mu": 3.476,
               "exp_home": 1.626,
               "exp_away": 1.912,
               "stars": 0
@@ -2369,16 +2369,16 @@
               "draws": 1,
               "losses": 15,
               "win_pct": 11.1,
-              "overall_form_last3": "LL",
-              "overall_form_last3_record": "0-0-2",
-              "venue_form_last5": "L",
-              "venue_form_record": "0-0-1",
+              "overall_form_last3": "LLL",
+              "overall_form_last3_record": "0-0-3",
+              "venue_form_last5": "LLLLW",
+              "venue_form_record": "1-0-4",
               "venue_form_label": "Last 5 at home",
-              "l3_gf": 1,
-              "l3_ga": 6,
+              "l3_gf": 2,
+              "l3_ga": 10,
               "l3_cs": 0,
-              "venue_l5_gf": 1,
-              "venue_l5_ga": 3,
+              "venue_l5_gf": 4,
+              "venue_l5_ga": 10,
               "venue_l5_cs": 0,
               "overall3_matches": [
                 {
@@ -2412,6 +2412,22 @@
                   "penalties": null,
                   "opp_strength": "mid",
                   "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-21",
+                  "venue": "H",
+                  "opponent": "Livingston",
+                  "gf": 1,
+                  "ga": 4,
+                  "ft": "1-4",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
                 }
               ],
               "venue_matches": [
@@ -2430,51 +2446,117 @@
                   "penalties": null,
                   "opp_strength": "mid",
                   "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-21",
+                  "venue": "H",
+                  "opponent": "Livingston",
+                  "gf": 1,
+                  "ga": 4,
+                  "ft": "1-4",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-07",
+                  "venue": "H",
+                  "opponent": "Partick",
+                  "gf": 0,
+                  "ga": 1,
+                  "ft": "0-1",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-24",
+                  "venue": "H",
+                  "opponent": "Dunfermline",
+                  "gf": 0,
+                  "ga": 1,
+                  "ft": "0-1",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-13",
+                  "venue": "H",
+                  "opponent": "Inverness C",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
                 }
               ],
-              "position": null,
-              "position_label": null,
+              "position": 10,
+              "position_label": "10/10",
               "streaks": {
                 "unbeaten": 0,
                 "wins": 0,
                 "clean_sheets": 0,
                 "scoring": 0,
-                "winless": 2
+                "winless": 8
               },
               "streaks_venue": {
                 "unbeaten": 0,
                 "wins": 0,
                 "clean_sheets": 0,
-                "scoring": 1,
-                "winless": 1
+                "scoring": 2,
+                "winless": 4
               },
-              "flags": [],
+              "flags": [
+                "Winless in last 8 (league)"
+              ],
               "btts_last3": {
-                "n": 2,
-                "yes": 1,
-                "pct": 50,
-                "label": "1/2"
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
               },
               "btts_last5": {
-                "n": 2,
-                "yes": 1,
-                "pct": 50,
-                "label": "1/2"
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
               },
               "btts_last10": {
-                "n": 2,
-                "yes": 1,
-                "pct": 50,
-                "label": "1/2"
+                "n": 10,
+                "yes": 4,
+                "pct": 40,
+                "label": "4/10"
               },
               "btts_venue_last5": {
-                "n": 1,
-                "yes": 1,
-                "pct": 100,
-                "label": "1/1"
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
               },
-              "yellow_l5_avg": 1.0,
-              "yellow_venue_l5_avg": 2.0,
+              "yellow_l5_avg": 1.2,
+              "yellow_venue_l5_avg": 1.4,
               "red_l5_avg": 0.0,
               "red_venue_l5_avg": 0.0,
               "red_l10_total": 0,
@@ -2511,8 +2593,57 @@
                   "penalties": null,
                   "opp_strength": "mid",
                   "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-21",
+                  "venue": "H",
+                  "opponent": "Livingston",
+                  "gf": 1,
+                  "ga": 4,
+                  "ft": "1-4",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-14",
+                  "venue": "A",
+                  "opponent": "Stenhousemuir",
+                  "gf": 0,
+                  "ga": 2,
+                  "ft": "0-2",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-07",
+                  "venue": "H",
+                  "opponent": "Partick",
+                  "gf": 0,
+                  "ga": 1,
+                  "ft": "0-1",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
                 }
-              ]
+              ],
+              "position_band": "bottom"
             },
             "away": {
               "name": "Raith Rovers",
@@ -2714,7 +2845,7 @@
                 "draw": 0.468,
                 "away": 0.26
               },
-              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nQueen's Park last 5 overall: LL (0-0-2 in that run).\n\nRaith Rovers last 5 overall: LL (0-0-2).\n\nQueen's Park season record is 2-1-15 (wins-draws-losses overall), 11% wins, 0.39 pts/game.\n\nRaith Rovers season record is 7-4-7 (W-D-L overall), 39% wins, 1.39 pts/game.\n\nLast-5 form is close (gap -0.03), so the draw at about 3.60 is preferred over forcing a side.\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nQueen's Park last 5 overall: LLLLW (1-0-4 in that run).\n\nRaith Rovers last 5 overall: LL (0-0-2).\n\nQueen's Park season record is 2-1-15 (wins-draws-losses overall), 11% wins, 0.39 pts/game.\n\nRaith Rovers season record is 7-4-7 (W-D-L overall), 39% wins, 1.39 pts/game.\n\nLast-5 form is close (gap -0.03), so the draw at about 3.60 is preferred over forcing a side.\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
@@ -2757,19 +2888,6 @@
               "model_pct": 47,
               "implied_pct": 26,
               "stars": 1
-            },
-            {
-              "bot": "GoalsRun",
-              "pick": "under_2.5",
-              "pick_label": "Under 2.5 goals",
-              "conf": 57,
-              "odds": 1.95,
-              "reason": "GoalsRun \u03bc\u22482.14 (exp 0.84-1.01).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nQueen's Park L3 overall GF/GA rate 0.33/2.00.\n\nRaith Rovers L3 overall GF/GA rate 1.00/2.00.\n\nQueen's Park home L5 rate 0.20/0.60.\n\nRaith Rovers away L5 rate 0.20/0.60.\n\nConfidence 57%. Stake: goals market only.",
-              "kind": "goals",
-              "mu": 2.145,
-              "exp_home": 0.84,
-              "exp_away": 1.005,
-              "stars": 0
             }
           ]
         }
@@ -3552,9 +3670,9 @@
             "winner": false
           },
           "odds": {
-            "home": 8.5,
-            "draw": 5.5,
-            "away": 1.28,
+            "home": 9.0,
+            "draw": 5.75,
+            "away": 1.26,
             "_est": false,
             "_missing": false
           },
@@ -3568,7 +3686,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 1.28,
+            "odds": 1.26,
             "tippable": true
           },
           "bet_builder": {
@@ -4252,19 +4370,19 @@
               "outcome": "home",
               "label": "Lecce win",
               "model_pct": 28,
-              "implied_pct": 11,
-              "odds": 8.5,
-              "edge": 0.169,
-              "note": "Lecce win at 8.50 (~11% implied) vs model ~28%. If that edge holds, the price is bigger than the chance."
+              "implied_pct": 10,
+              "odds": 9.0,
+              "edge": 0.175,
+              "note": "Lecce win at 9.00 (~10% implied) vs model ~28%. If that edge holds, the price is bigger than the chance."
             },
             {
               "outcome": "draw",
               "label": "Draw",
               "model_pct": 24,
-              "implied_pct": 17,
-              "odds": 5.5,
-              "edge": 0.069,
-              "note": "Draw at 5.50 (~17% implied) but model ~24%. League draws land ~22\u201328% \u2014 this price may be long."
+              "implied_pct": 16,
+              "odds": 5.75,
+              "edge": 0.076,
+              "note": "Draw at 5.75 (~16% implied) but model ~24%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
           "tips": [
@@ -4273,24 +4391,24 @@
               "pick": "away",
               "pick_label": "Internazionale win",
               "conf": 65,
-              "odds": 1.28,
+              "odds": 1.26,
               "probs": {
                 "home": 0.278,
                 "draw": 0.237,
                 "away": 0.485
               },
-              "reason": "TIP: Internazionale win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nLecce last 5 overall: LLLLL (0-0-5 in that run).\n\nInternazionale last 5 overall: DDLWW (2-2-1).\n\nLecce season record is 4-1-10 (wins-draws-losses overall), 27% wins, 0.87 pts/game.\n\nInternazionale season record is 10-4-1 (W-D-L overall), 67% wins, 2.27 pts/game.\n\nRecent form edges toward Internazionale away from home (price about 1.28).\n\nH2H last 4 (mild factor only): LLLL from Lecce's view \u2014 form still leads.\n\nConfidence in this selection: 65%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Internazionale win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nLecce last 5 overall: LLLLL (0-0-5 in that run).\n\nInternazionale last 5 overall: DDLWW (2-2-1).\n\nLecce season record is 4-1-10 (wins-draws-losses overall), 27% wins, 0.87 pts/game.\n\nInternazionale season record is 10-4-1 (W-D-L overall), 67% wins, 2.27 pts/game.\n\nRecent form edges toward Internazionale away from home (price about 1.26).\n\nH2H last 4 (mild factor only): LLLL from Lecce's view \u2014 form still leads.\n\nConfidence in this selection: 65%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
             {
               "bot": "GoalsGuru",
               "pick": "home",
-              "pick_label": "Lecce win @ 8.50 (value)",
+              "pick_label": "Lecce win @ 9.00 (value)",
               "market": "1X2 value",
               "selection": "Lecce win",
               "conf": 86,
-              "odds": 8.5,
+              "odds": 9.0,
               "probs": {
                 "home": 0.278,
                 "draw": 0.237,
@@ -4301,26 +4419,26 @@
                   "outcome": "home",
                   "label": "Lecce win",
                   "model_pct": 28,
-                  "implied_pct": 11,
-                  "odds": 8.5,
-                  "edge": 0.169,
-                  "note": "Lecce win at 8.50 (~11% implied) vs model ~28%. If that edge holds, the price is bigger than the chance."
+                  "implied_pct": 10,
+                  "odds": 9.0,
+                  "edge": 0.175,
+                  "note": "Lecce win at 9.00 (~10% implied) vs model ~28%. If that edge holds, the price is bigger than the chance."
                 },
                 {
                   "outcome": "draw",
                   "label": "Draw",
                   "model_pct": 24,
-                  "implied_pct": 17,
-                  "odds": 5.5,
-                  "edge": 0.069,
-                  "note": "Draw at 5.50 (~17% implied) but model ~24%. League draws land ~22\u201328% \u2014 this price may be long."
+                  "implied_pct": 16,
+                  "odds": 5.75,
+                  "edge": 0.076,
+                  "note": "Draw at 5.75 (~16% implied) but model ~24%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Lecce win at 8.50 (~11% implied) vs model ~28%. If that edge holds, the price is bigger than the chance. Model 28% vs market ~11% \u2014 edge ~17%. Only tips when the odds look longer than the real chance (long draws / underdogs). Lecce are not short; model still likes their chance more than the book.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Lecce win at 9.00 (~10% implied) vs model ~28%. If that edge holds, the price is bigger than the chance. Model 28% vs market ~10% \u2014 edge ~18%. Only tips when the odds look longer than the real chance (long draws / underdogs). Lecce are not short; model still likes their chance more than the book.",
               "kind": "value",
-              "edge": 0.169,
+              "edge": 0.175,
               "model_pct": 28,
-              "implied_pct": 11,
+              "implied_pct": 10,
               "stars": 1
             },
             {
@@ -4329,9 +4447,9 @@
               "pick_label": "Over 2.5 goals",
               "conf": 84,
               "odds": 1.85,
-              "reason": "GoalsRun \u03bc\u22483.74 (exp 1.54-2.32).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nLecce L3 overall GF/GA rate 0.67/1.00.\n\nInternazionale L3 overall GF/GA rate 3.67/2.33.\n\nLecce home L5 rate 0.60/1.80.\n\nInternazionale away L5 rate 2.80/2.40.\n\nConfidence 84%. Stake: goals market only.",
+              "reason": "GoalsRun \u03bc\u22483.68 (exp 1.54-2.32).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nLecce L3 overall GF/GA rate 0.67/1.00.\n\nInternazionale L3 overall GF/GA rate 3.67/2.33.\n\nLecce home L5 rate 0.60/1.80.\n\nInternazionale away L5 rate 2.80/2.40.\n\nConfidence 84%. Stake: goals market only.",
               "kind": "goals",
-              "mu": 3.737,
+              "mu": 3.677,
               "exp_home": 1.539,
               "exp_away": 2.318,
               "stars": 0
@@ -4865,8 +4983,8 @@
             "winner": false
           },
           "odds": {
-            "home": 1.31,
-            "draw": 5.75,
+            "home": 1.32,
+            "draw": 5.5,
             "away": 7.0,
             "_est": false,
             "_missing": false
@@ -4881,7 +4999,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 1.31,
+            "odds": 1.32,
             "tippable": true
           },
           "bet_builder": {
@@ -5573,10 +5691,10 @@
               "outcome": "draw",
               "label": "Draw",
               "model_pct": 23,
-              "implied_pct": 16,
-              "odds": 5.75,
-              "edge": 0.068,
-              "note": "Draw at 5.75 (~16% implied) but model ~23%. League draws land ~22\u201328% \u2014 this price may be long."
+              "implied_pct": 17,
+              "odds": 5.5,
+              "edge": 0.061,
+              "note": "Draw at 5.50 (~17% implied) but model ~23%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
           "tips": [
@@ -5585,13 +5703,13 @@
               "pick": "home",
               "pick_label": "Bayern Munich win",
               "conf": 67,
-              "odds": 1.31,
+              "odds": 1.32,
               "probs": {
                 "home": 0.52,
                 "draw": 0.229,
                 "away": 0.251
               },
-              "reason": "TIP: Bayern Munich win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBayern Munich last 5 overall: WDDWW (3-2-0 in that run, unbeaten).\n\nWerder Bremen last 5 overall: LLWDD (1-2-2).\n\nBayern Munich season record is 7-5-1 (wins-draws-losses overall), 54% wins, 2.00 pts/game.\n\nWerder Bremen season record is 5-4-4 (W-D-L overall), 38% wins, 1.46 pts/game.\n\nRecent form edges toward Bayern Munich in Bundesliga (price about 1.31).\n\nH2H last 4 (mild factor only): WWWW from Bayern Munich's view \u2014 form still leads.\n\nConfidence in this selection: 67%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Bayern Munich win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBayern Munich last 5 overall: WDDWW (3-2-0 in that run, unbeaten).\n\nWerder Bremen last 5 overall: LLWDD (1-2-2).\n\nBayern Munich season record is 7-5-1 (wins-draws-losses overall), 54% wins, 2.00 pts/game.\n\nWerder Bremen season record is 5-4-4 (W-D-L overall), 38% wins, 1.46 pts/game.\n\nRecent form edges toward Bayern Munich in Bundesliga (price about 1.32).\n\nH2H last 4 (mild factor only): WWWW from Bayern Munich's view \u2014 form still leads.\n\nConfidence in this selection: 67%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
@@ -5622,10 +5740,10 @@
                   "outcome": "draw",
                   "label": "Draw",
                   "model_pct": 23,
-                  "implied_pct": 16,
-                  "odds": 5.75,
-                  "edge": 0.068,
-                  "note": "Draw at 5.75 (~16% implied) but model ~23%. League draws land ~22\u201328% \u2014 this price may be long."
+                  "implied_pct": 17,
+                  "odds": 5.5,
+                  "edge": 0.061,
+                  "note": "Draw at 5.50 (~17% implied) but model ~23%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
               "reason": "GoalsGuru hunts prices that are too big, not favourites. Werder Bremen win at 7.00 (~13% implied) vs model ~25%. If that edge holds, the price is bigger than the chance. Model 25% vs market ~13% \u2014 edge ~12%. Only tips when the odds look longer than the real chance (long draws / underdogs). Werder Bremen are priced as outsiders; model still gives them a realistic shot.",
@@ -5687,7 +5805,7 @@
           },
           "odds": {
             "home": 1.87,
-            "draw": 3.8,
+            "draw": 3.9,
             "away": 3.9,
             "_est": false,
             "_missing": false
@@ -5703,7 +5821,7 @@
               "MatchMind",
               "GoalsGuru"
             ],
-            "odds": 3.8,
+            "odds": 3.9,
             "tippable": true
           },
           "bet_builder": {
@@ -6082,10 +6200,10 @@
               "outcome": "draw",
               "label": "Draw",
               "model_pct": 41,
-              "implied_pct": 25,
-              "odds": 3.8,
-              "edge": 0.163,
-              "note": "Draw at 3.80 (~25% implied) but model ~41%. League draws land ~22\u201328% \u2014 this price may be long."
+              "implied_pct": 24,
+              "odds": 3.9,
+              "edge": 0.168,
+              "note": "Draw at 3.90 (~24% implied) but model ~41%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
           "tips": [
@@ -6094,24 +6212,24 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 62,
-              "odds": 3.8,
+              "odds": 3.9,
               "probs": {
                 "home": 0.333,
                 "draw": 0.413,
                 "away": 0.255
               },
-              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\n1. FC N\u00fcrnberg last 5 overall: DLLLW (1-1-3 in that run).\n\nVfL Osnabruck last 5 overall: DLLDW (1-2-2).\n\n1. FC N\u00fcrnberg season record is 7-4-4 (wins-draws-losses overall), 47% wins, 1.67 pts/game.\n\nVfL Osnabruck season record is 3-4-8 (W-D-L overall), 20% wins, 0.87 pts/game.\n\nLast-5 form is close (gap +0.12), so the draw at about 3.80 is preferred over forcing a side.\n\nConfidence in this selection: 62%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\n1. FC N\u00fcrnberg last 5 overall: DLLLW (1-1-3 in that run).\n\nVfL Osnabruck last 5 overall: DLLDW (1-2-2).\n\n1. FC N\u00fcrnberg season record is 7-4-4 (wins-draws-losses overall), 47% wins, 1.67 pts/game.\n\nVfL Osnabruck season record is 3-4-8 (W-D-L overall), 20% wins, 0.87 pts/game.\n\nLast-5 form is close (gap +0.12), so the draw at about 3.90 is preferred over forcing a side.\n\nConfidence in this selection: 62%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
             {
               "bot": "GoalsGuru",
               "pick": "draw",
-              "pick_label": "Draw @ 3.80 (value)",
+              "pick_label": "Draw @ 3.90 (value)",
               "market": "1X2 value",
               "selection": "Draw",
-              "conf": 80,
-              "odds": 3.8,
+              "conf": 81,
+              "odds": 3.9,
               "probs": {
                 "home": 0.333,
                 "draw": 0.413,
@@ -6122,17 +6240,17 @@
                   "outcome": "draw",
                   "label": "Draw",
                   "model_pct": 41,
-                  "implied_pct": 25,
-                  "odds": 3.8,
-                  "edge": 0.163,
-                  "note": "Draw at 3.80 (~25% implied) but model ~41%. League draws land ~22\u201328% \u2014 this price may be long."
+                  "implied_pct": 24,
+                  "odds": 3.9,
+                  "edge": 0.168,
+                  "note": "Draw at 3.90 (~24% implied) but model ~41%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.80 (~25% implied) but model ~41%. League draws land ~22\u201328% \u2014 this price may be long. Model 41% vs market ~25% \u2014 edge ~16%. Only tips when the odds look longer than the real chance (long draws / underdogs).",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.90 (~24% implied) but model ~41%. League draws land ~22\u201328% \u2014 this price may be long. Model 41% vs market ~24% \u2014 edge ~17%. Only tips when the odds look longer than the real chance (long draws / underdogs).",
               "kind": "value",
-              "edge": 0.163,
+              "edge": 0.168,
               "model_pct": 41,
-              "implied_pct": 25,
+              "implied_pct": 24,
               "stars": 1
             },
             {
@@ -6626,6 +6744,19 @@
               "model_pct": 42,
               "implied_pct": 24,
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "under_2.5",
+              "pick_label": "Under 2.5 goals",
+              "conf": 55,
+              "odds": 1.95,
+              "reason": "GoalsRun \u03bc\u22482.21 (exp 1.45-0.94).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nHolstein Kiel L3 overall GF/GA rate 1.33/1.67.\n\nHolstein Kiel away L5 rate 0.00/1.60.\n\nConfidence 55%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 2.214,
+              "exp_home": 1.453,
+              "exp_away": 0.942,
+              "stars": 0
             }
           ]
         }
@@ -9098,11 +9229,11 @@
               "bot": "GoalsRun",
               "pick": "over_2.5",
               "pick_label": "Over 2.5 goals",
-              "conf": 76,
+              "conf": 74,
               "odds": 1.85,
-              "reason": "GoalsRun \u03bc\u22483.39 (exp 1.46-2.05).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nKasimpasa L3 overall GF/GA rate 2.00/1.33.\n\nFenerbahce L3 overall GF/GA rate 3.33/0.67.\n\nKasimpasa home L5 rate 2.00/1.20.\n\nFenerbahce away L5 rate 2.20/0.80.\n\nConfidence 76%. Stake: goals market only.",
+              "reason": "GoalsRun \u03bc\u22483.33 (exp 1.46-2.05).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nKasimpasa L3 overall GF/GA rate 2.00/1.33.\n\nFenerbahce L3 overall GF/GA rate 3.33/0.67.\n\nKasimpasa home L5 rate 2.00/1.20.\n\nFenerbahce away L5 rate 2.20/0.80.\n\nConfidence 74%. Stake: goals market only.",
               "kind": "goals",
-              "mu": 3.387,
+              "mu": 3.327,
               "exp_home": 1.458,
               "exp_away": 2.048,
               "stars": 0
@@ -9123,7 +9254,7 @@
       "pick_label": "Bayern Munich win",
       "bot_count": 1,
       "avg_conf": 67.0,
-      "odds": 1.31,
+      "odds": 1.32,
       "strength": "solid",
       "scoreline": "2-1"
     }
@@ -9138,7 +9269,7 @@
       "pick_label": "Bayern Munich win",
       "bot_count": 1,
       "avg_conf": 67.0,
-      "odds": 1.31,
+      "odds": 1.32,
       "strength": "solid",
       "scoreline": "2-1",
       "stake_label": "\u00a31 win",
@@ -9154,7 +9285,7 @@
           "league": "Bundesliga",
           "kickoff": "19:30",
           "pick_label": "Bayern Munich win",
-          "odds": 1.31,
+          "odds": 1.32,
           "avg_conf": 67.0,
           "bot_count": 1
         },
@@ -9168,7 +9299,7 @@
           "bot_count": 1
         }
       ],
-      "combined_odds": 2.62,
+      "combined_odds": 2.64,
       "avg_conf": 66.0,
       "bot_agree": 1
     }
@@ -9182,7 +9313,7 @@
           "league": "Bundesliga",
           "kickoff": "19:30",
           "pick_label": "Bayern Munich win",
-          "odds": 1.31,
+          "odds": 1.32,
           "avg_conf": 67.0,
           "bot_count": 1
         },
@@ -9191,7 +9322,7 @@
           "league": "Serie A",
           "kickoff": "19:45",
           "pick_label": "Internazionale win",
-          "odds": 1.28,
+          "odds": 1.26,
           "avg_conf": 65.0,
           "bot_count": 1
         },
@@ -9205,7 +9336,7 @@
           "bot_count": 1
         }
       ],
-      "combined_odds": 6.04,
+      "combined_odds": 5.99,
       "avg_conf": 65.3,
       "bot_agree": 1,
       "note": "Does not use both legs from today's double"
@@ -9221,7 +9352,7 @@
       "pick_label": "Bayern Munich win",
       "bot_count": 1,
       "avg_conf": 67.0,
-      "odds": 1.31,
+      "odds": 1.32,
       "strength": "solid",
       "scoreline": "2-1",
       "stake_label": "\u00a31 win",
@@ -9235,7 +9366,7 @@
           "league": "Bundesliga",
           "kickoff": "19:30",
           "pick_label": "Bayern Munich win",
-          "odds": 1.31,
+          "odds": 1.32,
           "avg_conf": 67.0,
           "bot_count": 1
         },
@@ -9249,7 +9380,7 @@
           "bot_count": 1
         }
       ],
-      "combined_odds": 2.62,
+      "combined_odds": 2.64,
       "avg_conf": 66.0,
       "bot_agree": 1
     },
@@ -9261,7 +9392,7 @@
           "league": "Bundesliga",
           "kickoff": "19:30",
           "pick_label": "Bayern Munich win",
-          "odds": 1.31,
+          "odds": 1.32,
           "avg_conf": 67.0,
           "bot_count": 1
         },
@@ -9270,7 +9401,7 @@
           "league": "Serie A",
           "kickoff": "19:45",
           "pick_label": "Internazionale win",
-          "odds": 1.28,
+          "odds": 1.26,
           "avg_conf": 65.0,
           "bot_count": 1
         },
@@ -9284,7 +9415,7 @@
           "bot_count": 1
         }
       ],
-      "combined_odds": 6.04,
+      "combined_odds": 5.99,
       "avg_conf": 65.3,
       "bot_agree": 1,
       "note": "Does not use both legs from today's double"
