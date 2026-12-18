@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-18T09:40:52.838161+00:00",
+  "generated_at": "2026-12-18T10:04:08.977133+00:00",
   "frozen": true,
   "leagues": [
     {
@@ -1533,6 +1533,19 @@
               "model_pct": 41,
               "implied_pct": 19,
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 65,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.02 (exp 1.77-1.10).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nAFC Bournemouth L3 overall GF/GA rate 0.33/2.00.\n\nCoventry City L3 overall GF/GA rate 1.00/3.00.\n\nAFC Bournemouth home L5 rate 1.20/0.40.\n\nCoventry City away L5 rate 0.80/2.40.\n\nConfidence 65%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.016,
+              "exp_home": 1.771,
+              "exp_away": 1.095,
+              "stars": 0
             }
           ]
         },
@@ -2276,8 +2289,8 @@
             "winner": false
           },
           "odds": {
-            "home": 1.25,
-            "draw": 6.5,
+            "home": 1.24,
+            "draw": 7.0,
             "away": 10.0,
             "_est": false,
             "_missing": false
@@ -2292,7 +2305,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 6.5,
+            "odds": 7.0,
             "tippable": true
           },
           "bet_builder": {
@@ -2922,19 +2935,19 @@
               "outcome": "away",
               "label": "Hull City win",
               "model_pct": 33,
-              "implied_pct": 9,
+              "implied_pct": 10,
               "odds": 10.0,
               "edge": 0.231,
-              "note": "Hull City win at 10.00 (~9% implied) vs model ~33%. If that edge holds, the price is bigger than the chance."
+              "note": "Hull City win at 10.00 (~10% implied) vs model ~33%. If that edge holds, the price is bigger than the chance."
             },
             {
               "outcome": "draw",
               "label": "Draw",
               "model_pct": 37,
-              "implied_pct": 15,
-              "odds": 6.5,
-              "edge": 0.22,
-              "note": "Draw at 6.50 (~15% implied) but model ~37%. League draws land ~22\u201328% \u2014 this price may be long."
+              "implied_pct": 14,
+              "odds": 7.0,
+              "edge": 0.23,
+              "note": "Draw at 7.00 (~14% implied) but model ~37%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
           "tips": [
@@ -2943,13 +2956,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 60,
-              "odds": 6.5,
+              "odds": 7.0,
               "probs": {
                 "home": 0.308,
                 "draw": 0.366,
                 "away": 0.326
               },
-              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nManchester City last 5 overall: DWDLW (2-2-1 in that run).\n\nHull City last 5 overall: WWLLL (2-0-3).\n\nManchester City season record is 8-4-3 (wins-draws-losses overall), 53% wins, 1.87 pts/game.\n\nHull City season record is 6-6-3 (W-D-L overall), 40% wins, 1.60 pts/game.\n\nLast-5 form is close (gap -0.13), so the draw at about 6.50 is preferred over forcing a side.\n\nConfidence in this selection: 60%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nManchester City last 5 overall: DWDLW (2-2-1 in that run).\n\nHull City last 5 overall: WWLLL (2-0-3).\n\nManchester City season record is 8-4-3 (wins-draws-losses overall), 53% wins, 1.87 pts/game.\n\nHull City season record is 6-6-3 (W-D-L overall), 40% wins, 1.60 pts/game.\n\nLast-5 form is close (gap -0.13), so the draw at about 7.00 is preferred over forcing a side.\n\nConfidence in this selection: 60%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
@@ -2971,26 +2984,39 @@
                   "outcome": "away",
                   "label": "Hull City win",
                   "model_pct": 33,
-                  "implied_pct": 9,
+                  "implied_pct": 10,
                   "odds": 10.0,
                   "edge": 0.231,
-                  "note": "Hull City win at 10.00 (~9% implied) vs model ~33%. If that edge holds, the price is bigger than the chance."
+                  "note": "Hull City win at 10.00 (~10% implied) vs model ~33%. If that edge holds, the price is bigger than the chance."
                 },
                 {
                   "outcome": "draw",
                   "label": "Draw",
                   "model_pct": 37,
-                  "implied_pct": 15,
-                  "odds": 6.5,
-                  "edge": 0.22,
-                  "note": "Draw at 6.50 (~15% implied) but model ~37%. League draws land ~22\u201328% \u2014 this price may be long."
+                  "implied_pct": 14,
+                  "odds": 7.0,
+                  "edge": 0.23,
+                  "note": "Draw at 7.00 (~14% implied) but model ~37%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Hull City win at 10.00 (~9% implied) vs model ~33%. If that edge holds, the price is bigger than the chance. Model 33% vs market ~9% \u2014 edge ~23%. Only tips when the odds look longer than the real chance (long draws / underdogs). Hull City are priced as outsiders; model still gives them a realistic shot.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Hull City win at 10.00 (~10% implied) vs model ~33%. If that edge holds, the price is bigger than the chance. Model 33% vs market ~10% \u2014 edge ~23%. Only tips when the odds look longer than the real chance (long draws / underdogs). Hull City are priced as outsiders; model still gives them a realistic shot.",
               "kind": "value",
               "edge": 0.231,
               "model_pct": 33,
-              "implied_pct": 9,
+              "implied_pct": 10,
+              "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 59,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22482.82 (exp 1.41-1.41).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nManchester City L3 overall GF/GA rate 2.00/1.33.\n\nHull City L3 overall GF/GA rate 1.67/0.33.\n\nManchester City home L5 rate 1.80/1.40.\n\nHull City away L5 rate 1.20/1.20.\n\nConfidence 59%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 2.817,
+              "exp_home": 1.407,
+              "exp_away": 1.41,
               "stars": 0
             }
           ]
@@ -3771,6 +3797,19 @@
               "edge": 0.052,
               "model_pct": 29,
               "implied_pct": 24,
+              "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "under_2.5",
+              "pick_label": "Under 2.5 goals",
+              "conf": 56,
+              "odds": 1.95,
+              "reason": "GoalsRun \u03bc\u22482.16 (exp 1.14-0.86).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nLiverpool L3 overall GF/GA rate 0.67/1.33.\n\nTottenham Hotspur L3 overall GF/GA rate 0.67/1.33.\n\nLiverpool home L5 rate 1.60/0.40.\n\nTottenham Hotspur away L5 rate 1.00/0.80.\n\nConfidence 56%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 2.159,
+              "exp_home": 1.144,
+              "exp_away": 0.865,
               "stars": 0
             }
           ]
@@ -4506,6 +4545,19 @@
               "model_pct": 41,
               "implied_pct": 27,
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 67,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.10 (exp 1.73-1.36).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nBirmingham City L3 overall GF/GA rate 1.67/1.67.\n\nWest Ham United L3 overall GF/GA rate 1.00/1.00.\n\nBirmingham City home L5 rate 2.60/1.60.\n\nWest Ham United away L5 rate 1.20/1.40.\n\nConfidence 67%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.097,
+              "exp_home": 1.734,
+              "exp_away": 1.363,
+              "stars": 0
             }
           ]
         },
@@ -5217,6 +5269,19 @@
               "reason": "TIP: Cardiff City win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBristol City last 5 overall: LDLLL (0-1-4 in that run).\n\nCardiff City last 5 overall: DLLLD (0-2-3).\n\nBristol City season record is 5-4-12 (wins-draws-losses overall), 24% wins, 0.90 pts/game.\n\nCardiff City season record is 6-7-8 (W-D-L overall), 29% wins, 1.19 pts/game.\n\nRecent form edges toward Cardiff City away from home (price about 2.45).\n\nH2H last 2 (mild factor only): DD from Bristol City's view \u2014 form still leads.\n\nAway stronger at weekends.\n\nConfidence in this selection: 65%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 79,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.47 (exp 1.27-2.32).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nBristol City L3 overall GF/GA rate 0.67/3.00.\n\nCardiff City L3 overall GF/GA rate 2.67/1.33.\n\nBristol City home L5 rate 0.80/2.60.\n\nCardiff City away L5 rate 0.80/2.20.\n\nConfidence 79%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.469,
+              "exp_home": 1.265,
+              "exp_away": 2.323,
+              "stars": 0
             }
           ]
         },
@@ -5968,6 +6033,19 @@
               "edge": 0.077,
               "model_pct": 33,
               "implied_pct": 25,
+              "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 56,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22482.72 (exp 1.72-1.00).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nMillwall L3 overall GF/GA rate 1.67/1.33.\n\nCharlton Athletic L3 overall GF/GA rate 1.00/1.33.\n\nMillwall home L5 rate 1.60/1.40.\n\nCharlton Athletic away L5 rate 0.20/2.00.\n\nConfidence 56%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 2.718,
+              "exp_home": 1.717,
+              "exp_away": 1.002,
               "stars": 0
             }
           ]
@@ -6628,6 +6706,19 @@
               "edge": 0.069,
               "model_pct": 28,
               "implied_pct": 21,
+              "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 59,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22482.81 (exp 1.60-0.91).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nSwansea City L3 overall GF/GA rate 2.00/1.67.\n\nPreston North End L3 overall GF/GA rate 0.67/1.67.\n\nSwansea City home L5 rate 2.00/1.00.\n\nPreston North End away L5 rate 0.20/0.20.\n\nConfidence 59%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 2.811,
+              "exp_home": 1.599,
+              "exp_away": 0.912,
               "stars": 0
             }
           ]
@@ -7314,6 +7405,19 @@
               "reason": "TIP: Bolton Wanderers win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nWatford last 5 overall: LLDWW (2-1-2 in that run).\n\nBolton Wanderers last 5 overall: WWLWD (3-1-1).\n\nWatford season record is 4-5-12 (wins-draws-losses overall), 19% wins, 0.81 pts/game.\n\nBolton Wanderers season record is 9-3-9 (W-D-L overall), 43% wins, 1.43 pts/game.\n\nRecent form edges toward Bolton Wanderers away from home (price about 2.90).\n\nConfidence in this selection: 67%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 66,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.06 (exp 1.25-1.78).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nWatford L3 overall GF/GA rate 2.00/2.67.\n\nBolton Wanderers L3 overall GF/GA rate 2.00/0.67.\n\nWatford home L5 rate 0.80/0.60.\n\nBolton Wanderers away L5 rate 1.60/1.20.\n\nConfidence 66%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.062,
+              "exp_home": 1.254,
+              "exp_away": 1.778,
+              "stars": 0
             }
           ]
         },
@@ -8027,6 +8131,19 @@
               "reason": "TIP: Stoke City win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBurnley last 5 overall: DLDDL (0-3-2 in that run).\n\nStoke City last 5 overall: LLWWW (3-0-2).\n\nBurnley season record is 2-10-9 (wins-draws-losses overall), 10% wins, 0.76 pts/game.\n\nStoke City season record is 13-2-6 (W-D-L overall), 62% wins, 1.95 pts/game.\n\nRecent form edges toward Stoke City away from home (price about 2.70).\n\nH2H last 2 (mild factor only): DW from Burnley's view \u2014 form still leads.\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "under_2.5",
+              "pick_label": "Under 2.5 goals",
+              "conf": 62,
+              "odds": 1.95,
+              "reason": "GoalsRun \u03bc\u22481.99 (exp 0.81-1.18).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nBurnley L3 overall GF/GA rate 0.67/1.67.\n\nStoke City L3 overall GF/GA rate 0.67/0.67.\n\nBurnley home L5 rate 0.80/1.40.\n\nStoke City away L5 rate 1.00/1.00.\n\nConfidence 62%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 1.99,
+              "exp_home": 0.808,
+              "exp_away": 1.182,
+              "stars": 0
             }
           ]
         },
@@ -9421,6 +9538,19 @@
               "edge": 0.13,
               "model_pct": 27,
               "implied_pct": 14,
+              "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "under_2.5",
+              "pick_label": "Under 2.5 goals",
+              "conf": 58,
+              "odds": 1.95,
+              "reason": "GoalsRun \u03bc\u22482.10 (exp 1.51-0.59).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nMiddlesbrough L3 overall GF/GA rate 2.00/0.67.\n\nPortsmouth L3 overall GF/GA rate 0.33/1.00.\n\nMiddlesbrough home L5 rate 2.00/0.80.\n\nPortsmouth away L5 rate 0.60/0.60.\n\nConfidence 58%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 2.095,
+              "exp_home": 1.505,
+              "exp_away": 0.59,
               "stars": 0
             }
           ]
@@ -10110,6 +10240,19 @@
               "reason": "TIP: Wolverhampton Wanderers win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nNorwich City last 5 overall: DDWWL (2-2-1 in that run).\n\nWolverhampton Wanderers last 5 overall: WDDWW (3-2-0, unbeaten).\n\nNorwich City season record is 8-5-8 (wins-draws-losses overall), 38% wins, 1.38 pts/game.\n\nWolverhampton Wanderers season record is 12-6-3 (W-D-L overall), 57% wins, 2.00 pts/game.\n\nRecent form edges toward Wolverhampton Wanderers away from home (price about 2.25).\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 56,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22482.71 (exp 1.17-1.55).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nNorwich City L3 overall GF/GA rate 1.67/1.67.\n\nWolverhampton Wanderers L3 overall GF/GA rate 2.00/0.67.\n\nNorwich City home L5 rate 1.40/1.20.\n\nWolverhampton Wanderers away L5 rate 1.20/0.60.\n\nConfidence 56%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 2.714,
+              "exp_home": 1.165,
+              "exp_away": 1.548,
+              "stars": 0
             }
           ]
         },
@@ -10862,6 +11005,19 @@
               "edge": 0.071,
               "model_pct": 29,
               "implied_pct": 22,
+              "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 78,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.45 (exp 1.84-1.46).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nSouthampton L3 overall GF/GA rate 1.00/3.00.\n\nBlackburn Rovers L3 overall GF/GA rate 1.00/2.00.\n\nSouthampton home L5 rate 1.80/0.40.\n\nBlackburn Rovers away L5 rate 1.20/2.40.\n\nConfidence 78%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.451,
+              "exp_home": 1.841,
+              "exp_away": 1.46,
               "stars": 0
             }
           ]
@@ -12171,6 +12327,19 @@
               "reason": "TIP: Huddersfield Town win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBarnsley last 5 overall: DDLDL (0-3-2 in that run).\n\nHuddersfield Town last 5 overall: WWW (3-0-0, unbeaten).\n\nBarnsley season record is 2-6-11 (wins-draws-losses overall), 11% wins, 0.63 pts/game.\n\nHuddersfield Town season record is 11-5-2 (W-D-L overall), 61% wins, 2.11 pts/game.\n\nRecent form edges toward Huddersfield Town away from home (price about 1.69).\n\nConfidence in this selection: 67%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "under_2.5",
+              "pick_label": "Under 2.5 goals",
+              "conf": 62,
+              "odds": 1.95,
+              "reason": "GoalsRun \u03bc\u22481.98 (exp 0.87-1.23).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nBarnsley L3 overall GF/GA rate 1.00/1.00.\n\nHuddersfield Town L3 overall GF/GA rate 1.67/0.67.\n\nBarnsley home L5 rate 1.20/1.60.\n\nHuddersfield Town away L5 rate 0.60/0.40.\n\nConfidence 62%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 1.979,
+              "exp_home": 0.871,
+              "exp_away": 1.228,
+              "stars": 0
             }
           ]
         },
@@ -13385,6 +13554,19 @@
               "model_pct": 43,
               "implied_pct": 26,
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "under_2.5",
+              "pick_label": "Under 2.5 goals",
+              "conf": 55,
+              "odds": 1.95,
+              "reason": "GoalsRun \u03bc\u22482.19 (exp 1.15-1.05).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nAFC Wimbledon L3 overall GF/GA rate 1.33/1.00.\n\nOxford United L3 overall GF/GA rate 1.33/1.00.\n\nAFC Wimbledon home L5 rate 0.80/0.80.\n\nOxford United away L5 rate 1.00/1.20.\n\nConfidence 55%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 2.193,
+              "exp_home": 1.146,
+              "exp_away": 1.047,
+              "stars": 0
             }
           ]
         },
@@ -14164,6 +14346,19 @@
               "edge": 0.073,
               "model_pct": 32,
               "implied_pct": 25,
+              "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 68,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.13 (exp 1.40-1.73).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nBlackpool L3 overall GF/GA rate 0.33/1.67.\n\nBurton Albion L3 overall GF/GA rate 2.00/2.00.\n\nBlackpool home L5 rate 1.00/1.80.\n\nBurton Albion away L5 rate 1.40/2.20.\n\nConfidence 68%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.127,
+              "exp_home": 1.399,
+              "exp_away": 1.728,
               "stars": 0
             }
           ]
@@ -14790,7 +14985,7 @@
               "edge": 0.096,
               "model_pct": 29,
               "implied_pct": 19,
-              "stars": 0
+              "stars": 1
             }
           ]
         },
@@ -16233,6 +16428,19 @@
               "model_pct": 46,
               "implied_pct": 26,
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "under_2.5",
+              "pick_label": "Under 2.5 goals",
+              "conf": 57,
+              "odds": 1.95,
+              "reason": "GoalsRun \u03bc\u22482.13 (exp 1.05-1.09).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nPlymouth Argyle L3 overall GF/GA rate 1.00/1.33.\n\nMansfield Town L3 overall GF/GA rate 0.00/1.33.\n\nPlymouth Argyle home L5 rate 0.80/1.40.\n\nMansfield Town away L5 rate 1.80/0.80.\n\nConfidence 57%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 2.135,
+              "exp_home": 1.048,
+              "exp_away": 1.087,
+              "stars": 0
             }
           ]
         },
@@ -16959,6 +17167,19 @@
               "model_pct": 43,
               "implied_pct": 25,
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 67,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.10 (exp 1.80-1.27).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nReading L3 overall GF/GA rate 3.33/1.67.\n\nLeicester City L3 overall GF/GA rate 1.00/1.00.\n\nReading home L5 rate 1.00/1.00.\n\nLeicester City away L5 rate 1.40/1.20.\n\nConfidence 67%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.099,
+              "exp_home": 1.796,
+              "exp_away": 1.273,
+              "stars": 0
             }
           ]
         },
@@ -19203,6 +19424,19 @@
               "model_pct": 43,
               "implied_pct": 24,
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 70,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.17 (exp 1.76-1.41).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nWycombe Wanderers L3 overall GF/GA rate 1.67/1.33.\n\nDoncaster Rovers L3 overall GF/GA rate 1.33/0.67.\n\nWycombe Wanderers home L5 rate 1.80/1.60.\n\nDoncaster Rovers away L5 rate 1.40/2.80.\n\nConfidence 70%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.171,
+              "exp_home": 1.763,
+              "exp_away": 1.408,
+              "stars": 0
             }
           ]
         }
@@ -19952,6 +20186,19 @@
               "reason": "TIP: Exeter City win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nNorthampton Town last 5 overall: LWLWL (2-0-3 in that run).\n\nExeter City last 5 overall: LDLDW (1-2-2).\n\nNorthampton Town season record is 4-7-8 (wins-draws-losses overall), 21% wins, 1.00 pts/game.\n\nExeter City season record is 7-6-6 (W-D-L overall), 37% wins, 1.42 pts/game.\n\nRecent form edges toward Exeter City away from home (price about 3.40).\n\nH2H last 4 (mild factor only): DWDW from Northampton Town's view \u2014 form still leads.\n\nHome stronger at weekends.\n\nConfidence in this selection: 60%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "under_2.5",
+              "pick_label": "Under 2.5 goals",
+              "conf": 63,
+              "odds": 1.95,
+              "reason": "GoalsRun \u03bc\u22481.95 (exp 0.70-1.09).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nNorthampton Town L3 overall GF/GA rate 0.00/1.67.\n\nExeter City L3 overall GF/GA rate 1.00/1.00.\n\nNorthampton Town home L5 rate 1.00/1.00.\n\nExeter City away L5 rate 0.60/0.80.\n\nConfidence 63%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 1.948,
+              "exp_home": 0.704,
+              "exp_away": 1.093,
+              "stars": 0
             }
           ]
         },
@@ -20694,6 +20941,19 @@
               "reason": "TIP: Chesterfield win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nAccrington Stanley last 5 overall: LDDWW (2-2-1 in that run).\n\nChesterfield last 5 overall: WWLLD (2-1-2).\n\nAccrington Stanley season record is 5-9-5 (wins-draws-losses overall), 26% wins, 1.26 pts/game.\n\nChesterfield season record is 10-4-5 (W-D-L overall), 53% wins, 1.79 pts/game.\n\nRecent form edges toward Chesterfield away from home (price about 1.91).\n\nH2H last 4 (mild factor only): LDLW from Accrington Stanley's view \u2014 form still leads.\n\nConfidence in this selection: 65%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "under_2.5",
+              "pick_label": "Under 2.5 goals",
+              "conf": 57,
+              "odds": 1.95,
+              "reason": "GoalsRun \u03bc\u22482.14 (exp 0.96-1.18).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nAccrington Stanley L3 overall GF/GA rate 1.00/1.00.\n\nChesterfield L3 overall GF/GA rate 1.33/0.00.\n\nAccrington Stanley home L5 rate 1.40/1.00.\n\nChesterfield away L5 rate 1.40/1.40.\n\nConfidence 57%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 2.143,
+              "exp_home": 0.962,
+              "exp_away": 1.182,
+              "stars": 0
             }
           ]
         },
@@ -21475,6 +21735,19 @@
               "model_pct": 44,
               "implied_pct": 27,
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 71,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.22 (exp 1.66-1.69).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nGillingham L3 overall GF/GA rate 1.33/1.33.\n\nCheltenham Town L3 overall GF/GA rate 2.67/1.67.\n\nGillingham home L5 rate 1.20/1.60.\n\nCheltenham Town away L5 rate 1.00/2.20.\n\nConfidence 71%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.221,
+              "exp_home": 1.656,
+              "exp_away": 1.685,
+              "stars": 0
             }
           ]
         },
@@ -22104,6 +22377,19 @@
               "model_pct": 43,
               "implied_pct": 24,
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "under_2.5",
+              "pick_label": "Under 2.5 goals",
+              "conf": 54,
+              "odds": 1.95,
+              "reason": "GoalsRun \u03bc\u22482.23 (exp 1.01-1.19).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nGrimsby Town L3 overall GF/GA rate 1.67/1.33.\n\nBarnet L3 overall GF/GA rate 1.67/0.67.\n\nGrimsby Town home L5 rate 0.40/0.20.\n\nBarnet away L5 rate 1.40/1.00.\n\nConfidence 54%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 2.225,
+              "exp_home": 1.01,
+              "exp_away": 1.185,
+              "stars": 0
             }
           ]
         },
@@ -22818,6 +23104,19 @@
               "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nNewport County last 5 overall: DWWDW (3-2-0 in that run, unbeaten).\n\nOldham Athletic last 5 overall: LLWDL (1-1-3).\n\nNewport County season record is 5-9-5 (wins-draws-losses overall), 26% wins, 1.26 pts/game.\n\nOldham Athletic season record is 5-5-9 (W-D-L overall), 26% wins, 1.05 pts/game.\n\nLast-5 form is close (gap +0.08), so the draw at about 3.25 is preferred over forcing a side.\n\nH2H last 2 (mild factor only): WL from Newport County's view \u2014 form still leads.\n\nConfidence in this selection: 62%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 80,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.53 (exp 2.15-1.23).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nNewport County L3 overall GF/GA rate 2.00/2.33.\n\nOldham Athletic L3 overall GF/GA rate 1.00/2.00.\n\nNewport County home L5 rate 2.00/0.80.\n\nOldham Athletic away L5 rate 0.60/2.20.\n\nConfidence 80%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.527,
+              "exp_home": 2.145,
+              "exp_away": 1.232,
+              "stars": 0
             }
           ]
         },
@@ -23533,6 +23832,19 @@
               "reason": "TIP: Port Vale win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nPort Vale last 5 overall: WDWWW (4-1-0 in that run, unbeaten).\n\nRotherham United last 5 overall: LDLLL (0-1-4).\n\nPort Vale season record is 8-4-7 (wins-draws-losses overall), 42% wins, 1.47 pts/game.\n\nRotherham United season record is 3-7-8 (W-D-L overall), 17% wins, 0.89 pts/game.\n\nRecent form edges toward Port Vale in League Two (price about 0.00).\n\nH2H last 2 (mild factor only): WL from Port Vale's view \u2014 form still leads.\n\nHome stronger at weekends.\n\nConfidence in this selection: 68%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 71,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.23 (exp 2.16-1.19).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nPort Vale L3 overall GF/GA rate 2.33/1.33.\n\nRotherham United L3 overall GF/GA rate 1.67/1.67.\n\nPort Vale home L5 rate 2.60/1.40.\n\nRotherham United away L5 rate 0.20/1.60.\n\nConfidence 71%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.229,
+              "exp_home": 2.164,
+              "exp_away": 1.185,
+              "stars": 0
             }
           ]
         },
@@ -24802,6 +25114,19 @@
               "reason": "TIP: Tranmere Rovers win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nSwindon Town last 5 overall: LLL (0-0-3 in that run).\n\nTranmere Rovers last 5 overall: WLDWL (2-1-2).\n\nSwindon Town season record is 5-4-10 (wins-draws-losses overall), 26% wins, 1.00 pts/game.\n\nTranmere Rovers season record is 8-7-4 (W-D-L overall), 42% wins, 1.63 pts/game.\n\nRecent form edges toward Tranmere Rovers away from home (price about 2.40).\n\nConfidence in this selection: 67%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "under_2.5",
+              "pick_label": "Under 2.5 goals",
+              "conf": 54,
+              "odds": 1.95,
+              "reason": "GoalsRun \u03bc\u22482.22 (exp 0.59-1.60).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nSwindon Town L3 overall GF/GA rate 0.00/1.67.\n\nTranmere Rovers L3 overall GF/GA rate 2.67/1.00.\n\nSwindon Town home L5 rate 0.00/0.40.\n\nTranmere Rovers away L5 rate 1.40/1.40.\n\nConfidence 54%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 2.221,
+              "exp_home": 0.595,
+              "exp_away": 1.597,
+              "stars": 0
             }
           ]
         },
@@ -25515,6 +25840,19 @@
               "reason": "TIP: Walsall win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nWalsall last 5 overall: LWLWW (3-0-2 in that run).\n\nShrewsbury Town last 5 overall: LLDWW (2-1-2).\n\nWalsall season record is 7-9-2 (wins-draws-losses overall), 39% wins, 1.67 pts/game.\n\nShrewsbury Town season record is 6-3-10 (W-D-L overall), 32% wins, 1.11 pts/game.\n\nRecent form edges toward Walsall in League Two (price about 1.95).\n\nH2H last 2 (mild factor only): WD from Walsall's view \u2014 form still leads.\n\nConfidence in this selection: 65%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 84,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.90 (exp 2.45-1.45).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nWalsall L3 overall GF/GA rate 1.33/1.33.\n\nShrewsbury Town L3 overall GF/GA rate 1.33/3.33.\n\nWalsall home L5 rate 2.00/1.20.\n\nShrewsbury Town away L5 rate 2.00/2.80.\n\nConfidence 84%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.904,
+              "exp_home": 2.451,
+              "exp_away": 1.453,
+              "stars": 0
             }
           ]
         },
@@ -26164,6 +26502,19 @@
               "model_pct": 43,
               "implied_pct": 19,
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 57,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22482.76 (exp 1.44-1.14).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nYork City L3 overall GF/GA rate 2.00/2.00.\n\nCrawley Town L3 overall GF/GA rate 1.33/1.67.\n\nYork City home L5 rate 0.80/0.20.\n\nCrawley Town away L5 rate 0.80/0.80.\n\nConfidence 57%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 2.762,
+              "exp_home": 1.441,
+              "exp_away": 1.142,
+              "stars": 0
             }
           ]
         }
@@ -27455,6 +27806,19 @@
               "edge": 0.05,
               "model_pct": 31,
               "implied_pct": 26,
+              "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "under_2.5",
+              "pick_label": "Under 2.5 goals",
+              "conf": 71,
+              "odds": 1.95,
+              "reason": "GoalsRun \u03bc\u22481.69 (exp 0.57-0.82).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nBoston United L3 overall GF/GA rate 0.67/2.33.\n\nYeovil Town L3 overall GF/GA rate 0.33/1.33.\n\nBoston United home L5 rate 0.00/0.40.\n\nYeovil Town away L5 rate 0.00/0.00.\n\nConfidence 71%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 1.693,
+              "exp_home": 0.57,
+              "exp_away": 0.823,
               "stars": 0
             }
           ]
@@ -28825,6 +29189,19 @@
               "edge": 0.101,
               "model_pct": 32,
               "implied_pct": 22,
+              "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 68,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.12 (exp 1.43-1.68).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nWoking L3 overall GF/GA rate 1.33/1.67.\n\nEastleigh L3 overall GF/GA rate 1.67/1.00.\n\nWoking home L5 rate 1.60/2.40.\n\nEastleigh away L5 rate 1.00/1.60.\n\nConfidence 68%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.115,
+              "exp_home": 1.434,
+              "exp_away": 1.682,
               "stars": 0
             }
           ]
@@ -29553,6 +29930,19 @@
               "reason": "TIP: Boreham Wood win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nAltrincham last 5 overall: DWLDW (2-2-1 in that run).\n\nBoreham Wood last 5 overall: WDWWW (4-1-0, unbeaten).\n\nAltrincham season record is 10-3-9 (wins-draws-losses overall), 45% wins, 1.50 pts/game.\n\nBoreham Wood season record is 17-4-0 (W-D-L overall), 81% wins, 2.62 pts/game.\n\nRecent form edges toward Boreham Wood away from home (price about 1.65).\n\nH2H last 3 (mild factor only): LWL from Altrincham's view \u2014 form still leads.\n\nConfidence in this selection: 66%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 78,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.43 (exp 1.39-2.05).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nAltrincham L3 overall GF/GA rate 1.00/1.33.\n\nBoreham Wood L3 overall GF/GA rate 3.00/1.33.\n\nAltrincham home L5 rate 2.00/1.40.\n\nBoreham Wood away L5 rate 2.40/1.00.\n\nConfidence 78%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.435,
+              "exp_home": 1.388,
+              "exp_away": 2.047,
+              "stars": 0
             }
           ]
         },
@@ -30262,6 +30652,19 @@
               "reason": "TIP: Forest Green Rovers win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nForest Green Rovers last 5 overall: WLDWL (2-1-2 in that run).\n\nScunthorpe United last 5 overall: LLLLL (0-0-5).\n\nForest Green Rovers season record is 7-5-7 (wins-draws-losses overall), 37% wins, 1.37 pts/game.\n\nScunthorpe United season record is 4-2-14 (W-D-L overall), 20% wins, 0.70 pts/game.\n\nRecent form edges toward Forest Green Rovers in National League (price about 1.67).\n\nH2H last 2 (mild factor only): LD from Forest Green Rovers's view \u2014 form still leads.\n\nConfidence in this selection: 65%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 84,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.85 (exp 2.37-1.60).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nForest Green Rovers L3 overall GF/GA rate 2.00/1.00.\n\nScunthorpe United L3 overall GF/GA rate 3.00/2.67.\n\nForest Green Rovers home L5 rate 1.80/1.80.\n\nScunthorpe United away L5 rate 0.40/2.60.\n\nConfidence 84%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.847,
+              "exp_home": 2.372,
+              "exp_away": 1.595,
+              "stars": 0
             }
           ]
         },
@@ -31015,6 +31418,19 @@
               "edge": 0.093,
               "model_pct": 26,
               "implied_pct": 17,
+              "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 84,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.79 (exp 2.24-1.55).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nWorthing L3 overall GF/GA rate 2.00/2.00.\n\nGateshead L3 overall GF/GA rate 1.67/2.00.\n\nWorthing home L5 rate 2.40/1.40.\n\nGateshead away L5 rate 1.00/2.20.\n\nConfidence 84%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.792,
+              "exp_home": 2.244,
+              "exp_away": 1.548,
               "stars": 0
             }
           ]
@@ -32392,6 +32808,19 @@
               "reason": "TIP: Kilmarnock win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nDundee United last 5 overall: LLDWW (2-1-2 in that run).\n\nKilmarnock last 5 overall: WWLLL (2-0-3).\n\nDundee United season record is 6-5-6 (wins-draws-losses overall), 35% wins, 1.35 pts/game.\n\nKilmarnock season record is 5-3-10 (W-D-L overall), 28% wins, 1.00 pts/game.\n\nRecent form edges toward Kilmarnock away from home (price about 3.35).\n\nH2H last 6 (mild factor only): WLDDLL from Dundee United's view \u2014 form still leads.\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 65,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.00 (exp 1.18-1.82).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nDundee United L3 overall GF/GA rate 0.67/2.00.\n\nKilmarnock L3 overall GF/GA rate 1.67/1.00.\n\nDundee United home L5 rate 1.40/2.40.\n\nKilmarnock away L5 rate 1.20/1.60.\n\nConfidence 65%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.003,
+              "exp_home": 1.184,
+              "exp_away": 1.818,
+              "stars": 0
             }
           ]
         },
@@ -33173,6 +33602,19 @@
               "model_pct": 45,
               "implied_pct": 25,
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 84,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22484.76 (exp 2.24-2.37).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nHibernian L3 overall GF/GA rate 1.00/2.00.\n\nSt Johnstone L3 overall GF/GA rate 3.00/3.67.\n\nHibernian home L5 rate 1.00/2.20.\n\nSt Johnstone away L5 rate 2.20/3.00.\n\nConfidence 84%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 4.758,
+              "exp_home": 2.243,
+              "exp_away": 2.365,
+              "stars": 0
             }
           ]
         },
@@ -34767,6 +35209,19 @@
               "model_pct": 43,
               "implied_pct": 27,
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 57,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22482.77 (exp 1.25-1.63).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nSt Mirren L3 overall GF/GA rate 2.00/2.00.\n\nFalkirk L3 overall GF/GA rate 0.33/0.67.\n\nSt Mirren home L5 rate 0.80/2.60.\n\nFalkirk away L5 rate 1.80/1.20.\n\nConfidence 57%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 2.766,
+              "exp_home": 1.254,
+              "exp_away": 1.632,
+              "stars": 0
             }
           ]
         }
@@ -36658,6 +37113,19 @@
               "edge": 0.102,
               "model_pct": 26,
               "implied_pct": 16,
+              "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "under_2.5",
+              "pick_label": "Under 2.5 goals",
+              "conf": 82,
+              "odds": 1.95,
+              "reason": "GoalsRun \u03bc\u22480.98 (exp 0.69-0.41).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nPartick Thistle L3 overall GF/GA rate 1.67/0.67.\n\nAyr United L3 overall GF/GA rate 0.67/0.33.\n\nPartick Thistle home L5 rate 0.20/0.20.\n\nAyr United away L5 rate 0.00/0.20.\n\nConfidence 82%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 0.979,
+              "exp_home": 0.687,
+              "exp_away": 0.412,
               "stars": 0
             }
           ]
@@ -37252,6 +37720,19 @@
               "edge": 0.135,
               "model_pct": 30,
               "implied_pct": 16,
+              "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "under_2.5",
+              "pick_label": "Under 2.5 goals",
+              "conf": 59,
+              "odds": 1.95,
+              "reason": "GoalsRun \u03bc\u22482.07 (exp 0.53-1.51).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nStenhousemuir L3 overall GF/GA rate 0.67/2.67.\n\nInverness Caledonian Thistle L3 overall GF/GA rate 1.67/0.33.\n\nStenhousemuir home L5 rate 0.80/1.00.\n\nInverness Caledonian Thistle away L5 rate 0.40/0.20.\n\nConfidence 59%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 2.071,
+              "exp_home": 0.535,
+              "exp_away": 1.507,
               "stars": 0
             }
           ]
@@ -37923,6 +38404,19 @@
               "edge": 0.098,
               "model_pct": 28,
               "implied_pct": 18,
+              "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 65,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.00 (exp 1.95-1.14).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nSevilla L3 overall GF/GA rate 3.33/1.00.\n\nRacing Santander L3 overall GF/GA rate 1.67/1.33.\n\nSevilla home L5 rate 2.00/1.00.\n\nRacing Santander away L5 rate 0.80/0.40.\n\nConfidence 65%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.001,
+              "exp_home": 1.953,
+              "exp_away": 1.138,
               "stars": 0
             }
           ]
@@ -39412,6 +39906,19 @@
               "reason": "TIP: Villarreal win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nOsasuna last 5 overall: WWDWD (3-2-0 in that run, unbeaten).\n\nVillarreal last 5 overall: WLWLW (3-0-2).\n\nOsasuna season record is 5-4-7 (wins-draws-losses overall), 31% wins, 1.19 pts/game.\n\nVillarreal season record is 7-3-6 (W-D-L overall), 44% wins, 1.50 pts/game.\n\nRecent form edges toward Villarreal away from home (price about 2.20).\n\nH2H last 4 (mild factor only): DLLD from Osasuna's view \u2014 form still leads.\n\nConfidence in this selection: 62%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 64,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22482.98 (exp 1.15-1.69).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nOsasuna L3 overall GF/GA rate 1.00/2.00.\n\nVillarreal L3 overall GF/GA rate 2.33/0.67.\n\nOsasuna home L5 rate 1.40/0.40.\n\nVillarreal away L5 rate 1.80/1.40.\n\nConfidence 64%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 2.983,
+              "exp_home": 1.147,
+              "exp_away": 1.687,
+              "stars": 0
             }
           ]
         },
@@ -40195,6 +40702,19 @@
               "edge": 0.195,
               "model_pct": 25,
               "implied_pct": 6,
+              "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 84,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22484.49 (exp 3.18-1.31).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nBarcelona L3 overall GF/GA rate 4.00/0.67.\n\nReal Sociedad L3 overall GF/GA rate 1.00/2.33.\n\nBarcelona home L5 rate 3.20/1.40.\n\nReal Sociedad away L5 rate 2.40/2.40.\n\nConfidence 84%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 4.492,
+              "exp_home": 3.179,
+              "exp_away": 1.313,
               "stars": 0
             }
           ]
@@ -40685,6 +41205,19 @@
               "model_pct": 46,
               "implied_pct": 23,
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 56,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22482.71 (exp 1.22-1.49).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nLas Palmas L3 overall GF/GA rate 2.00/0.67.\n\nLas Palmas away L5 rate 1.60/1.80.\n\nConfidence 56%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 2.706,
+              "exp_home": 1.221,
+              "exp_away": 1.485,
+              "stars": 0
             }
           ]
         },
@@ -41399,6 +41932,19 @@
               "reason": "TIP: Eibar win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nCeuta last 5 overall: LLLLW (1-0-4 in that run).\n\nEibar last 5 overall: LLLWW (2-0-3).\n\nCeuta season record is 1-4-13 (wins-draws-losses overall), 6% wins, 0.39 pts/game.\n\nEibar season record is 8-5-5 (W-D-L overall), 44% wins, 1.61 pts/game.\n\nRecent form edges toward Eibar away from home (price about 2.05).\n\nH2H last 2 (mild factor only): LW from Ceuta's view \u2014 form still leads.\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 78,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.44 (exp 1.33-1.96).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nCeuta L3 overall GF/GA rate 1.00/2.67.\n\nEibar L3 overall GF/GA rate 1.67/1.00.\n\nCeuta home L5 rate 1.40/2.00.\n\nEibar away L5 rate 1.40/1.80.\n\nConfidence 78%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.436,
+              "exp_home": 1.33,
+              "exp_away": 1.957,
+              "stars": 0
             }
           ]
         },
@@ -42086,6 +42632,19 @@
               "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBurgos last 5 overall: WWDWL (3-1-1 in that run).\n\nGirona last 5 overall: LWLDW (2-1-2).\n\nBurgos season record is 9-3-6 (wins-draws-losses overall), 50% wins, 1.67 pts/game.\n\nGirona season record is 9-4-5 (W-D-L overall), 50% wins, 1.72 pts/game.\n\nLast-5 form is close (gap +0.03), so the draw at about 3.20 is preferred over forcing a side.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 62,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22482.93 (exp 1.23-1.55).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nBurgos L3 overall GF/GA rate 0.67/2.00.\n\nGirona L3 overall GF/GA rate 2.00/1.67.\n\nBurgos home L5 rate 1.00/0.60.\n\nGirona away L5 rate 1.40/1.40.\n\nConfidence 62%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 2.925,
+              "exp_home": 1.225,
+              "exp_away": 1.55,
+              "stars": 0
             }
           ]
         },
@@ -42562,6 +43121,19 @@
               "model_pct": 35,
               "implied_pct": 25,
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 58,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22482.80 (exp 1.22-1.57).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nReal Sociedad II L3 overall GF/GA rate 1.00/2.33.\n\nReal Sociedad II home L5 rate 1.40/1.80.\n\nConfidence 58%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 2.796,
+              "exp_home": 1.224,
+              "exp_away": 1.572,
+              "stars": 0
             }
           ]
         },
@@ -44300,6 +44872,19 @@
               "reason": "TIP: AC Milan win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nAC Milan last 5 overall: WWWLW (4-0-1 in that run).\n\nComo last 5 overall: LLWWL (2-0-3).\n\nAC Milan season record is 10-4-1 (wins-draws-losses overall), 67% wins, 2.27 pts/game.\n\nComo season record is 10-2-3 (W-D-L overall), 67% wins, 2.13 pts/game.\n\nRecent form edges toward AC Milan in Serie A (price about 2.50).\n\nH2H last 4 (mild factor only): DWWW from AC Milan's view \u2014 form still leads.\n\nConfidence in this selection: 65%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 59,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22482.81 (exp 1.63-1.18).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nAC Milan L3 overall GF/GA rate 1.00/0.33.\n\nComo L3 overall GF/GA rate 1.67/1.00.\n\nAC Milan home L5 rate 2.80/1.60.\n\nComo away L5 rate 1.20/1.60.\n\nConfidence 59%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 2.808,
+              "exp_home": 1.628,
+              "exp_away": 1.18,
+              "stars": 0
             }
           ]
         },
@@ -45040,6 +45625,19 @@
               "reason": "TIP: AS Roma win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nAS Roma last 5 overall: WWWWD (4-1-0 in that run, unbeaten).\n\nJuventus last 5 overall: LDLWD (1-2-2).\n\nAS Roma season record is 10-3-2 (wins-draws-losses overall), 67% wins, 2.20 pts/game.\n\nJuventus season record is 7-3-5 (W-D-L overall), 47% wins, 1.60 pts/game.\n\nRecent form edges toward AS Roma in Serie A (price about 1.91).\n\nH2H last 4 (mild factor only): DLDD from AS Roma's view \u2014 form still leads.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 71,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.20 (exp 2.06-1.14).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nAS Roma L3 overall GF/GA rate 1.67/1.00.\n\nJuventus L3 overall GF/GA rate 1.67/1.67.\n\nAS Roma home L5 rate 3.00/0.80.\n\nJuventus away L5 rate 1.00/1.60.\n\nConfidence 71%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.201,
+              "exp_home": 2.062,
+              "exp_away": 1.138,
+              "stars": 0
             }
           ]
         }
@@ -45734,6 +46332,19 @@
               "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBenevento last 5 overall: WDDDW (2-3-0 in that run, unbeaten).\n\nPisa last 5 overall: LWLDW (2-1-2).\n\nBenevento season record is 6-5-6 (wins-draws-losses overall), 35% wins, 1.35 pts/game.\n\nPisa season record is 6-6-5 (W-D-L overall), 35% wins, 1.41 pts/game.\n\nLast-5 form is close (gap +0.06), so the draw at about 3.35 is preferred over forcing a side.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 58,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22482.80 (exp 1.51-1.14).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nBenevento L3 overall GF/GA rate 2.00/2.00.\n\nPisa L3 overall GF/GA rate 0.67/0.67.\n\nBenevento home L5 rate 2.20/0.80.\n\nPisa away L5 rate 1.00/0.80.\n\nConfidence 58%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 2.796,
+              "exp_home": 1.507,
+              "exp_away": 1.138,
+              "stars": 0
             }
           ]
         },
@@ -46909,6 +47520,19 @@
               "reason": "TIP: Mantova win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nJuve Stabia last 5 overall: LWLWD (2-1-2 in that run).\n\nMantova last 5 overall: WLDWW (3-1-1).\n\nJuve Stabia season record is 6-5-6 (wins-draws-losses overall), 35% wins, 1.35 pts/game.\n\nMantova season record is 8-6-3 (W-D-L overall), 47% wins, 1.76 pts/game.\n\nRecent form edges toward Mantova away from home (price about 2.30).\n\nH2H last 4 (mild factor only): LWDW from Juve Stabia's view \u2014 form still leads.\n\nConfidence in this selection: 65%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 69,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.16 (exp 1.14-1.87).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nJuve Stabia L3 overall GF/GA rate 0.67/2.67.\n\nMantova L3 overall GF/GA rate 2.00/1.33.\n\nJuve Stabia home L5 rate 1.20/1.00.\n\nMantova away L5 rate 1.60/1.20.\n\nConfidence 69%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.155,
+              "exp_home": 1.137,
+              "exp_away": 1.868,
+              "stars": 0
             }
           ]
         },
@@ -47623,6 +48247,19 @@
               "reason": "TIP: Cesena win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nPadova last 5 overall: LDWLL (1-1-3 in that run).\n\nCesena last 5 overall: DWDLL (1-2-2).\n\nPadova season record is 4-5-8 (wins-draws-losses overall), 24% wins, 1.00 pts/game.\n\nCesena season record is 5-7-5 (W-D-L overall), 29% wins, 1.29 pts/game.\n\nRecent form edges toward Cesena away from home (price about 2.35).\n\nH2H last 2 (mild factor only): WD from Padova's view \u2014 form still leads.\n\nConfidence in this selection: 65%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 56,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22482.70 (exp 1.00-1.82).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nPadova L3 overall GF/GA rate 0.67/2.00.\n\nCesena L3 overall GF/GA rate 2.67/0.67.\n\nPadova home L5 rate 1.20/1.60.\n\nCesena away L5 rate 0.80/1.40.\n\nConfidence 56%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 2.701,
+              "exp_home": 0.997,
+              "exp_away": 1.823,
+              "stars": 0
             }
           ]
         },
@@ -48307,6 +48944,19 @@
               "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nVicenza last 5 overall: DLLLL (0-1-4 in that run).\n\nSudtirol last 5 overall: LDLLW (1-1-3).\n\nVicenza season record is 2-6-9 (wins-draws-losses overall), 12% wins, 0.71 pts/game.\n\nSudtirol season record is 6-7-4 (W-D-L overall), 35% wins, 1.47 pts/game.\n\nLast-5 form is close (gap -0.04), so the draw at about 3.20 is preferred over forcing a side.\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 62,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22482.91 (exp 1.55-1.36).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nVicenza L3 overall GF/GA rate 1.00/1.33.\n\nSudtirol L3 overall GF/GA rate 0.67/2.00.\n\nVicenza home L5 rate 0.60/2.20.\n\nSudtirol away L5 rate 1.40/2.40.\n\nConfidence 62%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 2.906,
+              "exp_home": 1.546,
+              "exp_away": 1.36,
+              "stars": 0
             }
           ]
         },
@@ -49018,6 +49668,19 @@
               "reason": "TIP: Sampdoria win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nEmpoli last 5 overall: DLDLL (0-2-3 in that run).\n\nSampdoria last 5 overall: WWLDL (2-1-2).\n\nEmpoli season record is 2-5-10 (wins-draws-losses overall), 12% wins, 0.65 pts/game.\n\nSampdoria season record is 7-2-8 (W-D-L overall), 41% wins, 1.35 pts/game.\n\nRecent form edges toward Sampdoria away from home (price about 2.20).\n\nH2H last 2 (mild factor only): LD from Empoli's view \u2014 form still leads.\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 68,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.11 (exp 1.23-2.00).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nEmpoli L3 overall GF/GA rate 0.67/2.67.\n\nSampdoria L3 overall GF/GA rate 2.00/1.33.\n\nEmpoli home L5 rate 1.20/2.20.\n\nSampdoria away L5 rate 1.00/1.60.\n\nConfidence 68%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.111,
+              "exp_home": 1.228,
+              "exp_away": 2.003,
+              "stars": 0
             }
           ]
         },
@@ -49703,6 +50366,19 @@
               "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nAscoli last 5 overall: WDDWD (2-3-0 in that run, unbeaten).\n\nModena last 5 overall: DWWLD (2-2-1).\n\nAscoli season record is 6-9-2 (wins-draws-losses overall), 35% wins, 1.59 pts/game.\n\nModena season record is 11-3-3 (W-D-L overall), 65% wins, 2.12 pts/game.\n\nLast-5 form is close (gap -0.14), so the draw at about 3.30 is preferred over forcing a side.\n\nConfidence in this selection: 58%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 66,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.05 (exp 1.21-1.69).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nAscoli L3 overall GF/GA rate 1.67/2.33.\n\nModena L3 overall GF/GA rate 2.00/0.33.\n\nAscoli home L5 rate 1.60/0.80.\n\nModena away L5 rate 1.40/1.00.\n\nConfidence 66%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.049,
+              "exp_home": 1.213,
+              "exp_away": 1.687,
+              "stars": 0
             }
           ]
         }
@@ -50498,6 +51174,19 @@
               "edge": 0.09,
               "model_pct": 27,
               "implied_pct": 18,
+              "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 84,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.76 (exp 2.49-1.27).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nBayer Leverkusen L3 overall GF/GA rate 2.67/0.67.\n\nEintracht Frankfurt L3 overall GF/GA rate 2.00/1.67.\n\nBayer Leverkusen home L5 rate 2.60/1.20.\n\nEintracht Frankfurt away L5 rate 1.20/2.60.\n\nConfidence 84%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.765,
+              "exp_home": 2.491,
+              "exp_away": 1.273,
               "stars": 0
             }
           ]
@@ -51179,6 +51868,19 @@
               "reason": "TIP: FC Augsburg win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nFC Augsburg last 5 overall: WWLDD (2-2-1 in that run).\n\nSC Paderborn 07 last 5 overall: LLDDL (0-2-3).\n\nFC Augsburg season record is 5-3-5 (wins-draws-losses overall), 38% wins, 1.38 pts/game.\n\nSC Paderborn 07 season record is 3-4-6 (W-D-L overall), 23% wins, 1.00 pts/game.\n\nRecent form edges toward FC Augsburg in Bundesliga (price about 1.61).\n\nConfidence in this selection: 67%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 81,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.56 (exp 2.25-1.55).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nFC Augsburg L3 overall GF/GA rate 2.67/1.33.\n\nSC Paderborn 07 L3 overall GF/GA rate 3.00/2.00.\n\nFC Augsburg home L5 rate 1.80/1.20.\n\nSC Paderborn 07 away L5 rate 0.40/2.00.\n\nConfidence 81%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.563,
+              "exp_home": 2.251,
+              "exp_away": 1.552,
+              "stars": 0
             }
           ]
         },
@@ -51936,6 +52638,19 @@
               "model_pct": 43,
               "implied_pct": 25,
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 84,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.66 (exp 1.64-2.14).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nMainz L3 overall GF/GA rate 2.00/2.00.\n\nFC Cologne L3 overall GF/GA rate 3.00/1.00.\n\nMainz home L5 rate 1.80/2.80.\n\nFC Cologne away L5 rate 0.60/1.40.\n\nConfidence 84%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.658,
+              "exp_home": 1.638,
+              "exp_away": 2.14,
+              "stars": 0
             }
           ]
         },
@@ -52685,6 +53400,19 @@
               "edge": 0.047,
               "model_pct": 28,
               "implied_pct": 23,
+              "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 84,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22484.29 (exp 2.46-1.68).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nSV Elversberg L3 overall GF/GA rate 3.00/2.67.\n\nHamburg SV L3 overall GF/GA rate 1.00/1.33.\n\nSV Elversberg home L5 rate 2.80/1.80.\n\nHamburg SV away L5 rate 1.20/2.20.\n\nConfidence 84%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 4.291,
+              "exp_home": 2.457,
+              "exp_away": 1.683,
               "stars": 0
             }
           ]
@@ -53425,6 +54153,19 @@
               "reason": "TIP: Borussia Dortmund win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nRB Leipzig last 5 overall: LWWWW (4-0-1 in that run).\n\nBorussia Dortmund last 5 overall: WWDDW (3-2-0, unbeaten).\n\nRB Leipzig season record is 7-1-5 (wins-draws-losses overall), 54% wins, 1.69 pts/game.\n\nBorussia Dortmund season record is 9-3-1 (W-D-L overall), 69% wins, 2.31 pts/game.\n\nRecent form edges toward Borussia Dortmund away from home (price about 3.05).\n\nH2H last 4 (mild factor only): DDWL from RB Leipzig's view \u2014 form still leads.\n\nConfidence in this selection: 65%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 84,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.90 (exp 1.89-1.83).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nRB Leipzig L3 overall GF/GA rate 1.33/3.00.\n\nBorussia Dortmund L3 overall GF/GA rate 2.00/1.33.\n\nRB Leipzig home L5 rate 4.20/1.00.\n\nBorussia Dortmund away L5 rate 1.00/0.40.\n\nConfidence 84%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.898,
+              "exp_home": 1.893,
+              "exp_away": 1.825,
+              "stars": 0
             }
           ]
         }
@@ -53665,7 +54406,7 @@
               "edge": 0.047,
               "model_pct": 31,
               "implied_pct": 26,
-              "stars": 0
+              "stars": 1
             }
           ]
         },
@@ -54353,6 +55094,19 @@
               "reason": "TIP: Hertha Berlin win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nSt. Pauli last 5 overall: WLWWL (3-0-2 in that run).\n\nHertha Berlin last 5 overall: WWDWW (4-1-0, unbeaten).\n\nSt. Pauli season record is 4-7-4 (wins-draws-losses overall), 27% wins, 1.27 pts/game.\n\nHertha Berlin season record is 12-3-0 (W-D-L overall), 80% wins, 2.60 pts/game.\n\nRecent form edges toward Hertha Berlin away from home (price about 2.30).\n\nConfidence in this selection: 67%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 70,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.19 (exp 0.93-2.23).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nSt. Pauli L3 overall GF/GA rate 1.33/2.00.\n\nHertha Berlin L3 overall GF/GA rate 3.33/0.33.\n\nSt. Pauli home L5 rate 1.40/1.00.\n\nHertha Berlin away L5 rate 2.40/0.40.\n\nConfidence 70%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.189,
+              "exp_home": 0.927,
+              "exp_away": 2.232,
+              "stars": 0
             }
           ]
         },
@@ -54790,6 +55544,19 @@
               "reason": "TIP: VfL Wolfsburg win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nVfL Wolfsburg last 5 overall: WWWWD (4-1-0 in that run, unbeaten).\n\nArminia Bielefeld last 5 overall: DDDLW (1-3-1).\n\nVfL Wolfsburg season record is 7-5-3 (wins-draws-losses overall), 47% wins, 1.73 pts/game.\n\nArminia Bielefeld season record is 5-5-5 (W-D-L overall), 33% wins, 1.33 pts/game.\n\nRecent form edges toward VfL Wolfsburg in 2. Bundesliga (price about 1.83).\n\nConfidence in this selection: 65%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 64,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22482.99 (exp 1.92-1.07).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nVfL Wolfsburg L3 overall GF/GA rate 1.67/1.00.\n\nVfL Wolfsburg home L5 rate 3.40/1.20.\n\nConfidence 64%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 2.985,
+              "exp_home": 1.915,
+              "exp_away": 1.07,
+              "stars": 0
             }
           ]
         },
@@ -55546,6 +56313,19 @@
               "model_pct": 41,
               "implied_pct": 26,
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 61,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22482.87 (exp 1.44-1.55).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nVfL Bochum L3 overall GF/GA rate 1.67/1.33.\n\n1. FC Magdeburg L3 overall GF/GA rate 2.67/1.00.\n\nVfL Bochum home L5 rate 1.40/1.00.\n\n1. FC Magdeburg away L5 rate 1.00/1.40.\n\nConfidence 61%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 2.869,
+              "exp_home": 1.439,
+              "exp_away": 1.55,
+              "stars": 0
             }
           ]
         }
@@ -56307,7 +57087,7 @@
               "edge": 0.043,
               "model_pct": 28,
               "implied_pct": 23,
-              "stars": 0
+              "stars": 1
             }
           ]
         },
@@ -56955,6 +57735,19 @@
               "model_pct": 46,
               "implied_pct": 26,
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 58,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22482.80 (exp 1.71-1.09).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nFortuna Sittard L3 overall GF/GA rate 0.33/1.00.\n\nSparta Rotterdam L3 overall GF/GA rate 1.00/3.33.\n\nFortuna Sittard home L5 rate 0.20/0.40.\n\nSparta Rotterdam away L5 rate 2.00/2.80.\n\nConfidence 58%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 2.798,
+              "exp_home": 1.708,
+              "exp_away": 1.09,
+              "stars": 0
             }
           ]
         },
@@ -57696,6 +58489,19 @@
               "reason": "TIP: Heerenveen win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nFC Utrecht last 5 overall: WLLDW (2-1-2 in that run).\n\nHeerenveen last 5 overall: WWWLW (4-0-1).\n\nFC Utrecht season record is 5-3-8 (wins-draws-losses overall), 31% wins, 1.12 pts/game.\n\nHeerenveen season record is 10-3-3 (W-D-L overall), 62% wins, 2.06 pts/game.\n\nRecent form edges toward Heerenveen away from home (price about 2.15).\n\nH2H last 4 (mild factor only): DDWD from FC Utrecht's view \u2014 form still leads.\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 84,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.73 (exp 1.40-2.18).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nFC Utrecht L3 overall GF/GA rate 1.67/2.33.\n\nHeerenveen L3 overall GF/GA rate 2.33/0.67.\n\nFC Utrecht home L5 rate 1.80/1.60.\n\nHeerenveen away L5 rate 2.40/1.20.\n\nConfidence 84%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.733,
+              "exp_home": 1.4,
+              "exp_away": 2.183,
+              "stars": 0
             }
           ]
         }
@@ -58415,6 +59221,19 @@
               "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nAlverca last 5 overall: WDLWL (2-1-2 in that run).\n\nGil Vicente last 5 overall: LWWWL (3-0-2).\n\nAlverca season record is 5-3-6 (wins-draws-losses overall), 36% wins, 1.29 pts/game.\n\nGil Vicente season record is 6-3-5 (W-D-L overall), 43% wins, 1.50 pts/game.\n\nLast-5 form is close (gap +0.13), so the draw at about 3.15 is preferred over forcing a side.\n\nH2H last 2 (mild factor only): DL from Alverca's view \u2014 form still leads.\n\nConfidence in this selection: 60%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 72,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.27 (exp 1.87-1.37).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nAlverca L3 overall GF/GA rate 2.33/1.67.\n\nGil Vicente L3 overall GF/GA rate 1.33/2.00.\n\nAlverca home L5 rate 1.40/1.20.\n\nGil Vicente away L5 rate 1.20/1.20.\n\nConfidence 72%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.266,
+              "exp_home": 1.871,
+              "exp_away": 1.365,
+              "stars": 0
             }
           ]
         },
@@ -60312,7 +61131,7 @@
               "edge": 0.059,
               "model_pct": 33,
               "implied_pct": 27,
-              "stars": 0
+              "stars": 1
             }
           ]
         },
@@ -61310,6 +62129,19 @@
               "edge": 0.144,
               "model_pct": 24,
               "implied_pct": 10,
+              "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 73,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.29 (exp 2.25-1.05).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nKonyaspor L3 overall GF/GA rate 1.33/2.00.\n\nEyupspor L3 overall GF/GA rate 0.33/2.67.\n\nKonyaspor home L5 rate 1.00/1.60.\n\nEyupspor away L5 rate 0.20/3.80.\n\nConfidence 73%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.294,
+              "exp_home": 2.247,
+              "exp_away": 1.047,
               "stars": 0
             }
           ]
@@ -61541,7 +62373,7 @@
               "edge": 0.075,
               "model_pct": 25,
               "implied_pct": 18,
-              "stars": 0
+              "stars": 1
             }
           ]
         },
@@ -62326,6 +63158,19 @@
               "edge": 0.138,
               "model_pct": 22,
               "implied_pct": 8,
+              "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 78,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.44 (exp 2.34-1.09).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nGalatasaray L3 overall GF/GA rate 2.33/1.67.\n\nAlanyaspor L3 overall GF/GA rate 0.67/2.00.\n\nGalatasaray home L5 rate 2.40/1.20.\n\nAlanyaspor away L5 rate 0.80/2.20.\n\nConfidence 78%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.435,
+              "exp_home": 2.344,
+              "exp_away": 1.092,
               "stars": 0
             }
           ]
@@ -62779,6 +63624,19 @@
               "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nVolos NFC last 5 overall: DLLLD (0-2-3 in that run).\n\nLevadiakos last 5 overall: DLLDL (0-2-3).\n\nVolos NFC season record is 0-4-10 (wins-draws-losses overall), 0% wins, 0.29 pts/game.\n\nLevadiakos season record is 1-5-8 (W-D-L overall), 7% wins, 0.57 pts/game.\n\nLast-5 form is close (gap -0.01), so the draw at about 3.15 is preferred over forcing a side.\n\nConfidence in this selection: 65%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "under_2.5",
+              "pick_label": "Under 2.5 goals",
+              "conf": 60,
+              "odds": 1.95,
+              "reason": "GoalsRun \u03bc\u22482.03 (exp 0.83-1.21).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nVolos NFC L3 overall GF/GA rate 0.33/1.33.\n\nVolos NFC home L5 rate 0.60/1.40.\n\nConfidence 60%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 2.034,
+              "exp_home": 0.827,
+              "exp_away": 1.207,
+              "stars": 0
             }
           ]
         },
@@ -63277,6 +64135,19 @@
               "model_pct": 42,
               "implied_pct": 23,
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 65,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.03 (exp 1.45-1.58).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nPAOK L3 overall GF/GA rate 2.33/1.33.\n\nPAOK away L5 rate 1.60/2.00.\n\nConfidence 65%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.028,
+              "exp_home": 1.451,
+              "exp_away": 1.577,
+              "stars": 0
             }
           ]
         },
@@ -64034,6 +64905,19 @@
               "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nKifisia last 5 overall: DLLWD (1-2-2 in that run).\n\nAtromitos last 5 overall: DDLLD (0-3-2).\n\nKifisia season record is 5-4-5 (wins-draws-losses overall), 36% wins, 1.36 pts/game.\n\nAtromitos season record is 1-4-9 (W-D-L overall), 7% wins, 0.50 pts/game.\n\nLast-5 form is close (gap +0.13), so the draw at about 3.30 is preferred over forcing a side.\n\nH2H last 5 (mild factor only): WLDLW from Kifisia's view \u2014 form still leads.\n\nConfidence in this selection: 59%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
+            },
+            {
+              "bot": "GoalsRun",
+              "pick": "over_2.5",
+              "pick_label": "Over 2.5 goals",
+              "conf": 65,
+              "odds": 1.85,
+              "reason": "GoalsRun \u03bc\u22483.00 (exp 1.62-1.23).\n\nCurrent form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line.\n\nKifisia L3 overall GF/GA rate 1.67/2.33.\n\nAtromitos L3 overall GF/GA rate 0.33/1.67.\n\nKifisia home L5 rate 1.40/1.40.\n\nAtromitos away L5 rate 0.80/1.40.\n\nConfidence 65%. Stake: goals market only.",
+              "kind": "goals",
+              "mu": 3.002,
+              "exp_home": 1.624,
+              "exp_away": 1.228,
+              "stars": 0
             }
           ]
         }
