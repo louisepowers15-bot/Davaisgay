@@ -1483,6 +1483,11 @@ function render() {
     el.innerHTML = renderLeaderboard(leaderboardData);
     return;
   }
+  if (currentTab === "overs") {
+    hint.style.display = "none";
+    el.innerHTML = renderOvers(todayData);
+    return;
+  }
   if (currentTab === "hot") {
     hint.style.display = "none";
     el.innerHTML = renderHotPicks(todayData);

@@ -601,11 +601,25 @@ def goals_run_tip(match: dict, factors: dict) -> dict | None:
     exp_h *= 1.05
     mu = exp_h + exp_a
 
-    # Soft opponent-quality: if L3 scoring is way above venue, could be soft schedule — mild shrink
-    if h_l3_gf is not None and h_v_gf is not None and h_l3_gf > h_v_gf + 0.8:
-        mu -= 0.12
-    if a_l3_gf is not None and a_v_gf is not None and a_l3_gf > a_v_gf + 0.8:
-        mu -= 0.12
+    # Opponent quality (limited on free data):
+    # - L3 scoring far above venue rate → likely soft opposition → shrink μ
+    # - L3 scoring while still tight vs venue → more trustworthy
+    if h_l3_gf is not None and h_v_gf is not None and h_l3_gf > h_v_gf + 0.7:
+        mu -= 0.18  # home recent goals may be vs weaker sides
+    if a_l3_gf is not None and a_v_gf is not None and a_l3_gf > a_v_gf + 0.7:
+        mu -= 0.18
+    # Big home favourite in weaker league posting huge GF — don't treat like elite attack
+    try:
+        ht = club_tier_from_history(factors.get("_hist_matches") or [], home)
+        at = club_tier_from_history(factors.get("_hist_matches") or [], away)
+        # Lower-tier games inflate scorelines vs PL quality
+        if ht >= 3 and at >= 3:
+            mu *= 0.94
+        # Huge mismatch: strong side vs weak — still open games often, slight over lean if fav is top tier
+        if abs(ht - at) >= 2:
+            mu += 0.08  # upsets + gaps still produce goals more than 0-0
+    except Exception:
+        pass
     # Defence collapse signal (L3 conceding much more than venue) → more goals
     if h_l3_ga is not None and h_v_ga is not None and h_l3_ga > h_v_ga + 0.6:
         mu += 0.15
