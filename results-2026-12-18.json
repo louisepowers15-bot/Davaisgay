@@ -1,8 +1,587 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T01:55:33.244447+00:00",
+  "generated_at": "2026-12-19T00:48:39.629214+00:00",
   "source": "espn_scoreboard",
-  "leagues": [],
-  "matches": [],
-  "match_count": 0
+  "leagues": [
+    {
+      "name": "Championship",
+      "code": "eng.2",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401880078",
+          "league": "Championship",
+          "league_code": "eng.2",
+          "region": "UK",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-18T20:00Z",
+          "home": {
+            "name": "West Bromwich Albion",
+            "id": "383",
+            "score": 2,
+            "winner": true
+          },
+          "away": {
+            "name": "Sheffield United",
+            "id": "398",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 2,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "West Bromwich Albion vs Sheffield United",
+          "ft": "2-0",
+          "yellow_home": 2,
+          "yellow_away": 7,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 10,
+          "fouls_away": 13,
+          "corners_home": 7,
+          "corners_away": 1
+        }
+      ]
+    },
+    {
+      "name": "League One",
+      "code": "eng.3",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401880057",
+          "league": "League One",
+          "league_code": "eng.3",
+          "region": "UK",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-18T19:45Z",
+          "home": {
+            "name": "Cambridge United",
+            "id": "351",
+            "score": 1,
+            "winner": true
+          },
+          "away": {
+            "name": "Stevenage",
+            "id": "285",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "Cambridge United vs Stevenage",
+          "ft": "1-0",
+          "yellow_home": 0,
+          "yellow_away": 2,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 10,
+          "fouls_away": 7,
+          "corners_home": 3,
+          "corners_away": 5
+        }
+      ]
+    },
+    {
+      "name": "National League",
+      "code": "eng.5",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401889146",
+          "league": "National League",
+          "league_code": "eng.5",
+          "region": "UK",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-18T19:45Z",
+          "home": {
+            "name": "AFC Fylde",
+            "id": "13884",
+            "score": 2,
+            "winner": true
+          },
+          "away": {
+            "name": "Southend United",
+            "id": "310",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 2,
+          "away_score": 1,
+          "outcome": "home",
+          "name": "AFC Fylde vs Southend United",
+          "ft": "2-1",
+          "yellow_home": 2,
+          "yellow_away": 2,
+          "red_home": 0,
+          "red_away": 1,
+          "fouls_home": 0,
+          "fouls_away": 0,
+          "corners_home": 0,
+          "corners_away": 0
+        }
+      ]
+    },
+    {
+      "name": "Scottish Championship",
+      "code": "sco.2",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401878503",
+          "league": "Scottish Championship",
+          "league_code": "sco.2",
+          "region": "UK",
+          "kickoff": "19:30",
+          "kickoff_iso": "2026-12-18T19:30Z",
+          "home": {
+            "name": "Queen's Park",
+            "id": "422",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Raith Rovers",
+            "id": "249",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 1,
+          "outcome": "draw",
+          "name": "Queen's Park vs Raith Rovers",
+          "ft": "1-1",
+          "yellow_home": 1,
+          "yellow_away": 0,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 7,
+          "fouls_away": 14,
+          "corners_home": 2,
+          "corners_away": 1
+        }
+      ]
+    },
+    {
+      "name": "Serie A",
+      "code": "ita.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401875016",
+          "league": "Serie A",
+          "league_code": "ita.1",
+          "region": "Europe",
+          "kickoff": "17:30",
+          "kickoff_iso": "2026-12-18T17:30Z",
+          "home": {
+            "name": "Frosinone",
+            "id": "4057",
+            "score": 2,
+            "winner": false
+          },
+          "away": {
+            "name": "Lazio",
+            "id": "112",
+            "score": 6,
+            "winner": true
+          },
+          "home_score": 2,
+          "away_score": 6,
+          "outcome": "away",
+          "name": "Frosinone vs Lazio",
+          "ft": "2-6",
+          "yellow_home": 2,
+          "yellow_away": 3,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 13,
+          "fouls_away": 10,
+          "corners_home": 5,
+          "corners_away": 4
+        },
+        {
+          "id": "401874996",
+          "league": "Serie A",
+          "league_code": "ita.1",
+          "region": "Europe",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-18T19:45Z",
+          "home": {
+            "name": "Lecce",
+            "id": "113",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Internazionale",
+            "id": "110",
+            "score": 5,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 5,
+          "outcome": "away",
+          "name": "Lecce vs Internazionale",
+          "ft": "1-5",
+          "yellow_home": 0,
+          "yellow_away": 0,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 14,
+          "fouls_away": 8,
+          "corners_home": 8,
+          "corners_away": 1
+        }
+      ]
+    },
+    {
+      "name": "Bundesliga",
+      "code": "ger.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401884700",
+          "league": "Bundesliga",
+          "league_code": "ger.1",
+          "region": "Europe",
+          "kickoff": "19:30",
+          "kickoff_iso": "2026-12-18T19:30Z",
+          "home": {
+            "name": "Bayern Munich",
+            "id": "132",
+            "score": 2,
+            "winner": true
+          },
+          "away": {
+            "name": "Werder Bremen",
+            "id": "137",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 2,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "Bayern Munich vs Werder Bremen",
+          "ft": "2-0",
+          "yellow_home": 0,
+          "yellow_away": 0,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 3,
+          "fouls_away": 4,
+          "corners_home": 8,
+          "corners_away": 1
+        }
+      ]
+    },
+    {
+      "name": "Eredivisie",
+      "code": "ned.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401875503",
+          "league": "Eredivisie",
+          "league_code": "ned.1",
+          "region": "Europe",
+          "kickoff": "19:00",
+          "kickoff_iso": "2026-12-18T19:00Z",
+          "home": {
+            "name": "Telstar",
+            "id": "3735",
+            "score": 2,
+            "winner": true
+          },
+          "away": {
+            "name": "Willem II",
+            "id": "156",
+            "score": 0,
+            "winner": false
+          },
+          "home_score": 2,
+          "away_score": 0,
+          "outcome": "home",
+          "name": "Telstar vs Willem II",
+          "ft": "2-0",
+          "yellow_home": 0,
+          "yellow_away": 2,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 13,
+          "fouls_away": 15,
+          "corners_home": 1,
+          "corners_away": 2
+        }
+      ]
+    }
+  ],
+  "matches": [
+    {
+      "id": "401880078",
+      "league": "Championship",
+      "league_code": "eng.2",
+      "region": "UK",
+      "kickoff": "20:00",
+      "kickoff_iso": "2026-12-18T20:00Z",
+      "home": {
+        "name": "West Bromwich Albion",
+        "id": "383",
+        "score": 2,
+        "winner": true
+      },
+      "away": {
+        "name": "Sheffield United",
+        "id": "398",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 2,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "West Bromwich Albion vs Sheffield United",
+      "ft": "2-0",
+      "yellow_home": 2,
+      "yellow_away": 7,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 10,
+      "fouls_away": 13,
+      "corners_home": 7,
+      "corners_away": 1
+    },
+    {
+      "id": "401880057",
+      "league": "League One",
+      "league_code": "eng.3",
+      "region": "UK",
+      "kickoff": "19:45",
+      "kickoff_iso": "2026-12-18T19:45Z",
+      "home": {
+        "name": "Cambridge United",
+        "id": "351",
+        "score": 1,
+        "winner": true
+      },
+      "away": {
+        "name": "Stevenage",
+        "id": "285",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "Cambridge United vs Stevenage",
+      "ft": "1-0",
+      "yellow_home": 0,
+      "yellow_away": 2,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 10,
+      "fouls_away": 7,
+      "corners_home": 3,
+      "corners_away": 5
+    },
+    {
+      "id": "401889146",
+      "league": "National League",
+      "league_code": "eng.5",
+      "region": "UK",
+      "kickoff": "19:45",
+      "kickoff_iso": "2026-12-18T19:45Z",
+      "home": {
+        "name": "AFC Fylde",
+        "id": "13884",
+        "score": 2,
+        "winner": true
+      },
+      "away": {
+        "name": "Southend United",
+        "id": "310",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 2,
+      "away_score": 1,
+      "outcome": "home",
+      "name": "AFC Fylde vs Southend United",
+      "ft": "2-1",
+      "yellow_home": 2,
+      "yellow_away": 2,
+      "red_home": 0,
+      "red_away": 1,
+      "fouls_home": 0,
+      "fouls_away": 0,
+      "corners_home": 0,
+      "corners_away": 0
+    },
+    {
+      "id": "401878503",
+      "league": "Scottish Championship",
+      "league_code": "sco.2",
+      "region": "UK",
+      "kickoff": "19:30",
+      "kickoff_iso": "2026-12-18T19:30Z",
+      "home": {
+        "name": "Queen's Park",
+        "id": "422",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Raith Rovers",
+        "id": "249",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 1,
+      "outcome": "draw",
+      "name": "Queen's Park vs Raith Rovers",
+      "ft": "1-1",
+      "yellow_home": 1,
+      "yellow_away": 0,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 7,
+      "fouls_away": 14,
+      "corners_home": 2,
+      "corners_away": 1
+    },
+    {
+      "id": "401875016",
+      "league": "Serie A",
+      "league_code": "ita.1",
+      "region": "Europe",
+      "kickoff": "17:30",
+      "kickoff_iso": "2026-12-18T17:30Z",
+      "home": {
+        "name": "Frosinone",
+        "id": "4057",
+        "score": 2,
+        "winner": false
+      },
+      "away": {
+        "name": "Lazio",
+        "id": "112",
+        "score": 6,
+        "winner": true
+      },
+      "home_score": 2,
+      "away_score": 6,
+      "outcome": "away",
+      "name": "Frosinone vs Lazio",
+      "ft": "2-6",
+      "yellow_home": 2,
+      "yellow_away": 3,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 13,
+      "fouls_away": 10,
+      "corners_home": 5,
+      "corners_away": 4
+    },
+    {
+      "id": "401874996",
+      "league": "Serie A",
+      "league_code": "ita.1",
+      "region": "Europe",
+      "kickoff": "19:45",
+      "kickoff_iso": "2026-12-18T19:45Z",
+      "home": {
+        "name": "Lecce",
+        "id": "113",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Internazionale",
+        "id": "110",
+        "score": 5,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 5,
+      "outcome": "away",
+      "name": "Lecce vs Internazionale",
+      "ft": "1-5",
+      "yellow_home": 0,
+      "yellow_away": 0,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 14,
+      "fouls_away": 8,
+      "corners_home": 8,
+      "corners_away": 1
+    },
+    {
+      "id": "401884700",
+      "league": "Bundesliga",
+      "league_code": "ger.1",
+      "region": "Europe",
+      "kickoff": "19:30",
+      "kickoff_iso": "2026-12-18T19:30Z",
+      "home": {
+        "name": "Bayern Munich",
+        "id": "132",
+        "score": 2,
+        "winner": true
+      },
+      "away": {
+        "name": "Werder Bremen",
+        "id": "137",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 2,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "Bayern Munich vs Werder Bremen",
+      "ft": "2-0",
+      "yellow_home": 0,
+      "yellow_away": 0,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 3,
+      "fouls_away": 4,
+      "corners_home": 8,
+      "corners_away": 1
+    },
+    {
+      "id": "401875503",
+      "league": "Eredivisie",
+      "league_code": "ned.1",
+      "region": "Europe",
+      "kickoff": "19:00",
+      "kickoff_iso": "2026-12-18T19:00Z",
+      "home": {
+        "name": "Telstar",
+        "id": "3735",
+        "score": 2,
+        "winner": true
+      },
+      "away": {
+        "name": "Willem II",
+        "id": "156",
+        "score": 0,
+        "winner": false
+      },
+      "home_score": 2,
+      "away_score": 0,
+      "outcome": "home",
+      "name": "Telstar vs Willem II",
+      "ft": "2-0",
+      "yellow_home": 0,
+      "yellow_away": 2,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 13,
+      "fouls_away": 15,
+      "corners_home": 1,
+      "corners_away": 2
+    }
+  ],
+  "match_count": 8
 }
