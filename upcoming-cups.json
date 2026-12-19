@@ -1,15 +1,92 @@
 {
-  "generated_at": "2026-12-18T13:59:14.402759+00:00",
-  "from": "2026-12-18",
-  "to": "2027-01-07",
+  "generated_at": "2026-12-19T13:24:14.959996+00:00",
+  "from": "2026-12-19",
+  "to": "2027-01-08",
   "competitions": {
     "FA Cup": {
       "code": "eng.fa",
       "name": "FA Cup",
       "region": "UK",
       "group": "UK",
-      "matches": [],
-      "count": 0
+      "matches": [
+        {
+          "id": "401939119",
+          "date": "2027-01-08",
+          "kickoff": "19:30",
+          "kickoff_iso": "2027-01-08T19:30Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Leicester City"
+          },
+          "away": {
+            "name": "Wigan Athletic"
+          },
+          "name": "Leicester City vs Wigan Athletic",
+          "venue": "King Power Stadium",
+          "league": "FA Cup",
+          "league_code": "eng.fa",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401939121",
+          "date": "2027-01-08",
+          "kickoff": "19:30",
+          "kickoff_iso": "2027-01-08T19:30Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Southampton"
+          },
+          "away": {
+            "name": "Millwall"
+          },
+          "name": "Southampton vs Millwall",
+          "venue": "St. Mary's Stadium",
+          "league": "FA Cup",
+          "league_code": "eng.fa",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401939110",
+          "date": "2027-01-08",
+          "kickoff": "19:30",
+          "kickoff_iso": "2027-01-08T19:30Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Wolverhampton Wanderers"
+          },
+          "away": {
+            "name": "Everton"
+          },
+          "name": "Wolverhampton Wanderers vs Everton",
+          "venue": "Molineux Stadium",
+          "league": "FA Cup",
+          "league_code": "eng.fa",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401939126",
+          "date": "2027-01-08",
+          "kickoff": "19:45",
+          "kickoff_iso": "2027-01-08T19:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Bradford City"
+          },
+          "away": {
+            "name": "Arsenal"
+          },
+          "name": "Bradford City vs Arsenal",
+          "venue": "Valley Parade",
+          "league": "FA Cup",
+          "league_code": "eng.fa",
+          "region": "UK",
+          "group": "UK"
+        }
+      ],
+      "count": 4
     },
     "EFL Cup": {
       "code": "eng.league_cup",
@@ -136,8 +213,161 @@
       "name": "Copa del Rey",
       "region": "Europe",
       "group": "Europe",
-      "matches": [],
-      "count": 0
+      "matches": [
+        {
+          "id": "401945483",
+          "date": "2027-01-06",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-06T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Antequera CF"
+          },
+          "away": {
+            "name": "Real Sociedad"
+          },
+          "name": "Antequera CF vs Real Sociedad",
+          "venue": "Estadio El Maul\u00ed",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401945484",
+          "date": "2027-01-06",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-06T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Athletic Club"
+          },
+          "away": {
+            "name": "Deportivo"
+          },
+          "name": "Athletic Club vs Deportivo",
+          "venue": "San Mam\u00e9s",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401945485",
+          "date": "2027-01-06",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-06T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Castell\u00f3n"
+          },
+          "away": {
+            "name": "Real Betis"
+          },
+          "name": "Castell\u00f3n vs Real Betis",
+          "venue": "Nou Estadi Castalia",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401945482",
+          "date": "2027-01-06",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-06T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "CE Europa"
+          },
+          "away": {
+            "name": "Real Madrid"
+          },
+          "name": "CE Europa vs Real Madrid",
+          "venue": "Camp Municipal de Futbol Nou Sardenya",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401945503",
+          "date": "2027-01-06",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-06T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Rayo Majadahonda"
+          },
+          "away": {
+            "name": "Atl\u00e9tico Madrid"
+          },
+          "name": "Rayo Majadahonda vs Atl\u00e9tico Madrid",
+          "venue": "Cerro del Espino",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401945504",
+          "date": "2027-01-06",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-06T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Sporting Gij\u00f3n"
+          },
+          "away": {
+            "name": "Barcelona"
+          },
+          "name": "Sporting Gij\u00f3n vs Barcelona",
+          "venue": "Estadio El Molin\u00f3n-Enrique Castro \"Quini\"",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401945486",
+          "date": "2027-01-06",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-06T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Tenerife"
+          },
+          "away": {
+            "name": "Sevilla"
+          },
+          "name": "Tenerife vs Sevilla",
+          "venue": "Estadio Heliodoro Rodr\u00edguez L\u00f3pez",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401945505",
+          "date": "2027-01-06",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-06T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Valencia"
+          },
+          "away": {
+            "name": "Alav\u00e9s"
+          },
+          "name": "Valencia vs Alav\u00e9s",
+          "venue": "Mestalla Stadium",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        }
+      ],
+      "count": 8
     },
     "Coppa Italia": {
       "code": "ita.coppa_italia",
@@ -162,182 +392,11 @@
       "group": "Europe",
       "matches": [
         {
-          "id": "401937565",
-          "date": "2026-12-18",
-          "kickoff": "17:00",
-          "kickoff_iso": "2026-12-18T17:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Nice"
-          },
-          "away": {
-            "name": "Toulouse"
-          },
-          "name": "Nice vs Toulouse",
-          "venue": "Allianz Riviera",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937562",
-          "date": "2026-12-18",
-          "kickoff": "17:00",
-          "kickoff_iso": "2026-12-18T17:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Nimes"
-          },
-          "away": {
-            "name": "AS Cannes"
-          },
-          "name": "Nimes vs AS Cannes",
-          "venue": "Stade des Antonins",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937597",
-          "date": "2026-12-18",
-          "kickoff": "17:00",
-          "kickoff_iso": "2026-12-18T17:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Stade de Reims"
-          },
-          "away": {
-            "name": "Rouen"
-          },
-          "name": "Stade de Reims vs Rouen",
-          "venue": "Stade Auguste Delaune",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937569",
-          "date": "2026-12-18",
-          "kickoff": "19:45",
-          "kickoff_iso": "2026-12-18T19:45Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Bayonne"
-          },
-          "away": {
-            "name": "Angers"
-          },
-          "name": "Bayonne vs Angers",
-          "venue": "Stade Didier-Deschamps",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937571",
-          "date": "2026-12-18",
-          "kickoff": "19:45",
-          "kickoff_iso": "2026-12-18T19:45Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Clermont Foot"
-          },
-          "away": {
-            "name": "Red Star FC 93"
-          },
-          "name": "Clermont Foot vs Red Star FC 93",
-          "venue": "Stade Gabriel-Montpied",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937581",
-          "date": "2026-12-18",
-          "kickoff": "19:45",
-          "kickoff_iso": "2026-12-18T19:45Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Oberlauterbach"
-          },
-          "away": {
-            "name": "Strasbourg"
-          },
-          "name": "Oberlauterbach vs Strasbourg",
-          "venue": "Stade de la Meinau",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937579",
-          "date": "2026-12-18",
-          "kickoff": "19:45",
-          "kickoff_iso": "2026-12-18T19:45Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Stade Bordelais"
-          },
-          "away": {
-            "name": "Lorient"
-          },
-          "name": "Stade Bordelais vs Lorient",
-          "venue": "Stade Sainte-Germaine",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937593",
-          "date": "2026-12-18",
-          "kickoff": "19:45",
-          "kickoff_iso": "2026-12-18T19:45Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Versailles 78"
-          },
-          "away": {
-            "name": "Nantes"
-          },
-          "name": "Versailles 78 vs Nantes",
-          "venue": "Stade S\u00e9bastien Charl\u00e9ty",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937563",
-          "date": "2026-12-18",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-18T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Pontarlier"
-          },
-          "away": {
-            "name": "Saint-\u00c9tienne"
-          },
-          "name": "Pontarlier vs Saint-\u00c9tienne",
-          "venue": "Stade Leo Lagrange",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
           "id": "401937598",
           "date": "2026-12-19",
           "kickoff": "12:00",
           "kickoff_iso": "2026-12-19T12:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_SECOND_HALF",
           "home": {
             "name": "Les Ulis"
           },
@@ -770,7 +829,7 @@
           "group": "Europe"
         }
       ],
-      "count": 32
+      "count": 23
     },
     "Champions League": {
       "code": "uefa.champions",
@@ -803,8 +862,85 @@
       "name": "FA Cup",
       "region": "UK",
       "group": "UK",
-      "matches": [],
-      "count": 0
+      "matches": [
+        {
+          "id": "401939119",
+          "date": "2027-01-08",
+          "kickoff": "19:30",
+          "kickoff_iso": "2027-01-08T19:30Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Leicester City"
+          },
+          "away": {
+            "name": "Wigan Athletic"
+          },
+          "name": "Leicester City vs Wigan Athletic",
+          "venue": "King Power Stadium",
+          "league": "FA Cup",
+          "league_code": "eng.fa",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401939121",
+          "date": "2027-01-08",
+          "kickoff": "19:30",
+          "kickoff_iso": "2027-01-08T19:30Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Southampton"
+          },
+          "away": {
+            "name": "Millwall"
+          },
+          "name": "Southampton vs Millwall",
+          "venue": "St. Mary's Stadium",
+          "league": "FA Cup",
+          "league_code": "eng.fa",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401939110",
+          "date": "2027-01-08",
+          "kickoff": "19:30",
+          "kickoff_iso": "2027-01-08T19:30Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Wolverhampton Wanderers"
+          },
+          "away": {
+            "name": "Everton"
+          },
+          "name": "Wolverhampton Wanderers vs Everton",
+          "venue": "Molineux Stadium",
+          "league": "FA Cup",
+          "league_code": "eng.fa",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401939126",
+          "date": "2027-01-08",
+          "kickoff": "19:45",
+          "kickoff_iso": "2027-01-08T19:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Bradford City"
+          },
+          "away": {
+            "name": "Arsenal"
+          },
+          "name": "Bradford City vs Arsenal",
+          "venue": "Valley Parade",
+          "league": "FA Cup",
+          "league_code": "eng.fa",
+          "region": "UK",
+          "group": "UK"
+        }
+      ],
+      "count": 4
     },
     {
       "code": "eng.league_cup",
@@ -931,8 +1067,161 @@
       "name": "Copa del Rey",
       "region": "Europe",
       "group": "Europe",
-      "matches": [],
-      "count": 0
+      "matches": [
+        {
+          "id": "401945483",
+          "date": "2027-01-06",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-06T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Antequera CF"
+          },
+          "away": {
+            "name": "Real Sociedad"
+          },
+          "name": "Antequera CF vs Real Sociedad",
+          "venue": "Estadio El Maul\u00ed",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401945484",
+          "date": "2027-01-06",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-06T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Athletic Club"
+          },
+          "away": {
+            "name": "Deportivo"
+          },
+          "name": "Athletic Club vs Deportivo",
+          "venue": "San Mam\u00e9s",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401945485",
+          "date": "2027-01-06",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-06T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Castell\u00f3n"
+          },
+          "away": {
+            "name": "Real Betis"
+          },
+          "name": "Castell\u00f3n vs Real Betis",
+          "venue": "Nou Estadi Castalia",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401945482",
+          "date": "2027-01-06",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-06T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "CE Europa"
+          },
+          "away": {
+            "name": "Real Madrid"
+          },
+          "name": "CE Europa vs Real Madrid",
+          "venue": "Camp Municipal de Futbol Nou Sardenya",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401945503",
+          "date": "2027-01-06",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-06T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Rayo Majadahonda"
+          },
+          "away": {
+            "name": "Atl\u00e9tico Madrid"
+          },
+          "name": "Rayo Majadahonda vs Atl\u00e9tico Madrid",
+          "venue": "Cerro del Espino",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401945504",
+          "date": "2027-01-06",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-06T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Sporting Gij\u00f3n"
+          },
+          "away": {
+            "name": "Barcelona"
+          },
+          "name": "Sporting Gij\u00f3n vs Barcelona",
+          "venue": "Estadio El Molin\u00f3n-Enrique Castro \"Quini\"",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401945486",
+          "date": "2027-01-06",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-06T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Tenerife"
+          },
+          "away": {
+            "name": "Sevilla"
+          },
+          "name": "Tenerife vs Sevilla",
+          "venue": "Estadio Heliodoro Rodr\u00edguez L\u00f3pez",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401945505",
+          "date": "2027-01-06",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-06T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Valencia"
+          },
+          "away": {
+            "name": "Alav\u00e9s"
+          },
+          "name": "Valencia vs Alav\u00e9s",
+          "venue": "Mestalla Stadium",
+          "league": "Copa del Rey",
+          "league_code": "esp.copa_del_rey",
+          "region": "Europe",
+          "group": "Europe"
+        }
+      ],
+      "count": 8
     },
     {
       "code": "ita.coppa_italia",
@@ -957,182 +1246,11 @@
       "group": "Europe",
       "matches": [
         {
-          "id": "401937565",
-          "date": "2026-12-18",
-          "kickoff": "17:00",
-          "kickoff_iso": "2026-12-18T17:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Nice"
-          },
-          "away": {
-            "name": "Toulouse"
-          },
-          "name": "Nice vs Toulouse",
-          "venue": "Allianz Riviera",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937562",
-          "date": "2026-12-18",
-          "kickoff": "17:00",
-          "kickoff_iso": "2026-12-18T17:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Nimes"
-          },
-          "away": {
-            "name": "AS Cannes"
-          },
-          "name": "Nimes vs AS Cannes",
-          "venue": "Stade des Antonins",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937597",
-          "date": "2026-12-18",
-          "kickoff": "17:00",
-          "kickoff_iso": "2026-12-18T17:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Stade de Reims"
-          },
-          "away": {
-            "name": "Rouen"
-          },
-          "name": "Stade de Reims vs Rouen",
-          "venue": "Stade Auguste Delaune",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937569",
-          "date": "2026-12-18",
-          "kickoff": "19:45",
-          "kickoff_iso": "2026-12-18T19:45Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Bayonne"
-          },
-          "away": {
-            "name": "Angers"
-          },
-          "name": "Bayonne vs Angers",
-          "venue": "Stade Didier-Deschamps",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937571",
-          "date": "2026-12-18",
-          "kickoff": "19:45",
-          "kickoff_iso": "2026-12-18T19:45Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Clermont Foot"
-          },
-          "away": {
-            "name": "Red Star FC 93"
-          },
-          "name": "Clermont Foot vs Red Star FC 93",
-          "venue": "Stade Gabriel-Montpied",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937581",
-          "date": "2026-12-18",
-          "kickoff": "19:45",
-          "kickoff_iso": "2026-12-18T19:45Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Oberlauterbach"
-          },
-          "away": {
-            "name": "Strasbourg"
-          },
-          "name": "Oberlauterbach vs Strasbourg",
-          "venue": "Stade de la Meinau",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937579",
-          "date": "2026-12-18",
-          "kickoff": "19:45",
-          "kickoff_iso": "2026-12-18T19:45Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Stade Bordelais"
-          },
-          "away": {
-            "name": "Lorient"
-          },
-          "name": "Stade Bordelais vs Lorient",
-          "venue": "Stade Sainte-Germaine",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937593",
-          "date": "2026-12-18",
-          "kickoff": "19:45",
-          "kickoff_iso": "2026-12-18T19:45Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Versailles 78"
-          },
-          "away": {
-            "name": "Nantes"
-          },
-          "name": "Versailles 78 vs Nantes",
-          "venue": "Stade S\u00e9bastien Charl\u00e9ty",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937563",
-          "date": "2026-12-18",
-          "kickoff": "20:00",
-          "kickoff_iso": "2026-12-18T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Pontarlier"
-          },
-          "away": {
-            "name": "Saint-\u00c9tienne"
-          },
-          "name": "Pontarlier vs Saint-\u00c9tienne",
-          "venue": "Stade Leo Lagrange",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
           "id": "401937598",
           "date": "2026-12-19",
           "kickoff": "12:00",
           "kickoff_iso": "2026-12-19T12:00Z",
-          "status": "STATUS_SCHEDULED",
+          "status": "STATUS_SECOND_HALF",
           "home": {
             "name": "Les Ulis"
           },
@@ -1565,7 +1683,7 @@
           "group": "Europe"
         }
       ],
-      "count": 32
+      "count": 23
     }
   ],
   "uefa": [
