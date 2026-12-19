@@ -268,6 +268,19 @@ def normalise_odds(odds: dict | None) -> dict:
     missing = [k for k in ("home", "draw", "away") if out[k] is None]
     out["_est"] = bool(missing)
     out["_missing"] = bool(missing)
+    # Keep real Over/Under from ESPN (do not drop — GoalsRun needs these)
+    for k in ("over", "under", "over_2.5", "under_2.5", "ou_line", "over_under"):
+        if odds.get(k) is None:
+            continue
+        if k in ("ou_line", "over_under"):
+            try:
+                out[k] = float(odds[k])
+            except (TypeError, ValueError):
+                out[k] = odds[k]
+        else:
+            d = to_dec(odds.get(k))
+            if d is not None:
+                out[k] = d
     return out
 
 

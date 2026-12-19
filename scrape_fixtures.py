@@ -116,11 +116,34 @@ def american_to_decimal(ml) -> float | None:
 
 
 def parse_espn_odds(odds_list) -> dict | None:
-    """Extract 1X2 + totals (Over/Under) decimal odds from ESPN odds objects."""
+    """Extract 1X2 + Over/Under decimal odds from ESPN scoreboard/summary odds."""
     if not odds_list:
         return None
     if isinstance(odds_list, dict):
         odds_list = [odds_list]
+
+    best = {"home": None, "draw": None, "away": None, "raw": None, "source": "espn"}
+
+    def _dec_american(x):
+        if x is None:
+            return None
+        try:
+            v = float(str(x).replace("+", "").strip())
+        except (TypeError, ValueError):
+            return None
+        # American
+        if v <= -100 or v >= 100:
+            return american_to_decimal(v)
+        if v > 1.01 and v < 50:
+            return round(v, 2)
+        # American under 100 like -105 already handled; +130 is 130
+        if v <= -100 or v >= 100:
+            return american_to_decimal(v)
+        if abs(v) >= 100:
+            return american_to_decimal(v)
+        # small american like -105: abs >= 100 fails for -105? -105 <= -100 is True
+        return american_to_decimal(v) if abs(v) >= 100 or v <= -100 else (round(v, 2) if v > 1.01 else None)
+
     for od in odds_list:
         if not isinstance(od, dict):
             continue
@@ -129,28 +152,26 @@ def parse_espn_odds(odds_list) -> dict | None:
         away_odds = od.get("awayTeamOdds") if isinstance(od.get("awayTeamOdds"), dict) else {}
         draw_odds = od.get("drawOdds") if isinstance(od.get("drawOdds"), dict) else {}
 
-        h = home_odds.get("moneyLine")
-        if h is None:
-            h = home_odds.get("odds")
-        a = away_odds.get("moneyLine")
-        if a is None:
-            a = away_odds.get("odds")
-        dr = draw_odds.get("moneyLine")
-        if dr is None:
-            dr = draw_odds.get("odds")
+        h = home_odds.get("moneyLine", home_odds.get("odds"))
+        a = away_odds.get("moneyLine", away_odds.get("odds"))
+        dr = draw_odds.get("moneyLine", draw_odds.get("odds"))
+        hd, ad, dd = american_to_decimal(h), american_to_decimal(a), american_to_decimal(dr)
+        if best["home"] is None and hd is not None:
+            best["home"] = hd
+        if best["away"] is None and ad is not None:
+            best["away"] = ad
+        if best["draw"] is None and dd is not None:
+            best["draw"] = dd
+        if details and not best.get("raw"):
+            best["raw"] = details
 
-        hd = american_to_decimal(h)
-        ad = american_to_decimal(a)
-        dd = american_to_decimal(dr)
-
-        # --- Totals (same feed as 1X2) ---
         ou_line = od.get("overUnder")
         over_px = od.get("overOdds")
         under_px = od.get("underOdds")
         total = od.get("total") if isinstance(od.get("total"), dict) else {}
         if total:
-            over_block = (total.get("over") or {})
-            under_block = (total.get("under") or {})
+            over_block = total.get("over") or {}
+            under_block = total.get("under") or {}
             over_c = over_block.get("close") or over_block.get("open") or {}
             under_c = under_block.get("close") or under_block.get("open") or {}
             if isinstance(over_c, dict) and over_c.get("odds") is not None:
@@ -167,59 +188,68 @@ def parse_espn_odds(odds_list) -> dict | None:
                         ou_line = float(mline.group(1))
                     except ValueError:
                         pass
-
-        over_dec = american_to_decimal(over_px) if over_px is not None else None
-        under_dec = american_to_decimal(under_px) if under_px is not None else None
-        # already decimal
-        if over_dec is None and over_px is not None:
-            try:
-                v = float(str(over_px).replace("+", ""))
-                if 1.01 < v < 50:
-                    over_dec = round(v, 2)
-            except (TypeError, ValueError):
-                pass
-        if under_dec is None and under_px is not None:
-            try:
-                v = float(str(under_px).replace("+", ""))
-                if 1.01 < v < 50:
-                    under_dec = round(v, 2)
-            except (TypeError, ValueError):
-                pass
         try:
             ou_line = float(ou_line) if ou_line is not None else None
         except (TypeError, ValueError):
             ou_line = None
 
-        if hd is not None or ad is not None or dd is not None or over_dec is not None or under_dec is not None:
-            out = {
-                "home": hd,
-                "draw": dd,
-                "away": ad,
-                "raw": details or None,
-                "source": "espn",
-            }
-            if ou_line is not None:
-                out["ou_line"] = ou_line
-                out["over_under"] = ou_line
-            if over_dec is not None:
-                out["over"] = over_dec
-                # only label as 2.5 market when line is 2.5
-                if ou_line is not None and abs(ou_line - 2.5) < 0.05:
-                    out["over_2.5"] = over_dec
-            if under_dec is not None:
-                out["under"] = under_dec
-                if ou_line is not None and abs(ou_line - 2.5) < 0.05:
-                    out["under_2.5"] = under_dec
-            return out
-    return None
+        over_dec = american_to_decimal(over_px) if over_px is not None else None
+        under_dec = american_to_decimal(under_px) if under_px is not None else None
+        if over_dec is None and over_px is not None:
+            try:
+                v = float(str(over_px).replace("+", ""))
+                if v <= -100 or v >= 100:
+                    over_dec = american_to_decimal(v)
+                elif 1.01 < v < 50:
+                    over_dec = round(v, 2)
+                else:
+                    over_dec = american_to_decimal(v)
+            except (TypeError, ValueError):
+                pass
+        if under_dec is None and under_px is not None:
+            try:
+                v = float(str(under_px).replace("+", ""))
+                if v <= -100 or v >= 100:
+                    under_dec = american_to_decimal(v)
+                elif 1.01 < v < 50:
+                    under_dec = round(v, 2)
+                else:
+                    under_dec = american_to_decimal(v)
+            except (TypeError, ValueError):
+                pass
+
+        if ou_line is not None and best.get("ou_line") is None:
+            best["ou_line"] = ou_line
+            best["over_under"] = ou_line
+        if over_dec is not None and best.get("over") is None:
+            best["over"] = over_dec
+            if ou_line is not None and abs(ou_line - 2.5) < 0.06:
+                best["over_2.5"] = over_dec
+            elif ou_line is None:
+                best["over_2.5"] = over_dec  # assume 2.5 if line missing but totals present
+        if under_dec is not None and best.get("under") is None:
+            best["under"] = under_dec
+            if ou_line is not None and abs(ou_line - 2.5) < 0.06:
+                best["under_2.5"] = under_dec
+            elif ou_line is None:
+                best["under_2.5"] = under_dec
+
+    if best.get("home") is None and best.get("away") is None and best.get("over") is None and best.get("under") is None:
+        return None
+    return best
 
 
 def enrich_odds_from_summary(league_code: str, event_id: str, odds: dict | None, home_abbr: str = "", away_abbr: str = "") -> dict | None:
     """Scoreboard often only has draw + details; summary pickcenter has full 1X2."""
-    need = odds is None or odds.get("home") is None or odds.get("away") is None
+    need_1x2 = odds is None or odds.get("home") is None or odds.get("away") is None
+    need_ou = odds is None or (
+        odds.get("over_2.5") is None and odds.get("over") is None
+        and odds.get("under_2.5") is None and odds.get("under") is None
+    )
     if not event_id:
         return odds
-    if not need:
+    # Always fetch summary when totals missing (scoreboard often has 1X2 but not O/U detail)
+    if not need_1x2 and not need_ou:
         return odds
     url = (
         f"https://site.api.espn.com/apis/site/v2/sports/soccer/"
@@ -317,7 +347,7 @@ def parse_event(ev: dict, league_meta: dict) -> dict | None:
         kick = ""
 
     venue = ((c0.get("venue") or {}).get("fullName")) or ""
-    odds = parse_espn_odds(c0.get("odds") or [])
+    odds = parse_espn_odds(ev.get("odds") or c0.get("odds") or [])
 
     return {
         "id": str(ev.get("id") or c0.get("id") or ""),
