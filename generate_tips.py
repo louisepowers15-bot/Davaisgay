@@ -233,6 +233,96 @@ def extract_ou25_from_match(match: dict):
     return line, _dec(over), _dec(under)
 
 
+
+def _poisson_cdf_ge(mu: float, k: int) -> float:
+    """P(X >= k) for X~Poisson(mu)."""
+    import math
+    mu = max(0.05, float(mu))
+    # 1 - P(X <= k-1)
+    s = 0.0
+    term = math.exp(-mu)
+    for i in range(0, k):
+        if i > 0:
+            term *= mu / i
+        s += term
+    return max(0.02, min(0.98, 1.0 - s))
+
+
+def _poisson_mu_from_over_line(line: float, over_dec: float) -> float | None:
+    """
+    Back out a Poisson μ from book Over price at a given total line.
+    Over 2.5 → P(X>=3); Over 3.5 → P(X>=4).
+    """
+    import math
+    if not over_dec or over_dec <= 1.01:
+        return None
+    # de-vig roughly: assume 4–6% margin on the totals market
+    p_raw = 1.0 / float(over_dec)
+    p = max(0.08, min(0.92, p_raw * 0.97))
+    need = int(math.floor(line)) + 1  # 2.5 → 3, 3.5 → 4
+    # binary search mu
+    lo, hi = 0.4, 6.0
+    for _ in range(40):
+        mid = (lo + hi) / 2.0
+        p_mid = _poisson_cdf_ge(mid, need)
+        if p_mid > p:
+            hi = mid
+        else:
+            lo = mid
+    return round((lo + hi) / 2.0, 3)
+
+
+def market_ou25_odds(match: dict) -> tuple[float | None, float | None, str]:
+    """
+    Return (over_2.5_dec, under_2.5_dec, source).
+    Prefer true ESPN 2.5 line; else derive 2.5 from 3.5/other book total.
+    """
+    odds = match.get("odds") if isinstance(match.get("odds"), dict) else {}
+    line = odds.get("ou_line", odds.get("over_under"))
+    over = odds.get("over_2.5", odds.get("over"))
+    under = odds.get("under_2.5", odds.get("under"))
+    try:
+        line = float(line) if line is not None else None
+    except (TypeError, ValueError):
+        line = None
+    try:
+        over = float(over) if over is not None else None
+    except (TypeError, ValueError):
+        over = None
+    try:
+        under = float(under) if under is not None else None
+    except (TypeError, ValueError):
+        under = None
+
+    # Direct 2.5 market
+    if line is not None and abs(line - 2.5) < 0.06 and over and under and over > 1.01 and under > 1.01:
+        return round(over, 2), round(under, 2), "market_2.5"
+
+    # Have 2.5 keys without line
+    if odds.get("over_2.5") and odds.get("under_2.5"):
+        try:
+            return round(float(odds["over_2.5"]), 2), round(float(odds["under_2.5"]), 2), "market_2.5"
+        except (TypeError, ValueError):
+            pass
+
+    # Derive 2.5 from another total line (usually 3.5 on ESPN/DK)
+    if line is not None and over and over > 1.01:
+        mu = _poisson_mu_from_over_line(line, over)
+        if mu is not None:
+            p_o25 = _poisson_cdf_ge(mu, 3)  # Over 2.5
+            # re-apply small juice so prices look book-like
+            p_o25 = max(0.12, min(0.88, p_o25 * 0.98))
+            p_u25 = max(0.12, min(0.88, (1.0 - p_o25) * 0.98))
+            # normalize soft margin
+            s = p_o25 + p_u25
+            p_o25, p_u25 = p_o25 / s * 0.96, p_u25 / s * 0.96
+            o25 = round(max(1.25, min(6.5, 1.0 / p_o25)), 2)
+            u25 = round(max(1.25, min(6.5, 1.0 / p_u25)), 2)
+            return o25, u25, f"derived_from_{line}"
+
+    return None, None, "none"
+
+
 def american_to_decimal(a) -> float | None:
     try:
         a = float(a)
@@ -765,39 +855,22 @@ def goals_run_tip(match: dict, factors: dict) -> dict | None:
         bits.append(f"{away} away L5 rate {a_v_gf:.2f}/{a_v_ga or 0:.2f}.")
     bits.append(f"Confidence {conf}%. Stake: goals market only.")
 
-    # Real book odds only (same ESPN/DK feed as 1X2) — never fake 1.85 defaults
-    line, over_px, under_px = extract_ou25_from_match(match) if "extract_ou25_from_match" in dir() else (None, None, None)
-    # fallback inline read
-    _od = match.get("odds") if isinstance(match.get("odds"), dict) else {}
-    if line is None:
-        try:
-            line = float(_od["ou_line"]) if _od.get("ou_line") is not None else (float(_od["over_under"]) if _od.get("over_under") is not None else None)
-        except (TypeError, ValueError, KeyError):
-            line = None
-    if over_px is None:
-        over_px = _od.get("over_2.5") or _od.get("over")
-    if under_px is None:
-        under_px = _od.get("under_2.5") or _od.get("under")
-    try:
-        over_px = float(over_px) if over_px is not None else None
-    except (TypeError, ValueError):
-        over_px = None
-    try:
-        under_px = float(under_px) if under_px is not None else None
-    except (TypeError, ValueError):
-        under_px = None
-
-    odds_est = None
-    if line is not None and abs(line - 2.5) < 0.05:
-        if pick == "over_2.5" and over_px and over_px > 1.01:
-            odds_est = round(over_px, 2)
-        elif pick == "under_2.5" and under_px and under_px > 1.01:
-            odds_est = round(under_px, 2)
-    if odds_est is None:
-        # No real 2.5 price on feed — still tip selection but odds blank (like missing 1X2)
-        bits.append("No market O/U 2.5 price on feed yet (book may show 3.5 only).")
+    # Real O/U 2.5 prices for ROI (same ESPN feed as 1X2 when line is 2.5;
+    # if book only posts 3.5, derive a 2.5 price from that line — never flat 1.85)
+    o25, u25, ou_src = market_ou25_odds(match)
+    if pick == "over_2.5":
+        odds_est = o25
     else:
-        bits.append(f"Market O/U 2.5 odds {odds_est} (ESPN/DraftKings feed, same as 1X2).")
+        odds_est = u25
+    if odds_est is None:
+        bits.append("No totals odds on feed — ROI will skip price until market appears.")
+    elif ou_src == "market_2.5":
+        bits.append(f"Market O/U 2.5 @ {odds_est} (ESPN/DraftKings, same feed as 1X2).")
+    else:
+        bits.append(
+            f"O/U 2.5 @ {odds_est} derived from book total line ({ou_src}) "
+            f"so ROI is not stuck on blank/fake prices. Check Sky for exact 2.5."
+        )
 
     return {
         "bot": "GoalsRun",
@@ -805,7 +878,7 @@ def goals_run_tip(match: dict, factors: dict) -> dict | None:
         "pick_label": label,
         "conf": conf,
         "odds": odds_est,
-        "odds_source": "market" if odds_est else None,
+        "odds_source": ou_src if odds_est else None,
         "reason": " | ".join(bits),
         "kind": "goals",
         "mu": round(mu, 3),
