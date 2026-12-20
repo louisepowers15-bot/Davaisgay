@@ -639,44 +639,54 @@ def goals_run_tip(match: dict, factors: dict) -> dict | None:
         return default
 
     # Attack/defence blend then cross
-    h_att = blend(h_v_gf, h_l3_gf, 1.15)
+    h_att = blend(h_v_gf, h_l3_gf, 1.0)
     h_def = blend(h_v_ga, h_l3_ga, 1.15)
-    a_att = blend(a_v_gf, a_l3_gf, 1.05)
+    a_att = blend(a_v_gf, a_l3_gf, 0.95)
     a_def = blend(a_v_ga, a_l3_ga, 1.15)
 
-    # Expected goals: face each other's defence
-    exp_h = 0.52 * h_att + 0.48 * a_def
-    exp_a = 0.50 * a_att + 0.50 * h_def
-    # Slight home bump for totals
-    exp_h *= 1.05
+    # Expected goals: attack vs opposition defence
+    exp_h = 0.55 * h_att + 0.45 * a_def
+    exp_a = 0.55 * a_att + 0.45 * h_def
+    exp_h *= 1.04  # small home bump
     mu = exp_h + exp_a
 
-    # Opponent quality (limited on free data):
-    # - L3 scoring far above venue rate → likely soft opposition → shrink μ
-    # - L3 scoring while still tight vs venue → more trustworthy
+    # Combined scoring power (what actually puts the ball in the net)
+    att_sum = h_att + a_att
+    # Two leaky defences WITHOUT goals scored → do NOT treat as a high Over
+    # Heavy losses can be 0-2 / 0-3; that is not the same as 2-2 goal-fests
+    blunt_attacks = att_sum < 1.55  # both sides averaging well under a goal each
+    leaky_defences = (h_def + a_def) >= 2.6
+
+    if blunt_attacks and leaky_defences:
+        # Cap total expectation — conceding ≠ both teams scoring
+        mu = min(mu, 2.35)
+        mu -= 0.25
+    elif blunt_attacks:
+        mu -= 0.20
+
+    # Soft schedule / spike shrink
     if h_l3_gf is not None and h_v_gf is not None and h_l3_gf > h_v_gf + 0.7:
-        mu -= 0.18  # home recent goals may be vs weaker sides
+        mu -= 0.15
     if a_l3_gf is not None and a_v_gf is not None and a_l3_gf > a_v_gf + 0.7:
-        mu -= 0.18
-    # Big home favourite in weaker league posting huge GF — don't treat like elite attack
+        mu -= 0.15
+
     try:
         ht = club_tier_from_history(factors.get("_hist_matches") or [], home)
         at = club_tier_from_history(factors.get("_hist_matches") or [], away)
-        # Lower-tier games inflate scorelines vs PL quality
         if ht >= 3 and at >= 3:
             mu *= 0.94
-        # Huge mismatch: strong side vs weak — still open games often, slight over lean if fav is top tier
         if abs(ht - at) >= 2:
-            mu += 0.08  # upsets + gaps still produce goals more than 0-0
+            mu += 0.05
     except Exception:
         pass
-    # Defence collapse signal (L3 conceding much more than venue) → more goals
-    if h_l3_ga is not None and h_v_ga is not None and h_l3_ga > h_v_ga + 0.6:
-        mu += 0.15
-    if a_l3_ga is not None and a_v_ga is not None and a_l3_ga > a_v_ga + 0.6:
-        mu += 0.15
 
-    # Cup lower-tier inflation: don't trust huge lower-league totals as much in cups
+    # Defence collapse only helps Over if someone can score
+    if not blunt_attacks:
+        if h_l3_ga is not None and h_v_ga is not None and h_l3_ga > h_v_ga + 0.6:
+            mu += 0.10
+        if a_l3_ga is not None and a_v_ga is not None and a_l3_ga > a_v_ga + 0.6:
+            mu += 0.10
+
     lg = match.get("league") or ""
     if any(k in lg.lower() for k in ("cup", "trophy", "pokal", "copa", "coppa", "coupe")):
         try:
@@ -687,17 +697,59 @@ def goals_run_tip(match: dict, factors: dict) -> dict | None:
         except Exception:
             pass
 
-    # Thresholds — skip grey zone
+    # Actual Over 2.5 hit rates from form rows (if present)
+    def _ou_pct(st, key, lim):
+        rows = (st.get(key) or [])[:lim]
+        if not rows:
+            return None
+        if "over25_rate" in dir() or "over25_rate" in globals():
+            try:
+                r = over25_rate(rows, lim)
+                return r.get("pct_over")
+            except Exception:
+                pass
+        return None
+    h_v_over = _ou_pct(st_h, "venue_matches", 5)
+    a_v_over = _ou_pct(st_a, "venue_matches", 5)
+    h_l3_over = _ou_pct(st_h, "overall3_matches", 3)
+    a_l3_over = _ou_pct(st_a, "overall3_matches", 3)
+    over_hits = [x for x in (h_v_over, a_v_over, h_l3_over, a_l3_over) if x is not None]
+    avg_over_pct = sum(over_hits) / len(over_hits) if over_hits else None
+
+    # Thresholds
     if mu >= 2.70:
         pick = "over_2.5"
         label = "Over 2.5 goals"
         conf = int(min(84, 56 + (mu - 2.70) * 30))
+        # Block high-conf Over when neither side scores
+        if blunt_attacks:
+            return None  # skip — "heavy losses" without goals is not an Over
+        if att_sum < 1.85:
+            conf = min(conf, 58)
+        if avg_over_pct is not None and avg_over_pct < 40:
+            conf = min(conf, 55)
+            if avg_over_pct < 30 and mu < 3.0:
+                return None
+        if avg_over_pct is not None and avg_over_pct >= 60:
+            conf = min(84, conf + 6)
     elif mu <= 2.25:
         pick = "under_2.5"
         label = "Under 2.5 goals"
         conf = int(min(82, 54 + (2.25 - mu) * 32))
+        if blunt_attacks:
+            conf = min(82, conf + 5)  # two blunt sides → Under more trusted
+        if avg_over_pct is not None and avg_over_pct >= 60:
+            conf = min(conf, 56)
     else:
-        return None  # skip — too close
+        return None  # grey zone
+
+    # Stash for write-up
+    _gr_note = {
+        "att_sum": round(att_sum, 2),
+        "blunt_attacks": blunt_attacks,
+        "leaky_defences": leaky_defences,
+        "avg_over_pct": avg_over_pct,
+    }
 
     bits = [
         f"GoalsRun μ≈{mu:.2f} (exp {exp_h:.2f}-{exp_a:.2f}).",
