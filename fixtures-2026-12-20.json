@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "generated_at": "2026-12-19T15:45:11.221810+00:00",
+  "generated_at": "2026-12-20T13:08:19.271661+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -38,10 +38,10 @@
             "winner": false
           },
           "odds": {
-            "home": 1.3,
+            "home": 1.29,
             "draw": 5.75,
-            "away": 9.5,
-            "raw": "BHA -330",
+            "away": 10.0,
+            "raw": "BHA -340",
             "source": "espn-summary",
             "ou_line": 3.5,
             "over_under": 3.5,
@@ -79,10 +79,10 @@
             "winner": false
           },
           "odds": {
-            "home": 2.15,
-            "draw": 3.4,
-            "away": 3.5,
-            "raw": "NFO +115",
+            "home": 2.35,
+            "draw": 3.25,
+            "away": 3.15,
+            "raw": "NFO +135",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
@@ -122,17 +122,17 @@
             "winner": false
           },
           "odds": {
-            "home": 2.4,
-            "draw": 3.35,
-            "away": 3.05,
-            "raw": "SUN +140",
+            "home": 2.6,
+            "draw": 3.15,
+            "away": 2.85,
+            "raw": "SUN +160",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 2.0,
-            "over_2.5": 2.0,
-            "under": 1.8,
-            "under_2.5": 1.8
+            "over": 2.25,
+            "over_2.5": 2.25,
+            "under": 1.65,
+            "under_2.5": 1.65
           },
           "name": "Sunderland vs Crystal Palace"
         },
@@ -165,10 +165,10 @@
             "winner": false
           },
           "odds": {
-            "home": 1.38,
+            "home": 1.36,
             "draw": 5.5,
-            "away": 7.0,
-            "raw": "ARS -260",
+            "away": 7.5,
+            "raw": "ARS -275",
             "source": "espn-summary",
             "ou_line": 3.5,
             "over_under": 3.5,
@@ -193,7 +193,7 @@
           "priority": 4,
           "kickoff": "13:00",
           "kickoff_iso": "2026-12-20T13:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "JobServe Community Stadium",
           "home": {
             "name": "Colchester United",
@@ -213,7 +213,19 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": 3.0,
+            "draw": 3.4,
+            "away": 2.35,
+            "raw": "FLE +135",
+            "source": "espn-summary",
+            "ou_line": 2.5,
+            "over_under": 2.5,
+            "over": 1.87,
+            "over_2.5": 1.87,
+            "under": 1.87,
+            "under_2.5": 1.87
+          },
           "name": "Colchester United vs Fleetwood Town"
         }
       ]
@@ -232,7 +244,7 @@
           "priority": 5,
           "kickoff": "12:00",
           "kickoff_iso": "2026-12-20T12:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "The MBi Shay Stadium",
           "home": {
             "name": "FC Halifax Town",
@@ -249,19 +261,19 @@
             "id": "13061",
             "record": "8-1-13",
             "form": "WWLLW",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 1.65,
-            "draw": 3.95,
-            "away": 4.3,
-            "raw": "HAL -155",
+            "home": 1.53,
+            "draw": 4.4,
+            "away": 5.25,
+            "raw": "HAL -190",
             "source": "espn-summary",
             "ou_line": 3.5,
             "over_under": 3.5,
-            "over": 2.25,
-            "under": 1.54
+            "over": 2.2,
+            "under": 1.61
           },
           "name": "FC Halifax Town vs Solihull Moors"
         },
@@ -294,17 +306,17 @@
             "winner": false
           },
           "odds": {
-            "home": 2.8,
-            "draw": 3.3,
-            "away": 2.3,
-            "raw": "BRW +130",
+            "home": 2.85,
+            "draw": 3.35,
+            "away": 2.35,
+            "raw": "BRW +135",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.69,
-            "over_2.5": 1.69,
-            "under": 2.0,
-            "under_2.5": 2.0
+            "over": 1.71,
+            "over_2.5": 1.71,
+            "under": 2.05,
+            "under_2.5": 2.05
           },
           "name": "Wealdstone vs Barrow"
         },
@@ -337,15 +349,15 @@
             "winner": false
           },
           "odds": {
-            "home": 1.27,
-            "draw": 5.5,
-            "away": 7.5,
-            "raw": "CAR -370",
+            "home": 1.28,
+            "draw": 5.75,
+            "away": 8.0,
+            "raw": "CAR -360",
             "source": "espn-summary",
             "ou_line": 3.5,
             "over_under": 3.5,
-            "over": 2.0,
-            "under": 1.71
+            "over": 2.05,
+            "under": 1.74
           },
           "name": "Carlisle United vs Aldershot Town"
         }
@@ -365,7 +377,7 @@
           "priority": 9,
           "kickoff": "12:00",
           "kickoff_iso": "2026-12-20T12:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Pittodrie Stadium",
           "home": {
             "name": "Aberdeen",
@@ -382,19 +394,19 @@
             "id": "256",
             "record": "13-1-3",
             "form": "WWWLW",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "odds": {
-            "home": 5.75,
-            "draw": 4.8,
-            "away": 1.48,
-            "raw": "CEL -210",
+            "home": 6.0,
+            "draw": 5.0,
+            "away": 1.43,
+            "raw": "CEL -235",
             "source": "espn-summary",
             "ou_line": 3.5,
             "over_under": 3.5,
-            "over": 2.1,
-            "under": 1.67
+            "over": 2.05,
+            "under": 1.71
           },
           "name": "Aberdeen vs Celtic"
         },
@@ -427,15 +439,15 @@
             "winner": false
           },
           "odds": {
-            "home": 1.61,
-            "draw": 4.3,
-            "away": 4.9,
-            "raw": "RAN -165",
+            "home": 1.56,
+            "draw": 4.5,
+            "away": 5.25,
+            "raw": "RAN -180",
             "source": "espn-summary",
             "ou_line": 3.5,
             "over_under": 3.5,
-            "over": 2.25,
-            "under": 1.59
+            "over": 2.2,
+            "under": 1.62
           },
           "name": "Rangers vs Heart of Midlothian"
         }
@@ -455,7 +467,7 @@
           "priority": 20,
           "kickoff": "13:00",
           "kickoff_iso": "2026-12-20T13:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Estadio de Vallecas",
           "home": {
             "name": "Rayo Vallecano",
@@ -472,21 +484,21 @@
             "id": "99",
             "record": "0-5-11",
             "form": "LLLWL",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 1.59,
-            "draw": 4.3,
-            "away": 5.25,
-            "raw": "RAY -170",
-            "source": "espn-summary",
+            "home": 1.5,
+            "draw": 4.5,
+            "away": null,
+            "raw": "RAY -200",
+            "source": "espn",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.62,
-            "over_2.5": 1.62,
-            "under": 2.25,
-            "under_2.5": 2.25
+            "over": 1.61,
+            "over_2.5": 1.61,
+            "under": 2.3,
+            "under_2.5": 2.3
           },
           "name": "Rayo Vallecano vs M\u00e1laga"
         },
@@ -519,17 +531,17 @@
             "winner": false
           },
           "odds": {
-            "home": 3.65,
-            "draw": 3.45,
+            "home": 3.8,
+            "draw": 3.3,
             "away": 2.05,
             "raw": "ATM +105",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.95,
-            "over_2.5": 1.95,
-            "under": 1.83,
-            "under_2.5": 1.83
+            "over": 2.2,
+            "over_2.5": 2.2,
+            "under": 1.67,
+            "under_2.5": 1.67
           },
           "name": "Celta Vigo vs Atl\u00e9tico Madrid"
         },
@@ -562,17 +574,17 @@
             "winner": false
           },
           "odds": {
-            "home": 1.77,
-            "draw": 3.75,
-            "away": 4.6,
-            "raw": "ALA -130",
+            "home": 1.8,
+            "draw": 3.65,
+            "away": 4.5,
+            "raw": "ALA -125",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
             "over": 1.87,
             "over_2.5": 1.87,
-            "under": 1.95,
-            "under_2.5": 1.95
+            "under": 1.91,
+            "under_2.5": 1.91
           },
           "name": "Alav\u00e9s vs Elche"
         },
@@ -605,17 +617,17 @@
             "winner": false
           },
           "odds": {
-            "home": 2.5,
-            "draw": 3.1,
+            "home": 2.4,
+            "draw": 3.2,
             "away": 3.1,
-            "raw": "GET +150",
+            "raw": "GET +140",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 2.25,
-            "over_2.5": 2.25,
-            "under": 1.62,
-            "under_2.5": 1.62
+            "over": 2.05,
+            "over_2.5": 2.05,
+            "under": 1.8,
+            "under_2.5": 1.8
           },
           "name": "Getafe vs Levante"
         },
@@ -648,15 +660,15 @@
             "winner": false
           },
           "odds": {
-            "home": 12.0,
-            "draw": 7.0,
-            "away": 1.21,
-            "raw": "RMA -475",
+            "home": 13.0,
+            "draw": 7.5,
+            "away": 1.19,
+            "raw": "RMA -525",
             "source": "espn-summary",
             "ou_line": 3.5,
             "over_under": 3.5,
-            "over": 1.87,
-            "under": 1.91
+            "over": 1.83,
+            "under": 1.95
           },
           "name": "Deportivo vs Real Madrid"
         }
@@ -676,7 +688,7 @@
           "priority": 21,
           "kickoff": "13:00",
           "kickoff_iso": "2026-12-20T13:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Carlos Belmonte",
           "home": {
             "name": "Albacete",
@@ -697,17 +709,17 @@
             "winner": false
           },
           "odds": {
-            "home": 2.5,
-            "draw": 3.2,
+            "home": 2.55,
+            "draw": 3.15,
             "away": 2.85,
-            "raw": "ALB +150",
+            "raw": "ALB +155",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 2.0,
-            "over_2.5": 2.0,
-            "under": 1.74,
-            "under_2.5": 1.74
+            "over": 2.1,
+            "over_2.5": 2.1,
+            "under": 1.69,
+            "under_2.5": 1.69
           },
           "name": "Albacete vs Mallorca"
         },
@@ -740,17 +752,17 @@
             "winner": false
           },
           "odds": {
-            "home": 2.75,
-            "draw": 3.0,
-            "away": 2.8,
-            "raw": "TEN +175",
+            "home": 2.3,
+            "draw": 3.05,
+            "away": 3.35,
+            "raw": "TEN +130",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
             "over": 2.3,
             "over_2.5": 2.3,
-            "under": 1.59,
-            "under_2.5": 1.59
+            "under": 1.57,
+            "under_2.5": 1.57
           },
           "name": "Tenerife vs Real Oviedo"
         },
@@ -784,16 +796,16 @@
           },
           "odds": {
             "home": 1.62,
-            "draw": 3.95,
-            "away": 5.0,
+            "draw": 4.2,
+            "away": 4.9,
             "raw": "AND -160",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.77,
-            "over_2.5": 1.77,
-            "under": 1.95,
-            "under_2.5": 1.95
+            "over": 1.69,
+            "over_2.5": 1.69,
+            "under": 2.1,
+            "under_2.5": 2.1
           },
           "name": "FC Andorra vs C\u00e1diz"
         },
@@ -826,15 +838,15 @@
             "winner": false
           },
           "odds": {
-            "home": 1.95,
-            "draw": 3.35,
-            "away": 3.8,
-            "raw": "RSG -105",
+            "home": 1.87,
+            "draw": 3.45,
+            "away": 4.3,
+            "raw": "RSG -115",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 2.0,
-            "over_2.5": 2.0,
+            "over": 2.05,
+            "over_2.5": 2.05,
             "under": 1.71,
             "under_2.5": 1.71
           },
@@ -869,15 +881,15 @@
             "winner": false
           },
           "odds": {
-            "home": 1.42,
-            "draw": 4.6,
-            "away": 7.0,
-            "raw": "CAS -240",
+            "home": 1.41,
+            "draw": 4.8,
+            "away": 7.5,
+            "raw": "CAS -245",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.67,
-            "over_2.5": 1.67,
+            "over": 1.69,
+            "over_2.5": 1.69,
             "under": 2.1,
             "under_2.5": 2.1
           },
@@ -899,7 +911,7 @@
           "priority": 22,
           "kickoff": "11:30",
           "kickoff_iso": "2026-12-20T11:30Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Stadio Artemio Franchi",
           "home": {
             "name": "Fiorentina",
@@ -907,7 +919,7 @@
             "id": "109",
             "record": "3-3-9",
             "form": "WLWLL",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
@@ -916,21 +928,21 @@
             "id": "107",
             "record": "6-4-5",
             "form": "WLWDD",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "odds": {
-            "home": 2.15,
-            "draw": 3.25,
-            "away": 3.25,
-            "raw": "FIO +115",
+            "home": 2.0,
+            "draw": 3.3,
+            "away": 3.6,
+            "raw": "FIO +100",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.87,
-            "over_2.5": 1.87,
-            "under": 1.87,
-            "under_2.5": 1.87
+            "over": 1.74,
+            "over_2.5": 1.74,
+            "under": 2.05,
+            "under_2.5": 2.05
           },
           "name": "Fiorentina vs Bologna"
         },
@@ -963,17 +975,17 @@
             "winner": false
           },
           "odds": {
-            "home": 1.95,
+            "home": 2.05,
             "draw": 3.15,
-            "away": 3.95,
-            "raw": "TOR -105",
+            "away": 3.7,
+            "raw": "TOR +105",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 2.05,
-            "over_2.5": 2.05,
-            "under": 1.74,
-            "under_2.5": 1.74
+            "over": 2.1,
+            "over_2.5": 2.1,
+            "under": 1.71,
+            "under_2.5": 1.71
           },
           "name": "Torino vs Cagliari"
         },
@@ -1006,17 +1018,17 @@
             "winner": false
           },
           "odds": {
-            "home": 2.25,
-            "draw": 3.3,
-            "away": 3.05,
-            "raw": "VEN +125",
+            "home": 2.35,
+            "draw": 3.2,
+            "away": 2.9,
+            "raw": "VEN +140",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.87,
-            "over_2.5": 1.87,
-            "under": 1.91,
-            "under_2.5": 1.91
+            "over": 1.8,
+            "over_2.5": 1.8,
+            "under": 2.0,
+            "under_2.5": 2.0
           },
           "name": "Venezia vs Monza"
         },
@@ -1049,10 +1061,10 @@
             "winner": false
           },
           "odds": {
-            "home": 2.25,
+            "home": 2.2,
             "draw": 3.0,
-            "away": 3.3,
-            "raw": "GEN +125",
+            "away": 3.45,
+            "raw": "GEN +120",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
@@ -1092,15 +1104,15 @@
             "winner": false
           },
           "odds": {
-            "home": 2.4,
-            "draw": 3.75,
-            "away": 2.55,
-            "raw": "ATA +140",
+            "home": 2.35,
+            "draw": 3.65,
+            "away": 2.6,
+            "raw": "ATA +135",
             "source": "espn-summary",
             "ou_line": 3.5,
             "over_under": 3.5,
-            "over": 2.15,
-            "under": 1.69
+            "over": 2.0,
+            "under": 1.8
           },
           "name": "Atalanta vs Napoli"
         }
@@ -1141,10 +1153,10 @@
             "winner": false
           },
           "odds": {
-            "home": 1.77,
-            "draw": 3.55,
-            "away": 4.7,
-            "raw": "CAT -130",
+            "home": 1.74,
+            "draw": 3.6,
+            "away": 4.8,
+            "raw": "CAT -135",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
@@ -1184,15 +1196,15 @@
             "winner": false
           },
           "odds": {
-            "home": 1.44,
-            "draw": 4.5,
-            "away": 6.5,
-            "raw": "PAL -225",
+            "home": 1.38,
+            "draw": 4.8,
+            "away": 8.0,
+            "raw": "PAL -260",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.69,
-            "over_2.5": 1.69,
+            "over": 1.71,
+            "over_2.5": 1.71,
             "under": 2.05,
             "under_2.5": 2.05
           },
@@ -1236,16 +1248,16 @@
           },
           "odds": {
             "home": 2.0,
-            "draw": 3.55,
+            "draw": 3.5,
             "away": 3.35,
             "raw": "SCF +100",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.59,
-            "over_2.5": 1.59,
-            "under": 2.35,
-            "under_2.5": 2.35
+            "over": 1.61,
+            "over_2.5": 1.61,
+            "under": 2.3,
+            "under_2.5": 2.3
           },
           "name": "SC Freiburg vs VfB Stuttgart"
         },
@@ -1278,15 +1290,15 @@
             "winner": false
           },
           "odds": {
-            "home": 3.65,
-            "draw": 4.2,
-            "away": 1.77,
-            "raw": "TSG -130",
+            "home": 3.75,
+            "draw": 4.1,
+            "away": 1.74,
+            "raw": "TSG -135",
             "source": "espn-summary",
             "ou_line": 3.5,
             "over_under": 3.5,
-            "over": 2.15,
-            "under": 1.69
+            "over": 2.0,
+            "under": 1.8
           },
           "name": "1. FC Union Berlin vs TSG Hoffenheim"
         },
@@ -1319,10 +1331,10 @@
             "winner": false
           },
           "odds": {
-            "home": 2.1,
-            "draw": 3.65,
-            "away": 3.0,
-            "raw": "S04 +110",
+            "home": 2.25,
+            "draw": 3.5,
+            "away": 2.8,
+            "raw": "S04 +125",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
@@ -1349,7 +1361,7 @@
           "priority": 25,
           "kickoff": "12:30",
           "kickoff_iso": "2026-12-20T12:30Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Voith-Arena",
           "home": {
             "name": "1. FC Heidenheim 1846",
@@ -1366,19 +1378,19 @@
             "id": "3067",
             "record": "5-3-7",
             "form": "DLDWD",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 1.83,
-            "draw": 4.0,
-            "away": 3.8,
-            "raw": "HDH -120",
+            "home": 1.74,
+            "draw": 4.2,
+            "away": 4.0,
+            "raw": "HDH -135",
             "source": "espn-summary",
             "ou_line": 3.5,
             "over_under": 3.5,
-            "over": 2.15,
-            "under": 1.65
+            "over": 2.0,
+            "under": 1.77
           },
           "name": "1. FC Heidenheim 1846 vs TSV Eintracht Braunschweig"
         },
@@ -1390,7 +1402,7 @@
           "priority": 25,
           "kickoff": "12:30",
           "kickoff_iso": "2026-12-20T12:30Z",
-          "status": "pre",
+          "status": "in",
           "venue": "HDI Arena",
           "home": {
             "name": "Hannover 96",
@@ -1398,7 +1410,7 @@
             "id": "2428",
             "record": "5-4-6",
             "form": "DDWWD",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
@@ -1407,19 +1419,21 @@
             "id": "130",
             "record": "7-5-3",
             "form": "DWLLD",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 2.2,
-            "draw": 3.8,
+            "home": 2.3,
+            "draw": 3.6,
             "away": 2.95,
-            "raw": "H96 +120",
+            "raw": "H96 +130",
             "source": "espn-summary",
-            "ou_line": 3.5,
-            "over_under": 3.5,
-            "over": 2.35,
-            "under": 1.56
+            "ou_line": 2.5,
+            "over_under": 2.5,
+            "over": 1.65,
+            "over_2.5": 1.65,
+            "under": 2.2,
+            "under_2.5": 2.2
           },
           "name": "Hannover 96 vs Kaiserslautern"
         },
@@ -1431,7 +1445,7 @@
           "priority": 25,
           "kickoff": "12:30",
           "kickoff_iso": "2026-12-20T12:30Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Merck-Stadion am B\u00f6llenfalltor",
           "home": {
             "name": "SV Darmstadt 98",
@@ -1439,7 +1453,7 @@
             "id": "3812",
             "record": "4-4-7",
             "form": "DWWLW",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "away": {
@@ -1452,17 +1466,17 @@
             "winner": false
           },
           "odds": {
-            "home": 2.3,
+            "home": 2.15,
             "draw": 3.5,
-            "away": 3.0,
-            "raw": "SVD +130",
+            "away": 3.2,
+            "raw": "SVD +115",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
             "over": 1.77,
             "over_2.5": 1.77,
-            "under": 1.95,
-            "under_2.5": 1.95
+            "under": 2.0,
+            "under_2.5": 2.0
           },
           "name": "SV Darmstadt 98 vs SpVgg Greuther F\u00fcrth"
         }
@@ -1482,7 +1496,7 @@
           "priority": 28,
           "kickoff": "11:15",
           "kickoff_iso": "2026-12-20T11:15Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Goffertstadion",
           "home": {
             "name": "NEC Nijmegen",
@@ -1490,7 +1504,7 @@
             "id": "147",
             "record": "5-5-6",
             "form": "DWWWL",
-            "score": "0",
+            "score": "3",
             "winner": false
           },
           "away": {
@@ -1503,15 +1517,15 @@
             "winner": false
           },
           "odds": {
-            "home": 1.47,
-            "draw": 4.9,
-            "away": 6.0,
-            "raw": "NEC -215",
+            "home": 1.5,
+            "draw": 4.8,
+            "away": 5.5,
+            "raw": "NEC -200",
             "source": "espn-summary",
             "ou_line": 3.5,
             "over_under": 3.5,
             "over": 1.91,
-            "under": 1.8
+            "under": 1.83
           },
           "name": "NEC Nijmegen vs ADO Den Haag"
         },
@@ -1544,15 +1558,15 @@
             "winner": false
           },
           "odds": {
-            "home": 2.15,
-            "draw": 4.0,
-            "away": 2.95,
-            "raw": "FEY +110",
+            "home": 2.05,
+            "draw": 3.9,
+            "away": 3.25,
+            "raw": "FEY +100",
             "source": "espn-summary",
             "ou_line": 3.5,
             "over_under": 3.5,
-            "over": 1.95,
-            "under": 1.77
+            "over": 2.05,
+            "under": 1.71
           },
           "name": "Feyenoord Rotterdam vs FC Twente"
         },
@@ -1585,15 +1599,15 @@
             "winner": false
           },
           "odds": {
-            "home": 2.55,
+            "home": 2.6,
             "draw": 3.85,
-            "away": 2.45,
-            "raw": "GRO +145",
+            "away": 2.4,
+            "raw": "GRO +140",
             "source": "espn-summary",
             "ou_line": 3.5,
             "over_under": 3.5,
-            "over": 2.0,
-            "under": 1.77
+            "over": 1.83,
+            "under": 1.87
           },
           "name": "SC Cambuur vs FC Groningen"
         },
@@ -1626,15 +1640,15 @@
             "winner": false
           },
           "odds": {
-            "home": 4.6,
-            "draw": 4.5,
-            "away": 1.59,
-            "raw": "AJA -170",
+            "home": 5.5,
+            "draw": 4.9,
+            "away": 1.5,
+            "raw": "AJA -200",
             "source": "espn-summary",
             "ou_line": 3.5,
             "over_under": 3.5,
-            "over": 1.87,
-            "under": 1.8
+            "over": 1.8,
+            "under": 1.91
           },
           "name": "Go Ahead Eagles vs Ajax Amsterdam"
         },
@@ -1667,15 +1681,15 @@
             "winner": false
           },
           "odds": {
-            "home": 1.11,
-            "draw": 9.5,
-            "away": 14.0,
-            "raw": "PSV -900",
+            "home": 1.1,
+            "draw": 10.5,
+            "away": 18.0,
+            "raw": "PSV -1000",
             "source": "espn-summary",
             "ou_line": 4.5,
             "over_under": 4.5,
             "over": 2.1,
-            "under": 1.67
+            "under": 1.69
           },
           "name": "PSV Eindhoven vs PEC Zwolle"
         }
@@ -1716,10 +1730,10 @@
             "winner": false
           },
           "odds": {
-            "home": 2.6,
+            "home": 2.5,
             "draw": 3.0,
-            "away": 2.95,
-            "raw": "CDN +160",
+            "away": 3.05,
+            "raw": "CDN +150",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
@@ -1759,17 +1773,17 @@
             "winner": false
           },
           "odds": {
-            "home": 2.0,
-            "draw": 3.45,
-            "away": 3.55,
-            "raw": "EST +100",
+            "home": 2.15,
+            "draw": 3.3,
+            "away": 3.5,
+            "raw": "EST +115",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.91,
-            "over_2.5": 1.91,
-            "under": 1.8,
-            "under_2.5": 1.8
+            "over": 2.05,
+            "over_2.5": 2.05,
+            "under": 1.74,
+            "under_2.5": 1.74
           },
           "name": "Estrela vs Maritimo"
         },
@@ -1802,15 +1816,15 @@
             "winner": false
           },
           "odds": {
-            "home": 2.4,
-            "draw": 3.2,
-            "away": 2.9,
-            "raw": "CDSC +140",
+            "home": 2.6,
+            "draw": 3.15,
+            "away": 2.85,
+            "raw": "CDSC +160",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 2.1,
-            "over_2.5": 2.1,
+            "over": 2.2,
+            "over_2.5": 2.2,
             "under": 1.65,
             "under_2.5": 1.65
           },
@@ -1832,7 +1846,7 @@
           "priority": 30,
           "kickoff": "12:30",
           "kickoff_iso": "2026-12-20T12:30Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Stade Maurice Dufrasne",
           "home": {
             "name": "Standard Liege",
@@ -1849,14 +1863,14 @@
             "id": "441",
             "record": "9-2-3",
             "form": "WLWWW",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 3.4,
+            "home": 3.55,
             "draw": 3.6,
-            "away": 2.05,
-            "raw": "AND +105",
+            "away": 2.0,
+            "raw": "AND +100",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
@@ -1896,15 +1910,15 @@
             "winner": false
           },
           "odds": {
-            "home": 1.4,
+            "home": 1.38,
             "draw": 5.25,
-            "away": 6.5,
-            "raw": "STVV -250",
+            "away": 7.0,
+            "raw": "STVV -260",
             "source": "espn-summary",
             "ou_line": 3.5,
             "over_under": 3.5,
-            "over": 2.05,
-            "under": 1.74
+            "over": 2.15,
+            "under": 1.67
           },
           "name": "Sint-Truidense vs KV Kortrijk"
         },
@@ -1938,14 +1952,14 @@
           },
           "odds": {
             "home": 2.2,
-            "draw": 3.75,
-            "away": 2.9,
+            "draw": 3.85,
+            "away": 2.95,
             "raw": "USG +120",
             "source": "espn-summary",
             "ou_line": 3.5,
             "over_under": 3.5,
-            "over": 2.2,
-            "under": 1.59
+            "over": 2.1,
+            "under": 1.69
           },
           "name": "Union St.-Gilloise vs Club Brugge"
         },
@@ -1978,17 +1992,17 @@
             "winner": false
           },
           "odds": {
-            "home": 2.9,
-            "draw": 3.5,
-            "away": 2.3,
+            "home": 3.05,
+            "draw": 3.55,
+            "away": 2.2,
             "raw": "GENT +130",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.65,
-            "over_2.5": 1.65,
-            "under": 2.1,
-            "under_2.5": 2.1
+            "over": 1.67,
+            "over_2.5": 1.67,
+            "under": 2.15,
+            "under_2.5": 2.15
           },
           "name": "KVC Westerlo vs KAA Gent"
         }
@@ -2008,38 +2022,38 @@
           "priority": 31,
           "kickoff": "10:30",
           "kickoff_iso": "2026-12-20T10:30Z",
-          "status": "pre",
+          "status": "post",
           "venue": "Eryaman Stadium",
           "home": {
             "name": "Genclerbirligi",
             "short": "GEN",
             "id": "996",
-            "record": "4-3-8",
-            "form": "LDLWL",
-            "score": "0",
-            "winner": false
+            "record": "5-3-8",
+            "form": "WLDLW",
+            "score": "2",
+            "winner": true
           },
           "away": {
             "name": "\u00c7orum FK",
             "short": "COR",
             "id": "132334",
-            "record": "5-1-9",
+            "record": "5-1-10",
             "form": "LLLLL",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
             "home": 2.7,
-            "draw": 3.4,
-            "away": 2.55,
-            "raw": "COR +155",
-            "source": "espn-summary",
+            "draw": 3.25,
+            "away": 2.65,
+            "over": 1.95,
+            "under": 1.8,
+            "over_2.5": 1.95,
+            "under_2.5": 1.8,
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.83,
-            "over_2.5": 1.83,
-            "under": 1.87,
-            "under_2.5": 1.87
+            "raw": "COR +165",
+            "source": "espn-summary"
           },
           "name": "Genclerbirligi vs \u00c7orum FK"
         },
@@ -2051,7 +2065,7 @@
           "priority": 31,
           "kickoff": "13:00",
           "kickoff_iso": "2026-12-20T13:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Samsun 19 Mayis Stadium",
           "home": {
             "name": "Samsunspor",
@@ -2071,7 +2085,11 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": 1.83,
+            "away": 3.75,
+            "source": "espn-summary"
+          },
           "name": "Samsunspor vs Gaziantep FK"
         },
         {
@@ -2103,14 +2121,14 @@
             "winner": false
           },
           "odds": {
-            "home": 1.38,
-            "draw": 5.25,
-            "away": 6.5,
-            "raw": "BES -265",
+            "home": 1.32,
+            "draw": 5.75,
+            "away": 7.5,
+            "raw": "BES -310",
             "source": "espn-summary",
             "ou_line": 3.5,
             "over_under": 3.5,
-            "over": 1.87,
+            "over": 1.91,
             "under": 1.83
           },
           "name": "Besiktas vs Caykur Rizespor"
@@ -2152,15 +2170,15 @@
             "winner": false
           },
           "odds": {
-            "home": 1.08,
-            "draw": 11.0,
-            "away": 23.0,
-            "raw": "OLY -1200",
+            "home": 1.07,
+            "draw": 12.0,
+            "away": 26.0,
+            "raw": "OLY -1400",
             "source": "espn-summary",
             "ou_line": 3.5,
             "over_under": 3.5,
-            "over": 2.0,
-            "under": 1.74
+            "over": 1.91,
+            "under": 1.83
           },
           "name": "Olympiacos vs Panetolikos"
         },
@@ -2195,7 +2213,7 @@
           "odds": {
             "home": 1.15,
             "draw": 8.0,
-            "away": 14.0,
+            "away": 15.0,
             "raw": "PAO -650",
             "source": "espn-summary",
             "ou_line": 3.5,
@@ -2234,17 +2252,17 @@
             "winner": false
           },
           "odds": {
-            "home": 1.74,
-            "draw": 3.7,
-            "away": 4.3,
-            "raw": "OFI -135",
+            "home": 1.8,
+            "draw": 3.45,
+            "away": 4.6,
+            "raw": "OFI -125",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.74,
-            "over_2.5": 1.74,
-            "under": 1.95,
-            "under_2.5": 1.95
+            "over": 2.1,
+            "over_2.5": 2.1,
+            "under": 1.69,
+            "under_2.5": 1.69
           },
           "name": "OFI Crete vs Kalamata"
         },
@@ -2277,17 +2295,17 @@
             "winner": false
           },
           "odds": {
-            "home": 3.95,
-            "draw": 3.55,
-            "away": 1.83,
-            "raw": "AEK -120",
+            "home": 4.5,
+            "draw": 3.6,
+            "away": 1.8,
+            "raw": "AEK -125",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.8,
-            "over_2.5": 1.8,
-            "under": 1.87,
-            "under_2.5": 1.87
+            "over": 2.0,
+            "over_2.5": 2.0,
+            "under": 1.77,
+            "under_2.5": 1.77
           },
           "name": "Aris vs AEK Athens"
         }
