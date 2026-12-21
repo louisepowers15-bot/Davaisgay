@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T16:44:14.219304+00:00",
+  "generated_at": "2026-12-21T20:08:22.408055+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -17,7 +17,7 @@
           "priority": 1,
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-21T20:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Stamford Bridge",
           "home": {
             "name": "Chelsea",
@@ -40,7 +40,7 @@
           "odds": {
             "home": 2.05,
             "draw": 3.75,
-            "away": 3.4,
+            "away": 3.5,
             "raw": "CHE +105",
             "source": "espn-summary",
             "ou_line": 2.5,
@@ -68,7 +68,7 @@
           "priority": 20,
           "kickoff": "20:00",
           "kickoff_iso": "2026-12-21T20:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "San Mam\u00e9s",
           "home": {
             "name": "Athletic Club",
@@ -89,15 +89,15 @@
             "winner": false
           },
           "odds": {
-            "home": 1.91,
-            "draw": 3.85,
-            "away": 3.7,
-            "raw": "ATH -110",
-            "source": "espn-summary",
+            "home": 1.87,
+            "draw": 3.9,
+            "away": null,
+            "raw": "ATH -115",
+            "source": "espn",
             "ou_line": 3.5,
             "over_under": 3.5,
-            "over": 2.25,
-            "under": 1.62
+            "over": 2.35,
+            "under": 1.61
           },
           "name": "Athletic Club vs Real Betis"
         }
@@ -117,7 +117,7 @@
           "priority": 21,
           "kickoff": "19:30",
           "kickoff_iso": "2026-12-21T19:30Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Balaidos",
           "home": {
             "name": "RC Celta Fortuna",
@@ -125,7 +125,7 @@
             "id": "131858",
             "record": "3-7-8",
             "form": "DLDDL",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
@@ -137,7 +137,11 @@
             "score": "0",
             "winner": false
           },
-          "odds": null,
+          "odds": {
+            "home": 1.8,
+            "away": 4.33,
+            "source": "espn-summary"
+          },
           "name": "RC Celta Fortuna vs Eldense"
         }
       ]
@@ -156,7 +160,7 @@
           "priority": 29,
           "kickoff": "18:45",
           "kickoff_iso": "2026-12-21T18:45Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Est\u00e1dio do Rio Ave",
           "home": {
             "name": "Rio Ave",
@@ -164,7 +168,7 @@
             "id": "3822",
             "record": "3-3-8",
             "form": "WDDLL",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
@@ -173,19 +177,19 @@
             "id": "1929",
             "record": "12-1-1",
             "form": "WWWWW",
-            "score": "0",
+            "score": "3",
             "winner": false
           },
           "odds": {
-            "home": 21.0,
-            "draw": 11.0,
-            "away": 1.09,
-            "raw": "SLB -1100",
+            "home": 19.0,
+            "draw": 10.5,
+            "away": 1.1,
+            "raw": "SLB -1000",
             "source": "espn-summary",
-            "ou_line": 4.5,
-            "over_under": 4.5,
-            "over": 2.25,
-            "under": 1.61
+            "ou_line": 3.5,
+            "over_under": 3.5,
+            "over": 1.65,
+            "under": 2.15
           },
           "name": "Rio Ave vs Benfica"
         },
@@ -218,17 +222,17 @@
             "winner": false
           },
           "odds": {
-            "home": 8.5,
-            "draw": 5.0,
-            "away": 1.35,
-            "raw": "FCP -285",
+            "home": 8.0,
+            "draw": 5.25,
+            "away": 1.34,
+            "raw": "FCP -290",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.71,
-            "over_2.5": 1.71,
-            "under": 2.05,
-            "under_2.5": 2.05
+            "over": 1.65,
+            "over_2.5": 1.65,
+            "under": 2.15,
+            "under_2.5": 2.15
           },
           "name": "FC Famalicao vs FC Porto"
         }
@@ -248,14 +252,14 @@
           "priority": 31,
           "kickoff": "17:00",
           "kickoff_iso": "2026-12-21T17:00Z",
-          "status": "pre",
+          "status": "post",
           "venue": "Papara Park",
           "home": {
             "name": "Trabzonspor",
             "short": "TRAB",
             "id": "997",
-            "record": "11-1-3",
-            "form": "LLWWW",
+            "record": "11-1-4",
+            "form": "LLLWW",
             "score": "0",
             "winner": false
           },
@@ -263,23 +267,23 @@
             "name": "Kocaelispor",
             "short": "KOC",
             "id": "995",
-            "record": "8-3-4",
-            "form": "WDWDW",
-            "score": "0",
-            "winner": false
+            "record": "9-3-4",
+            "form": "WWDWD",
+            "score": "1",
+            "winner": true
           },
           "odds": {
-            "home": 1.61,
+            "home": 1.62,
             "draw": 4.0,
             "away": 5.25,
-            "raw": "TRAB -160",
-            "source": "espn-summary",
+            "over": 1.77,
+            "under": 2.0,
+            "over_2.5": 1.77,
+            "under_2.5": 2.0,
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.77,
-            "over_2.5": 1.77,
-            "under": 1.95,
-            "under_2.5": 1.95
+            "raw": "TRAB -160",
+            "source": "espn-summary"
           },
           "name": "Trabzonspor vs Kocaelispor"
         }
