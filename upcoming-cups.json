@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T13:17:05.576353+00:00",
-  "from": "2026-12-20",
-  "to": "2027-01-09",
+  "generated_at": "2026-12-21T16:46:18.497418+00:00",
+  "from": "2026-12-21",
+  "to": "2027-01-10",
   "competitions": {
     "FA Cup": {
       "code": "eng.fa",
@@ -445,9 +445,161 @@
           "league_code": "eng.fa",
           "region": "UK",
           "group": "UK"
+        },
+        {
+          "id": "401938983",
+          "date": "2027-01-10",
+          "kickoff": "12:00",
+          "kickoff_iso": "2027-01-10T12:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Coventry City"
+          },
+          "away": {
+            "name": "Barrow"
+          },
+          "name": "Coventry City vs Barrow",
+          "venue": "Coventry Building Society Arena",
+          "league": "FA Cup",
+          "league_code": "eng.fa",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401938982",
+          "date": "2027-01-10",
+          "kickoff": "13:30",
+          "kickoff_iso": "2027-01-10T13:30Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Mansfield Town"
+          },
+          "away": {
+            "name": "Tottenham Hotspur"
+          },
+          "name": "Mansfield Town vs Tottenham Hotspur",
+          "venue": "One Call Stadium",
+          "league": "FA Cup",
+          "league_code": "eng.fa",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401938984",
+          "date": "2027-01-10",
+          "kickoff": "14:30",
+          "kickoff_iso": "2027-01-10T14:30Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Brentford"
+          },
+          "away": {
+            "name": "Hull City"
+          },
+          "name": "Brentford vs Hull City",
+          "venue": "Gtech Community Stadium",
+          "league": "FA Cup",
+          "league_code": "eng.fa",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401938978",
+          "date": "2027-01-10",
+          "kickoff": "14:30",
+          "kickoff_iso": "2027-01-10T14:30Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Grimsby Town"
+          },
+          "away": {
+            "name": "Reading"
+          },
+          "name": "Grimsby Town vs Reading",
+          "venue": "Blundell Park",
+          "league": "FA Cup",
+          "league_code": "eng.fa",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401939117",
+          "date": "2027-01-10",
+          "kickoff": "14:30",
+          "kickoff_iso": "2027-01-10T14:30Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Norwich City"
+          },
+          "away": {
+            "name": "Derby County"
+          },
+          "name": "Norwich City vs Derby County",
+          "venue": "Carrow Road",
+          "league": "FA Cup",
+          "league_code": "eng.fa",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401939109",
+          "date": "2027-01-10",
+          "kickoff": "14:30",
+          "kickoff_iso": "2027-01-10T14:30Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Preston North End"
+          },
+          "away": {
+            "name": "West Ham United"
+          },
+          "name": "Preston North End vs West Ham United",
+          "venue": "Deepdale",
+          "league": "FA Cup",
+          "league_code": "eng.fa",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401939127",
+          "date": "2027-01-10",
+          "kickoff": "14:30",
+          "kickoff_iso": "2027-01-10T14:30Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "West Bromwich Albion"
+          },
+          "away": {
+            "name": "Stoke City"
+          },
+          "name": "West Bromwich Albion vs Stoke City",
+          "venue": "The Hawthorns",
+          "league": "FA Cup",
+          "league_code": "eng.fa",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401938986",
+          "date": "2027-01-10",
+          "kickoff": "16:30",
+          "kickoff_iso": "2027-01-10T16:30Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Chelsea"
+          },
+          "away": {
+            "name": "Manchester United"
+          },
+          "name": "Chelsea vs Manchester United",
+          "venue": "Stamford Bridge",
+          "league": "FA Cup",
+          "league_code": "eng.fa",
+          "region": "UK",
+          "group": "UK"
         }
       ],
-      "count": 23
+      "count": 31
     },
     "EFL Cup": {
       "code": "eng.league_cup",
@@ -753,216 +905,311 @@
       "group": "Europe",
       "matches": [
         {
-          "id": "401937566",
-          "date": "2026-12-20",
-          "kickoff": "13:45",
-          "kickoff_iso": "2026-12-20T13:45Z",
+          "id": "401947455",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
-            "name": "Castanet"
+            "name": "Anglet Genets"
           },
           "away": {
-            "name": "Marseille"
+            "name": "Annecy"
           },
-          "name": "Castanet vs Marseille",
-          "venue": "Stadium Municipal de Toulouse",
+          "name": "Anglet Genets vs Annecy",
+          "venue": "",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
           "group": "Europe"
         },
         {
-          "id": "401937584",
-          "date": "2026-12-20",
-          "kickoff": "13:45",
-          "kickoff_iso": "2026-12-20T13:45Z",
+          "id": "401947473",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
-            "name": "Lyon"
+            "name": "Bayonne"
           },
           "away": {
-            "name": "AS Nancy Lorraine"
+            "name": "Nice"
           },
-          "name": "Lyon vs AS Nancy Lorraine",
-          "venue": "Groupama Stadium",
+          "name": "Bayonne vs Nice",
+          "venue": "",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
           "group": "Europe"
         },
         {
-          "id": "401937599",
-          "date": "2026-12-20",
-          "kickoff": "13:45",
-          "kickoff_iso": "2026-12-20T13:45Z",
+          "id": "401947471",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
-            "name": "Paris FC"
-          },
-          "away": {
-            "name": "Sochaux"
-          },
-          "name": "Paris FC vs Sochaux",
-          "venue": "Stade Jean Bouin",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937568",
-          "date": "2026-12-20",
-          "kickoff": "13:45",
-          "kickoff_iso": "2026-12-20T13:45Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Sabl\u00e9 FC"
+            "name": "Brest"
           },
           "away": {
             "name": "Stade Rennais"
           },
-          "name": "Sabl\u00e9 FC vs Stade Rennais",
-          "venue": "Stade R\u00e9my Lambert",
+          "name": "Brest vs Stade Rennais",
+          "venue": "",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
           "group": "Europe"
         },
         {
-          "id": "401937596",
-          "date": "2026-12-20",
-          "kickoff": "13:45",
-          "kickoff_iso": "2026-12-20T13:45Z",
+          "id": "401947452",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
-            "name": "Valenciennes"
-          },
-          "away": {
-            "name": "Lille"
-          },
-          "name": "Valenciennes vs Lille",
-          "venue": "Stade du Hainaut",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937570",
-          "date": "2026-12-20",
-          "kickoff": "16:30",
-          "kickoff_iso": "2026-12-20T16:30Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Bressuire"
-          },
-          "away": {
-            "name": "Anglet Genets"
-          },
-          "name": "Bressuire vs Anglet Genets",
-          "venue": "Stade Alain Metayer",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937578",
-          "date": "2026-12-20",
-          "kickoff": "16:30",
-          "kickoff_iso": "2026-12-20T16:30Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "FC Fleury 91"
-          },
-          "away": {
             "name": "Concarneau"
           },
-          "name": "FC Fleury 91 vs Concarneau",
-          "venue": "Stade Robert Bobin",
+          "away": {
+            "name": "Paris Saint-Germain"
+          },
+          "name": "Concarneau vs Paris Saint-Germain",
+          "venue": "",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
           "group": "Europe"
         },
         {
-          "id": "401937583",
-          "date": "2026-12-20",
-          "kickoff": "16:30",
-          "kickoff_iso": "2026-12-20T16:30Z",
+          "id": "401947472",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
-            "name": "Pays de Saint-Omer"
+            "name": "ES Thaon"
           },
           "away": {
-            "name": "Racing Besancon"
+            "name": "Marseille"
           },
-          "name": "Pays de Saint-Omer vs Racing Besancon",
-          "venue": "Stade Gaston Bonnet",
+          "name": "ES Thaon vs Marseille",
+          "venue": "",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
           "group": "Europe"
         },
         {
-          "id": "401937573",
-          "date": "2026-12-20",
-          "kickoff": "16:30",
-          "kickoff_iso": "2026-12-20T16:30Z",
+          "id": "401947476",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
-            "name": "Riviera"
+            "name": "FC Chambly"
           },
           "away": {
             "name": "AS Monaco"
           },
-          "name": "Riviera vs AS Monaco",
-          "venue": "Stade Charles Ehrmann",
+          "name": "FC Chambly vs AS Monaco",
+          "venue": "",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
           "group": "Europe"
         },
         {
-          "id": "401937574",
-          "date": "2026-12-20",
-          "kickoff": "16:30",
-          "kickoff_iso": "2026-12-20T16:30Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "US Marseille Endoume"
-          },
-          "away": {
-            "name": "Bourg-Peronnas"
-          },
-          "name": "US Marseille Endoume vs Bourg-Peronnas",
-          "venue": "Stade Malpasse",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937580",
-          "date": "2026-12-20",
+          "id": "401947454",
+          "date": "2027-01-09",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2027-01-09T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Lens"
           },
           "away": {
-            "name": "Reipertswiller"
+            "name": "AJ Auxerre"
           },
-          "name": "Lens vs Reipertswiller",
-          "venue": "Stade Bollaert-Delelis",
+          "name": "Lens vs AJ Auxerre",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401947474",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Les Ulis"
+          },
+          "away": {
+            "name": "Lorient"
+          },
+          "name": "Les Ulis vs Lorient",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401947457",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Lille"
+          },
+          "away": {
+            "name": "Troyes"
+          },
+          "name": "Lille vs Troyes",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401947475",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Nimes"
+          },
+          "away": {
+            "name": "Montpellier"
+          },
+          "name": "Nimes vs Montpellier",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401947458",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Racing Besancon"
+          },
+          "away": {
+            "name": "Saint-\u00c9tienne"
+          },
+          "name": "Racing Besancon vs Saint-\u00c9tienne",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401947456",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Saint-Pryv\u00e9 Saint Hilaire"
+          },
+          "away": {
+            "name": "Sochaux"
+          },
+          "name": "Saint-Pryv\u00e9 Saint Hilaire vs Sochaux",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401947459",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Stade de Reims"
+          },
+          "away": {
+            "name": "Versailles 78"
+          },
+          "name": "Stade de Reims vs Versailles 78",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401947453",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Strasbourg"
+          },
+          "away": {
+            "name": "Le Havre AC"
+          },
+          "name": "Strasbourg vs Le Havre AC",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401947460",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "TBD Home"
+          },
+          "away": {
+            "name": "Le Mans"
+          },
+          "name": "TBD Home vs Le Mans",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401947461",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "US Marseille Endoume"
+          },
+          "away": {
+            "name": "Lyon"
+          },
+          "name": "US Marseille Endoume vs Lyon",
+          "venue": "",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
           "group": "Europe"
         }
       ],
-      "count": 11
+      "count": 16
     },
     "Champions League": {
       "code": "uefa.champions",
@@ -1432,9 +1679,161 @@
           "league_code": "eng.fa",
           "region": "UK",
           "group": "UK"
+        },
+        {
+          "id": "401938983",
+          "date": "2027-01-10",
+          "kickoff": "12:00",
+          "kickoff_iso": "2027-01-10T12:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Coventry City"
+          },
+          "away": {
+            "name": "Barrow"
+          },
+          "name": "Coventry City vs Barrow",
+          "venue": "Coventry Building Society Arena",
+          "league": "FA Cup",
+          "league_code": "eng.fa",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401938982",
+          "date": "2027-01-10",
+          "kickoff": "13:30",
+          "kickoff_iso": "2027-01-10T13:30Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Mansfield Town"
+          },
+          "away": {
+            "name": "Tottenham Hotspur"
+          },
+          "name": "Mansfield Town vs Tottenham Hotspur",
+          "venue": "One Call Stadium",
+          "league": "FA Cup",
+          "league_code": "eng.fa",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401938984",
+          "date": "2027-01-10",
+          "kickoff": "14:30",
+          "kickoff_iso": "2027-01-10T14:30Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Brentford"
+          },
+          "away": {
+            "name": "Hull City"
+          },
+          "name": "Brentford vs Hull City",
+          "venue": "Gtech Community Stadium",
+          "league": "FA Cup",
+          "league_code": "eng.fa",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401938978",
+          "date": "2027-01-10",
+          "kickoff": "14:30",
+          "kickoff_iso": "2027-01-10T14:30Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Grimsby Town"
+          },
+          "away": {
+            "name": "Reading"
+          },
+          "name": "Grimsby Town vs Reading",
+          "venue": "Blundell Park",
+          "league": "FA Cup",
+          "league_code": "eng.fa",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401939117",
+          "date": "2027-01-10",
+          "kickoff": "14:30",
+          "kickoff_iso": "2027-01-10T14:30Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Norwich City"
+          },
+          "away": {
+            "name": "Derby County"
+          },
+          "name": "Norwich City vs Derby County",
+          "venue": "Carrow Road",
+          "league": "FA Cup",
+          "league_code": "eng.fa",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401939109",
+          "date": "2027-01-10",
+          "kickoff": "14:30",
+          "kickoff_iso": "2027-01-10T14:30Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Preston North End"
+          },
+          "away": {
+            "name": "West Ham United"
+          },
+          "name": "Preston North End vs West Ham United",
+          "venue": "Deepdale",
+          "league": "FA Cup",
+          "league_code": "eng.fa",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401939127",
+          "date": "2027-01-10",
+          "kickoff": "14:30",
+          "kickoff_iso": "2027-01-10T14:30Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "West Bromwich Albion"
+          },
+          "away": {
+            "name": "Stoke City"
+          },
+          "name": "West Bromwich Albion vs Stoke City",
+          "venue": "The Hawthorns",
+          "league": "FA Cup",
+          "league_code": "eng.fa",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401938986",
+          "date": "2027-01-10",
+          "kickoff": "16:30",
+          "kickoff_iso": "2027-01-10T16:30Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Chelsea"
+          },
+          "away": {
+            "name": "Manchester United"
+          },
+          "name": "Chelsea vs Manchester United",
+          "venue": "Stamford Bridge",
+          "league": "FA Cup",
+          "league_code": "eng.fa",
+          "region": "UK",
+          "group": "UK"
         }
       ],
-      "count": 23
+      "count": 31
     },
     {
       "code": "eng.league_cup",
@@ -1740,216 +2139,311 @@
       "group": "Europe",
       "matches": [
         {
-          "id": "401937566",
-          "date": "2026-12-20",
-          "kickoff": "13:45",
-          "kickoff_iso": "2026-12-20T13:45Z",
+          "id": "401947455",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
-            "name": "Castanet"
+            "name": "Anglet Genets"
           },
           "away": {
-            "name": "Marseille"
+            "name": "Annecy"
           },
-          "name": "Castanet vs Marseille",
-          "venue": "Stadium Municipal de Toulouse",
+          "name": "Anglet Genets vs Annecy",
+          "venue": "",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
           "group": "Europe"
         },
         {
-          "id": "401937584",
-          "date": "2026-12-20",
-          "kickoff": "13:45",
-          "kickoff_iso": "2026-12-20T13:45Z",
+          "id": "401947473",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
-            "name": "Lyon"
+            "name": "Bayonne"
           },
           "away": {
-            "name": "AS Nancy Lorraine"
+            "name": "Nice"
           },
-          "name": "Lyon vs AS Nancy Lorraine",
-          "venue": "Groupama Stadium",
+          "name": "Bayonne vs Nice",
+          "venue": "",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
           "group": "Europe"
         },
         {
-          "id": "401937599",
-          "date": "2026-12-20",
-          "kickoff": "13:45",
-          "kickoff_iso": "2026-12-20T13:45Z",
+          "id": "401947471",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
-            "name": "Paris FC"
-          },
-          "away": {
-            "name": "Sochaux"
-          },
-          "name": "Paris FC vs Sochaux",
-          "venue": "Stade Jean Bouin",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937568",
-          "date": "2026-12-20",
-          "kickoff": "13:45",
-          "kickoff_iso": "2026-12-20T13:45Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Sabl\u00e9 FC"
+            "name": "Brest"
           },
           "away": {
             "name": "Stade Rennais"
           },
-          "name": "Sabl\u00e9 FC vs Stade Rennais",
-          "venue": "Stade R\u00e9my Lambert",
+          "name": "Brest vs Stade Rennais",
+          "venue": "",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
           "group": "Europe"
         },
         {
-          "id": "401937596",
-          "date": "2026-12-20",
-          "kickoff": "13:45",
-          "kickoff_iso": "2026-12-20T13:45Z",
+          "id": "401947452",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
-            "name": "Valenciennes"
-          },
-          "away": {
-            "name": "Lille"
-          },
-          "name": "Valenciennes vs Lille",
-          "venue": "Stade du Hainaut",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937570",
-          "date": "2026-12-20",
-          "kickoff": "16:30",
-          "kickoff_iso": "2026-12-20T16:30Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Bressuire"
-          },
-          "away": {
-            "name": "Anglet Genets"
-          },
-          "name": "Bressuire vs Anglet Genets",
-          "venue": "Stade Alain Metayer",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937578",
-          "date": "2026-12-20",
-          "kickoff": "16:30",
-          "kickoff_iso": "2026-12-20T16:30Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "FC Fleury 91"
-          },
-          "away": {
             "name": "Concarneau"
           },
-          "name": "FC Fleury 91 vs Concarneau",
-          "venue": "Stade Robert Bobin",
+          "away": {
+            "name": "Paris Saint-Germain"
+          },
+          "name": "Concarneau vs Paris Saint-Germain",
+          "venue": "",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
           "group": "Europe"
         },
         {
-          "id": "401937583",
-          "date": "2026-12-20",
-          "kickoff": "16:30",
-          "kickoff_iso": "2026-12-20T16:30Z",
+          "id": "401947472",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
-            "name": "Pays de Saint-Omer"
+            "name": "ES Thaon"
           },
           "away": {
-            "name": "Racing Besancon"
+            "name": "Marseille"
           },
-          "name": "Pays de Saint-Omer vs Racing Besancon",
-          "venue": "Stade Gaston Bonnet",
+          "name": "ES Thaon vs Marseille",
+          "venue": "",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
           "group": "Europe"
         },
         {
-          "id": "401937573",
-          "date": "2026-12-20",
-          "kickoff": "16:30",
-          "kickoff_iso": "2026-12-20T16:30Z",
+          "id": "401947476",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
-            "name": "Riviera"
+            "name": "FC Chambly"
           },
           "away": {
             "name": "AS Monaco"
           },
-          "name": "Riviera vs AS Monaco",
-          "venue": "Stade Charles Ehrmann",
+          "name": "FC Chambly vs AS Monaco",
+          "venue": "",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
           "group": "Europe"
         },
         {
-          "id": "401937574",
-          "date": "2026-12-20",
-          "kickoff": "16:30",
-          "kickoff_iso": "2026-12-20T16:30Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "US Marseille Endoume"
-          },
-          "away": {
-            "name": "Bourg-Peronnas"
-          },
-          "name": "US Marseille Endoume vs Bourg-Peronnas",
-          "venue": "Stade Malpasse",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401937580",
-          "date": "2026-12-20",
+          "id": "401947454",
+          "date": "2027-01-09",
           "kickoff": "20:00",
-          "kickoff_iso": "2026-12-20T20:00Z",
+          "kickoff_iso": "2027-01-09T20:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Lens"
           },
           "away": {
-            "name": "Reipertswiller"
+            "name": "AJ Auxerre"
           },
-          "name": "Lens vs Reipertswiller",
-          "venue": "Stade Bollaert-Delelis",
+          "name": "Lens vs AJ Auxerre",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401947474",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Les Ulis"
+          },
+          "away": {
+            "name": "Lorient"
+          },
+          "name": "Les Ulis vs Lorient",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401947457",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Lille"
+          },
+          "away": {
+            "name": "Troyes"
+          },
+          "name": "Lille vs Troyes",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401947475",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Nimes"
+          },
+          "away": {
+            "name": "Montpellier"
+          },
+          "name": "Nimes vs Montpellier",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401947458",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Racing Besancon"
+          },
+          "away": {
+            "name": "Saint-\u00c9tienne"
+          },
+          "name": "Racing Besancon vs Saint-\u00c9tienne",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401947456",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Saint-Pryv\u00e9 Saint Hilaire"
+          },
+          "away": {
+            "name": "Sochaux"
+          },
+          "name": "Saint-Pryv\u00e9 Saint Hilaire vs Sochaux",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401947459",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Stade de Reims"
+          },
+          "away": {
+            "name": "Versailles 78"
+          },
+          "name": "Stade de Reims vs Versailles 78",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401947453",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Strasbourg"
+          },
+          "away": {
+            "name": "Le Havre AC"
+          },
+          "name": "Strasbourg vs Le Havre AC",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401947460",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "TBD Home"
+          },
+          "away": {
+            "name": "Le Mans"
+          },
+          "name": "TBD Home vs Le Mans",
+          "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401947461",
+          "date": "2027-01-09",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-09T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "US Marseille Endoume"
+          },
+          "away": {
+            "name": "Lyon"
+          },
+          "name": "US Marseille Endoume vs Lyon",
+          "venue": "",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
           "group": "Europe"
         }
       ],
-      "count": 11
+      "count": 16
     }
   ],
   "uefa": [

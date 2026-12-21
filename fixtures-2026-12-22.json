@@ -1,0 +1,325 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-21T16:45:06.889443+00:00",
+  "source": "espn_scoreboard",
+  "leagues": [
+    {
+      "name": "League One",
+      "code": "eng.3",
+      "region": "UK",
+      "priority": 3,
+      "matches": [
+        {
+          "id": "401880833",
+          "league": "League One",
+          "league_code": "eng.3",
+          "region": "UK",
+          "priority": 3,
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-22T19:45Z",
+          "status": "pre",
+          "venue": "One Call Stadium",
+          "home": {
+            "name": "Mansfield Town",
+            "short": "MNF",
+            "id": "304",
+            "record": "5-6-7",
+            "form": "DLWLL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Leyton Orient",
+            "short": "LEY",
+            "id": "309",
+            "record": "8-2-8",
+            "form": "LLWWW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 2.05,
+            "draw": 3.65,
+            "away": 3.3,
+            "raw": "MNF +105",
+            "source": "espn-summary",
+            "ou_line": 2.5,
+            "over_under": 2.5,
+            "over": 1.61,
+            "over_2.5": 1.61,
+            "under": 2.2,
+            "under_2.5": 2.2
+          },
+          "name": "Mansfield Town vs Leyton Orient"
+        }
+      ]
+    },
+    {
+      "name": "EFL Trophy",
+      "code": "eng.trophy",
+      "region": "UK",
+      "priority": 8,
+      "matches": [
+        {
+          "id": "401936562",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "priority": 8,
+          "kickoff": "19:00",
+          "kickoff_iso": "2026-12-22T19:00Z",
+          "status": "pre",
+          "venue": "The Hive Stadium",
+          "home": {
+            "name": "Barnet",
+            "short": "BAR",
+            "id": "280",
+            "record": "",
+            "form": "DWWWL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Leicester City",
+            "short": "LEI",
+            "id": "375",
+            "record": "",
+            "form": "LWWLW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 4.3,
+            "draw": 4.1,
+            "away": 1.61,
+            "raw": "LEI -165",
+            "source": "espn-summary",
+            "ou_line": 3.5,
+            "over_under": 3.5,
+            "over": 1.95,
+            "under": 1.67
+          },
+          "name": "Barnet vs Leicester City"
+        },
+        {
+          "id": "401936573",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "priority": 8,
+          "kickoff": "19:00",
+          "kickoff_iso": "2026-12-22T19:00Z",
+          "status": "pre",
+          "venue": "Kenilworth Road",
+          "home": {
+            "name": "Luton Town",
+            "short": "LTN",
+            "id": "301",
+            "record": "",
+            "form": "DLWWD",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Crystal Palace U21",
+            "short": "PAL",
+            "id": "21033",
+            "record": "",
+            "form": "WLWLL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.14,
+            "draw": 7.5,
+            "away": 11.0,
+            "raw": "LTN -700",
+            "source": "espn-summary",
+            "ou_line": 3.5,
+            "over_under": 3.5,
+            "over": 1.56,
+            "under": 2.15
+          },
+          "name": "Luton Town vs Crystal Palace U21"
+        },
+        {
+          "id": "401936575",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "priority": 8,
+          "kickoff": "19:00",
+          "kickoff_iso": "2026-12-22T19:00Z",
+          "status": "pre",
+          "venue": "Meadow Lane",
+          "home": {
+            "name": "Notts County",
+            "short": "NCO",
+            "id": "340",
+            "record": "",
+            "form": "WWWWD",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Blackpool",
+            "short": "BLP",
+            "id": "346",
+            "record": "",
+            "form": "LLWLD",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.95,
+            "draw": 3.5,
+            "away": 3.3,
+            "raw": "NCO -105",
+            "source": "espn-summary",
+            "ou_line": 2.5,
+            "over_under": 2.5,
+            "over": 1.56,
+            "over_2.5": 1.56,
+            "under": 2.2,
+            "under_2.5": 2.2
+          },
+          "name": "Notts County vs Blackpool"
+        },
+        {
+          "id": "401936555",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "priority": 8,
+          "kickoff": "19:00",
+          "kickoff_iso": "2026-12-22T19:00Z",
+          "status": "pre",
+          "venue": "Adams Park",
+          "home": {
+            "name": "Wycombe Wanderers",
+            "short": "WYC",
+            "id": "344",
+            "record": "",
+            "form": "LWLDD",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Arsenal U21",
+            "short": "ARS",
+            "id": "19299",
+            "record": "",
+            "form": "DWLLL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.43,
+            "draw": 5.0,
+            "away": 4.8,
+            "raw": "WYC -230",
+            "source": "espn-summary",
+            "ou_line": 3.5,
+            "over_under": 3.5,
+            "over": 1.69,
+            "under": 1.95
+          },
+          "name": "Wycombe Wanderers vs Arsenal U21"
+        }
+      ]
+    },
+    {
+      "name": "Primeira Liga",
+      "code": "por.1",
+      "region": "Europe",
+      "priority": 29,
+      "matches": [
+        {
+          "id": "401885363",
+          "league": "Primeira Liga",
+          "league_code": "por.1",
+          "region": "Europe",
+          "priority": 29,
+          "kickoff": "18:45",
+          "kickoff_iso": "2026-12-22T18:45Z",
+          "status": "pre",
+          "venue": "Est\u00e1dio Municipal de Braga",
+          "home": {
+            "name": "Braga",
+            "short": "SCB",
+            "id": "2994",
+            "record": "6-3-5",
+            "form": "WLLWD",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Acad\u00e9mico de Viseu",
+            "short": "ACV",
+            "id": "21607",
+            "record": "6-3-5",
+            "form": "DLLLW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.41,
+            "draw": 4.6,
+            "away": 7.0,
+            "raw": "SCB -245",
+            "source": "espn-summary",
+            "ou_line": 2.5,
+            "over_under": 2.5,
+            "over": 1.69,
+            "over_2.5": 1.69,
+            "under": 2.05,
+            "under_2.5": 2.05
+          },
+          "name": "Braga vs Acad\u00e9mico de Viseu"
+        },
+        {
+          "id": "401885358",
+          "league": "Primeira Liga",
+          "league_code": "por.1",
+          "region": "Europe",
+          "priority": 29,
+          "kickoff": "20:45",
+          "kickoff_iso": "2026-12-22T20:45Z",
+          "status": "pre",
+          "venue": "Est\u00e1dio Jos\u00e9 Alvalade",
+          "home": {
+            "name": "Sporting CP",
+            "short": "SCP",
+            "id": "2250",
+            "record": "9-3-2",
+            "form": "WWDWL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Estoril",
+            "short": "EPF",
+            "id": "12216",
+            "record": "1-3-9",
+            "form": "DDLLL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.17,
+            "draw": 7.5,
+            "away": 12.0,
+            "raw": "SCP -575",
+            "source": "espn-summary",
+            "ou_line": 3.5,
+            "over_under": 3.5,
+            "over": 1.87,
+            "under": 1.83
+          },
+          "name": "Sporting CP vs Estoril"
+        }
+      ]
+    }
+  ],
+  "match_count": 7
+}

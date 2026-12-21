@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-20T16:00:59.434023+00:00",
+  "generated_at": "2026-12-21T16:44:14.219304+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -39,14 +39,16 @@
           },
           "odds": {
             "home": 2.05,
-            "draw": 3.9,
-            "away": 3.3,
+            "draw": 3.75,
+            "away": 3.4,
             "raw": "CHE +105",
             "source": "espn-summary",
-            "ou_line": 3.5,
-            "over_under": 3.5,
-            "over": 2.3,
-            "under": 1.62
+            "ou_line": 2.5,
+            "over_under": 2.5,
+            "over": 1.57,
+            "over_2.5": 1.57,
+            "under": 2.4,
+            "under_2.5": 2.4
           },
           "name": "Chelsea vs Aston Villa"
         }
@@ -89,15 +91,13 @@
           "odds": {
             "home": 1.91,
             "draw": 3.85,
-            "away": 3.75,
+            "away": 3.7,
             "raw": "ATH -110",
             "source": "espn-summary",
-            "ou_line": 2.5,
-            "over_under": 2.5,
-            "over": 1.69,
-            "over_2.5": 1.69,
-            "under": 2.15,
-            "under_2.5": 2.15
+            "ou_line": 3.5,
+            "over_under": 3.5,
+            "over": 2.25,
+            "under": 1.62
           },
           "name": "Athletic Club vs Real Betis"
         }
@@ -177,15 +177,15 @@
             "winner": false
           },
           "odds": {
-            "home": 15.0,
-            "draw": 9.0,
-            "away": 1.11,
-            "raw": "SLB -900",
+            "home": 21.0,
+            "draw": 11.0,
+            "away": 1.09,
+            "raw": "SLB -1100",
             "source": "espn-summary",
-            "ou_line": 3.5,
-            "over_under": 3.5,
-            "over": 1.69,
-            "under": 2.05
+            "ou_line": 4.5,
+            "over_under": 4.5,
+            "over": 2.25,
+            "under": 1.61
           },
           "name": "Rio Ave vs Benfica"
         },
@@ -218,17 +218,17 @@
             "winner": false
           },
           "odds": {
-            "home": 6.5,
-            "draw": 4.4,
-            "away": 1.44,
-            "raw": "FCP -225",
+            "home": 8.5,
+            "draw": 5.0,
+            "away": 1.35,
+            "raw": "FCP -285",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.77,
-            "over_2.5": 1.77,
-            "under": 1.91,
-            "under_2.5": 1.91
+            "over": 1.71,
+            "over_2.5": 1.71,
+            "under": 2.05,
+            "under_2.5": 2.05
           },
           "name": "FC Famalicao vs FC Porto"
         }
@@ -269,17 +269,17 @@
             "winner": false
           },
           "odds": {
-            "home": 1.48,
-            "draw": 4.5,
-            "away": 6.0,
-            "raw": "TRAB -210",
+            "home": 1.61,
+            "draw": 4.0,
+            "away": 5.25,
+            "raw": "TRAB -160",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.61,
-            "over_2.5": 1.61,
-            "under": 2.2,
-            "under_2.5": 2.2
+            "over": 1.77,
+            "over_2.5": 1.77,
+            "under": 1.95,
+            "under_2.5": 1.95
           },
           "name": "Trabzonspor vs Kocaelispor"
         }
