@@ -1,0 +1,1880 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-22T14:53:50.250156+00:00",
+  "frozen": true,
+  "leagues": [
+    {
+      "name": "Scottish Championship",
+      "code": "sco.2",
+      "region": "UK",
+      "category": "uk",
+      "priority": 10,
+      "matches": [
+        {
+          "id": "401878501",
+          "name": "Arbroath vs Inverness Caledonian Thistle",
+          "kickoff": "19:30",
+          "kickoff_iso": "2026-12-23T19:30Z",
+          "status": "pre",
+          "venue": "Gayfield Park",
+          "home": {
+            "name": "Arbroath",
+            "short": "ARB",
+            "id": "252",
+            "record": "7-2-10",
+            "form": "WLWLW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Inverness Caledonian Thistle",
+            "short": "ICT",
+            "id": "253",
+            "record": "7-6-6",
+            "form": "DWWWL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 4.0,
+            "draw": 3.7,
+            "away": 1.8,
+            "_est": false,
+            "_missing": false,
+            "over": 1.77,
+            "under": 1.91,
+            "over_2.5": 1.77,
+            "under_2.5": 1.91,
+            "ou_line": 2.5,
+            "over_under": 2.5
+          },
+          "consensus": {
+            "pick": "draw",
+            "pick_label": "Draw",
+            "bot_count": 1,
+            "avg_conf": 63.0,
+            "strength": "solid",
+            "odds_est": false,
+            "bots": [
+              "MatchMind",
+              "GoalsGuru"
+            ],
+            "odds": 3.7,
+            "tippable": true
+          },
+          "bet_builder": {
+            "legs": [
+              {
+                "market": "Match result",
+                "selection": "Draw",
+                "note": "MatchMind 1X2"
+              },
+              {
+                "market": "Total goals",
+                "selection": "Under 2.5",
+                "note": "\u03bc\u22482.4 borderline \u2014 lean under"
+              },
+              {
+                "market": "BTTS",
+                "selection": "Yes",
+                "note": "exp 1.3-1.1"
+              },
+              {
+                "market": "Total cards",
+                "selection": "Over 3.5",
+                "note": "no card history \u2014 default"
+              },
+              {
+                "market": "Total corners",
+                "selection": "Under 10.5",
+                "note": "proxy \u2014 no live corner feed"
+              },
+              {
+                "market": "Scoreline",
+                "selection": "1-1",
+                "note": "form GF/GA model"
+              }
+            ],
+            "scoreline": "1-1",
+            "safer": "Draw or under 3.5 goals",
+            "exp_goals": 2.45,
+            "exp_home": 1.34,
+            "exp_away": 1.1,
+            "note": "Goals/cards from recent form where available. Corners are proxies only. Not betting advice."
+          },
+          "stats": {
+            "home": {
+              "name": "Arbroath",
+              "side": "home",
+              "record": "7-2-10",
+              "wins": 7,
+              "draws": 2,
+              "losses": 10,
+              "win_pct": 36.8,
+              "overall_form_last3": "WLW",
+              "overall_form_last3_record": "2-0-1",
+              "venue_form_last5": "LWWLL",
+              "venue_form_record": "2-0-3",
+              "venue_form_label": "Last 5 at home",
+              "l3_gf": 5,
+              "l3_ga": 5,
+              "l3_cs": 1,
+              "venue_l5_gf": 8,
+              "venue_l5_ga": 12,
+              "venue_l5_cs": 0,
+              "overall3_matches": [
+                {
+                  "date": "2026-12-19",
+                  "venue": "A",
+                  "opponent": "Greenock Morton",
+                  "gf": 1,
+                  "ga": 0,
+                  "ft": "1-0",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": 10,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-12-11",
+                  "venue": "H",
+                  "opponent": "Partick Thistle",
+                  "gf": 1,
+                  "ga": 4,
+                  "ft": "1-4",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 1,
+                  "yellow_cards": 0,
+                  "fouls": 11,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-05",
+                  "venue": "A",
+                  "opponent": "Queen's Park",
+                  "gf": 3,
+                  "ga": 1,
+                  "ft": "3-1",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": 14,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                }
+              ],
+              "venue_matches": [
+                {
+                  "date": "2026-12-11",
+                  "venue": "H",
+                  "opponent": "Partick Thistle",
+                  "gf": 1,
+                  "ga": 4,
+                  "ft": "1-4",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 1,
+                  "yellow_cards": 0,
+                  "fouls": 11,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-21",
+                  "venue": "H",
+                  "opponent": "Stenhousemuir",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-07",
+                  "venue": "H",
+                  "opponent": "Ayr",
+                  "gf": 4,
+                  "ga": 1,
+                  "ft": "4-1",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-31",
+                  "venue": "H",
+                  "opponent": "Raith Rvs",
+                  "gf": 0,
+                  "ga": 4,
+                  "ft": "0-4",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-10",
+                  "venue": "H",
+                  "opponent": "Morton",
+                  "gf": 1,
+                  "ga": 2,
+                  "ft": "1-2",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 1,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                }
+              ],
+              "position": 8,
+              "position_label": "8/10",
+              "streaks": {
+                "unbeaten": 1,
+                "wins": 1,
+                "clean_sheets": 1,
+                "scoring": 3,
+                "winless": 0
+              },
+              "streaks_venue": {
+                "unbeaten": 0,
+                "wins": 0,
+                "clean_sheets": 0,
+                "scoring": 3,
+                "winless": 1
+              },
+              "flags": [
+                "3 reds in last 10 games"
+              ],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 5,
+                "pct": 50,
+                "label": "5/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 4,
+                "pct": 80,
+                "label": "4/5"
+              },
+              "yellow_l5_avg": 2.0,
+              "yellow_venue_l5_avg": 0.8,
+              "red_l5_avg": 0.2,
+              "red_venue_l5_avg": 0.4,
+              "red_l10_total": 3,
+              "note": "",
+              "overall5_matches": [
+                {
+                  "date": "2026-12-19",
+                  "venue": "A",
+                  "opponent": "Greenock Morton",
+                  "gf": 1,
+                  "ga": 0,
+                  "ft": "1-0",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": 10,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-12-11",
+                  "venue": "H",
+                  "opponent": "Partick Thistle",
+                  "gf": 1,
+                  "ga": 4,
+                  "ft": "1-4",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 1,
+                  "yellow_cards": 0,
+                  "fouls": 11,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-05",
+                  "venue": "A",
+                  "opponent": "Queen's Park",
+                  "gf": 3,
+                  "ga": 1,
+                  "ft": "3-1",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": 14,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-12-01",
+                  "venue": "A",
+                  "opponent": "Dunfermline Athletic",
+                  "gf": 0,
+                  "ga": 1,
+                  "ft": "0-1",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 4,
+                  "fouls": 13,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-21",
+                  "venue": "H",
+                  "opponent": "Stenhousemuir",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "position_band": "bottom"
+            },
+            "away": {
+              "name": "Inverness Caledonian Thistle",
+              "side": "away",
+              "record": "7-6-6",
+              "wins": 7,
+              "draws": 6,
+              "losses": 6,
+              "win_pct": 36.8,
+              "overall_form_last3": "LWW",
+              "overall_form_last3_record": "2-0-1",
+              "venue_form_last5": "LW",
+              "venue_form_record": "1-0-1",
+              "venue_form_label": "Last 5 away",
+              "l3_gf": 6,
+              "l3_ga": 3,
+              "l3_cs": 1,
+              "venue_l5_gf": 3,
+              "venue_l5_ga": 3,
+              "venue_l5_cs": 0,
+              "overall3_matches": [
+                {
+                  "date": "2026-12-19",
+                  "venue": "A",
+                  "opponent": "Stenhousemuir",
+                  "gf": 1,
+                  "ga": 2,
+                  "ft": "1-2",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 1,
+                  "yellow_cards": 2,
+                  "fouls": 17,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-12",
+                  "venue": "H",
+                  "opponent": "Queen's Park",
+                  "gf": 3,
+                  "ga": 0,
+                  "ft": "3-0",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": 12,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-12-05",
+                  "venue": "A",
+                  "opponent": "Greenock Morton",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": 17,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                }
+              ],
+              "venue_matches": [
+                {
+                  "date": "2026-12-19",
+                  "venue": "A",
+                  "opponent": "Stenhousemuir",
+                  "gf": 1,
+                  "ga": 2,
+                  "ft": "1-2",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 1,
+                  "yellow_cards": 2,
+                  "fouls": 17,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-05",
+                  "venue": "A",
+                  "opponent": "Greenock Morton",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": 17,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                }
+              ],
+              "position": null,
+              "position_label": null,
+              "streaks": {
+                "unbeaten": 0,
+                "wins": 0,
+                "clean_sheets": 0,
+                "scoring": 3,
+                "winless": 1
+              },
+              "streaks_venue": {
+                "unbeaten": 0,
+                "wins": 0,
+                "clean_sheets": 0,
+                "scoring": 2,
+                "winless": 1
+              },
+              "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last5": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_last10": {
+                "n": 3,
+                "yes": 2,
+                "pct": 67,
+                "label": "2/3"
+              },
+              "btts_venue_last5": {
+                "n": 2,
+                "yes": 2,
+                "pct": 100,
+                "label": "2/2"
+              },
+              "yellow_l5_avg": 1.33,
+              "yellow_venue_l5_avg": 2.0,
+              "red_l5_avg": 0.33,
+              "red_venue_l5_avg": 0.5,
+              "red_l10_total": 1,
+              "note": "",
+              "overall5_matches": [
+                {
+                  "date": "2026-12-19",
+                  "venue": "A",
+                  "opponent": "Stenhousemuir",
+                  "gf": 1,
+                  "ga": 2,
+                  "ft": "1-2",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 1,
+                  "yellow_cards": 2,
+                  "fouls": 17,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-12",
+                  "venue": "H",
+                  "opponent": "Queen's Park",
+                  "gf": 3,
+                  "ga": 0,
+                  "ft": "3-0",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": 12,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-12-05",
+                  "venue": "A",
+                  "opponent": "Greenock Morton",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": 17,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                }
+              ]
+            },
+            "h2h": {
+              "n": 0,
+              "record": "0-0-0",
+              "chars": "",
+              "label": "H2H (from Arbroath view)",
+              "matches": []
+            },
+            "is_derby": false,
+            "card_flags": [
+              "Tight matchup \u2014 cards often rise"
+            ]
+          },
+          "tippable": true,
+          "value_flags": [
+            {
+              "outcome": "draw",
+              "label": "Draw",
+              "model_pct": 43,
+              "implied_pct": 25,
+              "odds": 3.7,
+              "edge": 0.177,
+              "note": "Draw at 3.70 (~25% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long."
+            },
+            {
+              "outcome": "home",
+              "label": "Arbroath win",
+              "model_pct": 30,
+              "implied_pct": 23,
+              "odds": 4.0,
+              "edge": 0.072,
+              "note": "Arbroath win at 4.00 looks overpriced vs model 30% (market ~23%)."
+            }
+          ],
+          "tips": [
+            {
+              "bot": "MatchMind",
+              "pick": "draw",
+              "pick_label": "Draw",
+              "conf": 63,
+              "odds": 3.7,
+              "probs": {
+                "home": 0.304,
+                "draw": 0.428,
+                "away": 0.268
+              },
+              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nArbroath last 5 overall: LWWLL (2-0-3 in that run).\n\nInverness Caledonian Thistle last 5 overall: LW (1-0-1).\n\nArbroath season record is 7-2-10 (wins-draws-losses overall), 37% wins, 1.21 pts/game.\n\nInverness Caledonian Thistle season record is 7-6-6 (W-D-L overall), 37% wins, 1.42 pts/game.\n\nLast-5 form is close (gap +0.05), so the draw at about 3.70 is preferred over forcing a side.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "kind": "1x2",
+              "stars": 1
+            },
+            {
+              "bot": "GoalsGuru",
+              "pick": "draw",
+              "pick_label": "Draw @ 3.70 (value)",
+              "market": "1X2 value",
+              "selection": "Draw",
+              "conf": 82,
+              "odds": 3.7,
+              "probs": {
+                "home": 0.304,
+                "draw": 0.428,
+                "away": 0.268
+              },
+              "value_flags": [
+                {
+                  "outcome": "draw",
+                  "label": "Draw",
+                  "model_pct": 43,
+                  "implied_pct": 25,
+                  "odds": 3.7,
+                  "edge": 0.177,
+                  "note": "Draw at 3.70 (~25% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long."
+                },
+                {
+                  "outcome": "home",
+                  "label": "Arbroath win",
+                  "model_pct": 30,
+                  "implied_pct": 23,
+                  "odds": 4.0,
+                  "edge": 0.072,
+                  "note": "Arbroath win at 4.00 looks overpriced vs model 30% (market ~23%)."
+                }
+              ],
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.70 (~25% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long. Model 43% vs market ~25% \u2014 edge ~18%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
+              "kind": "value",
+              "edge": 0.177,
+              "model_pct": 43,
+              "implied_pct": 25,
+              "stars": 1
+            }
+          ]
+        },
+        {
+          "id": "401878500",
+          "name": "Ayr United vs Greenock Morton",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-23T19:45Z",
+          "status": "pre",
+          "venue": "Somerset Park",
+          "home": {
+            "name": "Ayr United",
+            "short": "AYR",
+            "id": "248",
+            "record": "6-4-8",
+            "form": "LWLWW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Greenock Morton",
+            "short": "MORT",
+            "id": "411",
+            "record": "5-1-12",
+            "form": "LLWLW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.62,
+            "draw": 3.75,
+            "away": 4.8,
+            "_est": false,
+            "_missing": false,
+            "over": 1.8,
+            "under": 1.87,
+            "over_2.5": 1.8,
+            "under_2.5": 1.87,
+            "ou_line": 2.5,
+            "over_under": 2.5
+          },
+          "consensus": {
+            "pick": "home",
+            "pick_label": "Ayr United win",
+            "bot_count": 1,
+            "avg_conf": 62.0,
+            "strength": "solid",
+            "odds_est": false,
+            "bots": [
+              "MatchMind"
+            ],
+            "odds": 1.62,
+            "tippable": true
+          },
+          "bet_builder": {
+            "legs": [
+              {
+                "market": "Match result",
+                "selection": "Ayr United to win",
+                "note": "MatchMind 1X2"
+              },
+              {
+                "market": "Total goals",
+                "selection": "Under 2.5",
+                "note": "\u03bc\u22482.3 borderline \u2014 lean under"
+              },
+              {
+                "market": "BTTS",
+                "selection": "Yes",
+                "note": "exp 1.3-1.0"
+              },
+              {
+                "market": "Total cards",
+                "selection": "Over 3.5",
+                "note": "no card history \u2014 default"
+              },
+              {
+                "market": "Total corners",
+                "selection": "Under 10.5",
+                "note": "proxy \u2014 no live corner feed"
+              },
+              {
+                "market": "Scoreline",
+                "selection": "2-1",
+                "note": "form GF/GA model"
+              }
+            ],
+            "scoreline": "2-1",
+            "safer": "Ayr United to win or under 3.5 goals",
+            "exp_goals": 2.3,
+            "exp_home": 1.31,
+            "exp_away": 0.98,
+            "note": "Goals/cards from recent form where available. Corners are proxies only. Not betting advice."
+          },
+          "stats": {
+            "home": {
+              "name": "Ayr United",
+              "side": "home",
+              "record": "6-4-8",
+              "wins": 6,
+              "draws": 4,
+              "losses": 8,
+              "win_pct": 33.3,
+              "overall_form_last3": "LWL",
+              "overall_form_last3_record": "1-0-2",
+              "venue_form_last5": "WWWLD",
+              "venue_form_record": "3-1-1",
+              "venue_form_label": "Last 5 at home",
+              "l3_gf": 3,
+              "l3_ga": 3,
+              "l3_cs": 1,
+              "venue_l5_gf": 9,
+              "venue_l5_ga": 5,
+              "venue_l5_cs": 1,
+              "overall3_matches": [
+                {
+                  "date": "2026-12-19",
+                  "venue": "A",
+                  "opponent": "Partick Thistle",
+                  "gf": 1,
+                  "ga": 2,
+                  "ft": "1-2",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": 8,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-12",
+                  "venue": "H",
+                  "opponent": "Livingston",
+                  "gf": 2,
+                  "ga": 0,
+                  "ft": "2-0",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": 9,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-05",
+                  "venue": "A",
+                  "opponent": "Stenhousemuir",
+                  "gf": 0,
+                  "ga": 1,
+                  "ft": "0-1",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": 11,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "venue_matches": [
+                {
+                  "date": "2026-12-12",
+                  "venue": "H",
+                  "opponent": "Livingston",
+                  "gf": 2,
+                  "ga": 0,
+                  "ft": "2-0",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": 9,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-14",
+                  "venue": "H",
+                  "opponent": "Raith Rvs",
+                  "gf": 3,
+                  "ga": 1,
+                  "ft": "3-1",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-31",
+                  "venue": "H",
+                  "opponent": "Queens Park",
+                  "gf": 3,
+                  "ga": 2,
+                  "ft": "3-2",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "bottom",
+                  "opp_label": "vs weaker side"
+                },
+                {
+                  "date": "2026-10-16",
+                  "venue": "H",
+                  "opponent": "Partick",
+                  "gf": 0,
+                  "ga": 1,
+                  "ft": "0-1",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-10",
+                  "venue": "H",
+                  "opponent": "Dunfermline",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "position": 7,
+              "position_label": "7/10",
+              "streaks": {
+                "unbeaten": 0,
+                "wins": 0,
+                "clean_sheets": 0,
+                "scoring": 2,
+                "winless": 1
+              },
+              "streaks_venue": {
+                "unbeaten": 3,
+                "wins": 3,
+                "clean_sheets": 1,
+                "scoring": 3,
+                "winless": 0
+              },
+              "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 6,
+                "pct": 60,
+                "label": "6/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "yellow_l5_avg": 1.6,
+              "yellow_venue_l5_avg": 1.6,
+              "red_l5_avg": 0.0,
+              "red_venue_l5_avg": 0.0,
+              "red_l10_total": 1,
+              "note": "",
+              "overall5_matches": [
+                {
+                  "date": "2026-12-19",
+                  "venue": "A",
+                  "opponent": "Partick Thistle",
+                  "gf": 1,
+                  "ga": 2,
+                  "ft": "1-2",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": 8,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-12",
+                  "venue": "H",
+                  "opponent": "Livingston",
+                  "gf": 2,
+                  "ga": 0,
+                  "ft": "2-0",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": 9,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-05",
+                  "venue": "A",
+                  "opponent": "Stenhousemuir",
+                  "gf": 0,
+                  "ga": 1,
+                  "ft": "0-1",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": 11,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-20",
+                  "venue": "A",
+                  "opponent": "Inverness C",
+                  "gf": 0,
+                  "ga": 0,
+                  "ft": "0-0",
+                  "result": "D",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-14",
+                  "venue": "H",
+                  "opponent": "Raith Rvs",
+                  "gf": 3,
+                  "ga": 1,
+                  "ft": "3-1",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "position_band": "mid"
+            },
+            "away": {
+              "name": "Greenock Morton",
+              "side": "away",
+              "record": "5-1-12",
+              "wins": 5,
+              "draws": 1,
+              "losses": 12,
+              "win_pct": 27.8,
+              "overall_form_last3": "LLW",
+              "overall_form_last3_record": "1-0-2",
+              "venue_form_last5": "LWLWW",
+              "venue_form_record": "3-0-2",
+              "venue_form_label": "Last 5 away",
+              "l3_gf": 3,
+              "l3_ga": 4,
+              "l3_cs": 0,
+              "venue_l5_gf": 8,
+              "venue_l5_ga": 8,
+              "venue_l5_cs": 0,
+              "overall3_matches": [
+                {
+                  "date": "2026-12-19",
+                  "venue": "H",
+                  "opponent": "Arbroath",
+                  "gf": 0,
+                  "ga": 1,
+                  "ft": "0-1",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": 13,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-15",
+                  "venue": "A",
+                  "opponent": "Dunfermline Athletic",
+                  "gf": 0,
+                  "ga": 1,
+                  "ft": "0-1",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": 6,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-12",
+                  "venue": "A",
+                  "opponent": "Raith Rovers",
+                  "gf": 3,
+                  "ga": 2,
+                  "ft": "3-2",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": 9,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "venue_matches": [
+                {
+                  "date": "2026-12-15",
+                  "venue": "A",
+                  "opponent": "Dunfermline Athletic",
+                  "gf": 0,
+                  "ga": 1,
+                  "ft": "0-1",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": 6,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-12",
+                  "venue": "A",
+                  "opponent": "Raith Rovers",
+                  "gf": 3,
+                  "ga": 2,
+                  "ft": "3-2",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": 9,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-11-14",
+                  "venue": "A",
+                  "opponent": "Livingston",
+                  "gf": 0,
+                  "ga": 2,
+                  "ft": "0-2",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 4,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-31",
+                  "venue": "A",
+                  "opponent": "Partick",
+                  "gf": 3,
+                  "ga": 2,
+                  "ft": "3-2",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-10-10",
+                  "venue": "A",
+                  "opponent": "Arbroath",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 1,
+                  "yellow_cards": 2,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "position": 9,
+              "position_label": "9/10",
+              "streaks": {
+                "unbeaten": 0,
+                "wins": 0,
+                "clean_sheets": 0,
+                "scoring": 0,
+                "winless": 2
+              },
+              "streaks_venue": {
+                "unbeaten": 0,
+                "wins": 0,
+                "clean_sheets": 0,
+                "scoring": 0,
+                "winless": 1
+              },
+              "flags": [],
+              "btts_last3": {
+                "n": 3,
+                "yes": 1,
+                "pct": 33,
+                "label": "1/3"
+              },
+              "btts_last5": {
+                "n": 5,
+                "yes": 2,
+                "pct": 40,
+                "label": "2/5"
+              },
+              "btts_last10": {
+                "n": 10,
+                "yes": 6,
+                "pct": 60,
+                "label": "6/10"
+              },
+              "btts_venue_last5": {
+                "n": 5,
+                "yes": 3,
+                "pct": 60,
+                "label": "3/5"
+              },
+              "yellow_l5_avg": 2.0,
+              "yellow_venue_l5_avg": 2.0,
+              "red_l5_avg": 0.0,
+              "red_venue_l5_avg": 0.2,
+              "red_l10_total": 1,
+              "note": "",
+              "overall5_matches": [
+                {
+                  "date": "2026-12-19",
+                  "venue": "H",
+                  "opponent": "Arbroath",
+                  "gf": 0,
+                  "ga": 1,
+                  "ft": "0-1",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 1,
+                  "fouls": 13,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-15",
+                  "venue": "A",
+                  "opponent": "Dunfermline Athletic",
+                  "gf": 0,
+                  "ga": 1,
+                  "ft": "0-1",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 2,
+                  "fouls": 6,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-12",
+                  "venue": "A",
+                  "opponent": "Raith Rovers",
+                  "gf": 3,
+                  "ga": 2,
+                  "ft": "3-2",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 0,
+                  "fouls": 9,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                },
+                {
+                  "date": "2026-12-05",
+                  "venue": "H",
+                  "opponent": "Inverness Caledonian Thistle",
+                  "gf": 1,
+                  "ga": 2,
+                  "ft": "1-2",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 3,
+                  "fouls": 12,
+                  "penalties": null,
+                  "opp_strength": "top",
+                  "opp_label": "vs stronger side"
+                },
+                {
+                  "date": "2026-11-14",
+                  "venue": "A",
+                  "opponent": "Livingston",
+                  "gf": 0,
+                  "ga": 2,
+                  "ft": "0-2",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "red_cards": 0,
+                  "yellow_cards": 4,
+                  "fouls": null,
+                  "penalties": null,
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
+                }
+              ],
+              "position_band": "bottom"
+            },
+            "h2h": {
+              "n": 6,
+              "record": "1-3-2",
+              "chars": "DLDWDL",
+              "label": "H2H (from Ayr United view)",
+              "matches": [
+                {
+                  "date": "2026-08-29",
+                  "venue": "H",
+                  "opponent": "Morton",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "Scottish Championship",
+                  "home_name": "Ayr",
+                  "away_name": "Morton",
+                  "score_home": 1,
+                  "score_away": 1
+                },
+                {
+                  "date": "2026-03-21",
+                  "venue": "H",
+                  "opponent": "Morton",
+                  "gf": 0,
+                  "ga": 1,
+                  "ft": "0-1",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "home_name": "Ayr",
+                  "away_name": "Morton",
+                  "score_home": 0,
+                  "score_away": 1
+                },
+                {
+                  "date": "2025-12-27",
+                  "venue": "A",
+                  "opponent": "Morton",
+                  "gf": 1,
+                  "ga": 1,
+                  "ft": "1-1",
+                  "result": "D",
+                  "league": "Scottish Championship",
+                  "home_name": "Morton",
+                  "away_name": "Ayr",
+                  "score_home": 1,
+                  "score_away": 1
+                },
+                {
+                  "date": "2025-10-18",
+                  "venue": "H",
+                  "opponent": "Morton",
+                  "gf": 2,
+                  "ga": 1,
+                  "ft": "2-1",
+                  "result": "W",
+                  "league": "Scottish Championship",
+                  "home_name": "Ayr",
+                  "away_name": "Morton",
+                  "score_home": 2,
+                  "score_away": 1
+                },
+                {
+                  "date": "2025-08-23",
+                  "venue": "A",
+                  "opponent": "Morton",
+                  "gf": 2,
+                  "ga": 2,
+                  "ft": "2-2",
+                  "result": "D",
+                  "league": "Scottish Championship",
+                  "home_name": "Morton",
+                  "away_name": "Ayr",
+                  "score_home": 2,
+                  "score_away": 2
+                },
+                {
+                  "date": "2025-03-08",
+                  "venue": "A",
+                  "opponent": "Morton",
+                  "gf": 1,
+                  "ga": 2,
+                  "ft": "1-2",
+                  "result": "L",
+                  "league": "Scottish Championship",
+                  "home_name": "Morton",
+                  "away_name": "Ayr",
+                  "score_home": 2,
+                  "score_away": 1
+                }
+              ]
+            },
+            "is_derby": false,
+            "card_flags": []
+          },
+          "tippable": true,
+          "value_flags": [
+            {
+              "outcome": "draw",
+              "label": "Draw",
+              "model_pct": 32,
+              "implied_pct": 24,
+              "odds": 3.75,
+              "edge": 0.073,
+              "note": "Draw at 3.75 (~24% implied) but model ~32%. League draws land ~22\u201328% \u2014 this price may be long."
+            },
+            {
+              "outcome": "away",
+              "label": "Greenock Morton win",
+              "model_pct": 26,
+              "implied_pct": 19,
+              "odds": 4.8,
+              "edge": 0.071,
+              "note": "Greenock Morton win at 4.80 looks overpriced vs model 26% (market ~19%)."
+            }
+          ],
+          "tips": [
+            {
+              "bot": "MatchMind",
+              "pick": "home",
+              "pick_label": "Ayr United win",
+              "conf": 62,
+              "odds": 1.62,
+              "probs": {
+                "home": 0.421,
+                "draw": 0.317,
+                "away": 0.262
+              },
+              "reason": "TIP: Ayr United win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nAyr United last 5 overall: WWWLD (3-1-1 in that run).\n\nGreenock Morton last 5 overall: LWLWW (3-0-2).\n\nAyr United season record is 6-4-8 (wins-draws-losses overall), 33% wins, 1.22 pts/game.\n\nGreenock Morton season record is 5-1-12 (W-D-L overall), 28% wins, 0.89 pts/game.\n\nRecent form edges toward Ayr United in Scottish Championship (price about 1.62).\n\nH2H last 6 (mild factor only): DLDWDL from Ayr United's view \u2014 form still leads.\n\nConfidence in this selection: 62%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "kind": "1x2",
+              "stars": 1
+            },
+            {
+              "bot": "GoalsGuru",
+              "pick": "draw",
+              "pick_label": "Draw @ 3.75 (value)",
+              "market": "1X2 value",
+              "selection": "Draw",
+              "conf": 64,
+              "odds": 3.75,
+              "probs": {
+                "home": 0.421,
+                "draw": 0.317,
+                "away": 0.262
+              },
+              "value_flags": [
+                {
+                  "outcome": "draw",
+                  "label": "Draw",
+                  "model_pct": 32,
+                  "implied_pct": 24,
+                  "odds": 3.75,
+                  "edge": 0.073,
+                  "note": "Draw at 3.75 (~24% implied) but model ~32%. League draws land ~22\u201328% \u2014 this price may be long."
+                },
+                {
+                  "outcome": "away",
+                  "label": "Greenock Morton win",
+                  "model_pct": 26,
+                  "implied_pct": 19,
+                  "odds": 4.8,
+                  "edge": 0.071,
+                  "note": "Greenock Morton win at 4.80 looks overpriced vs model 26% (market ~19%)."
+                }
+              ],
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.75 (~24% implied) but model ~32%. League draws land ~22\u201328% \u2014 this price may be long. Model 32% vs market ~24% \u2014 edge ~7%. Only tips when the odds look longer than the real chance (long draws / underdogs).",
+              "kind": "value",
+              "edge": 0.073,
+              "model_pct": 32,
+              "implied_pct": 24,
+              "stars": 1
+            }
+          ]
+        }
+      ],
+      "tipped_count": 2
+    },
+    {
+      "name": "Super League Greece",
+      "code": "gre.1",
+      "region": "Europe",
+      "category": "europe",
+      "priority": 33,
+      "matches": [
+        {
+          "id": "401896717",
+          "name": "Olympiacos vs AEK Athens",
+          "kickoff": "18:00",
+          "kickoff_iso": "2026-12-23T18:00Z",
+          "status": "pre",
+          "venue": "Georgios Karaiskakis Stadium",
+          "home": {
+            "name": "Olympiacos",
+            "short": "OLY",
+            "id": "435",
+            "record": "11-2-1",
+            "form": "DWDWL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "AEK Athens",
+            "short": "AEK",
+            "id": "887",
+            "record": "10-3-1",
+            "form": "DWWDW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.83,
+            "draw": 3.65,
+            "away": 3.95,
+            "_est": false,
+            "_missing": false,
+            "over": 1.83,
+            "under": 1.83,
+            "over_2.5": 1.83,
+            "under_2.5": 1.83,
+            "ou_line": 2.5,
+            "over_under": 2.5
+          },
+          "consensus": {
+            "pick": "draw",
+            "pick_label": "Draw",
+            "bot_count": 1,
+            "avg_conf": 62.0,
+            "strength": "solid",
+            "odds_est": false,
+            "bots": [
+              "MatchMind",
+              "GoalsGuru"
+            ],
+            "odds": 3.65,
+            "tippable": true
+          },
+          "bet_builder": {
+            "legs": [
+              {
+                "market": "Match result",
+                "selection": "Draw",
+                "note": "MatchMind 1X2"
+              },
+              {
+                "market": "Total goals",
+                "selection": "Over 2.5",
+                "note": "\u03bc\u22482.7 lean over"
+              },
+              {
+                "market": "BTTS",
+                "selection": "Yes",
+                "note": "exp 1.4-1.3"
+              },
+              {
+                "market": "Total cards",
+                "selection": "Over 3.5",
+                "note": "no card history \u2014 default"
+              },
+              {
+                "market": "Total corners",
+                "selection": "Under 10.5",
+                "note": "proxy \u2014 no live corner feed"
+              },
+              {
+                "market": "Scoreline",
+                "selection": "1-1",
+                "note": "form GF/GA model"
+              }
+            ],
+            "scoreline": "1-1",
+            "safer": "Draw or under 3.5 goals",
+            "exp_goals": 2.73,
+            "exp_home": 1.43,
+            "exp_away": 1.3,
+            "note": "Goals/cards from recent form where available. Corners are proxies only. Not betting advice."
+          },
+          "stats": {
+            "home": {
+              "name": "Olympiacos",
+              "side": "home",
+              "record": "11-2-1",
+              "wins": 11,
+              "draws": 2,
+              "losses": 1,
+              "win_pct": 78.6,
+              "overall_form_last3": "DWL",
+              "overall_form_last3_record": "\u2014",
+              "venue_form_last5": "\u2014",
+              "venue_form_record": "\u2014",
+              "venue_form_label": "Last 5 at home",
+              "l3_gf": null,
+              "l3_ga": null,
+              "l3_cs": null,
+              "venue_l5_gf": null,
+              "venue_l5_ga": null,
+              "venue_l5_cs": null,
+              "overall3_matches": [],
+              "venue_matches": [],
+              "position": null,
+              "position_label": null,
+              "streaks": {},
+              "streaks_venue": {},
+              "flags": [],
+              "btts_last3": null,
+              "btts_last5": null,
+              "btts_last10": null,
+              "btts_venue_last5": null,
+              "yellow_l5_avg": null,
+              "yellow_venue_l5_avg": null,
+              "red_l5_avg": null,
+              "red_venue_l5_avg": null,
+              "red_l10_total": null,
+              "note": ""
+            },
+            "away": {
+              "name": "AEK Athens",
+              "side": "away",
+              "record": "10-3-1",
+              "wins": 10,
+              "draws": 3,
+              "losses": 1,
+              "win_pct": 71.4,
+              "overall_form_last3": "WDW",
+              "overall_form_last3_record": "\u2014",
+              "venue_form_last5": "\u2014",
+              "venue_form_record": "\u2014",
+              "venue_form_label": "Last 5 away",
+              "l3_gf": null,
+              "l3_ga": null,
+              "l3_cs": null,
+              "venue_l5_gf": null,
+              "venue_l5_ga": null,
+              "venue_l5_cs": null,
+              "overall3_matches": [],
+              "venue_matches": [],
+              "position": null,
+              "position_label": null,
+              "streaks": {},
+              "streaks_venue": {},
+              "flags": [],
+              "btts_last3": null,
+              "btts_last5": null,
+              "btts_last10": null,
+              "btts_venue_last5": null,
+              "yellow_l5_avg": null,
+              "yellow_venue_l5_avg": null,
+              "red_l5_avg": null,
+              "red_venue_l5_avg": null,
+              "red_l10_total": null,
+              "note": ""
+            },
+            "h2h": {
+              "n": 0,
+              "record": "0-0-0",
+              "chars": "",
+              "label": "H2H (from Olympiacos view)",
+              "matches": []
+            },
+            "is_derby": false,
+            "card_flags": [
+              "Tight matchup \u2014 cards often rise"
+            ]
+          },
+          "tippable": true,
+          "value_flags": [
+            {
+              "outcome": "draw",
+              "label": "Draw",
+              "model_pct": 41,
+              "implied_pct": 26,
+              "odds": 3.65,
+              "edge": 0.158,
+              "note": "Draw at 3.65 (~26% implied) but model ~41%. League draws land ~22\u201328% \u2014 this price may be long."
+            }
+          ],
+          "tips": [
+            {
+              "bot": "MatchMind",
+              "pick": "draw",
+              "pick_label": "Draw",
+              "conf": 62,
+              "odds": 3.65,
+              "probs": {
+                "home": 0.291,
+                "draw": 0.413,
+                "away": 0.296
+              },
+              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nOlympiacos last 5 overall: DWDWL (2-2-1 in that run).\n\nAEK Athens last 5 overall: DWWDW (3-2-0, unbeaten).\n\nOlympiacos season record is 11-2-1 (wins-draws-losses overall), 79% wins, 2.50 pts/game.\n\nAEK Athens season record is 10-3-1 (W-D-L overall), 71% wins, 2.36 pts/game.\n\nLast-5 form is close (gap -0.08), so the draw at about 3.65 is preferred over forcing a side.\n\nConfidence in this selection: 62%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "kind": "1x2",
+              "stars": 1
+            },
+            {
+              "bot": "GoalsGuru",
+              "pick": "draw",
+              "pick_label": "Draw @ 3.65 (value)",
+              "market": "1X2 value",
+              "selection": "Draw",
+              "conf": 79,
+              "odds": 3.65,
+              "probs": {
+                "home": 0.291,
+                "draw": 0.413,
+                "away": 0.296
+              },
+              "value_flags": [
+                {
+                  "outcome": "draw",
+                  "label": "Draw",
+                  "model_pct": 41,
+                  "implied_pct": 26,
+                  "odds": 3.65,
+                  "edge": 0.158,
+                  "note": "Draw at 3.65 (~26% implied) but model ~41%. League draws land ~22\u201328% \u2014 this price may be long."
+                }
+              ],
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.65 (~26% implied) but model ~41%. League draws land ~22\u201328% \u2014 this price may be long. Model 41% vs market ~26% \u2014 edge ~16%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
+              "kind": "value",
+              "edge": 0.158,
+              "model_pct": 41,
+              "implied_pct": 26,
+              "stars": 1
+            }
+          ]
+        }
+      ],
+      "tipped_count": 1
+    }
+  ],
+  "hot_picks": [
+    {
+      "league": "Scottish Championship",
+      "category": "uk",
+      "match": "Arbroath vs Inverness Caledonian Thistle",
+      "kickoff": "19:30",
+      "pick": "draw",
+      "pick_label": "Draw",
+      "bot_count": 1,
+      "avg_conf": 63.0,
+      "odds": 3.7,
+      "strength": "solid",
+      "scoreline": "1-1"
+    }
+  ],
+  "singles": [
+    {
+      "league": "Scottish Championship",
+      "category": "uk",
+      "match": "Arbroath vs Inverness Caledonian Thistle",
+      "kickoff": "19:30",
+      "pick": "draw",
+      "pick_label": "Draw",
+      "bot_count": 1,
+      "avg_conf": 63.0,
+      "odds": 3.7,
+      "strength": "solid",
+      "scoreline": "1-1",
+      "stake_label": "\u00a31 win",
+      "kind": "single"
+    }
+  ],
+  "doubles": [
+    {
+      "kind": "double",
+      "legs": [
+        {
+          "match": "Arbroath vs Inverness Caledonian Thistle",
+          "league": "Scottish Championship",
+          "kickoff": "19:30",
+          "pick_label": "Draw",
+          "odds": 3.7,
+          "avg_conf": 63.0,
+          "bot_count": 1
+        },
+        {
+          "match": "Ayr United vs Greenock Morton",
+          "league": "Scottish Championship",
+          "kickoff": "19:45",
+          "pick_label": "Ayr United win",
+          "odds": 1.62,
+          "avg_conf": 62.0,
+          "bot_count": 1
+        }
+      ],
+      "combined_odds": 5.99,
+      "avg_conf": 62.5,
+      "bot_agree": 1
+    }
+  ],
+  "trebles": [],
+  "multi": {
+    "single": {
+      "league": "Scottish Championship",
+      "category": "uk",
+      "match": "Arbroath vs Inverness Caledonian Thistle",
+      "kickoff": "19:30",
+      "pick": "draw",
+      "pick_label": "Draw",
+      "bot_count": 1,
+      "avg_conf": 63.0,
+      "odds": 3.7,
+      "strength": "solid",
+      "scoreline": "1-1",
+      "stake_label": "\u00a31 win",
+      "kind": "single"
+    },
+    "double": {
+      "kind": "double",
+      "legs": [
+        {
+          "match": "Arbroath vs Inverness Caledonian Thistle",
+          "league": "Scottish Championship",
+          "kickoff": "19:30",
+          "pick_label": "Draw",
+          "odds": 3.7,
+          "avg_conf": 63.0,
+          "bot_count": 1
+        },
+        {
+          "match": "Ayr United vs Greenock Morton",
+          "league": "Scottish Championship",
+          "kickoff": "19:45",
+          "pick_label": "Ayr United win",
+          "odds": 1.62,
+          "avg_conf": 62.0,
+          "bot_count": 1
+        }
+      ],
+      "combined_odds": 5.99,
+      "avg_conf": 62.5,
+      "bot_agree": 1
+    },
+    "treble": null
+  },
+  "meta": {
+    "bots": [
+      "MatchMind",
+      "GoalsGuru",
+      "GoalsRun"
+    ],
+    "freeze_policy": "first_write_wins",
+    "note": "MatchMind (all-factor 1X2) + GoalsGuru value 1X2 (long draws / underdogs). Not betting advice."
+  }
+}

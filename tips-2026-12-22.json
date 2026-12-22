@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-21T16:45:59.829109+00:00",
+  "generated_at": "2026-12-22T14:53:16.202996+00:00",
   "frozen": true,
   "leagues": [
     {
@@ -36,14 +36,14 @@
             "winner": false
           },
           "odds": {
-            "home": 2.05,
+            "home": 2.0,
             "draw": 3.65,
-            "away": 3.3,
+            "away": 3.55,
             "_est": false,
             "_missing": false,
-            "over": 1.61,
+            "over": 1.62,
             "under": 2.2,
-            "over_2.5": 1.61,
+            "over_2.5": 1.62,
             "under_2.5": 2.2,
             "ou_line": 2.5,
             "over_under": 2.5
@@ -620,7 +620,7 @@
               "model_pct": 42,
               "implied_pct": 26,
               "odds": 3.65,
-              "edge": 0.165,
+              "edge": 0.162,
               "note": "Draw at 3.65 (~26% implied) but model ~42%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
@@ -646,7 +646,7 @@
               "pick_label": "Draw @ 3.65 (value)",
               "market": "1X2 value",
               "selection": "Draw",
-              "conf": 80,
+              "conf": 79,
               "odds": 3.65,
               "probs": {
                 "home": 0.285,
@@ -660,13 +660,13 @@
                   "model_pct": 42,
                   "implied_pct": 26,
                   "odds": 3.65,
-                  "edge": 0.165,
+                  "edge": 0.162,
                   "note": "Draw at 3.65 (~26% implied) but model ~42%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
               "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.65 (~26% implied) but model ~42%. League draws land ~22\u201328% \u2014 this price may be long. Model 42% vs market ~26% \u2014 edge ~16%. Only tips when the odds look longer than the real chance (long draws / underdogs).",
               "kind": "value",
-              "edge": 0.165,
+              "edge": 0.162,
               "model_pct": 42,
               "implied_pct": 26,
               "stars": 1
@@ -723,15 +723,17 @@
             "winner": false
           },
           "odds": {
-            "home": 4.3,
+            "home": 4.7,
             "draw": 4.1,
-            "away": 1.61,
+            "away": 1.57,
             "_est": false,
             "_missing": false,
-            "over": 1.95,
-            "under": 1.67,
-            "ou_line": 3.5,
-            "over_under": 3.5
+            "over": 1.53,
+            "under": 2.3,
+            "over_2.5": 1.53,
+            "under_2.5": 2.3,
+            "ou_line": 2.5,
+            "over_under": 2.5
           },
           "consensus": {
             "pick": "away",
@@ -743,7 +745,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 1.61,
+            "odds": 1.57,
             "tippable": true
           },
           "bet_builder": {
@@ -1369,10 +1371,10 @@
               "outcome": "home",
               "label": "Barnet win",
               "model_pct": 28,
-              "implied_pct": 21,
-              "odds": 4.3,
-              "edge": 0.068,
-              "note": "Barnet win at 4.30 looks overpriced vs model 28% (market ~21%)."
+              "implied_pct": 19,
+              "odds": 4.7,
+              "edge": 0.085,
+              "note": "Barnet win at 4.70 looks overpriced vs model 28% (market ~19%)."
             }
           ],
           "tips": [
@@ -1381,24 +1383,24 @@
               "pick": "away",
               "pick_label": "Leicester City win",
               "conf": 66,
-              "odds": 1.61,
+              "odds": 1.57,
               "probs": {
                 "home": 0.28,
                 "draw": 0.224,
                 "away": 0.496
               },
-              "reason": "TIP: Leicester City win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBarnet last 5 overall: WWWWD (4-1-0 in that run, unbeaten).\n\nLeicester City last 5 overall: LLDWL (1-1-3).\n\nRecent form edges toward Leicester City away from home (price about 1.61).\n\nHome stronger midweek (67% vs weekend 43%).\n\nCup tier: away div 3 vs home div 4 \u2014 higher division (away) favoured.\n\nConfidence in this selection: 66%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Leicester City win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBarnet last 5 overall: WWWWD (4-1-0 in that run, unbeaten).\n\nLeicester City last 5 overall: LLDWL (1-1-3).\n\nRecent form edges toward Leicester City away from home (price about 1.57).\n\nHome stronger midweek (67% vs weekend 43%).\n\nCup tier: away div 3 vs home div 4 \u2014 higher division (away) favoured.\n\nConfidence in this selection: 66%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
             {
               "bot": "GoalsGuru",
               "pick": "home",
-              "pick_label": "Barnet win @ 4.30 (value)",
+              "pick_label": "Barnet win @ 4.70 (value)",
               "market": "1X2 value",
               "selection": "Barnet win",
-              "conf": 64,
-              "odds": 4.3,
+              "conf": 68,
+              "odds": 4.7,
               "probs": {
                 "home": 0.28,
                 "draw": 0.224,
@@ -1409,17 +1411,17 @@
                   "outcome": "home",
                   "label": "Barnet win",
                   "model_pct": 28,
-                  "implied_pct": 21,
-                  "odds": 4.3,
-                  "edge": 0.068,
-                  "note": "Barnet win at 4.30 looks overpriced vs model 28% (market ~21%)."
+                  "implied_pct": 19,
+                  "odds": 4.7,
+                  "edge": 0.085,
+                  "note": "Barnet win at 4.70 looks overpriced vs model 28% (market ~19%)."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Barnet win at 4.30 looks overpriced vs model 28% (market ~21%). Model 28% vs market ~21% \u2014 edge ~7%. Only tips when the odds look longer than the real chance (long draws / underdogs). Barnet are not short; model still likes their chance more than the book.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Barnet win at 4.70 looks overpriced vs model 28% (market ~19%). Model 28% vs market ~19% \u2014 edge ~8%. Only tips when the odds look longer than the real chance (long draws / underdogs). Barnet are not short; model still likes their chance more than the book.",
               "kind": "value",
-              "edge": 0.068,
+              "edge": 0.085,
               "model_pct": 28,
-              "implied_pct": 21,
+              "implied_pct": 19,
               "stars": 1
             },
             {
@@ -1427,9 +1429,9 @@
               "pick": "under_2.5",
               "pick_label": "Under 2.5 goals",
               "conf": 56,
-              "odds": 3.45,
-              "odds_source": "derived_from_3.5",
-              "reason": "GoalsRun \u03bc\u22482.17 (exp 1.81-0.70). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Barnet L3 overall GF/GA rate 1.67/0.33. | Leicester City L3 overall GF/GA rate 1.00/1.67. | Barnet home L5 rate 2.00/0.60. | Leicester City away L5 rate 0.80/1.60. | Confidence 56%. Stake: goals market only. | O/U 2.5 @ 3.45 derived from book total line (derived_from_3.5) so ROI is not stuck on blank/fake prices. Check Sky for exact 2.5.",
+              "odds": 2.3,
+              "odds_source": "market_2.5",
+              "reason": "GoalsRun \u03bc\u22482.17 (exp 1.81-0.70). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Barnet L3 overall GF/GA rate 1.67/0.33. | Leicester City L3 overall GF/GA rate 1.00/1.67. | Barnet home L5 rate 2.00/0.60. | Leicester City away L5 rate 0.80/1.60. | Confidence 56%. Stake: goals market only. | Market O/U 2.5 @ 2.3 (ESPN/DraftKings, same feed as 1X2).",
               "kind": "goals",
               "mu": 2.17,
               "exp_home": 1.805,
@@ -1464,15 +1466,15 @@
             "winner": false
           },
           "odds": {
-            "home": 1.14,
-            "draw": 7.5,
-            "away": 11.0,
+            "home": 1.11,
+            "draw": 8.5,
+            "away": 13.0,
             "_est": false,
             "_missing": false,
-            "over": 1.56,
-            "under": 2.15,
-            "ou_line": 3.5,
-            "over_under": 3.5
+            "over": 2.1,
+            "under": 1.62,
+            "ou_line": 4.5,
+            "over_under": 4.5
           },
           "consensus": {
             "pick": "away",
@@ -1485,7 +1487,7 @@
               "MatchMind",
               "GoalsGuru"
             ],
-            "odds": 11.0,
+            "odds": 13.0,
             "tippable": true
           },
           "bet_builder": {
@@ -2046,19 +2048,19 @@
               "outcome": "away",
               "label": "Crystal Palace U21 win",
               "model_pct": 55,
-              "implied_pct": 8,
-              "odds": 11.0,
-              "edge": 0.466,
-              "note": "Crystal Palace U21 win at 11.00 (~8% implied) vs model ~55%. If that edge holds, the price is bigger than the chance."
+              "implied_pct": 7,
+              "odds": 13.0,
+              "edge": 0.479,
+              "note": "Crystal Palace U21 win at 13.00 (~7% implied) vs model ~55%. If that edge holds, the price is bigger than the chance."
             },
             {
               "outcome": "draw",
               "label": "Draw",
               "model_pct": 22,
-              "implied_pct": 12,
-              "odds": 7.5,
-              "edge": 0.103,
-              "note": "Draw at 7.50 (~12% implied) but model ~22%. League draws land ~22\u201328% \u2014 this price may be long."
+              "implied_pct": 11,
+              "odds": 8.5,
+              "edge": 0.117,
+              "note": "Draw at 8.50 (~11% implied) but model ~22%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
           "tips": [
@@ -2067,24 +2069,24 @@
               "pick": "away",
               "pick_label": "Crystal Palace U21 win",
               "conf": 68,
-              "odds": 11.0,
+              "odds": 13.0,
               "probs": {
                 "home": 0.227,
                 "draw": 0.224,
                 "away": 0.549
               },
-              "reason": "TIP: Crystal Palace U21 win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nLuton Town last 5 overall: LD (0-1-1 in that run).\n\nCrystal Palace U21 last 5 overall: DDLLL (0-2-3).\n\nRecent form edges toward Crystal Palace U21 away from home (price about 11.00).\n\nCup tier: away div 1 vs home div 3 \u2014 higher division (away) favoured.\n\nConfidence in this selection: 68%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Crystal Palace U21 win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nLuton Town last 5 overall: LD (0-1-1 in that run).\n\nCrystal Palace U21 last 5 overall: DDLLL (0-2-3).\n\nRecent form edges toward Crystal Palace U21 away from home (price about 13.00).\n\nCup tier: away div 1 vs home div 3 \u2014 higher division (away) favoured.\n\nConfidence in this selection: 68%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
             {
               "bot": "GoalsGuru",
               "pick": "away",
-              "pick_label": "Crystal Palace U21 win @ 11.00 (value)",
+              "pick_label": "Crystal Palace U21 win @ 13.00 (value)",
               "market": "1X2 value",
               "selection": "Crystal Palace U21 win",
               "conf": 86,
-              "odds": 11.0,
+              "odds": 13.0,
               "probs": {
                 "home": 0.227,
                 "draw": 0.224,
@@ -2095,26 +2097,26 @@
                   "outcome": "away",
                   "label": "Crystal Palace U21 win",
                   "model_pct": 55,
-                  "implied_pct": 8,
-                  "odds": 11.0,
-                  "edge": 0.466,
-                  "note": "Crystal Palace U21 win at 11.00 (~8% implied) vs model ~55%. If that edge holds, the price is bigger than the chance."
+                  "implied_pct": 7,
+                  "odds": 13.0,
+                  "edge": 0.479,
+                  "note": "Crystal Palace U21 win at 13.00 (~7% implied) vs model ~55%. If that edge holds, the price is bigger than the chance."
                 },
                 {
                   "outcome": "draw",
                   "label": "Draw",
                   "model_pct": 22,
-                  "implied_pct": 12,
-                  "odds": 7.5,
-                  "edge": 0.103,
-                  "note": "Draw at 7.50 (~12% implied) but model ~22%. League draws land ~22\u201328% \u2014 this price may be long."
+                  "implied_pct": 11,
+                  "odds": 8.5,
+                  "edge": 0.117,
+                  "note": "Draw at 8.50 (~11% implied) but model ~22%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Crystal Palace U21 win at 11.00 (~8% implied) vs model ~55%. If that edge holds, the price is bigger than the chance. Model 55% vs market ~8% \u2014 edge ~47%. Only tips when the odds look longer than the real chance (long draws / underdogs). Crystal Palace U21 are priced as outsiders; model still gives them a realistic shot.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Crystal Palace U21 win at 13.00 (~7% implied) vs model ~55%. If that edge holds, the price is bigger than the chance. Model 55% vs market ~7% \u2014 edge ~48%. Only tips when the odds look longer than the real chance (long draws / underdogs). Crystal Palace U21 are priced as outsiders; model still gives them a realistic shot.",
               "kind": "value",
-              "edge": 0.466,
+              "edge": 0.479,
               "model_pct": 55,
-              "implied_pct": 8,
+              "implied_pct": 7,
               "stars": 1
             },
             {
@@ -2122,9 +2124,9 @@
               "pick": "over_2.5",
               "pick_label": "Over 2.5 goals",
               "conf": 64,
-              "odds": 1.32,
-              "odds_source": "derived_from_3.5",
-              "reason": "GoalsRun \u03bc\u22482.98 (exp 1.59-1.63). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Luton Town L3 overall GF/GA rate 1.33/1.33. | Crystal Palace U21 L3 overall GF/GA rate 2.33/2.00. | Luton Town home L5 rate 0.60/1.00. | Crystal Palace U21 away L5 rate 1.60/2.40. | Confidence 64%. Stake: goals market only. | O/U 2.5 @ 1.32 derived from book total line (derived_from_3.5) so ROI is not stuck on blank/fake prices. Check Sky for exact 2.5.",
+              "odds": 1.29,
+              "odds_source": "derived_from_4.5",
+              "reason": "GoalsRun \u03bc\u22482.98 (exp 1.59-1.63). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Luton Town L3 overall GF/GA rate 1.33/1.33. | Crystal Palace U21 L3 overall GF/GA rate 2.33/2.00. | Luton Town home L5 rate 0.60/1.00. | Crystal Palace U21 away L5 rate 1.60/2.40. | Confidence 64%. Stake: goals market only. | O/U 2.5 @ 1.29 derived from book total line (derived_from_4.5) so ROI is not stuck on blank/fake prices. Check Sky for exact 2.5.",
               "kind": "goals",
               "mu": 2.978,
               "exp_home": 1.594,
@@ -2159,15 +2161,15 @@
             "winner": false
           },
           "odds": {
-            "home": 1.95,
+            "home": 1.87,
             "draw": 3.5,
-            "away": 3.3,
+            "away": 3.6,
             "_est": false,
             "_missing": false,
-            "over": 1.56,
-            "under": 2.2,
-            "over_2.5": 1.56,
-            "under_2.5": 2.2,
+            "over": 1.69,
+            "under": 2.0,
+            "over_2.5": 1.69,
+            "under_2.5": 2.0,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -2181,7 +2183,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 1.95,
+            "odds": 1.87,
             "tippable": true
           },
           "bet_builder": {
@@ -2811,13 +2813,13 @@
               "pick": "home",
               "pick_label": "Notts County win",
               "conf": 68,
-              "odds": 1.95,
+              "odds": 1.87,
               "probs": {
                 "home": 0.547,
                 "draw": 0.224,
                 "away": 0.229
               },
-              "reason": "TIP: Notts County win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nNotts County last 5 overall: WDLDW (2-2-1 in that run).\n\nBlackpool last 5 overall: LDLDL (0-2-3).\n\nRecent form edges toward Notts County in EFL Trophy (price about 1.95).\n\nHome stronger midweek (67% vs weekend 43%).\n\nConfidence in this selection: 68%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Notts County win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nNotts County last 5 overall: WDLDW (2-2-1 in that run).\n\nBlackpool last 5 overall: LDLDL (0-2-3).\n\nRecent form edges toward Notts County in EFL Trophy (price about 1.87).\n\nHome stronger midweek (67% vs weekend 43%).\n\nConfidence in this selection: 68%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
@@ -2826,9 +2828,9 @@
               "pick": "under_2.5",
               "pick_label": "Under 2.5 goals",
               "conf": 67,
-              "odds": 2.2,
+              "odds": 2.0,
               "odds_source": "market_2.5",
-              "reason": "GoalsRun \u03bc\u22481.83 (exp 1.70-0.40). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Notts County L3 overall GF/GA rate 2.00/0.33. | Blackpool L3 overall GF/GA rate 0.33/2.00. | Notts County home L5 rate 1.00/0.60. | Blackpool away L5 rate 0.40/1.40. | Confidence 67%. Stake: goals market only. | Market O/U 2.5 @ 2.2 (ESPN/DraftKings, same feed as 1X2).",
+              "reason": "GoalsRun \u03bc\u22481.83 (exp 1.70-0.40). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Notts County L3 overall GF/GA rate 2.00/0.33. | Blackpool L3 overall GF/GA rate 0.33/2.00. | Notts County home L5 rate 1.00/0.60. | Blackpool away L5 rate 0.40/1.40. | Confidence 67%. Stake: goals market only. | Market O/U 2.5 @ 2.0 (ESPN/DraftKings, same feed as 1X2).",
               "kind": "goals",
               "mu": 1.833,
               "exp_home": 1.696,
@@ -2863,13 +2865,13 @@
             "winner": false
           },
           "odds": {
-            "home": 1.43,
-            "draw": 5.0,
-            "away": 4.8,
+            "home": 1.31,
+            "draw": 6.0,
+            "away": 6.5,
             "_est": false,
             "_missing": false,
-            "over": 1.69,
-            "under": 1.95,
+            "over": 1.67,
+            "under": 2.0,
             "ou_line": 3.5,
             "over_under": 3.5
           },
@@ -2884,7 +2886,7 @@
               "MatchMind",
               "GoalsGuru"
             ],
-            "odds": 4.8,
+            "odds": 6.5,
             "tippable": true
           },
           "bet_builder": {
@@ -3513,19 +3515,19 @@
               "outcome": "away",
               "label": "Arsenal U21 win",
               "model_pct": 56,
-              "implied_pct": 19,
-              "odds": 4.8,
-              "edge": 0.37,
-              "note": "Arsenal U21 win at 4.80 looks overpriced vs model 56% (market ~19%)."
+              "implied_pct": 14,
+              "odds": 6.5,
+              "edge": 0.417,
+              "note": "Arsenal U21 win at 6.50 (~14% implied) vs model ~56%. If that edge holds, the price is bigger than the chance."
             },
             {
               "outcome": "draw",
               "label": "Draw",
               "model_pct": 22,
-              "implied_pct": 18,
-              "odds": 5.0,
-              "edge": 0.041,
-              "note": "Draw at 5.00 (~18% implied) but model ~22%. League draws land ~22\u201328% \u2014 this price may be long."
+              "implied_pct": 15,
+              "odds": 6.0,
+              "edge": 0.068,
+              "note": "Draw at 6.00 (~15% implied) but model ~22%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
           "tips": [
@@ -3534,54 +3536,54 @@
               "pick": "away",
               "pick_label": "Arsenal U21 win",
               "conf": 69,
-              "odds": 4.8,
+              "odds": 6.5,
               "probs": {
                 "home": 0.22,
                 "draw": 0.222,
-                "away": 0.558
+                "away": 0.559
               },
-              "reason": "TIP: Arsenal U21 win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nWycombe Wanderers last 5 overall: LDWWL (2-1-2 in that run).\n\nArsenal U21 last 5 overall: DDDWW (2-3-0, unbeaten).\n\nRecent form edges toward Arsenal U21 away from home (price about 4.80).\n\nCup tier: away div 1 vs home div 3 \u2014 higher division (away) favoured.\n\nConfidence in this selection: 69%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Arsenal U21 win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nWycombe Wanderers last 5 overall: LDWWL (2-1-2 in that run).\n\nArsenal U21 last 5 overall: DDDWW (2-3-0, unbeaten).\n\nRecent form edges toward Arsenal U21 away from home (price about 6.50).\n\nCup tier: away div 1 vs home div 3 \u2014 higher division (away) favoured.\n\nConfidence in this selection: 69%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
             {
               "bot": "GoalsGuru",
               "pick": "away",
-              "pick_label": "Arsenal U21 win @ 4.80 (value)",
+              "pick_label": "Arsenal U21 win @ 6.50 (value)",
               "market": "1X2 value",
               "selection": "Arsenal U21 win",
               "conf": 86,
-              "odds": 4.8,
+              "odds": 6.5,
               "probs": {
                 "home": 0.22,
                 "draw": 0.222,
-                "away": 0.558
+                "away": 0.559
               },
               "value_flags": [
                 {
                   "outcome": "away",
                   "label": "Arsenal U21 win",
                   "model_pct": 56,
-                  "implied_pct": 19,
-                  "odds": 4.8,
-                  "edge": 0.37,
-                  "note": "Arsenal U21 win at 4.80 looks overpriced vs model 56% (market ~19%)."
+                  "implied_pct": 14,
+                  "odds": 6.5,
+                  "edge": 0.417,
+                  "note": "Arsenal U21 win at 6.50 (~14% implied) vs model ~56%. If that edge holds, the price is bigger than the chance."
                 },
                 {
                   "outcome": "draw",
                   "label": "Draw",
                   "model_pct": 22,
-                  "implied_pct": 18,
-                  "odds": 5.0,
-                  "edge": 0.041,
-                  "note": "Draw at 5.00 (~18% implied) but model ~22%. League draws land ~22\u201328% \u2014 this price may be long."
+                  "implied_pct": 15,
+                  "odds": 6.0,
+                  "edge": 0.068,
+                  "note": "Draw at 6.00 (~15% implied) but model ~22%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Arsenal U21 win at 4.80 looks overpriced vs model 56% (market ~19%). Model 56% vs market ~19% \u2014 edge ~37%. Only tips when the odds look longer than the real chance (long draws / underdogs). Arsenal U21 are priced as outsiders; model still gives them a realistic shot.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Arsenal U21 win at 6.50 (~14% implied) vs model ~56%. If that edge holds, the price is bigger than the chance. Model 56% vs market ~14% \u2014 edge ~42%. Only tips when the odds look longer than the real chance (long draws / underdogs). Arsenal U21 are priced as outsiders; model still gives them a realistic shot.",
               "kind": "value",
-              "edge": 0.37,
+              "edge": 0.417,
               "model_pct": 56,
-              "implied_pct": 19,
+              "implied_pct": 14,
               "stars": 1
             },
             {
@@ -3589,9 +3591,9 @@
               "pick": "over_2.5",
               "pick_label": "Over 2.5 goals",
               "conf": 56,
-              "odds": 1.38,
+              "odds": 1.37,
               "odds_source": "derived_from_3.5",
-              "reason": "GoalsRun \u03bc\u22482.72 (exp 1.19-1.63). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Wycombe Wanderers L3 overall GF/GA rate 1.00/1.00. | Arsenal U21 L3 overall GF/GA rate 2.67/1.33. | Wycombe Wanderers home L5 rate 1.40/1.40. | Arsenal U21 away L5 rate 1.20/0.80. | Confidence 56%. Stake: goals market only. | O/U 2.5 @ 1.38 derived from book total line (derived_from_3.5) so ROI is not stuck on blank/fake prices. Check Sky for exact 2.5.",
+              "reason": "GoalsRun \u03bc\u22482.72 (exp 1.19-1.63). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Wycombe Wanderers L3 overall GF/GA rate 1.00/1.00. | Arsenal U21 L3 overall GF/GA rate 2.67/1.33. | Wycombe Wanderers home L5 rate 1.40/1.40. | Arsenal U21 away L5 rate 1.20/0.80. | Confidence 56%. Stake: goals market only. | O/U 2.5 @ 1.37 derived from book total line (derived_from_3.5) so ROI is not stuck on blank/fake prices. Check Sky for exact 2.5.",
               "kind": "goals",
               "mu": 2.721,
               "exp_home": 1.187,
@@ -3636,15 +3638,15 @@
             "winner": false
           },
           "odds": {
-            "home": 1.41,
+            "home": 1.45,
             "draw": 4.6,
-            "away": 7.0,
+            "away": 6.5,
             "_est": false,
             "_missing": false,
-            "over": 1.69,
-            "under": 2.05,
-            "over_2.5": 1.69,
-            "under_2.5": 2.05,
+            "over": 1.57,
+            "under": 2.3,
+            "over_2.5": 1.57,
+            "under_2.5": 2.3,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -3658,7 +3660,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 1.41,
+            "odds": 1.45,
             "tippable": true
           },
           "bet_builder": {
@@ -4092,10 +4094,10 @@
               "outcome": "away",
               "label": "Acad\u00e9mico de Viseu win",
               "model_pct": 26,
-              "implied_pct": 13,
-              "odds": 7.0,
-              "edge": 0.122,
-              "note": "Acad\u00e9mico de Viseu win at 7.00 (~13% implied) vs model ~26%. If that edge holds, the price is bigger than the chance."
+              "implied_pct": 15,
+              "odds": 6.5,
+              "edge": 0.111,
+              "note": "Acad\u00e9mico de Viseu win at 6.50 (~15% implied) vs model ~26%. If that edge holds, the price is bigger than the chance."
             },
             {
               "outcome": "draw",
@@ -4103,7 +4105,7 @@
               "model_pct": 25,
               "implied_pct": 20,
               "odds": 4.6,
-              "edge": 0.05,
+              "edge": 0.048,
               "note": "Draw at 4.60 (~20% implied) but model ~25%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
@@ -4113,24 +4115,24 @@
               "pick": "home",
               "pick_label": "Braga win",
               "conf": 66,
-              "odds": 1.41,
+              "odds": 1.45,
               "probs": {
                 "home": 0.492,
                 "draw": 0.253,
                 "away": 0.256
               },
-              "reason": "TIP: Braga win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBraga last 5 overall: LWD (1-1-1 in that run).\n\nAcad\u00e9mico de Viseu last 5 overall: DLL (0-1-2).\n\nBraga season record is 6-3-5 (wins-draws-losses overall), 43% wins, 1.50 pts/game.\n\nAcad\u00e9mico de Viseu season record is 6-3-5 (W-D-L overall), 43% wins, 1.50 pts/game.\n\nRecent form edges toward Braga in Primeira Liga (price about 1.41).\n\nConfidence in this selection: 66%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Braga win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBraga last 5 overall: LWD (1-1-1 in that run).\n\nAcad\u00e9mico de Viseu last 5 overall: DLL (0-1-2).\n\nBraga season record is 6-3-5 (wins-draws-losses overall), 43% wins, 1.50 pts/game.\n\nAcad\u00e9mico de Viseu season record is 6-3-5 (W-D-L overall), 43% wins, 1.50 pts/game.\n\nRecent form edges toward Braga in Primeira Liga (price about 1.45).\n\nConfidence in this selection: 66%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
             {
               "bot": "GoalsGuru",
               "pick": "away",
-              "pick_label": "Acad\u00e9mico de Viseu win @ 7.00 (value)",
+              "pick_label": "Acad\u00e9mico de Viseu win @ 6.50 (value)",
               "market": "1X2 value",
               "selection": "Acad\u00e9mico de Viseu win",
-              "conf": 79,
-              "odds": 7.0,
+              "conf": 76,
+              "odds": 6.5,
               "probs": {
                 "home": 0.492,
                 "draw": 0.253,
@@ -4141,10 +4143,10 @@
                   "outcome": "away",
                   "label": "Acad\u00e9mico de Viseu win",
                   "model_pct": 26,
-                  "implied_pct": 13,
-                  "odds": 7.0,
-                  "edge": 0.122,
-                  "note": "Acad\u00e9mico de Viseu win at 7.00 (~13% implied) vs model ~26%. If that edge holds, the price is bigger than the chance."
+                  "implied_pct": 15,
+                  "odds": 6.5,
+                  "edge": 0.111,
+                  "note": "Acad\u00e9mico de Viseu win at 6.50 (~15% implied) vs model ~26%. If that edge holds, the price is bigger than the chance."
                 },
                 {
                   "outcome": "draw",
@@ -4152,15 +4154,15 @@
                   "model_pct": 25,
                   "implied_pct": 20,
                   "odds": 4.6,
-                  "edge": 0.05,
+                  "edge": 0.048,
                   "note": "Draw at 4.60 (~20% implied) but model ~25%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Acad\u00e9mico de Viseu win at 7.00 (~13% implied) vs model ~26%. If that edge holds, the price is bigger than the chance. Model 26% vs market ~13% \u2014 edge ~12%. Only tips when the odds look longer than the real chance (long draws / underdogs). Acad\u00e9mico de Viseu are priced as outsiders; model still gives them a realistic shot.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Acad\u00e9mico de Viseu win at 6.50 (~15% implied) vs model ~26%. If that edge holds, the price is bigger than the chance. Model 26% vs market ~15% \u2014 edge ~11%. Only tips when the odds look longer than the real chance (long draws / underdogs). Acad\u00e9mico de Viseu are priced as outsiders; model still gives them a realistic shot.",
               "kind": "value",
-              "edge": 0.122,
+              "edge": 0.111,
               "model_pct": 26,
-              "implied_pct": 13,
+              "implied_pct": 15,
               "stars": 1
             }
           ]
@@ -4193,10 +4195,10 @@
           "odds": {
             "home": 1.17,
             "draw": 7.5,
-            "away": 12.0,
+            "away": 13.0,
             "_est": false,
             "_missing": false,
-            "over": 1.87,
+            "over": 1.91,
             "under": 1.83,
             "ou_line": 3.5,
             "over_under": 3.5
@@ -4738,10 +4740,10 @@
               "outcome": "away",
               "label": "Estoril win",
               "model_pct": 25,
-              "implied_pct": 8,
-              "odds": 12.0,
-              "edge": 0.171,
-              "note": "Estoril win at 12.00 (~8% implied) vs model ~25%. If that edge holds, the price is bigger than the chance."
+              "implied_pct": 7,
+              "odds": 13.0,
+              "edge": 0.177,
+              "note": "Estoril win at 13.00 (~7% implied) vs model ~25%. If that edge holds, the price is bigger than the chance."
             }
           ],
           "tips": [
@@ -4763,11 +4765,11 @@
             {
               "bot": "GoalsGuru",
               "pick": "away",
-              "pick_label": "Estoril win @ 12.00 (value)",
+              "pick_label": "Estoril win @ 13.00 (value)",
               "market": "1X2 value",
               "selection": "Estoril win",
               "conf": 86,
-              "odds": 12.0,
+              "odds": 13.0,
               "probs": {
                 "home": 0.54,
                 "draw": 0.211,
@@ -4778,17 +4780,17 @@
                   "outcome": "away",
                   "label": "Estoril win",
                   "model_pct": 25,
-                  "implied_pct": 8,
-                  "odds": 12.0,
-                  "edge": 0.171,
-                  "note": "Estoril win at 12.00 (~8% implied) vs model ~25%. If that edge holds, the price is bigger than the chance."
+                  "implied_pct": 7,
+                  "odds": 13.0,
+                  "edge": 0.177,
+                  "note": "Estoril win at 13.00 (~7% implied) vs model ~25%. If that edge holds, the price is bigger than the chance."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Estoril win at 12.00 (~8% implied) vs model ~25%. If that edge holds, the price is bigger than the chance. Model 25% vs market ~8% \u2014 edge ~17%. Only tips when the odds look longer than the real chance (long draws / underdogs). Estoril are priced as outsiders; model still gives them a realistic shot.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Estoril win at 13.00 (~7% implied) vs model ~25%. If that edge holds, the price is bigger than the chance. Model 25% vs market ~7% \u2014 edge ~18%. Only tips when the odds look longer than the real chance (long draws / underdogs). Estoril are priced as outsiders; model still gives them a realistic shot.",
               "kind": "value",
-              "edge": 0.171,
+              "edge": 0.177,
               "model_pct": 25,
-              "implied_pct": 8,
+              "implied_pct": 7,
               "stars": 1
             }
           ]
@@ -4807,7 +4809,7 @@
       "pick_label": "Arsenal U21 win",
       "bot_count": 1,
       "avg_conf": 69.0,
-      "odds": 4.8,
+      "odds": 6.5,
       "strength": "strong",
       "scoreline": "1-2"
     }
@@ -4822,7 +4824,7 @@
       "pick_label": "Arsenal U21 win",
       "bot_count": 1,
       "avg_conf": 69.0,
-      "odds": 4.8,
+      "odds": 6.5,
       "strength": "strong",
       "scoreline": "1-2",
       "stake_label": "\u00a31 win",
@@ -4838,7 +4840,7 @@
           "league": "EFL Trophy",
           "kickoff": "19:00",
           "pick_label": "Arsenal U21 win",
-          "odds": 4.8,
+          "odds": 6.5,
           "avg_conf": 69.0,
           "bot_count": 1
         },
@@ -4847,12 +4849,12 @@
           "league": "EFL Trophy",
           "kickoff": "19:00",
           "pick_label": "Crystal Palace U21 win",
-          "odds": 11.0,
+          "odds": 13.0,
           "avg_conf": 68.0,
           "bot_count": 1
         }
       ],
-      "combined_odds": 52.8,
+      "combined_odds": 84.5,
       "avg_conf": 68.5,
       "bot_agree": 1
     }
@@ -4866,7 +4868,7 @@
           "league": "EFL Trophy",
           "kickoff": "19:00",
           "pick_label": "Arsenal U21 win",
-          "odds": 4.8,
+          "odds": 6.5,
           "avg_conf": 69.0,
           "bot_count": 1
         },
@@ -4875,7 +4877,7 @@
           "league": "EFL Trophy",
           "kickoff": "19:00",
           "pick_label": "Notts County win",
-          "odds": 1.95,
+          "odds": 1.87,
           "avg_conf": 68.0,
           "bot_count": 1
         },
@@ -4889,7 +4891,7 @@
           "bot_count": 1
         }
       ],
-      "combined_odds": 10.95,
+      "combined_odds": 14.22,
       "avg_conf": 68.3,
       "bot_agree": 1,
       "note": "Does not use both legs from today's double"
@@ -4905,7 +4907,7 @@
       "pick_label": "Arsenal U21 win",
       "bot_count": 1,
       "avg_conf": 69.0,
-      "odds": 4.8,
+      "odds": 6.5,
       "strength": "strong",
       "scoreline": "1-2",
       "stake_label": "\u00a31 win",
@@ -4919,7 +4921,7 @@
           "league": "EFL Trophy",
           "kickoff": "19:00",
           "pick_label": "Arsenal U21 win",
-          "odds": 4.8,
+          "odds": 6.5,
           "avg_conf": 69.0,
           "bot_count": 1
         },
@@ -4928,12 +4930,12 @@
           "league": "EFL Trophy",
           "kickoff": "19:00",
           "pick_label": "Crystal Palace U21 win",
-          "odds": 11.0,
+          "odds": 13.0,
           "avg_conf": 68.0,
           "bot_count": 1
         }
       ],
-      "combined_odds": 52.8,
+      "combined_odds": 84.5,
       "avg_conf": 68.5,
       "bot_agree": 1
     },
@@ -4945,7 +4947,7 @@
           "league": "EFL Trophy",
           "kickoff": "19:00",
           "pick_label": "Arsenal U21 win",
-          "odds": 4.8,
+          "odds": 6.5,
           "avg_conf": 69.0,
           "bot_count": 1
         },
@@ -4954,7 +4956,7 @@
           "league": "EFL Trophy",
           "kickoff": "19:00",
           "pick_label": "Notts County win",
-          "odds": 1.95,
+          "odds": 1.87,
           "avg_conf": 68.0,
           "bot_count": 1
         },
@@ -4968,7 +4970,7 @@
           "bot_count": 1
         }
       ],
-      "combined_odds": 10.95,
+      "combined_odds": 14.22,
       "avg_conf": 68.3,
       "bot_agree": 1,
       "note": "Does not use both legs from today's double"

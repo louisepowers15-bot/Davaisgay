@@ -1,0 +1,153 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-22T14:53:24.549631+00:00",
+  "source": "espn_scoreboard",
+  "leagues": [
+    {
+      "name": "Scottish Championship",
+      "code": "sco.2",
+      "region": "UK",
+      "priority": 10,
+      "matches": [
+        {
+          "id": "401878501",
+          "league": "Scottish Championship",
+          "league_code": "sco.2",
+          "region": "UK",
+          "priority": 10,
+          "kickoff": "19:30",
+          "kickoff_iso": "2026-12-23T19:30Z",
+          "status": "pre",
+          "venue": "Gayfield Park",
+          "home": {
+            "name": "Arbroath",
+            "short": "ARB",
+            "id": "252",
+            "record": "7-2-10",
+            "form": "WLWLW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Inverness Caledonian Thistle",
+            "short": "ICT",
+            "id": "253",
+            "record": "7-6-6",
+            "form": "DWWWL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 4.0,
+            "draw": 3.7,
+            "away": 1.8,
+            "raw": "ICT -125",
+            "source": "espn-summary",
+            "ou_line": 2.5,
+            "over_under": 2.5,
+            "over": 1.77,
+            "over_2.5": 1.77,
+            "under": 1.91,
+            "under_2.5": 1.91
+          },
+          "name": "Arbroath vs Inverness Caledonian Thistle"
+        },
+        {
+          "id": "401878500",
+          "league": "Scottish Championship",
+          "league_code": "sco.2",
+          "region": "UK",
+          "priority": 10,
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-23T19:45Z",
+          "status": "pre",
+          "venue": "Somerset Park",
+          "home": {
+            "name": "Ayr United",
+            "short": "AYR",
+            "id": "248",
+            "record": "6-4-8",
+            "form": "LWLWW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Greenock Morton",
+            "short": "MORT",
+            "id": "411",
+            "record": "5-1-12",
+            "form": "LLWLW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.62,
+            "draw": 3.75,
+            "away": 4.8,
+            "raw": "AYR -150",
+            "source": "espn-summary",
+            "ou_line": 2.5,
+            "over_under": 2.5,
+            "over": 1.8,
+            "over_2.5": 1.8,
+            "under": 1.87,
+            "under_2.5": 1.87
+          },
+          "name": "Ayr United vs Greenock Morton"
+        }
+      ]
+    },
+    {
+      "name": "Super League Greece",
+      "code": "gre.1",
+      "region": "Europe",
+      "priority": 33,
+      "matches": [
+        {
+          "id": "401896717",
+          "league": "Super League Greece",
+          "league_code": "gre.1",
+          "region": "Europe",
+          "priority": 33,
+          "kickoff": "18:00",
+          "kickoff_iso": "2026-12-23T18:00Z",
+          "status": "pre",
+          "venue": "Georgios Karaiskakis Stadium",
+          "home": {
+            "name": "Olympiacos",
+            "short": "OLY",
+            "id": "435",
+            "record": "11-2-1",
+            "form": "DWDWL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "AEK Athens",
+            "short": "AEK",
+            "id": "887",
+            "record": "10-3-1",
+            "form": "DWWDW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.83,
+            "draw": 3.65,
+            "away": 3.95,
+            "raw": "OLY -120",
+            "source": "espn-summary",
+            "ou_line": 2.5,
+            "over_under": 2.5,
+            "over": 1.83,
+            "over_2.5": 1.83,
+            "under": 1.83,
+            "under_2.5": 1.83
+          },
+          "name": "Olympiacos vs AEK Athens"
+        }
+      ]
+    }
+  ],
+  "match_count": 3
+}
