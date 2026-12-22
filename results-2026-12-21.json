@@ -1,8 +1,295 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T01:47:40.804988+00:00",
+  "generated_at": "2026-12-22T02:48:35.611988+00:00",
   "source": "espn_scoreboard",
-  "leagues": [],
-  "matches": [],
-  "match_count": 0
+  "leagues": [
+    {
+      "name": "Premier League",
+      "code": "eng.1",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401879202",
+          "league": "Premier League",
+          "league_code": "eng.1",
+          "region": "UK",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-21T20:00Z",
+          "home": {
+            "name": "Chelsea",
+            "id": "363",
+            "score": 0,
+            "winner": false
+          },
+          "away": {
+            "name": "Aston Villa",
+            "id": "362",
+            "score": 2,
+            "winner": true
+          },
+          "home_score": 0,
+          "away_score": 2,
+          "outcome": "away",
+          "name": "Chelsea vs Aston Villa",
+          "ft": "0-2",
+          "yellow_home": 2,
+          "yellow_away": 3,
+          "red_home": 0,
+          "red_away": 1,
+          "fouls_home": 12,
+          "fouls_away": 24,
+          "corners_home": 8,
+          "corners_away": 0
+        }
+      ]
+    },
+    {
+      "name": "La Liga",
+      "code": "esp.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401882765",
+          "league": "La Liga",
+          "league_code": "esp.1",
+          "region": "Europe",
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-21T20:00Z",
+          "home": {
+            "name": "Athletic Club",
+            "id": "93",
+            "score": 2,
+            "winner": true
+          },
+          "away": {
+            "name": "Real Betis",
+            "id": "244",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 2,
+          "away_score": 1,
+          "outcome": "home",
+          "name": "Athletic Club vs Real Betis",
+          "ft": "2-1",
+          "yellow_home": 1,
+          "yellow_away": 3,
+          "red_home": 1,
+          "red_away": 0,
+          "fouls_home": 7,
+          "fouls_away": 7,
+          "corners_home": 5,
+          "corners_away": 3
+        }
+      ]
+    },
+    {
+      "name": "Primeira Liga",
+      "code": "por.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401885360",
+          "league": "Primeira Liga",
+          "league_code": "por.1",
+          "region": "Europe",
+          "kickoff": "18:45",
+          "kickoff_iso": "2026-12-21T18:45Z",
+          "home": {
+            "name": "Rio Ave",
+            "id": "3822",
+            "score": 2,
+            "winner": false
+          },
+          "away": {
+            "name": "Benfica",
+            "id": "1929",
+            "score": 5,
+            "winner": true
+          },
+          "home_score": 2,
+          "away_score": 5,
+          "outcome": "away",
+          "name": "Rio Ave vs Benfica",
+          "ft": "2-5",
+          "yellow_home": 0,
+          "yellow_away": 0,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 8,
+          "fouls_away": 8,
+          "corners_home": 4,
+          "corners_away": 4
+        },
+        {
+          "id": "401885362",
+          "league": "Primeira Liga",
+          "league_code": "por.1",
+          "region": "Europe",
+          "kickoff": "20:45",
+          "kickoff_iso": "2026-12-21T20:45Z",
+          "home": {
+            "name": "FC Famalicao",
+            "id": "12698",
+            "score": 3,
+            "winner": false
+          },
+          "away": {
+            "name": "FC Porto",
+            "id": "437",
+            "score": 4,
+            "winner": true
+          },
+          "home_score": 3,
+          "away_score": 4,
+          "outcome": "away",
+          "name": "FC Famalicao vs FC Porto",
+          "ft": "3-4",
+          "yellow_home": 4,
+          "yellow_away": 6,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 9,
+          "fouls_away": 15,
+          "corners_home": 0,
+          "corners_away": 12
+        }
+      ]
+    }
+  ],
+  "matches": [
+    {
+      "id": "401879202",
+      "league": "Premier League",
+      "league_code": "eng.1",
+      "region": "UK",
+      "kickoff": "20:00",
+      "kickoff_iso": "2026-12-21T20:00Z",
+      "home": {
+        "name": "Chelsea",
+        "id": "363",
+        "score": 0,
+        "winner": false
+      },
+      "away": {
+        "name": "Aston Villa",
+        "id": "362",
+        "score": 2,
+        "winner": true
+      },
+      "home_score": 0,
+      "away_score": 2,
+      "outcome": "away",
+      "name": "Chelsea vs Aston Villa",
+      "ft": "0-2",
+      "yellow_home": 2,
+      "yellow_away": 3,
+      "red_home": 0,
+      "red_away": 1,
+      "fouls_home": 12,
+      "fouls_away": 24,
+      "corners_home": 8,
+      "corners_away": 0
+    },
+    {
+      "id": "401882765",
+      "league": "La Liga",
+      "league_code": "esp.1",
+      "region": "Europe",
+      "kickoff": "20:00",
+      "kickoff_iso": "2026-12-21T20:00Z",
+      "home": {
+        "name": "Athletic Club",
+        "id": "93",
+        "score": 2,
+        "winner": true
+      },
+      "away": {
+        "name": "Real Betis",
+        "id": "244",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 2,
+      "away_score": 1,
+      "outcome": "home",
+      "name": "Athletic Club vs Real Betis",
+      "ft": "2-1",
+      "yellow_home": 1,
+      "yellow_away": 3,
+      "red_home": 1,
+      "red_away": 0,
+      "fouls_home": 7,
+      "fouls_away": 7,
+      "corners_home": 5,
+      "corners_away": 3
+    },
+    {
+      "id": "401885360",
+      "league": "Primeira Liga",
+      "league_code": "por.1",
+      "region": "Europe",
+      "kickoff": "18:45",
+      "kickoff_iso": "2026-12-21T18:45Z",
+      "home": {
+        "name": "Rio Ave",
+        "id": "3822",
+        "score": 2,
+        "winner": false
+      },
+      "away": {
+        "name": "Benfica",
+        "id": "1929",
+        "score": 5,
+        "winner": true
+      },
+      "home_score": 2,
+      "away_score": 5,
+      "outcome": "away",
+      "name": "Rio Ave vs Benfica",
+      "ft": "2-5",
+      "yellow_home": 0,
+      "yellow_away": 0,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 8,
+      "fouls_away": 8,
+      "corners_home": 4,
+      "corners_away": 4
+    },
+    {
+      "id": "401885362",
+      "league": "Primeira Liga",
+      "league_code": "por.1",
+      "region": "Europe",
+      "kickoff": "20:45",
+      "kickoff_iso": "2026-12-21T20:45Z",
+      "home": {
+        "name": "FC Famalicao",
+        "id": "12698",
+        "score": 3,
+        "winner": false
+      },
+      "away": {
+        "name": "FC Porto",
+        "id": "437",
+        "score": 4,
+        "winner": true
+      },
+      "home_score": 3,
+      "away_score": 4,
+      "outcome": "away",
+      "name": "FC Famalicao vs FC Porto",
+      "ft": "3-4",
+      "yellow_home": 4,
+      "yellow_away": 6,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 9,
+      "fouls_away": 15,
+      "corners_home": 0,
+      "corners_away": 12
+    }
+  ],
+  "match_count": 4
 }

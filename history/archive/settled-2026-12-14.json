@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-14",
+  "settled_at": "2026-12-15T16:23:46.156312+00:00",
+  "tips": [
+    {
+      "bot": "MatchMind",
+      "match": "Hull City vs Tottenham Hotspur",
+      "league": "Premier League",
+      "pick": "draw",
+      "pick_label": "Draw",
+      "odds": 3.55,
+      "conf": 63,
+      "outcome": "home",
+      "ft": "2-0",
+      "won": false,
+      "return": 0.0,
+      "kind": "1x2"
+    },
+    {
+      "bot": "GoalsGuru",
+      "match": "Hull City vs Tottenham Hotspur",
+      "league": "Premier League",
+      "pick": "draw",
+      "pick_label": "Draw @ 3.55 (value)",
+      "odds": 3.55,
+      "conf": 79,
+      "outcome": "home",
+      "ft": "2-0",
+      "won": false,
+      "return": 0.0,
+      "kind": "value"
+    },
+    {
+      "bot": "MatchMind",
+      "match": "Espanyol vs Celta Vigo",
+      "league": "La Liga",
+      "pick": "home",
+      "pick_label": "Espanyol win",
+      "odds": 2.65,
+      "conf": 63,
+      "outcome": "draw",
+      "ft": "1-1",
+      "won": false,
+      "return": 0.0,
+      "kind": "1x2"
+    },
+    {
+      "bot": "MatchMind",
+      "match": "Atalanta vs Genoa",
+      "league": "Serie A",
+      "pick": "draw",
+      "pick_label": "Draw",
+      "odds": 3.75,
+      "conf": 63,
+      "outcome": "home",
+      "ft": "3-0",
+      "won": false,
+      "return": 0.0,
+      "kind": "1x2"
+    },
+    {
+      "bot": "GoalsGuru",
+      "match": "Atalanta vs Genoa",
+      "league": "Serie A",
+      "pick": "draw",
+      "pick_label": "Draw @ 3.75 (value)",
+      "odds": 3.75,
+      "conf": 85,
+      "outcome": "home",
+      "ft": "3-0",
+      "won": false,
+      "return": 0.0,
+      "kind": "value"
+    },
+    {
+      "bot": "MatchMind",
+      "match": "Juventus vs Monza",
+      "league": "Serie A",
+      "pick": "home",
+      "pick_label": "Juventus win",
+      "odds": 1.37,
+      "conf": 66,
+      "outcome": "away",
+      "ft": "1-2",
+      "won": false,
+      "return": 0.0,
+      "kind": "1x2"
+    },
+    {
+      "bot": "GoalsGuru",
+      "match": "Juventus vs Monza",
+      "league": "Serie A",
+      "pick": "away",
+      "pick_label": "Monza win @ 7.50 (value)",
+      "odds": 7.5,
+      "conf": 84,
+      "outcome": "away",
+      "ft": "1-2",
+      "won": true,
+      "return": 7.5,
+      "kind": "value"
+    },
+    {
+      "bot": "HotPick",
+      "match": "Juventus vs Monza",
+      "league": "Serie A",
+      "pick": "home",
+      "pick_label": "Juventus win",
+      "odds": 1.37,
+      "conf": 66.0,
+      "outcome": "away",
+      "ft": "1-2",
+      "won": false,
+      "return": 0.0,
+      "kind": "hot_pick"
+    },
+    {
+      "bot": "MatchMind",
+      "match": "Benfica vs Braga",
+      "league": "Primeira Liga",
+      "pick": "home",
+      "pick_label": "Benfica win",
+      "odds": 1.38,
+      "conf": 66,
+      "outcome": "home",
+      "ft": "3-2",
+      "won": true,
+      "return": 1.38,
+      "kind": "1x2"
+    },
+    {
+      "bot": "GoalsGuru",
+      "match": "Benfica vs Braga",
+      "league": "Primeira Liga",
+      "pick": "away",
+      "pick_label": "Braga win @ 7.00 (value)",
+      "odds": 7.0,
+      "conf": 84,
+      "outcome": "home",
+      "ft": "3-2",
+      "won": false,
+      "return": 0.0,
+      "kind": "value"
+    }
+  ],
+  "bots": {
+    "MatchMind": {
+      "tips": 5,
+      "wins": 1,
+      "stake": 5.0,
+      "returns": 1.38,
+      "odds_sum": 12.7
+    },
+    "GoalsGuru": {
+      "tips": 4,
+      "wins": 1,
+      "stake": 4.0,
+      "returns": 7.5,
+      "odds_sum": 21.8
+    }
+  },
+  "hot_pick": {
+    "tips": 1,
+    "wins": 0,
+    "stake": 1.0,
+    "returns": 0.0
+  },
+  "n_settled": 10
+}

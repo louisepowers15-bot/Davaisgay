@@ -1,58 +1,106 @@
 {
-  "updated_at": "2026-12-21T01:47:47.538042+00:00",
-  "last_settled": "2026-12-20",
+  "updated_at": "2026-12-22T02:48:55.556631+00:00",
+  "last_settled": "2026-12-21",
   "reset_from": "2026-12-09",
   "stake_unit": 1.0,
   "bots": {
     "MatchMind": {
-      "tips": 304,
-      "wins": 137,
-      "stake": 304.0,
-      "returns": 309.59999999999997,
-      "odds_sum": 862.2000000000002,
+      "tips": 308,
+      "wins": 139,
+      "stake": 308.0,
+      "returns": 312.03999999999996,
+      "odds_sum": 872.2400000000001,
       "win_pct": 45.1,
-      "roi": 1.8,
-      "avg_odds": 2.84,
-      "pnl": 5.6
+      "roi": 1.3,
+      "avg_odds": 2.83,
+      "pnl": 4.04
     },
     "GoalsGuru": {
-      "tips": 197,
+      "tips": 201,
       "wins": 37,
-      "stake": 197.0,
+      "stake": 201.0,
       "returns": 157.49999999999997,
-      "odds_sum": 1151.0000000000005,
-      "win_pct": 18.8,
-      "roi": -20.1,
-      "avg_odds": 5.84,
-      "pnl": -39.5
+      "odds_sum": 1188.1000000000004,
+      "win_pct": 18.4,
+      "roi": -21.6,
+      "avg_odds": 5.91,
+      "pnl": -43.5
     },
     "GoalsRun": {
-      "tips": 76,
-      "wins": 43,
-      "stake": 76.0,
-      "returns": 79.72000000000003,
-      "odds_sum": 142.79999999999998,
-      "win_pct": 56.6,
-      "roi": 4.9,
-      "avg_odds": 1.88,
-      "pnl": 3.72
+      "tips": 79,
+      "wins": 45,
+      "stake": 79.0,
+      "returns": 82.75000000000003,
+      "odds_sum": 147.39999999999998,
+      "win_pct": 57.0,
+      "roi": 4.7,
+      "avg_odds": 1.87,
+      "pnl": 3.75
     }
   },
   "hot_pick": {
-    "tips": 6,
-    "wins": 3,
-    "stake": 6.0,
-    "returns": 4.54,
+    "tips": 7,
+    "wins": 4,
+    "stake": 7.0,
+    "returns": 5.63,
     "odds_sum": 0.0,
-    "win_pct": 50.0,
-    "roi": -24.3,
+    "win_pct": 57.1,
+    "roi": -19.6,
     "avg_odds": 0.0,
-    "pnl": -1.46
+    "pnl": -1.37
   },
   "best_roi": "GoalsRun",
   "best_strike": "GoalsRun",
   "history": {
     "MatchMind": [
+      {
+        "date": "2026-12-21",
+        "match": "FC Famalicao vs FC Porto",
+        "league": "Primeira Liga",
+        "pick": "FC Porto win",
+        "odds": 1.35,
+        "conf": 64,
+        "outcome": "away",
+        "ft": "3-4",
+        "won": true,
+        "pnl": 0.35
+      },
+      {
+        "date": "2026-12-21",
+        "match": "Rio Ave vs Benfica",
+        "league": "Primeira Liga",
+        "pick": "Benfica win",
+        "odds": 1.09,
+        "conf": 66,
+        "outcome": "away",
+        "ft": "2-5",
+        "won": true,
+        "pnl": 0.09
+      },
+      {
+        "date": "2026-12-21",
+        "match": "Athletic Club vs Real Betis",
+        "league": "La Liga",
+        "pick": "Draw",
+        "odds": 3.85,
+        "conf": 63,
+        "outcome": "home",
+        "ft": "2-1",
+        "won": false,
+        "pnl": -1.0
+      },
+      {
+        "date": "2026-12-21",
+        "match": "Chelsea vs Aston Villa",
+        "league": "Premier League",
+        "pick": "Draw",
+        "odds": 3.75,
+        "conf": 62,
+        "outcome": "away",
+        "ft": "0-2",
+        "won": false,
+        "pnl": -1.0
+      },
       {
         "date": "2026-12-20",
         "match": "Santa Clara vs Vit\u00f3ria de Guimaraes",
@@ -484,57 +532,57 @@
         "ft": "1-3",
         "won": false,
         "pnl": -1.0
-      },
-      {
-        "date": "2026-12-19",
-        "match": "RB Leipzig vs Borussia Dortmund",
-        "league": "Bundesliga",
-        "pick": "Borussia Dortmund win",
-        "odds": 3.55,
-        "conf": 65,
-        "outcome": "home",
-        "ft": "2-0",
-        "won": false,
-        "pnl": -1.0
-      },
-      {
-        "date": "2026-12-19",
-        "match": "SV Elversberg vs Hamburg SV",
-        "league": "Bundesliga",
-        "pick": "SV Elversberg win",
-        "odds": 1.65,
-        "conf": 64,
-        "outcome": "draw",
-        "ft": "1-1",
-        "won": false,
-        "pnl": -1.0
-      },
-      {
-        "date": "2026-12-19",
-        "match": "Mainz vs FC Cologne",
-        "league": "Bundesliga",
-        "pick": "Draw",
-        "odds": 3.7,
-        "conf": 63,
-        "outcome": "draw",
-        "ft": "2-2",
-        "won": true,
-        "pnl": 2.7
-      },
-      {
-        "date": "2026-12-19",
-        "match": "FC Augsburg vs SC Paderborn 07",
-        "league": "Bundesliga",
-        "pick": "FC Augsburg win",
-        "odds": 1.48,
-        "conf": 67,
-        "outcome": "home",
-        "ft": "3-2",
-        "won": true,
-        "pnl": 0.48
       }
     ],
     "GoalsGuru": [
+      {
+        "date": "2026-12-21",
+        "match": "FC Famalicao vs FC Porto",
+        "league": "Primeira Liga",
+        "pick": "FC Famalicao win @ 8.50 (value)",
+        "odds": 8.5,
+        "conf": 86,
+        "outcome": "away",
+        "ft": "3-4",
+        "won": false,
+        "pnl": -1.0
+      },
+      {
+        "date": "2026-12-21",
+        "match": "Rio Ave vs Benfica",
+        "league": "Primeira Liga",
+        "pick": "Rio Ave win @ 21.00 (value)",
+        "odds": 21.0,
+        "conf": 86,
+        "outcome": "away",
+        "ft": "2-5",
+        "won": false,
+        "pnl": -1.0
+      },
+      {
+        "date": "2026-12-21",
+        "match": "Athletic Club vs Real Betis",
+        "league": "La Liga",
+        "pick": "Draw @ 3.85 (value)",
+        "odds": 3.85,
+        "conf": 83,
+        "outcome": "home",
+        "ft": "2-1",
+        "won": false,
+        "pnl": -1.0
+      },
+      {
+        "date": "2026-12-21",
+        "match": "Chelsea vs Aston Villa",
+        "league": "Premier League",
+        "pick": "Draw @ 3.75 (value)",
+        "odds": 3.75,
+        "conf": 79,
+        "outcome": "away",
+        "ft": "0-2",
+        "won": false,
+        "pnl": -1.0
+      },
       {
         "date": "2026-12-20",
         "match": "PSV Eindhoven vs PEC Zwolle",
@@ -966,57 +1014,45 @@
         "ft": "1-0",
         "won": false,
         "pnl": -1.0
-      },
-      {
-        "date": "2026-12-19",
-        "match": "Wycombe Wanderers vs Doncaster Rovers",
-        "league": "League One",
-        "pick": "Draw @ 3.85 (value)",
-        "odds": 3.85,
-        "conf": 84,
-        "outcome": "away",
-        "ft": "0-1",
-        "won": false,
-        "pnl": -1.0
-      },
-      {
-        "date": "2026-12-19",
-        "match": "Stockport County vs Milton Keynes Dons",
-        "league": "League One",
-        "pick": "Draw @ 4.10 (value)",
-        "odds": 4.1,
-        "conf": 82,
-        "outcome": "home",
-        "ft": "2-0",
-        "won": false,
-        "pnl": -1.0
-      },
-      {
-        "date": "2026-12-19",
-        "match": "Reading vs Leicester City",
-        "league": "League One",
-        "pick": "Draw @ 3.75 (value)",
-        "odds": 3.75,
-        "conf": 82,
-        "outcome": "home",
-        "ft": "2-1",
-        "won": false,
-        "pnl": -1.0
-      },
-      {
-        "date": "2026-12-19",
-        "match": "Plymouth Argyle vs Mansfield Town",
-        "league": "League One",
-        "pick": "Draw @ 3.70 (value)",
-        "odds": 3.7,
-        "conf": 68,
-        "outcome": "draw",
-        "ft": "2-2",
-        "won": true,
-        "pnl": 2.7
       }
     ],
     "GoalsRun": [
+      {
+        "date": "2026-12-21",
+        "match": "FC Famalicao vs FC Porto",
+        "league": "Primeira Liga",
+        "pick": "Over 2.5 goals",
+        "odds": 1.71,
+        "conf": 81,
+        "outcome": "away",
+        "ft": "3-4",
+        "won": true,
+        "pnl": 0.71
+      },
+      {
+        "date": "2026-12-21",
+        "match": "Rio Ave vs Benfica",
+        "league": "Primeira Liga",
+        "pick": "Over 2.5 goals",
+        "odds": 1.32,
+        "conf": 84,
+        "outcome": "away",
+        "ft": "2-5",
+        "won": true,
+        "pnl": 0.32
+      },
+      {
+        "date": "2026-12-21",
+        "match": "Chelsea vs Aston Villa",
+        "league": "Premier League",
+        "pick": "Over 2.5 goals",
+        "odds": 1.57,
+        "conf": 84,
+        "outcome": "away",
+        "ft": "0-2",
+        "won": false,
+        "pnl": -1.0
+      },
       {
         "date": "2026-12-20",
         "match": "Santa Clara vs Vit\u00f3ria de Guimaraes",
@@ -1460,42 +1496,6 @@
         "ft": "3-0",
         "won": true,
         "pnl": 0.85
-      },
-      {
-        "date": "2026-12-19",
-        "match": "Osasuna vs Villarreal",
-        "league": "La Liga",
-        "pick": "Over 2.5 goals",
-        "odds": 1.65,
-        "conf": 64,
-        "outcome": "away",
-        "ft": "1-3",
-        "won": true,
-        "pnl": 0.65
-      },
-      {
-        "date": "2026-12-19",
-        "match": "Valencia vs Espanyol",
-        "league": "La Liga",
-        "pick": "Under 2.5 goals",
-        "odds": 1.74,
-        "conf": 61,
-        "outcome": "away",
-        "ft": "0-2",
-        "won": true,
-        "pnl": 0.74
-      },
-      {
-        "date": "2026-12-19",
-        "match": "Sevilla vs Racing Santander",
-        "league": "La Liga",
-        "pick": "Over 2.5 goals",
-        "odds": 1.85,
-        "conf": 61,
-        "outcome": "home",
-        "ft": "4-0",
-        "won": true,
-        "pnl": 0.85
       }
     ],
     "HotPick": [
@@ -1570,6 +1570,18 @@
         "ft": "2-0",
         "won": true,
         "pnl": 0.31
+      },
+      {
+        "date": "2026-12-21",
+        "match": "Rio Ave vs Benfica",
+        "league": "Primeira Liga",
+        "pick": "Benfica win",
+        "odds": 1.09,
+        "conf": 66.0,
+        "outcome": "away",
+        "ft": "2-5",
+        "won": true,
+        "pnl": 0.09
       }
     ]
   },
