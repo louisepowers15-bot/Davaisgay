@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T14:51:58.554383+00:00",
+  "generated_at": "2026-12-22T17:54:44.377891+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -38,10 +38,10 @@
             "winner": false
           },
           "odds": {
-            "home": 2.0,
-            "draw": 3.65,
-            "away": 3.55,
-            "raw": "MNF +100",
+            "home": 2.05,
+            "draw": 3.6,
+            "away": 3.45,
+            "raw": "MNF +105",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
@@ -89,17 +89,15 @@
             "winner": false
           },
           "odds": {
-            "home": 4.7,
-            "draw": 4.1,
+            "home": 4.8,
+            "draw": 4.3,
             "away": 1.57,
-            "raw": "LEI -175",
+            "raw": "LEI -180",
             "source": "espn-summary",
-            "ou_line": 2.5,
-            "over_under": 2.5,
-            "over": 1.53,
-            "over_2.5": 1.53,
-            "under": 2.3,
-            "under_2.5": 2.3
+            "ou_line": 3.5,
+            "over_under": 3.5,
+            "over": 2.2,
+            "under": 1.59
           },
           "name": "Barnet vs Leicester City"
         },
@@ -132,15 +130,15 @@
             "winner": false
           },
           "odds": {
-            "home": 1.11,
-            "draw": 8.5,
-            "away": 13.0,
-            "raw": "LTN -900",
+            "home": 1.19,
+            "draw": 7.0,
+            "away": 10.5,
+            "raw": "LTN -525",
             "source": "espn-summary",
-            "ou_line": 4.5,
-            "over_under": 4.5,
-            "over": 2.1,
-            "under": 1.62
+            "ou_line": 3.5,
+            "over_under": 3.5,
+            "over": 1.61,
+            "under": 2.2
           },
           "name": "Luton Town vs Crystal Palace U21"
         },
@@ -173,15 +171,15 @@
             "winner": false
           },
           "odds": {
-            "home": 1.87,
-            "draw": 3.5,
-            "away": 3.6,
-            "raw": "NCO -115",
+            "home": 1.71,
+            "draw": 3.45,
+            "away": 4.3,
+            "raw": "NCO +115",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.69,
-            "over_2.5": 1.69,
+            "over": 1.71,
+            "over_2.5": 1.71,
             "under": 2.0,
             "under_2.5": 2.0
           },
@@ -216,14 +214,14 @@
             "winner": false
           },
           "odds": {
-            "home": 1.31,
-            "draw": 6.0,
-            "away": 6.5,
-            "raw": "WYC -350",
+            "home": 1.4,
+            "draw": 5.25,
+            "away": 5.5,
+            "raw": "WYC -250",
             "source": "espn-summary",
             "ou_line": 3.5,
             "over_under": 3.5,
-            "over": 1.67,
+            "over": 1.71,
             "under": 2.0
           },
           "name": "Wycombe Wanderers vs Arsenal U21"
@@ -266,16 +264,14 @@
           },
           "odds": {
             "home": 1.45,
-            "draw": 4.6,
+            "draw": 4.7,
             "away": 6.5,
             "raw": "SCB -220",
             "source": "espn-summary",
-            "ou_line": 2.5,
-            "over_under": 2.5,
-            "over": 1.57,
-            "over_2.5": 1.57,
-            "under": 2.3,
-            "under_2.5": 2.3
+            "ou_line": 3.5,
+            "over_under": 3.5,
+            "over": 2.3,
+            "under": 1.59
           },
           "name": "Braga vs Acad\u00e9mico de Viseu"
         },
@@ -308,15 +304,15 @@
             "winner": false
           },
           "odds": {
-            "home": 1.17,
+            "home": 1.18,
             "draw": 7.5,
-            "away": 13.0,
-            "raw": "SCP -575",
+            "away": 12.0,
+            "raw": "SCP -550",
             "source": "espn-summary",
             "ou_line": 3.5,
             "over_under": 3.5,
-            "over": 1.91,
-            "under": 1.83
+            "over": 1.83,
+            "under": 1.91
           },
           "name": "Sporting CP vs Estoril"
         }
