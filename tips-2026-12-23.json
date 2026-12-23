@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-22T14:53:50.250156+00:00",
+  "generated_at": "2026-12-23T14:44:07.201592+00:00",
   "frozen": true,
   "leagues": [
     {
@@ -37,13 +37,13 @@
           },
           "odds": {
             "home": 4.0,
-            "draw": 3.7,
-            "away": 1.8,
+            "draw": 3.65,
+            "away": 1.87,
             "_est": false,
             "_missing": false,
-            "over": 1.77,
+            "over": 1.83,
             "under": 1.91,
-            "over_2.5": 1.77,
+            "over_2.5": 1.83,
             "under_2.5": 1.91,
             "ou_line": 2.5,
             "over_under": 2.5
@@ -59,7 +59,7 @@
               "MatchMind",
               "GoalsGuru"
             ],
-            "odds": 3.7,
+            "odds": 3.65,
             "tippable": true
           },
           "bet_builder": {
@@ -606,19 +606,19 @@
               "outcome": "draw",
               "label": "Draw",
               "model_pct": 43,
-              "implied_pct": 25,
-              "odds": 3.7,
-              "edge": 0.177,
-              "note": "Draw at 3.70 (~25% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long."
+              "implied_pct": 26,
+              "odds": 3.65,
+              "edge": 0.169,
+              "note": "Draw at 3.65 (~26% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long."
             },
             {
               "outcome": "home",
               "label": "Arbroath win",
               "model_pct": 30,
-              "implied_pct": 23,
+              "implied_pct": 24,
               "odds": 4.0,
-              "edge": 0.072,
-              "note": "Arbroath win at 4.00 looks overpriced vs model 30% (market ~23%)."
+              "edge": 0.068,
+              "note": "Arbroath win at 4.00 looks overpriced vs model 30% (market ~24%)."
             }
           ],
           "tips": [
@@ -627,24 +627,24 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 63,
-              "odds": 3.7,
+              "odds": 3.65,
               "probs": {
                 "home": 0.304,
                 "draw": 0.428,
                 "away": 0.268
               },
-              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nArbroath last 5 overall: LWWLL (2-0-3 in that run).\n\nInverness Caledonian Thistle last 5 overall: LW (1-0-1).\n\nArbroath season record is 7-2-10 (wins-draws-losses overall), 37% wins, 1.21 pts/game.\n\nInverness Caledonian Thistle season record is 7-6-6 (W-D-L overall), 37% wins, 1.42 pts/game.\n\nLast-5 form is close (gap +0.05), so the draw at about 3.70 is preferred over forcing a side.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nArbroath last 5 overall: LWWLL (2-0-3 in that run).\n\nInverness Caledonian Thistle last 5 overall: LW (1-0-1).\n\nArbroath season record is 7-2-10 (wins-draws-losses overall), 37% wins, 1.21 pts/game.\n\nInverness Caledonian Thistle season record is 7-6-6 (W-D-L overall), 37% wins, 1.42 pts/game.\n\nLast-5 form is close (gap +0.05), so the draw at about 3.65 is preferred over forcing a side.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
             {
               "bot": "GoalsGuru",
               "pick": "draw",
-              "pick_label": "Draw @ 3.70 (value)",
+              "pick_label": "Draw @ 3.65 (value)",
               "market": "1X2 value",
               "selection": "Draw",
-              "conf": 82,
-              "odds": 3.7,
+              "conf": 81,
+              "odds": 3.65,
               "probs": {
                 "home": 0.304,
                 "draw": 0.428,
@@ -655,26 +655,26 @@
                   "outcome": "draw",
                   "label": "Draw",
                   "model_pct": 43,
-                  "implied_pct": 25,
-                  "odds": 3.7,
-                  "edge": 0.177,
-                  "note": "Draw at 3.70 (~25% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long."
+                  "implied_pct": 26,
+                  "odds": 3.65,
+                  "edge": 0.169,
+                  "note": "Draw at 3.65 (~26% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long."
                 },
                 {
                   "outcome": "home",
                   "label": "Arbroath win",
                   "model_pct": 30,
-                  "implied_pct": 23,
+                  "implied_pct": 24,
                   "odds": 4.0,
-                  "edge": 0.072,
-                  "note": "Arbroath win at 4.00 looks overpriced vs model 30% (market ~23%)."
+                  "edge": 0.068,
+                  "note": "Arbroath win at 4.00 looks overpriced vs model 30% (market ~24%)."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.70 (~25% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long. Model 43% vs market ~25% \u2014 edge ~18%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.65 (~26% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long. Model 43% vs market ~26% \u2014 edge ~17%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
               "kind": "value",
-              "edge": 0.177,
+              "edge": 0.169,
               "model_pct": 43,
-              "implied_pct": 25,
+              "implied_pct": 26,
               "stars": 1
             }
           ]
@@ -705,14 +705,14 @@
             "winner": false
           },
           "odds": {
-            "home": 1.62,
-            "draw": 3.75,
+            "home": 1.71,
+            "draw": 3.7,
             "away": 4.8,
             "_est": false,
             "_missing": false,
-            "over": 1.8,
+            "over": 1.87,
             "under": 1.87,
-            "over_2.5": 1.8,
+            "over_2.5": 1.87,
             "under_2.5": 1.87,
             "ou_line": 2.5,
             "over_under": 2.5
@@ -727,7 +727,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 1.62,
+            "odds": 1.71,
             "tippable": true
           },
           "bet_builder": {
@@ -1433,22 +1433,22 @@
           "tippable": true,
           "value_flags": [
             {
-              "outcome": "draw",
-              "label": "Draw",
-              "model_pct": 32,
-              "implied_pct": 24,
-              "odds": 3.75,
-              "edge": 0.073,
-              "note": "Draw at 3.75 (~24% implied) but model ~32%. League draws land ~22\u201328% \u2014 this price may be long."
-            },
-            {
               "outcome": "away",
               "label": "Greenock Morton win",
               "model_pct": 26,
-              "implied_pct": 19,
+              "implied_pct": 20,
               "odds": 4.8,
-              "edge": 0.071,
-              "note": "Greenock Morton win at 4.80 looks overpriced vs model 26% (market ~19%)."
+              "edge": 0.066,
+              "note": "Greenock Morton win at 4.80 looks overpriced vs model 26% (market ~20%)."
+            },
+            {
+              "outcome": "draw",
+              "label": "Draw",
+              "model_pct": 32,
+              "implied_pct": 25,
+              "odds": 3.7,
+              "edge": 0.063,
+              "note": "Draw at 3.70 (~25% implied) but model ~32%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
           "tips": [
@@ -1457,24 +1457,24 @@
               "pick": "home",
               "pick_label": "Ayr United win",
               "conf": 62,
-              "odds": 1.62,
+              "odds": 1.71,
               "probs": {
                 "home": 0.421,
                 "draw": 0.317,
                 "away": 0.262
               },
-              "reason": "TIP: Ayr United win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nAyr United last 5 overall: WWWLD (3-1-1 in that run).\n\nGreenock Morton last 5 overall: LWLWW (3-0-2).\n\nAyr United season record is 6-4-8 (wins-draws-losses overall), 33% wins, 1.22 pts/game.\n\nGreenock Morton season record is 5-1-12 (W-D-L overall), 28% wins, 0.89 pts/game.\n\nRecent form edges toward Ayr United in Scottish Championship (price about 1.62).\n\nH2H last 6 (mild factor only): DLDWDL from Ayr United's view \u2014 form still leads.\n\nConfidence in this selection: 62%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Ayr United win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nAyr United last 5 overall: WWWLD (3-1-1 in that run).\n\nGreenock Morton last 5 overall: LWLWW (3-0-2).\n\nAyr United season record is 6-4-8 (wins-draws-losses overall), 33% wins, 1.22 pts/game.\n\nGreenock Morton season record is 5-1-12 (W-D-L overall), 28% wins, 0.89 pts/game.\n\nRecent form edges toward Ayr United in Scottish Championship (price about 1.71).\n\nH2H last 6 (mild factor only): DLDWDL from Ayr United's view \u2014 form still leads.\n\nConfidence in this selection: 62%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
             {
               "bot": "GoalsGuru",
-              "pick": "draw",
-              "pick_label": "Draw @ 3.75 (value)",
+              "pick": "away",
+              "pick_label": "Greenock Morton win @ 4.80 (value)",
               "market": "1X2 value",
-              "selection": "Draw",
+              "selection": "Greenock Morton win",
               "conf": 64,
-              "odds": 3.75,
+              "odds": 4.8,
               "probs": {
                 "home": 0.421,
                 "draw": 0.317,
@@ -1482,29 +1482,29 @@
               },
               "value_flags": [
                 {
-                  "outcome": "draw",
-                  "label": "Draw",
-                  "model_pct": 32,
-                  "implied_pct": 24,
-                  "odds": 3.75,
-                  "edge": 0.073,
-                  "note": "Draw at 3.75 (~24% implied) but model ~32%. League draws land ~22\u201328% \u2014 this price may be long."
-                },
-                {
                   "outcome": "away",
                   "label": "Greenock Morton win",
                   "model_pct": 26,
-                  "implied_pct": 19,
+                  "implied_pct": 20,
                   "odds": 4.8,
-                  "edge": 0.071,
-                  "note": "Greenock Morton win at 4.80 looks overpriced vs model 26% (market ~19%)."
+                  "edge": 0.066,
+                  "note": "Greenock Morton win at 4.80 looks overpriced vs model 26% (market ~20%)."
+                },
+                {
+                  "outcome": "draw",
+                  "label": "Draw",
+                  "model_pct": 32,
+                  "implied_pct": 25,
+                  "odds": 3.7,
+                  "edge": 0.063,
+                  "note": "Draw at 3.70 (~25% implied) but model ~32%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.75 (~24% implied) but model ~32%. League draws land ~22\u201328% \u2014 this price may be long. Model 32% vs market ~24% \u2014 edge ~7%. Only tips when the odds look longer than the real chance (long draws / underdogs).",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Greenock Morton win at 4.80 looks overpriced vs model 26% (market ~20%). Model 26% vs market ~20% \u2014 edge ~7%. Only tips when the odds look longer than the real chance (long draws / underdogs). Greenock Morton are priced as outsiders; model still gives them a realistic shot.",
               "kind": "value",
-              "edge": 0.073,
-              "model_pct": 32,
-              "implied_pct": 24,
+              "edge": 0.066,
+              "model_pct": 26,
+              "implied_pct": 20,
               "stars": 1
             }
           ]
@@ -1545,15 +1545,15 @@
             "winner": false
           },
           "odds": {
-            "home": 1.83,
+            "home": 1.8,
             "draw": 3.65,
-            "away": 3.95,
+            "away": 4.3,
             "_est": false,
             "_missing": false,
             "over": 1.83,
-            "under": 1.83,
+            "under": 1.91,
             "over_2.5": 1.83,
-            "under_2.5": 1.83,
+            "under_2.5": 1.91,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -1706,8 +1706,17 @@
               "model_pct": 41,
               "implied_pct": 26,
               "odds": 3.65,
-              "edge": 0.158,
+              "edge": 0.155,
               "note": "Draw at 3.65 (~26% implied) but model ~41%. League draws land ~22\u201328% \u2014 this price may be long."
+            },
+            {
+              "outcome": "away",
+              "label": "AEK Athens win",
+              "model_pct": 30,
+              "implied_pct": 22,
+              "odds": 4.3,
+              "edge": 0.077,
+              "note": "AEK Athens win at 4.30 looks overpriced vs model 30% (market ~22%)."
             }
           ],
           "tips": [
@@ -1732,7 +1741,7 @@
               "pick_label": "Draw @ 3.65 (value)",
               "market": "1X2 value",
               "selection": "Draw",
-              "conf": 79,
+              "conf": 78,
               "odds": 3.65,
               "probs": {
                 "home": 0.291,
@@ -1746,13 +1755,22 @@
                   "model_pct": 41,
                   "implied_pct": 26,
                   "odds": 3.65,
-                  "edge": 0.158,
+                  "edge": 0.155,
                   "note": "Draw at 3.65 (~26% implied) but model ~41%. League draws land ~22\u201328% \u2014 this price may be long."
+                },
+                {
+                  "outcome": "away",
+                  "label": "AEK Athens win",
+                  "model_pct": 30,
+                  "implied_pct": 22,
+                  "odds": 4.3,
+                  "edge": 0.077,
+                  "note": "AEK Athens win at 4.30 looks overpriced vs model 30% (market ~22%)."
                 }
               ],
               "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.65 (~26% implied) but model ~41%. League draws land ~22\u201328% \u2014 this price may be long. Model 41% vs market ~26% \u2014 edge ~16%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
               "kind": "value",
-              "edge": 0.158,
+              "edge": 0.155,
               "model_pct": 41,
               "implied_pct": 26,
               "stars": 1
@@ -1773,7 +1791,7 @@
       "pick_label": "Draw",
       "bot_count": 1,
       "avg_conf": 63.0,
-      "odds": 3.7,
+      "odds": 3.65,
       "strength": "solid",
       "scoreline": "1-1"
     }
@@ -1788,7 +1806,7 @@
       "pick_label": "Draw",
       "bot_count": 1,
       "avg_conf": 63.0,
-      "odds": 3.7,
+      "odds": 3.65,
       "strength": "solid",
       "scoreline": "1-1",
       "stake_label": "\u00a31 win",
@@ -1804,7 +1822,7 @@
           "league": "Scottish Championship",
           "kickoff": "19:30",
           "pick_label": "Draw",
-          "odds": 3.7,
+          "odds": 3.65,
           "avg_conf": 63.0,
           "bot_count": 1
         },
@@ -1813,12 +1831,12 @@
           "league": "Scottish Championship",
           "kickoff": "19:45",
           "pick_label": "Ayr United win",
-          "odds": 1.62,
+          "odds": 1.71,
           "avg_conf": 62.0,
           "bot_count": 1
         }
       ],
-      "combined_odds": 5.99,
+      "combined_odds": 6.24,
       "avg_conf": 62.5,
       "bot_agree": 1
     }
@@ -1834,7 +1852,7 @@
       "pick_label": "Draw",
       "bot_count": 1,
       "avg_conf": 63.0,
-      "odds": 3.7,
+      "odds": 3.65,
       "strength": "solid",
       "scoreline": "1-1",
       "stake_label": "\u00a31 win",
@@ -1848,7 +1866,7 @@
           "league": "Scottish Championship",
           "kickoff": "19:30",
           "pick_label": "Draw",
-          "odds": 3.7,
+          "odds": 3.65,
           "avg_conf": 63.0,
           "bot_count": 1
         },
@@ -1857,12 +1875,12 @@
           "league": "Scottish Championship",
           "kickoff": "19:45",
           "pick_label": "Ayr United win",
-          "odds": 1.62,
+          "odds": 1.71,
           "avg_conf": 62.0,
           "bot_count": 1
         }
       ],
-      "combined_odds": 5.99,
+      "combined_odds": 6.24,
       "avg_conf": 62.5,
       "bot_agree": 1
     },

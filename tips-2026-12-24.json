@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-23T14:44:18.242912+00:00",
+  "frozen": true,
+  "leagues": [],
+  "hot_picks": [],
+  "singles": [],
+  "doubles": [],
+  "trebles": [],
+  "multi": {
+    "single": null,
+    "double": null,
+    "treble": null
+  },
+  "meta": {
+    "bots": [
+      "MatchMind",
+      "GoalsGuru",
+      "GoalsRun"
+    ],
+    "freeze_policy": "first_write_wins",
+    "note": "MatchMind (all-factor 1X2) + GoalsGuru value 1X2 (long draws / underdogs). Not betting advice."
+  }
+}
