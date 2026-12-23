@@ -1,0 +1,307 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T08:25:59.755642+00:00",
+  "source": "espn_scoreboard",
+  "leagues": [
+    {
+      "name": "League One",
+      "code": "eng.3",
+      "region": "UK",
+      "priority": 3,
+      "matches": [
+        {
+          "id": "401880825",
+          "league": "League One",
+          "league_code": "eng.3",
+          "region": "UK",
+          "priority": 3,
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-15T19:45Z",
+          "status": "pre",
+          "venue": "Oakwell",
+          "home": {
+            "name": "Barnsley",
+            "short": "BAR",
+            "id": "397",
+            "record": "2-5-11",
+            "form": "DLDLL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Milton Keynes Dons",
+            "short": "MKD",
+            "id": "390",
+            "record": "6-9-3",
+            "form": "WWWDD",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 3.15,
+            "draw": 3.8,
+            "away": 2.1,
+            "raw": "MKD +110",
+            "source": "espn-summary"
+          },
+          "name": "Barnsley vs Milton Keynes Dons"
+        },
+        {
+          "id": "401880836",
+          "league": "League One",
+          "league_code": "eng.3",
+          "region": "UK",
+          "priority": 3,
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-15T19:45Z",
+          "status": "pre",
+          "venue": "Eco-Power Stadium",
+          "home": {
+            "name": "Doncaster Rovers",
+            "short": "DON",
+            "id": "279",
+            "record": "4-5-8",
+            "form": "DWWLD",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Oxford United",
+            "short": "OXF",
+            "id": "311",
+            "record": "10-7-1",
+            "form": "DWDWD",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 3.05,
+            "draw": 3.65,
+            "away": 2.2,
+            "raw": "OXF +120",
+            "source": "espn-summary"
+          },
+          "name": "Doncaster Rovers vs Oxford United"
+        },
+        {
+          "id": "401880818",
+          "league": "League One",
+          "league_code": "eng.3",
+          "region": "UK",
+          "priority": 3,
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-15T19:45Z",
+          "status": "pre",
+          "venue": "London Road Stadium",
+          "home": {
+            "name": "Peterborough United",
+            "short": "PET",
+            "id": "342",
+            "record": "3-6-9",
+            "form": "DWDLL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Notts County",
+            "short": "NCO",
+            "id": "340",
+            "record": "4-7-5",
+            "form": "DWDDL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 2.3,
+            "draw": 3.5,
+            "away": 2.95,
+            "raw": "PET +130",
+            "source": "espn-summary"
+          },
+          "name": "Peterborough United vs Notts County"
+        }
+      ]
+    },
+    {
+      "name": "League Two",
+      "code": "eng.4",
+      "region": "UK",
+      "priority": 4,
+      "matches": [
+        {
+          "id": "401881345",
+          "league": "League Two",
+          "league_code": "eng.4",
+          "region": "UK",
+          "priority": 4,
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-15T19:45Z",
+          "status": "pre",
+          "venue": "JobServe Community Stadium",
+          "home": {
+            "name": "Colchester United",
+            "short": "COL",
+            "id": "339",
+            "record": "4-6-8",
+            "form": "LLLWL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Port Vale",
+            "short": "PTV",
+            "id": "348",
+            "record": "8-4-6",
+            "form": "DLLWW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 3.3,
+            "draw": 3.35,
+            "away": 2.2,
+            "raw": "PTV +120",
+            "source": "espn-summary"
+          },
+          "name": "Colchester United vs Port Vale"
+        }
+      ]
+    },
+    {
+      "name": "National League",
+      "code": "eng.5",
+      "region": "UK",
+      "priority": 5,
+      "matches": [
+        {
+          "id": "401889241",
+          "league": "National League",
+          "league_code": "eng.5",
+          "region": "UK",
+          "priority": 5,
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-15T19:45Z",
+          "status": "pre",
+          "venue": "SO Legal Stadium",
+          "home": {
+            "name": "Barrow",
+            "short": "BRW",
+            "id": "642",
+            "record": "11-4-5",
+            "form": "WWWWL",
+            "score": "1",
+            "winner": false
+          },
+          "away": {
+            "name": "Forest Green Rovers",
+            "short": "FGR",
+            "id": "282",
+            "record": "7-5-7",
+            "form": "DWWLL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.87,
+            "draw": 3.6,
+            "away": 3.7,
+            "raw": "BRW -115",
+            "source": "espn-summary"
+          },
+          "name": "Barrow vs Forest Green Rovers"
+        }
+      ]
+    },
+    {
+      "name": "EFL Cup",
+      "code": "eng.league_cup",
+      "region": "UK",
+      "priority": 7,
+      "matches": [
+        {
+          "id": "401932185",
+          "league": "EFL Cup",
+          "league_code": "eng.league_cup",
+          "region": "UK",
+          "priority": 7,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-15T20:00Z",
+          "status": "pre",
+          "venue": "Etihad Stadium",
+          "home": {
+            "name": "Manchester City",
+            "short": "MNC",
+            "id": "382",
+            "record": "",
+            "form": "DLDWD",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Bradford City",
+            "short": "BRA",
+            "id": "387",
+            "record": "",
+            "form": "WWWDD",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.11,
+            "draw": 9.0,
+            "away": 15.0,
+            "raw": "MNC -900",
+            "source": "espn-summary"
+          },
+          "name": "Manchester City vs Bradford City"
+        }
+      ]
+    },
+    {
+      "name": "Scottish Championship",
+      "code": "sco.2",
+      "region": "UK",
+      "priority": 10,
+      "matches": [
+        {
+          "id": "401878520",
+          "league": "Scottish Championship",
+          "league_code": "sco.2",
+          "region": "UK",
+          "priority": 10,
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-15T19:45Z",
+          "status": "pre",
+          "venue": "KDM Group East End Park",
+          "home": {
+            "name": "Dunfermline Athletic",
+            "short": "DFA",
+            "id": "265",
+            "record": "8-8-1",
+            "form": "DDWWW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Greenock Morton",
+            "short": "MORT",
+            "id": "411",
+            "record": "5-1-10",
+            "form": "WLWLW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.26,
+            "draw": 5.75,
+            "away": 10.5,
+            "raw": "DFA -380",
+            "source": "espn-summary"
+          },
+          "name": "Dunfermline Athletic vs Greenock Morton"
+        }
+      ]
+    }
+  ],
+  "match_count": 7
+}

@@ -1,8 +1,493 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T03:39:51.187456+00:00",
+  "generated_at": "2026-12-23T01:33:44.170783+00:00",
   "source": "espn_scoreboard",
-  "leagues": [],
-  "matches": [],
-  "match_count": 0
+  "leagues": [
+    {
+      "name": "League One",
+      "code": "eng.3",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401880833",
+          "league": "League One",
+          "league_code": "eng.3",
+          "region": "UK",
+          "kickoff": "19:45",
+          "kickoff_iso": "2026-12-22T19:45Z",
+          "home": {
+            "name": "Mansfield Town",
+            "id": "304",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Leyton Orient",
+            "id": "309",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 1,
+          "away_score": 1,
+          "outcome": "draw",
+          "name": "Mansfield Town vs Leyton Orient",
+          "ft": "1-1",
+          "yellow_home": 1,
+          "yellow_away": 1,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 14,
+          "fouls_away": 10,
+          "corners_home": 7,
+          "corners_away": 8
+        }
+      ]
+    },
+    {
+      "name": "EFL Trophy",
+      "code": "eng.trophy",
+      "region": "UK",
+      "matches": [
+        {
+          "id": "401936562",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "kickoff": "19:00",
+          "kickoff_iso": "2026-12-22T19:00Z",
+          "home": {
+            "name": "Barnet",
+            "id": "280",
+            "score": 1,
+            "winner": false
+          },
+          "away": {
+            "name": "Leicester City",
+            "id": "375",
+            "score": 5,
+            "winner": true
+          },
+          "home_score": 1,
+          "away_score": 5,
+          "outcome": "away",
+          "name": "Barnet vs Leicester City",
+          "ft": "1-5",
+          "yellow_home": 1,
+          "yellow_away": 0,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 8,
+          "fouls_away": 5,
+          "corners_home": 2,
+          "corners_away": 3
+        },
+        {
+          "id": "401936573",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "kickoff": "19:00",
+          "kickoff_iso": "2026-12-22T19:00Z",
+          "home": {
+            "name": "Luton Town",
+            "id": "301",
+            "score": 5,
+            "winner": true
+          },
+          "away": {
+            "name": "Crystal Palace U21",
+            "id": "21033",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 5,
+          "away_score": 1,
+          "outcome": "home",
+          "name": "Luton Town vs Crystal Palace U21",
+          "ft": "5-1",
+          "yellow_home": 2,
+          "yellow_away": 1,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 9,
+          "fouls_away": 11,
+          "corners_home": 8,
+          "corners_away": 1
+        },
+        {
+          "id": "401936575",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "kickoff": "19:00",
+          "kickoff_iso": "2026-12-22T19:00Z",
+          "home": {
+            "name": "Notts County",
+            "id": "340",
+            "score": 2,
+            "winner": false
+          },
+          "away": {
+            "name": "Blackpool",
+            "id": "346",
+            "score": 2,
+            "winner": true
+          },
+          "home_score": 2,
+          "away_score": 2,
+          "outcome": "draw",
+          "name": "Notts County vs Blackpool",
+          "ft": "2-2",
+          "yellow_home": 1,
+          "yellow_away": 1,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 10,
+          "fouls_away": 10,
+          "corners_home": 5,
+          "corners_away": 4
+        },
+        {
+          "id": "401936555",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "kickoff": "19:00",
+          "kickoff_iso": "2026-12-22T19:00Z",
+          "home": {
+            "name": "Wycombe Wanderers",
+            "id": "344",
+            "score": 3,
+            "winner": true
+          },
+          "away": {
+            "name": "Arsenal U21",
+            "id": "19299",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 3,
+          "away_score": 1,
+          "outcome": "home",
+          "name": "Wycombe Wanderers vs Arsenal U21",
+          "ft": "3-1",
+          "yellow_home": 2,
+          "yellow_away": 1,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 11,
+          "fouls_away": 7,
+          "corners_home": 11,
+          "corners_away": 3
+        }
+      ]
+    },
+    {
+      "name": "Primeira Liga",
+      "code": "por.1",
+      "region": "Europe",
+      "matches": [
+        {
+          "id": "401885363",
+          "league": "Primeira Liga",
+          "league_code": "por.1",
+          "region": "Europe",
+          "kickoff": "18:45",
+          "kickoff_iso": "2026-12-22T18:45Z",
+          "home": {
+            "name": "Braga",
+            "id": "2994",
+            "score": 3,
+            "winner": true
+          },
+          "away": {
+            "name": "Acad\u00e9mico de Viseu",
+            "id": "21607",
+            "score": 2,
+            "winner": false
+          },
+          "home_score": 3,
+          "away_score": 2,
+          "outcome": "home",
+          "name": "Braga vs Acad\u00e9mico de Viseu",
+          "ft": "3-2",
+          "yellow_home": 1,
+          "yellow_away": 1,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 10,
+          "fouls_away": 8,
+          "corners_home": 10,
+          "corners_away": 5
+        },
+        {
+          "id": "401885358",
+          "league": "Primeira Liga",
+          "league_code": "por.1",
+          "region": "Europe",
+          "kickoff": "20:45",
+          "kickoff_iso": "2026-12-22T20:45Z",
+          "home": {
+            "name": "Sporting CP",
+            "id": "2250",
+            "score": 3,
+            "winner": true
+          },
+          "away": {
+            "name": "Estoril",
+            "id": "12216",
+            "score": 1,
+            "winner": false
+          },
+          "home_score": 3,
+          "away_score": 1,
+          "outcome": "home",
+          "name": "Sporting CP vs Estoril",
+          "ft": "3-1",
+          "yellow_home": 2,
+          "yellow_away": 5,
+          "red_home": 0,
+          "red_away": 0,
+          "fouls_home": 14,
+          "fouls_away": 4,
+          "corners_home": 6,
+          "corners_away": 5
+        }
+      ]
+    }
+  ],
+  "matches": [
+    {
+      "id": "401880833",
+      "league": "League One",
+      "league_code": "eng.3",
+      "region": "UK",
+      "kickoff": "19:45",
+      "kickoff_iso": "2026-12-22T19:45Z",
+      "home": {
+        "name": "Mansfield Town",
+        "id": "304",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Leyton Orient",
+        "id": "309",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 1,
+      "away_score": 1,
+      "outcome": "draw",
+      "name": "Mansfield Town vs Leyton Orient",
+      "ft": "1-1",
+      "yellow_home": 1,
+      "yellow_away": 1,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 14,
+      "fouls_away": 10,
+      "corners_home": 7,
+      "corners_away": 8
+    },
+    {
+      "id": "401936562",
+      "league": "EFL Trophy",
+      "league_code": "eng.trophy",
+      "region": "UK",
+      "kickoff": "19:00",
+      "kickoff_iso": "2026-12-22T19:00Z",
+      "home": {
+        "name": "Barnet",
+        "id": "280",
+        "score": 1,
+        "winner": false
+      },
+      "away": {
+        "name": "Leicester City",
+        "id": "375",
+        "score": 5,
+        "winner": true
+      },
+      "home_score": 1,
+      "away_score": 5,
+      "outcome": "away",
+      "name": "Barnet vs Leicester City",
+      "ft": "1-5",
+      "yellow_home": 1,
+      "yellow_away": 0,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 8,
+      "fouls_away": 5,
+      "corners_home": 2,
+      "corners_away": 3
+    },
+    {
+      "id": "401936573",
+      "league": "EFL Trophy",
+      "league_code": "eng.trophy",
+      "region": "UK",
+      "kickoff": "19:00",
+      "kickoff_iso": "2026-12-22T19:00Z",
+      "home": {
+        "name": "Luton Town",
+        "id": "301",
+        "score": 5,
+        "winner": true
+      },
+      "away": {
+        "name": "Crystal Palace U21",
+        "id": "21033",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 5,
+      "away_score": 1,
+      "outcome": "home",
+      "name": "Luton Town vs Crystal Palace U21",
+      "ft": "5-1",
+      "yellow_home": 2,
+      "yellow_away": 1,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 9,
+      "fouls_away": 11,
+      "corners_home": 8,
+      "corners_away": 1
+    },
+    {
+      "id": "401936575",
+      "league": "EFL Trophy",
+      "league_code": "eng.trophy",
+      "region": "UK",
+      "kickoff": "19:00",
+      "kickoff_iso": "2026-12-22T19:00Z",
+      "home": {
+        "name": "Notts County",
+        "id": "340",
+        "score": 2,
+        "winner": false
+      },
+      "away": {
+        "name": "Blackpool",
+        "id": "346",
+        "score": 2,
+        "winner": true
+      },
+      "home_score": 2,
+      "away_score": 2,
+      "outcome": "draw",
+      "name": "Notts County vs Blackpool",
+      "ft": "2-2",
+      "yellow_home": 1,
+      "yellow_away": 1,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 10,
+      "fouls_away": 10,
+      "corners_home": 5,
+      "corners_away": 4
+    },
+    {
+      "id": "401936555",
+      "league": "EFL Trophy",
+      "league_code": "eng.trophy",
+      "region": "UK",
+      "kickoff": "19:00",
+      "kickoff_iso": "2026-12-22T19:00Z",
+      "home": {
+        "name": "Wycombe Wanderers",
+        "id": "344",
+        "score": 3,
+        "winner": true
+      },
+      "away": {
+        "name": "Arsenal U21",
+        "id": "19299",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 3,
+      "away_score": 1,
+      "outcome": "home",
+      "name": "Wycombe Wanderers vs Arsenal U21",
+      "ft": "3-1",
+      "yellow_home": 2,
+      "yellow_away": 1,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 11,
+      "fouls_away": 7,
+      "corners_home": 11,
+      "corners_away": 3
+    },
+    {
+      "id": "401885363",
+      "league": "Primeira Liga",
+      "league_code": "por.1",
+      "region": "Europe",
+      "kickoff": "18:45",
+      "kickoff_iso": "2026-12-22T18:45Z",
+      "home": {
+        "name": "Braga",
+        "id": "2994",
+        "score": 3,
+        "winner": true
+      },
+      "away": {
+        "name": "Acad\u00e9mico de Viseu",
+        "id": "21607",
+        "score": 2,
+        "winner": false
+      },
+      "home_score": 3,
+      "away_score": 2,
+      "outcome": "home",
+      "name": "Braga vs Acad\u00e9mico de Viseu",
+      "ft": "3-2",
+      "yellow_home": 1,
+      "yellow_away": 1,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 10,
+      "fouls_away": 8,
+      "corners_home": 10,
+      "corners_away": 5
+    },
+    {
+      "id": "401885358",
+      "league": "Primeira Liga",
+      "league_code": "por.1",
+      "region": "Europe",
+      "kickoff": "20:45",
+      "kickoff_iso": "2026-12-22T20:45Z",
+      "home": {
+        "name": "Sporting CP",
+        "id": "2250",
+        "score": 3,
+        "winner": true
+      },
+      "away": {
+        "name": "Estoril",
+        "id": "12216",
+        "score": 1,
+        "winner": false
+      },
+      "home_score": 3,
+      "away_score": 1,
+      "outcome": "home",
+      "name": "Sporting CP vs Estoril",
+      "ft": "3-1",
+      "yellow_home": 2,
+      "yellow_away": 5,
+      "red_home": 0,
+      "red_away": 0,
+      "fouls_home": 14,
+      "fouls_away": 4,
+      "corners_home": 6,
+      "corners_away": 5
+    }
+  ],
+  "match_count": 7
 }

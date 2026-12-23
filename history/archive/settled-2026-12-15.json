@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-15",
+  "settled_at": "2026-12-16T10:03:48.008135+00:00",
+  "tips": [
+    {
+      "bot": "MatchMind",
+      "match": "Barnsley vs Milton Keynes Dons",
+      "league": "League One",
+      "pick": "away",
+      "pick_label": "Milton Keynes Dons win",
+      "odds": 2.1,
+      "conf": 63,
+      "outcome": "draw",
+      "ft": "1-1",
+      "won": false,
+      "return": 0.0,
+      "kind": "1x2"
+    },
+    {
+      "bot": "HotPick",
+      "match": "Barnsley vs Milton Keynes Dons",
+      "league": "League One",
+      "pick": "away",
+      "pick_label": "Milton Keynes Dons win",
+      "odds": 2.1,
+      "conf": 63.0,
+      "outcome": "draw",
+      "ft": "1-1",
+      "won": false,
+      "return": 0.0,
+      "kind": "hot_pick"
+    },
+    {
+      "bot": "MatchMind",
+      "match": "Doncaster Rovers vs Oxford United",
+      "league": "League One",
+      "pick": "away",
+      "pick_label": "Oxford United win",
+      "odds": 2.25,
+      "conf": 63,
+      "outcome": "home",
+      "ft": "1-0",
+      "won": false,
+      "return": 0.0,
+      "kind": "1x2"
+    },
+    {
+      "bot": "MatchMind",
+      "match": "Peterborough United vs Notts County",
+      "league": "League One",
+      "pick": "draw",
+      "pick_label": "Draw",
+      "odds": 3.5,
+      "conf": 62,
+      "outcome": "away",
+      "ft": "1-4",
+      "won": false,
+      "return": 0.0,
+      "kind": "1x2"
+    },
+    {
+      "bot": "GoalsGuru",
+      "match": "Peterborough United vs Notts County",
+      "league": "League One",
+      "pick": "draw",
+      "pick_label": "Draw @ 3.50 (value)",
+      "odds": 3.5,
+      "conf": 76,
+      "outcome": "away",
+      "ft": "1-4",
+      "won": false,
+      "return": 0.0,
+      "kind": "value"
+    },
+    {
+      "bot": "MatchMind",
+      "match": "Colchester United vs Port Vale",
+      "league": "League Two",
+      "pick": "away",
+      "pick_label": "Port Vale win",
+      "odds": 2.25,
+      "conf": 61,
+      "outcome": "home",
+      "ft": "2-1",
+      "won": false,
+      "return": 0.0,
+      "kind": "1x2"
+    },
+    {
+      "bot": "MatchMind",
+      "match": "Barrow vs Forest Green Rovers",
+      "league": "National League",
+      "pick": "home",
+      "pick_label": "Barrow win",
+      "odds": 2.05,
+      "conf": 63,
+      "outcome": "draw",
+      "ft": "0-0",
+      "won": false,
+      "return": 0.0,
+      "kind": "1x2"
+    },
+    {
+      "bot": "MatchMind",
+      "match": "Manchester City vs Bradford City",
+      "league": "EFL Cup",
+      "pick": "draw",
+      "pick_label": "Draw",
+      "odds": 9.5,
+      "conf": 61,
+      "outcome": "home",
+      "ft": "5-0",
+      "won": false,
+      "return": 0.0,
+      "kind": "1x2"
+    },
+    {
+      "bot": "GoalsGuru",
+      "match": "Manchester City vs Bradford City",
+      "league": "EFL Cup",
+      "pick": "draw",
+      "pick_label": "Draw @ 9.50 (value)",
+      "odds": 9.5,
+      "conf": 86,
+      "outcome": "home",
+      "ft": "5-0",
+      "won": false,
+      "return": 0.0,
+      "kind": "value"
+    },
+    {
+      "bot": "MatchMind",
+      "match": "Dunfermline Athletic vs Greenock Morton",
+      "league": "Scottish Championship",
+      "pick": "home",
+      "pick_label": "Dunfermline Athletic win",
+      "odds": 1.28,
+      "conf": 63,
+      "outcome": "home",
+      "ft": "1-0",
+      "won": true,
+      "return": 1.28,
+      "kind": "1x2"
+    },
+    {
+      "bot": "GoalsGuru",
+      "match": "Dunfermline Athletic vs Greenock Morton",
+      "league": "Scottish Championship",
+      "pick": "away",
+      "pick_label": "Greenock Morton win @ 10.00 (value)",
+      "odds": 10.0,
+      "conf": 86,
+      "outcome": "home",
+      "ft": "1-0",
+      "won": false,
+      "return": 0.0,
+      "kind": "value"
+    }
+  ],
+  "bots": {
+    "MatchMind": {
+      "tips": 7,
+      "wins": 1,
+      "stake": 7.0,
+      "returns": 1.28,
+      "odds_sum": 22.93
+    },
+    "GoalsGuru": {
+      "tips": 3,
+      "wins": 0,
+      "stake": 3.0,
+      "returns": 0.0,
+      "odds_sum": 23.0
+    }
+  },
+  "hot_pick": {
+    "tips": 1,
+    "wins": 0,
+    "stake": 1.0,
+    "returns": 0.0
+  },
+  "n_settled": 11
+}
