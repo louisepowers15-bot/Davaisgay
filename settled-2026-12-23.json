@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-23",
+  "settled_at": "2026-12-24T01:40:29.644966+00:00",
+  "tips": [
+    {
+      "bot": "MatchMind",
+      "match": "Arbroath vs Inverness Caledonian Thistle",
+      "league": "Scottish Championship",
+      "pick": "draw",
+      "pick_label": "Draw",
+      "odds": 3.65,
+      "conf": 63,
+      "outcome": "away",
+      "ft": "0-1",
+      "won": false,
+      "return": 0.0,
+      "kind": "1x2"
+    },
+    {
+      "bot": "GoalsGuru",
+      "match": "Arbroath vs Inverness Caledonian Thistle",
+      "league": "Scottish Championship",
+      "pick": "draw",
+      "pick_label": "Draw @ 3.65 (value)",
+      "odds": 3.65,
+      "conf": 81,
+      "outcome": "away",
+      "ft": "0-1",
+      "won": false,
+      "return": 0.0,
+      "kind": "value"
+    },
+    {
+      "bot": "HotPick",
+      "match": "Arbroath vs Inverness Caledonian Thistle",
+      "league": "Scottish Championship",
+      "pick": "draw",
+      "pick_label": "Draw",
+      "odds": 3.65,
+      "conf": 63.0,
+      "outcome": "away",
+      "ft": "0-1",
+      "won": false,
+      "return": 0.0,
+      "kind": "hot_pick"
+    },
+    {
+      "bot": "MatchMind",
+      "match": "Ayr United vs Greenock Morton",
+      "league": "Scottish Championship",
+      "pick": "home",
+      "pick_label": "Ayr United win",
+      "odds": 1.71,
+      "conf": 62,
+      "outcome": "home",
+      "ft": "1-0",
+      "won": true,
+      "return": 1.71,
+      "kind": "1x2"
+    },
+    {
+      "bot": "GoalsGuru",
+      "match": "Ayr United vs Greenock Morton",
+      "league": "Scottish Championship",
+      "pick": "away",
+      "pick_label": "Greenock Morton win @ 4.80 (value)",
+      "odds": 4.8,
+      "conf": 64,
+      "outcome": "home",
+      "ft": "1-0",
+      "won": false,
+      "return": 0.0,
+      "kind": "value"
+    }
+  ],
+  "bots": {
+    "MatchMind": {
+      "tips": 2,
+      "wins": 1,
+      "stake": 2.0,
+      "returns": 1.71,
+      "odds_sum": 5.359999999999999
+    },
+    "GoalsGuru": {
+      "tips": 2,
+      "wins": 0,
+      "stake": 2.0,
+      "returns": 0.0,
+      "odds_sum": 8.45
+    },
+    "GoalsRun": {
+      "tips": 0,
+      "wins": 0,
+      "stake": 0.0,
+      "returns": 0.0,
+      "odds_sum": 0.0
+    }
+  },
+  "hot_pick": {
+    "tips": 1,
+    "wins": 0,
+    "stake": 1.0,
+    "returns": 0.0
+  },
+  "n_settled": 5
+}

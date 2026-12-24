@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-23T03:03:27.097576+00:00",
-  "last_settled": "2026-12-22",
+  "updated_at": "2026-12-24T01:40:46.937605+00:00",
+  "last_settled": "2026-12-23",
   "reset_from": "2026-12-09",
   "stake_unit": 1.0,
   "bots": {
     "MatchMind": {
-      "tips": 315,
-      "wins": 143,
-      "stake": 315.0,
-      "returns": 319.87999999999994,
-      "odds_sum": 901.4500000000002,
+      "tips": 317,
+      "wins": 144,
+      "stake": 317.0,
+      "returns": 321.5899999999999,
+      "odds_sum": 906.8100000000002,
       "win_pct": 45.4,
-      "roi": 1.5,
+      "roi": 1.4,
       "avg_odds": 2.86,
-      "pnl": 4.88
+      "pnl": 4.59
     },
     "GoalsGuru": {
-      "tips": 207,
+      "tips": 209,
       "wins": 38,
-      "stake": 207.0,
+      "stake": 209.0,
       "returns": 161.14999999999998,
-      "odds_sum": 1235.4500000000005,
-      "win_pct": 18.4,
-      "roi": -22.1,
-      "avg_odds": 5.97,
-      "pnl": -45.85
+      "odds_sum": 1243.9000000000005,
+      "win_pct": 18.2,
+      "roi": -22.9,
+      "avg_odds": 5.95,
+      "pnl": -47.85
     },
     "GoalsRun": {
       "tips": 84,
@@ -39,20 +39,44 @@
     }
   },
   "hot_pick": {
-    "tips": 8,
+    "tips": 9,
     "wins": 4,
-    "stake": 8.0,
+    "stake": 9.0,
     "returns": 5.63,
     "odds_sum": 0.0,
-    "win_pct": 50.0,
-    "roi": -29.6,
+    "win_pct": 44.4,
+    "roi": -37.4,
     "avg_odds": 0.0,
-    "pnl": -2.37
+    "pnl": -3.37
   },
   "best_roi": "GoalsRun",
   "best_strike": "GoalsRun",
   "history": {
     "MatchMind": [
+      {
+        "date": "2026-12-23",
+        "match": "Ayr United vs Greenock Morton",
+        "league": "Scottish Championship",
+        "pick": "Ayr United win",
+        "odds": 1.71,
+        "conf": 62,
+        "outcome": "home",
+        "ft": "1-0",
+        "won": true,
+        "pnl": 0.71
+      },
+      {
+        "date": "2026-12-23",
+        "match": "Arbroath vs Inverness Caledonian Thistle",
+        "league": "Scottish Championship",
+        "pick": "Draw",
+        "odds": 3.65,
+        "conf": 63,
+        "outcome": "away",
+        "ft": "0-1",
+        "won": false,
+        "pnl": -1.0
+      },
       {
         "date": "2026-12-22",
         "match": "Sporting CP vs Estoril",
@@ -508,33 +532,33 @@
         "ft": "0-1",
         "won": false,
         "pnl": -1.0
-      },
-      {
-        "date": "2026-12-20",
-        "match": "Arsenal vs Manchester United",
-        "league": "Premier League",
-        "pick": "Arsenal win",
-        "odds": 1.36,
-        "conf": 68,
-        "outcome": "home",
-        "ft": "3-2",
-        "won": true,
-        "pnl": 0.36
-      },
-      {
-        "date": "2026-12-20",
-        "match": "Sunderland vs Crystal Palace",
-        "league": "Premier League",
-        "pick": "Draw",
-        "odds": 3.15,
-        "conf": 64,
-        "outcome": "draw",
-        "ft": "2-2",
-        "won": true,
-        "pnl": 2.15
       }
     ],
     "GoalsGuru": [
+      {
+        "date": "2026-12-23",
+        "match": "Ayr United vs Greenock Morton",
+        "league": "Scottish Championship",
+        "pick": "Greenock Morton win @ 4.80 (value)",
+        "odds": 4.8,
+        "conf": 64,
+        "outcome": "home",
+        "ft": "1-0",
+        "won": false,
+        "pnl": -1.0
+      },
+      {
+        "date": "2026-12-23",
+        "match": "Arbroath vs Inverness Caledonian Thistle",
+        "league": "Scottish Championship",
+        "pick": "Draw @ 3.65 (value)",
+        "odds": 3.65,
+        "conf": 81,
+        "outcome": "away",
+        "ft": "0-1",
+        "won": false,
+        "pnl": -1.0
+      },
       {
         "date": "2026-12-22",
         "match": "Sporting CP vs Estoril",
@@ -988,30 +1012,6 @@
         "conf": 86,
         "outcome": "home",
         "ft": "2-0",
-        "won": false,
-        "pnl": -1.0
-      },
-      {
-        "date": "2026-12-19",
-        "match": "Hibernian vs St Johnstone",
-        "league": "Scottish Premiership",
-        "pick": "Draw @ 3.90 (value)",
-        "odds": 3.9,
-        "conf": 86,
-        "outcome": "draw",
-        "ft": "2-2",
-        "won": true,
-        "pnl": 2.9
-      },
-      {
-        "date": "2026-12-19",
-        "match": "Worthing vs Gateshead",
-        "league": "National League",
-        "pick": "Gateshead win @ 6.00 (value)",
-        "odds": 6.0,
-        "conf": 74,
-        "outcome": "home",
-        "ft": "1-0",
         "won": false,
         "pnl": -1.0
       }
@@ -1592,6 +1592,18 @@
         "conf": 69.0,
         "outcome": "home",
         "ft": "3-1",
+        "won": false,
+        "pnl": -1.0
+      },
+      {
+        "date": "2026-12-23",
+        "match": "Arbroath vs Inverness Caledonian Thistle",
+        "league": "Scottish Championship",
+        "pick": "Draw",
+        "odds": 3.65,
+        "conf": 63.0,
+        "outcome": "away",
+        "ft": "0-1",
         "won": false,
         "pnl": -1.0
       }
