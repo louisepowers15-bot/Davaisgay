@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T14:44:56.536951+00:00",
-  "from": "2026-12-23",
-  "to": "2027-01-12",
+  "generated_at": "2026-12-24T14:43:50.445840+00:00",
+  "from": "2026-12-24",
+  "to": "2027-01-13",
   "competitions": {
     "FA Cup": {
       "code": "eng.fa",
@@ -644,9 +644,28 @@
           "league_code": "eng.league_cup",
           "region": "UK",
           "group": "UK"
+        },
+        {
+          "id": "401945378",
+          "date": "2027-01-13",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-13T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Liverpool"
+          },
+          "away": {
+            "name": "Crystal Palace"
+          },
+          "name": "Liverpool vs Crystal Palace",
+          "venue": "Anfield",
+          "league": "EFL Cup",
+          "league_code": "eng.league_cup",
+          "region": "UK",
+          "group": "UK"
         }
       ],
-      "count": 1
+      "count": 2
     },
     "EFL Trophy": {
       "code": "eng.trophy",
@@ -668,6 +687,82 @@
           },
           "name": "Fleetwood Town vs Sheffield Wednesday",
           "venue": "Highbury Stadium",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401941993",
+          "date": "2027-01-12",
+          "kickoff": "19:00",
+          "kickoff_iso": "2027-01-12T19:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Cambridge United"
+          },
+          "away": {
+            "name": "Wycombe Wanderers"
+          },
+          "name": "Cambridge United vs Wycombe Wanderers",
+          "venue": "Cledara Abbey Stadium",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401941994",
+          "date": "2027-01-12",
+          "kickoff": "19:00",
+          "kickoff_iso": "2027-01-12T19:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Doncaster Rovers"
+          },
+          "away": {
+            "name": "Blackpool"
+          },
+          "name": "Doncaster Rovers vs Blackpool",
+          "venue": "Eco-Power Stadium",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401942195",
+          "date": "2027-01-12",
+          "kickoff": "19:00",
+          "kickoff_iso": "2027-01-12T19:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Luton Town"
+          },
+          "away": {
+            "name": "Stevenage"
+          },
+          "name": "Luton Town vs Stevenage",
+          "venue": "Kenilworth Road",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401942193",
+          "date": "2027-01-12",
+          "kickoff": "19:00",
+          "kickoff_iso": "2027-01-12T19:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Milton Keynes Dons"
+          },
+          "away": {
+            "name": "Leicester City"
+          },
+          "name": "Milton Keynes Dons vs Leicester City",
+          "venue": "Stadium MK",
           "league": "EFL Trophy",
           "league_code": "eng.trophy",
           "region": "UK",
@@ -714,8 +809,8 @@
         {
           "id": "401941995",
           "date": "2027-01-12",
-          "kickoff": "20:00",
-          "kickoff_iso": "2027-01-12T20:00Z",
+          "kickoff": "19:30",
+          "kickoff_iso": "2027-01-12T19:30Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Bradford City"
@@ -725,82 +820,6 @@
           },
           "name": "Bradford City vs Oldham Athletic",
           "venue": "Valley Parade",
-          "league": "EFL Trophy",
-          "league_code": "eng.trophy",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
-          "id": "401941993",
-          "date": "2027-01-12",
-          "kickoff": "20:00",
-          "kickoff_iso": "2027-01-12T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Cambridge United"
-          },
-          "away": {
-            "name": "Wycombe Wanderers"
-          },
-          "name": "Cambridge United vs Wycombe Wanderers",
-          "venue": "Cledara Abbey Stadium",
-          "league": "EFL Trophy",
-          "league_code": "eng.trophy",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
-          "id": "401941994",
-          "date": "2027-01-12",
-          "kickoff": "20:00",
-          "kickoff_iso": "2027-01-12T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Doncaster Rovers"
-          },
-          "away": {
-            "name": "Blackpool"
-          },
-          "name": "Doncaster Rovers vs Blackpool",
-          "venue": "Eco-Power Stadium",
-          "league": "EFL Trophy",
-          "league_code": "eng.trophy",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
-          "id": "401942195",
-          "date": "2027-01-12",
-          "kickoff": "20:00",
-          "kickoff_iso": "2027-01-12T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Luton Town"
-          },
-          "away": {
-            "name": "Stevenage"
-          },
-          "name": "Luton Town vs Stevenage",
-          "venue": "Kenilworth Road",
-          "league": "EFL Trophy",
-          "league_code": "eng.trophy",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
-          "id": "401942193",
-          "date": "2027-01-12",
-          "kickoff": "20:00",
-          "kickoff_iso": "2027-01-12T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Milton Keynes Dons"
-          },
-          "away": {
-            "name": "Leicester City"
-          },
-          "name": "Milton Keynes Dons vs Leicester City",
-          "venue": "Stadium MK",
           "league": "EFL Trophy",
           "league_code": "eng.trophy",
           "region": "UK",
@@ -1021,9 +1040,28 @@
           "league_code": "ita.coppa_italia",
           "region": "Europe",
           "group": "Europe"
+        },
+        {
+          "id": "401912252",
+          "date": "2027-01-13",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-13T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "AC Milan"
+          },
+          "away": {
+            "name": "Monza"
+          },
+          "name": "AC Milan vs Monza",
+          "venue": "San Siro",
+          "league": "Coppa Italia",
+          "league_code": "ita.coppa_italia",
+          "region": "Europe",
+          "group": "Europe"
         }
       ],
-      "count": 1
+      "count": 2
     },
     "DFB-Pokal": {
       "code": "ger.dfb_pokal",
@@ -1071,7 +1109,7 @@
             "name": "Lyon"
           },
           "name": "US Marseille Endoume vs Lyon",
-          "venue": "",
+          "venue": "Stade Francis-Turcan",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
@@ -1091,6 +1129,25 @@
           },
           "name": "Anglet Genets vs Annecy",
           "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401947460",
+          "date": "2027-01-09",
+          "kickoff": "14:00",
+          "kickoff_iso": "2027-01-09T14:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Clermont Foot"
+          },
+          "away": {
+            "name": "Le Mans"
+          },
+          "name": "Clermont Foot vs Le Mans",
+          "venue": "Stade Gabriel-Montpied",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
@@ -1223,26 +1280,7 @@
             "name": "Paris Saint-Germain"
           },
           "name": "Concarneau vs Paris Saint-Germain",
-          "venue": "Stade Guy Piriou",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401947460",
-          "date": "2027-01-09",
-          "kickoff": "20:00",
-          "kickoff_iso": "2027-01-09T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "TBD Home"
-          },
-          "away": {
-            "name": "Le Mans"
-          },
-          "name": "TBD Home vs Le Mans",
-          "venue": "",
+          "venue": "Stade Municipal de Roudourou",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
@@ -2013,9 +2051,28 @@
           "league_code": "eng.league_cup",
           "region": "UK",
           "group": "UK"
+        },
+        {
+          "id": "401945378",
+          "date": "2027-01-13",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-13T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Liverpool"
+          },
+          "away": {
+            "name": "Crystal Palace"
+          },
+          "name": "Liverpool vs Crystal Palace",
+          "venue": "Anfield",
+          "league": "EFL Cup",
+          "league_code": "eng.league_cup",
+          "region": "UK",
+          "group": "UK"
         }
       ],
-      "count": 1
+      "count": 2
     },
     {
       "code": "eng.trophy",
@@ -2037,6 +2094,82 @@
           },
           "name": "Fleetwood Town vs Sheffield Wednesday",
           "venue": "Highbury Stadium",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401941993",
+          "date": "2027-01-12",
+          "kickoff": "19:00",
+          "kickoff_iso": "2027-01-12T19:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Cambridge United"
+          },
+          "away": {
+            "name": "Wycombe Wanderers"
+          },
+          "name": "Cambridge United vs Wycombe Wanderers",
+          "venue": "Cledara Abbey Stadium",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401941994",
+          "date": "2027-01-12",
+          "kickoff": "19:00",
+          "kickoff_iso": "2027-01-12T19:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Doncaster Rovers"
+          },
+          "away": {
+            "name": "Blackpool"
+          },
+          "name": "Doncaster Rovers vs Blackpool",
+          "venue": "Eco-Power Stadium",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401942195",
+          "date": "2027-01-12",
+          "kickoff": "19:00",
+          "kickoff_iso": "2027-01-12T19:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Luton Town"
+          },
+          "away": {
+            "name": "Stevenage"
+          },
+          "name": "Luton Town vs Stevenage",
+          "venue": "Kenilworth Road",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401942193",
+          "date": "2027-01-12",
+          "kickoff": "19:00",
+          "kickoff_iso": "2027-01-12T19:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Milton Keynes Dons"
+          },
+          "away": {
+            "name": "Leicester City"
+          },
+          "name": "Milton Keynes Dons vs Leicester City",
+          "venue": "Stadium MK",
           "league": "EFL Trophy",
           "league_code": "eng.trophy",
           "region": "UK",
@@ -2083,8 +2216,8 @@
         {
           "id": "401941995",
           "date": "2027-01-12",
-          "kickoff": "20:00",
-          "kickoff_iso": "2027-01-12T20:00Z",
+          "kickoff": "19:30",
+          "kickoff_iso": "2027-01-12T19:30Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Bradford City"
@@ -2094,82 +2227,6 @@
           },
           "name": "Bradford City vs Oldham Athletic",
           "venue": "Valley Parade",
-          "league": "EFL Trophy",
-          "league_code": "eng.trophy",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
-          "id": "401941993",
-          "date": "2027-01-12",
-          "kickoff": "20:00",
-          "kickoff_iso": "2027-01-12T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Cambridge United"
-          },
-          "away": {
-            "name": "Wycombe Wanderers"
-          },
-          "name": "Cambridge United vs Wycombe Wanderers",
-          "venue": "Cledara Abbey Stadium",
-          "league": "EFL Trophy",
-          "league_code": "eng.trophy",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
-          "id": "401941994",
-          "date": "2027-01-12",
-          "kickoff": "20:00",
-          "kickoff_iso": "2027-01-12T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Doncaster Rovers"
-          },
-          "away": {
-            "name": "Blackpool"
-          },
-          "name": "Doncaster Rovers vs Blackpool",
-          "venue": "Eco-Power Stadium",
-          "league": "EFL Trophy",
-          "league_code": "eng.trophy",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
-          "id": "401942195",
-          "date": "2027-01-12",
-          "kickoff": "20:00",
-          "kickoff_iso": "2027-01-12T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Luton Town"
-          },
-          "away": {
-            "name": "Stevenage"
-          },
-          "name": "Luton Town vs Stevenage",
-          "venue": "Kenilworth Road",
-          "league": "EFL Trophy",
-          "league_code": "eng.trophy",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
-          "id": "401942193",
-          "date": "2027-01-12",
-          "kickoff": "20:00",
-          "kickoff_iso": "2027-01-12T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Milton Keynes Dons"
-          },
-          "away": {
-            "name": "Leicester City"
-          },
-          "name": "Milton Keynes Dons vs Leicester City",
-          "venue": "Stadium MK",
           "league": "EFL Trophy",
           "league_code": "eng.trophy",
           "region": "UK",
@@ -2390,9 +2447,28 @@
           "league_code": "ita.coppa_italia",
           "region": "Europe",
           "group": "Europe"
+        },
+        {
+          "id": "401912252",
+          "date": "2027-01-13",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-13T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "AC Milan"
+          },
+          "away": {
+            "name": "Monza"
+          },
+          "name": "AC Milan vs Monza",
+          "venue": "San Siro",
+          "league": "Coppa Italia",
+          "league_code": "ita.coppa_italia",
+          "region": "Europe",
+          "group": "Europe"
         }
       ],
-      "count": 1
+      "count": 2
     },
     {
       "code": "ger.dfb_pokal",
@@ -2440,7 +2516,7 @@
             "name": "Lyon"
           },
           "name": "US Marseille Endoume vs Lyon",
-          "venue": "",
+          "venue": "Stade Francis-Turcan",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
@@ -2460,6 +2536,25 @@
           },
           "name": "Anglet Genets vs Annecy",
           "venue": "",
+          "league": "Coupe de France",
+          "league_code": "fra.coupe_de_france",
+          "region": "Europe",
+          "group": "Europe"
+        },
+        {
+          "id": "401947460",
+          "date": "2027-01-09",
+          "kickoff": "14:00",
+          "kickoff_iso": "2027-01-09T14:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Clermont Foot"
+          },
+          "away": {
+            "name": "Le Mans"
+          },
+          "name": "Clermont Foot vs Le Mans",
+          "venue": "Stade Gabriel-Montpied",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
@@ -2592,26 +2687,7 @@
             "name": "Paris Saint-Germain"
           },
           "name": "Concarneau vs Paris Saint-Germain",
-          "venue": "Stade Guy Piriou",
-          "league": "Coupe de France",
-          "league_code": "fra.coupe_de_france",
-          "region": "Europe",
-          "group": "Europe"
-        },
-        {
-          "id": "401947460",
-          "date": "2027-01-09",
-          "kickoff": "20:00",
-          "kickoff_iso": "2027-01-09T20:00Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "TBD Home"
-          },
-          "away": {
-            "name": "Le Mans"
-          },
-          "name": "TBD Home vs Le Mans",
-          "venue": "",
+          "venue": "Stade Municipal de Roudourou",
           "league": "Coupe de France",
           "league_code": "fra.coupe_de_france",
           "region": "Europe",
