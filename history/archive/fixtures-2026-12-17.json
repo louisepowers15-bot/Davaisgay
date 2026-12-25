@@ -1,0 +1,766 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T19:10:30.547831+00:00",
+  "source": "espn_scoreboard",
+  "leagues": [
+    {
+      "name": "League Two",
+      "code": "eng.4",
+      "region": "UK",
+      "priority": 4,
+      "matches": [
+        {
+          "id": "401881214",
+          "league": "League Two",
+          "league_code": "eng.4",
+          "region": "UK",
+          "priority": 4,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-17T20:00Z",
+          "status": "pre",
+          "venue": "Mornflake Stadium",
+          "home": {
+            "name": "Crewe Alexandra",
+            "short": "CAX",
+            "id": "396",
+            "record": "6-9-4",
+            "form": "LWWLD",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Salford City",
+            "short": "SAL",
+            "id": "4703",
+            "record": "11-3-5",
+            "form": "WLLWD",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 3.05,
+            "draw": 3.7,
+            "away": 2.15,
+            "raw": "SAL +115",
+            "source": "espn-summary"
+          },
+          "name": "Crewe Alexandra vs Salford City"
+        }
+      ]
+    },
+    {
+      "name": "EFL Cup",
+      "code": "eng.league_cup",
+      "region": "UK",
+      "priority": 7,
+      "matches": [
+        {
+          "id": "401932186",
+          "league": "EFL Cup",
+          "league_code": "eng.league_cup",
+          "region": "UK",
+          "priority": 7,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-17T20:00Z",
+          "status": "pre",
+          "venue": "Highbury Stadium",
+          "home": {
+            "name": "Fleetwood Town",
+            "short": "FLE",
+            "id": "3891",
+            "record": "",
+            "form": "WWDWL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Everton",
+            "short": "EVE",
+            "id": "368",
+            "record": "",
+            "form": "LDLDL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 9.5,
+            "draw": 5.5,
+            "away": 1.27,
+            "raw": "EVE -380",
+            "source": "espn-summary"
+          },
+          "name": "Fleetwood Town vs Everton"
+        }
+      ]
+    },
+    {
+      "name": "Conference League",
+      "code": "uefa.europa.conf",
+      "region": "Europe",
+      "priority": 18,
+      "matches": [
+        {
+          "id": "401915731",
+          "league": "Conference League",
+          "league_code": "uefa.europa.conf",
+          "region": "Europe",
+          "priority": 18,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-17T20:00Z",
+          "status": "pre",
+          "venue": "Johan Cruijff Arena",
+          "home": {
+            "name": "Ajax Amsterdam",
+            "short": "AJA",
+            "id": "139",
+            "record": "3-0-2",
+            "form": "WLWWD",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Getafe",
+            "short": "GET",
+            "id": "2922",
+            "record": "1-1-3",
+            "form": "LWLLD",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.47,
+            "draw": 4.9,
+            "away": 6.0,
+            "raw": "AJA -215",
+            "source": "espn-summary"
+          },
+          "name": "Ajax Amsterdam vs Getafe"
+        },
+        {
+          "id": "401915627",
+          "league": "Conference League",
+          "league_code": "uefa.europa.conf",
+          "region": "Europe",
+          "priority": 18,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-17T20:00Z",
+          "status": "pre",
+          "venue": "Stade Louis II",
+          "home": {
+            "name": "AS Monaco",
+            "short": "MON",
+            "id": "174",
+            "record": "4-1-0",
+            "form": "LDWWW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Lincoln Red Imps",
+            "short": "LRI",
+            "id": "17856",
+            "record": "1-0-4",
+            "form": "LLWLL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.03,
+            "draw": 23.0,
+            "away": 36.0,
+            "raw": "MON -3500",
+            "source": "espn-summary"
+          },
+          "name": "AS Monaco vs Lincoln Red Imps"
+        },
+        {
+          "id": "401915626",
+          "league": "Conference League",
+          "league_code": "uefa.europa.conf",
+          "region": "Europe",
+          "priority": 18,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-17T20:00Z",
+          "status": "pre",
+          "venue": "New Balance Arena",
+          "home": {
+            "name": "Atalanta",
+            "short": "ATA",
+            "id": "105",
+            "record": "3-1-1",
+            "form": "WWDWW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Mj\u00e4llby AIF",
+            "short": "MJA",
+            "id": "20301",
+            "record": "2-1-2",
+            "form": "LLLDD",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.14,
+            "draw": 9.0,
+            "away": 15.0,
+            "raw": "ATA -700",
+            "source": "espn-summary"
+          },
+          "name": "Atalanta vs Mj\u00e4llby AIF"
+        },
+        {
+          "id": "401915623",
+          "league": "Conference League",
+          "league_code": "uefa.europa.conf",
+          "region": "Europe",
+          "priority": 18,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-17T20:00Z",
+          "status": "pre",
+          "venue": "Gradski Stadion Banja Luka",
+          "home": {
+            "name": "Borac Banja Luka",
+            "short": "BBL",
+            "id": "20710",
+            "record": "1-0-4",
+            "form": "LLLWL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Riga FC",
+            "short": "RIG",
+            "id": "19246",
+            "record": "0-3-2",
+            "form": "LLDDD",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.87,
+            "draw": 4.0,
+            "away": 3.8,
+            "raw": "BBL -115",
+            "source": "espn-summary"
+          },
+          "name": "Borac Banja Luka vs Riga FC"
+        },
+        {
+          "id": "401915614",
+          "league": "Conference League",
+          "league_code": "uefa.europa.conf",
+          "region": "Europe",
+          "priority": 18,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-17T20:00Z",
+          "status": "pre",
+          "venue": "Est\u00e1dio Municipal de Braga",
+          "home": {
+            "name": "Braga",
+            "short": "SCB",
+            "id": "2994",
+            "record": "2-1-2",
+            "form": "LLWDW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Egnatia",
+            "short": "EGN",
+            "id": "21943",
+            "record": "2-2-1",
+            "form": "DWLDD",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.24,
+            "draw": 6.5,
+            "away": 12.0,
+            "raw": "SCB -425",
+            "source": "espn-summary"
+          },
+          "name": "Braga vs Egnatia"
+        },
+        {
+          "id": "401915615",
+          "league": "Conference League",
+          "league_code": "uefa.europa.conf",
+          "region": "Europe",
+          "priority": 18,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-17T20:00Z",
+          "status": "pre",
+          "venue": "Balgarska Armia Stadium",
+          "home": {
+            "name": "CSKA Sofia",
+            "short": "CSKA",
+            "id": "10834",
+            "record": "1-1-3",
+            "form": "DLLDL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "FC Thun",
+            "short": "THUN",
+            "id": "3024",
+            "record": "1-0-4",
+            "form": "DLWLL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.57,
+            "draw": 4.7,
+            "away": 5.0,
+            "raw": "CSKA -175",
+            "source": "espn-summary"
+          },
+          "name": "CSKA Sofia vs FC Thun"
+        },
+        {
+          "id": "401915625",
+          "league": "Conference League",
+          "league_code": "uefa.europa.conf",
+          "region": "Europe",
+          "priority": 18,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-17T20:00Z",
+          "status": "pre",
+          "venue": "AIL Arena",
+          "home": {
+            "name": "FC Lugano",
+            "short": "LUG",
+            "id": "7672",
+            "record": "3-1-1",
+            "form": "DLWWW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Sint-Truidense",
+            "short": "STVV",
+            "id": "936",
+            "record": "4-1-0",
+            "form": "DWDWD",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 2.15,
+            "draw": 3.7,
+            "away": 3.2,
+            "raw": "LUG +115",
+            "source": "espn-summary"
+          },
+          "name": "FC Lugano vs Sint-Truidense"
+        },
+        {
+          "id": "401915730",
+          "league": "Conference League",
+          "league_code": "uefa.europa.conf",
+          "region": "Europe",
+          "priority": 18,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-17T20:00Z",
+          "status": "pre",
+          "venue": "MCH Arena",
+          "home": {
+            "name": "FC Midtjylland",
+            "short": "MID",
+            "id": "572",
+            "record": "2-1-2",
+            "form": "WWDWW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Hajduk Split",
+            "short": "HAJ",
+            "id": "489",
+            "record": "2-0-3",
+            "form": "LLLWW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": null,
+          "name": "FC Midtjylland vs Hajduk Split"
+        },
+        {
+          "id": "401915729",
+          "league": "Conference League",
+          "league_code": "uefa.europa.conf",
+          "region": "Europe",
+          "priority": 18,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-17T20:00Z",
+          "status": "pre",
+          "venue": "Right to Dream Park",
+          "home": {
+            "name": "FC Nordsj\u00e6lland",
+            "short": "FCN",
+            "id": "3101",
+            "record": "2-2-1",
+            "form": "WDLWW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "KuPS Kuopio",
+            "short": "KUPS",
+            "id": "8169",
+            "record": "0-1-4",
+            "form": "DLDLL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.1,
+            "draw": 11.0,
+            "away": 21.0,
+            "raw": "FCN -1000",
+            "source": "espn-summary"
+          },
+          "name": "FC Nordsj\u00e6lland vs KuPS Kuopio"
+        },
+        {
+          "id": "401915624",
+          "league": "Conference League",
+          "league_code": "uefa.europa.conf",
+          "region": "Europe",
+          "priority": 18,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-17T20:00Z",
+          "status": "pre",
+          "venue": "De Grolsch Veste",
+          "home": {
+            "name": "FC Twente",
+            "short": "TWE",
+            "id": "152",
+            "record": "3-0-2",
+            "form": "LLLWL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Kairat Almaty",
+            "short": "KAI",
+            "id": "2528",
+            "record": "1-2-2",
+            "form": "LWDLD",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.17,
+            "draw": 8.5,
+            "away": 14.0,
+            "raw": "TWE -600",
+            "source": "espn-summary"
+          },
+          "name": "FC Twente vs Kairat Almaty"
+        },
+        {
+          "id": "401915619",
+          "league": "Conference League",
+          "league_code": "uefa.europa.conf",
+          "region": "Europe",
+          "priority": 18,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-17T20:00Z",
+          "status": "pre",
+          "venue": "Estadi de la FAF d'Encamp",
+          "home": {
+            "name": "Inter D'Escaldes",
+            "short": "IDE",
+            "id": "20703",
+            "record": "1-0-4",
+            "form": "LWLLL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "AGF",
+            "short": "AGF",
+            "id": "7853",
+            "record": "2-2-1",
+            "form": "WDWWW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 8.0,
+            "draw": 5.5,
+            "away": 1.34,
+            "raw": "AGF -290",
+            "source": "espn-summary"
+          },
+          "name": "Inter D'Escaldes vs AGF"
+        },
+        {
+          "id": "401915621",
+          "league": "Conference League",
+          "league_code": "uefa.europa.conf",
+          "region": "Europe",
+          "priority": 18,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-17T20:00Z",
+          "status": "pre",
+          "venue": "Stadion Strelnice",
+          "home": {
+            "name": "Jablonec",
+            "short": "JABL",
+            "id": "7922",
+            "record": "1-2-2",
+            "form": "LWDDL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Iberia 1999",
+            "short": "IBE",
+            "id": "20025",
+            "record": "1-1-3",
+            "form": "LWLDL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.34,
+            "draw": 5.25,
+            "away": 9.0,
+            "raw": "JABL -290",
+            "source": "espn-summary"
+          },
+          "name": "Jablonec vs Iberia 1999"
+        },
+        {
+          "id": "401915618",
+          "league": "Conference League",
+          "league_code": "uefa.europa.conf",
+          "region": "Europe",
+          "priority": 18,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-17T20:00Z",
+          "status": "pre",
+          "venue": "Ghelamco Arena",
+          "home": {
+            "name": "KAA Gent",
+            "short": "GENT",
+            "id": "3611",
+            "record": "2-2-1",
+            "form": "DWLDL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "SK Brann",
+            "short": "SKBR",
+            "id": "620",
+            "record": "3-1-1",
+            "form": "LWLWL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.91,
+            "draw": 3.85,
+            "away": 3.85,
+            "raw": "GENT -110",
+            "source": "espn-summary"
+          },
+          "name": "KAA Gent vs SK Brann"
+        },
+        {
+          "id": "401915620",
+          "league": "Conference League",
+          "league_code": "uefa.europa.conf",
+          "region": "Europe",
+          "priority": 18,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-17T20:00Z",
+          "status": "pre",
+          "venue": "S. Darius and S. Gireno Stadium",
+          "home": {
+            "name": "Kauno Zalgiris",
+            "short": "ZAL",
+            "id": "20028",
+            "record": "1-0-4",
+            "form": "DWLLL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "SC Freiburg",
+            "short": "SCF",
+            "id": "126",
+            "record": "4-0-1",
+            "form": "WWDWD",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 17.0,
+            "draw": 7.0,
+            "away": 1.18,
+            "raw": "SCF -550",
+            "source": "espn-summary"
+          },
+          "name": "Kauno Zalgiris vs SC Freiburg"
+        },
+        {
+          "id": "401915617",
+          "league": "Conference League",
+          "league_code": "uefa.europa.conf",
+          "region": "Europe",
+          "priority": 18,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-17T20:00Z",
+          "status": "pre",
+          "venue": "Alphamega Stadium",
+          "home": {
+            "name": "Pafos",
+            "short": "PAF",
+            "id": "22281",
+            "record": "1-1-3",
+            "form": "WLLDL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Heart of Midlothian",
+            "short": "HOM",
+            "id": "262",
+            "record": "1-1-3",
+            "form": "DWWWW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 2.8,
+            "draw": 3.75,
+            "away": 2.4,
+            "raw": "HOM +140",
+            "source": "espn-summary"
+          },
+          "name": "Pafos vs Heart of Midlothian"
+        },
+        {
+          "id": "401915616",
+          "league": "Conference League",
+          "league_code": "uefa.europa.conf",
+          "region": "Europe",
+          "priority": 18,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-17T20:00Z",
+          "status": "pre",
+          "venue": "Athens Olympic Stadium",
+          "home": {
+            "name": "Panathinaikos",
+            "short": "PAO",
+            "id": "443",
+            "record": "3-0-2",
+            "form": "WLWWL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Brighton & Hove Albion",
+            "short": "BHA",
+            "id": "331",
+            "record": "3-2-0",
+            "form": "WDDDL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 4.4,
+            "draw": 3.9,
+            "away": 1.77,
+            "raw": "BHA -125",
+            "source": "espn-summary"
+          },
+          "name": "Panathinaikos vs Brighton & Hove Albion"
+        },
+        {
+          "id": "401915622",
+          "league": "Conference League",
+          "league_code": "uefa.europa.conf",
+          "region": "Europe",
+          "priority": 18,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-17T20:00Z",
+          "status": "pre",
+          "venue": "Rajko Mitic Stadium",
+          "home": {
+            "name": "Red Star Belgrade",
+            "short": "RSB",
+            "id": "2290",
+            "record": "2-2-1",
+            "form": "WDWDL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Trabzonspor",
+            "short": "TRAB",
+            "id": "997",
+            "record": "4-0-1",
+            "form": "LWWWW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 2.05,
+            "draw": 3.65,
+            "away": 3.5,
+            "raw": "RSB +105",
+            "source": "espn-summary"
+          },
+          "name": "Red Star Belgrade vs Trabzonspor"
+        },
+        {
+          "id": "401915613",
+          "league": "Conference League",
+          "league_code": "uefa.europa.conf",
+          "region": "Europe",
+          "priority": 18,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-17T20:00Z",
+          "status": "pre",
+          "venue": "Stadionul Ion Oblemenco",
+          "home": {
+            "name": "Universitatea Craiova",
+            "short": "CRA",
+            "id": "8089",
+            "record": "3-1-1",
+            "form": "WLWWD",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "F.C. K\u00f8benhavn",
+            "short": "KBH",
+            "id": "909",
+            "record": "2-2-1",
+            "form": "DDDLL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 2.55,
+            "draw": 3.4,
+            "away": 2.8,
+            "raw": "CRA +155",
+            "source": "espn-summary"
+          },
+          "name": "Universitatea Craiova vs F.C. K\u00f8benhavn"
+        }
+      ]
+    }
+  ],
+  "match_count": 20
+}
