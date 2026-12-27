@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "generated_at": "2026-12-26T14:15:09.553271+00:00",
+  "generated_at": "2026-12-27T14:21:32.145292+00:00",
   "frozen": true,
   "leagues": [
     {
@@ -15,7 +15,7 @@
           "name": "Coventry City vs Chelsea",
           "kickoff": "14:00",
           "kickoff_iso": "2026-12-27T14:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Coventry Building Society Arena",
           "home": {
             "name": "Coventry City",
@@ -32,19 +32,19 @@
             "id": "363",
             "record": "7-2-7",
             "form": "LDWWL",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 4.7,
+            "home": 5.5,
             "draw": 4.3,
-            "away": 1.65,
+            "away": 1.57,
             "_est": false,
             "_missing": false,
-            "over": 1.57,
-            "under": 2.4,
-            "over_2.5": 1.57,
-            "under_2.5": 2.4,
+            "over": 1.65,
+            "under": 2.25,
+            "over_2.5": 1.65,
+            "under_2.5": 2.25,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -647,10 +647,10 @@
               "outcome": "home",
               "label": "Coventry City win",
               "model_pct": 28,
-              "implied_pct": 20,
-              "odds": 4.7,
-              "edge": 0.074,
-              "note": "Coventry City win at 4.70 looks overpriced vs model 28% (market ~20%)."
+              "implied_pct": 17,
+              "odds": 5.5,
+              "edge": 0.103,
+              "note": "Coventry City win at 5.50 looks overpriced vs model 28% (market ~17%)."
             }
           ],
           "tips": [
@@ -696,10 +696,10 @@
                   "outcome": "home",
                   "label": "Coventry City win",
                   "model_pct": 28,
-                  "implied_pct": 20,
-                  "odds": 4.7,
-                  "edge": 0.074,
-                  "note": "Coventry City win at 4.70 looks overpriced vs model 28% (market ~20%)."
+                  "implied_pct": 17,
+                  "odds": 5.5,
+                  "edge": 0.103,
+                  "note": "Coventry City win at 5.50 looks overpriced vs model 28% (market ~17%)."
                 }
               ],
               "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 4.30 (~22% implied) but model ~44%. League draws land ~22\u201328% \u2014 this price may be long. Model 44% vs market ~22% \u2014 edge ~22%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
@@ -714,9 +714,9 @@
               "pick": "over_2.5",
               "pick_label": "Over 2.5 goals",
               "conf": 73,
-              "odds": 1.57,
+              "odds": 1.65,
               "odds_source": "market_2.5",
-              "reason": "GoalsRun \u03bc\u22483.28 (exp 1.16-2.02). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Coventry City L3 overall GF/GA rate 0.67/3.33. | Chelsea L3 overall GF/GA rate 2.00/1.67. | Coventry City home L5 rate 0.40/1.20. | Chelsea away L5 rate 1.40/2.00. | Confidence 73%. Stake: goals market only. | Market O/U 2.5 @ 1.57 (ESPN/DraftKings, same feed as 1X2).",
+              "reason": "GoalsRun \u03bc\u22483.28 (exp 1.16-2.02). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Coventry City L3 overall GF/GA rate 0.67/3.33. | Chelsea L3 overall GF/GA rate 2.00/1.67. | Coventry City home L5 rate 0.40/1.20. | Chelsea away L5 rate 1.40/2.00. | Confidence 73%. Stake: goals market only. | Market O/U 2.5 @ 1.65 (ESPN/DraftKings, same feed as 1X2).",
               "kind": "goals",
               "mu": 3.282,
               "exp_home": 1.163,
@@ -751,15 +751,15 @@
             "winner": false
           },
           "odds": {
-            "home": 2.1,
-            "draw": 3.7,
-            "away": 3.35,
+            "home": 2.05,
+            "draw": 3.65,
+            "away": 3.45,
             "_est": false,
             "_missing": false,
-            "over": 1.62,
-            "under": 2.3,
-            "over_2.5": 1.62,
-            "under_2.5": 2.3,
+            "over": 1.65,
+            "under": 2.25,
+            "over_2.5": 1.65,
+            "under_2.5": 2.25,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -773,7 +773,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 3.35,
+            "odds": 3.45,
             "tippable": true
           },
           "bet_builder": {
@@ -1198,8 +1198,8 @@
                   "yellow_cards": 1,
                   "fouls": 13,
                   "penalties": null,
-                  "opp_strength": "top",
-                  "opp_label": "vs stronger side"
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
                 }
               ],
               "position": null,
@@ -1313,8 +1313,8 @@
                   "yellow_cards": 1,
                   "fouls": 13,
                   "penalties": null,
-                  "opp_strength": "top",
-                  "opp_label": "vs stronger side"
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
                 },
                 {
                   "date": "2026-11-27",
@@ -1352,13 +1352,13 @@
               "pick": "away",
               "pick_label": "Nottingham Forest win",
               "conf": 63,
-              "odds": 3.35,
+              "odds": 3.45,
               "probs": {
                 "home": 0.275,
                 "draw": 0.278,
                 "away": 0.447
               },
-              "reason": "TIP: Nottingham Forest win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nManchester United last 5 overall: WLDLD (1-2-2 in that run).\n\nNottingham Forest last 5 overall: DD (0-2-0, unbeaten).\n\nManchester United season record is 2-5-9 (wins-draws-losses overall), 12% wins, 0.69 pts/game.\n\nNottingham Forest season record is 4-6-6 (W-D-L overall), 25% wins, 1.12 pts/game.\n\nRecent form edges toward Nottingham Forest away from home (price about 3.35).\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Nottingham Forest win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nManchester United last 5 overall: WLDLD (1-2-2 in that run).\n\nNottingham Forest last 5 overall: DD (0-2-0, unbeaten).\n\nManchester United season record is 2-5-9 (wins-draws-losses overall), 12% wins, 0.69 pts/game.\n\nNottingham Forest season record is 4-6-6 (W-D-L overall), 25% wins, 1.12 pts/game.\n\nRecent form edges toward Nottingham Forest away from home (price about 3.45).\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
@@ -1367,9 +1367,9 @@
               "pick": "over_2.5",
               "pick_label": "Over 2.5 goals",
               "conf": 60,
-              "odds": 1.62,
+              "odds": 1.65,
               "odds_source": "market_2.5",
-              "reason": "GoalsRun \u03bc\u22482.85 (exp 1.42-1.57). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Manchester United L3 overall GF/GA rate 2.00/2.00. | Nottingham Forest L3 overall GF/GA rate 1.33/1.00. | Manchester United home L5 rate 1.60/2.60. | Nottingham Forest away L5 rate 0.60/0.60. | Confidence 60%. Stake: goals market only. | Market O/U 2.5 @ 1.62 (ESPN/DraftKings, same feed as 1X2).",
+              "reason": "GoalsRun \u03bc\u22482.85 (exp 1.42-1.57). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Manchester United L3 overall GF/GA rate 2.00/2.00. | Nottingham Forest L3 overall GF/GA rate 1.33/1.00. | Manchester United home L5 rate 1.60/2.60. | Nottingham Forest away L5 rate 0.60/0.60. | Confidence 60%. Stake: goals market only. | Market O/U 2.5 @ 1.65 (ESPN/DraftKings, same feed as 1X2).",
               "kind": "goals",
               "mu": 2.848,
               "exp_home": 1.425,
@@ -1405,14 +1405,14 @@
           },
           "odds": {
             "home": 8.0,
-            "draw": 5.0,
-            "away": 1.38,
+            "draw": 4.9,
+            "away": 1.39,
             "_est": false,
             "_missing": false,
-            "over": 1.59,
-            "under": 2.4,
-            "over_2.5": 1.59,
-            "under_2.5": 2.4,
+            "over": 1.61,
+            "under": 2.35,
+            "over_2.5": 1.61,
+            "under_2.5": 2.35,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -1426,7 +1426,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 1.38,
+            "odds": 1.39,
             "tippable": true
           },
           "bet_builder": {
@@ -1569,8 +1569,8 @@
                   "yellow_cards": 1,
                   "fouls": 9,
                   "penalties": null,
-                  "opp_strength": "top",
-                  "opp_label": "vs stronger side"
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
                 },
                 {
                   "date": "2026-11-08",
@@ -1749,8 +1749,8 @@
                   "yellow_cards": 1,
                   "fouls": 9,
                   "penalties": null,
-                  "opp_strength": "top",
-                  "opp_label": "vs stronger side"
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
                 }
               ],
               "position_band": "bottom"
@@ -2124,9 +2124,9 @@
               "label": "Draw",
               "model_pct": 26,
               "implied_pct": 19,
-              "odds": 5.0,
-              "edge": 0.073,
-              "note": "Draw at 5.00 (~19% implied) but model ~26%. League draws land ~22\u201328% \u2014 this price may be long."
+              "odds": 4.9,
+              "edge": 0.069,
+              "note": "Draw at 4.90 (~19% implied) but model ~26%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
           "tips": [
@@ -2135,13 +2135,13 @@
               "pick": "away",
               "pick_label": "Arsenal win",
               "conf": 64,
-              "odds": 1.38,
+              "odds": 1.39,
               "probs": {
                 "home": 0.283,
                 "draw": 0.264,
-                "away": 0.454
+                "away": 0.453
               },
-              "reason": "TIP: Arsenal win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nCrystal Palace last 5 overall: WLLLW (2-0-3 in that run).\n\nArsenal last 5 overall: DDDWW (2-3-0, unbeaten).\n\nCrystal Palace season record is 3-3-10 (wins-draws-losses overall), 19% wins, 0.75 pts/game.\n\nArsenal season record is 11-4-1 (W-D-L overall), 69% wins, 2.31 pts/game.\n\nRecent form edges toward Arsenal away from home (price about 1.38).\n\nH2H last 4 (mild factor only): LLDL from Crystal Palace's view \u2014 form still leads.\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Arsenal win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nCrystal Palace last 5 overall: WLLLW (2-0-3 in that run).\n\nArsenal last 5 overall: DDDWW (2-3-0, unbeaten).\n\nCrystal Palace season record is 3-3-10 (wins-draws-losses overall), 19% wins, 0.75 pts/game.\n\nArsenal season record is 11-4-1 (W-D-L overall), 69% wins, 2.31 pts/game.\n\nRecent form edges toward Arsenal away from home (price about 1.39).\n\nH2H last 4 (mild factor only): LLDL from Crystal Palace's view \u2014 form still leads.\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
@@ -2156,7 +2156,7 @@
               "probs": {
                 "home": 0.283,
                 "draw": 0.264,
-                "away": 0.454
+                "away": 0.453
               },
               "value_flags": [
                 {
@@ -2173,9 +2173,9 @@
                   "label": "Draw",
                   "model_pct": 26,
                   "implied_pct": 19,
-                  "odds": 5.0,
-                  "edge": 0.073,
-                  "note": "Draw at 5.00 (~19% implied) but model ~26%. League draws land ~22\u201328% \u2014 this price may be long."
+                  "odds": 4.9,
+                  "edge": 0.069,
+                  "note": "Draw at 4.90 (~19% implied) but model ~26%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
               "reason": "GoalsGuru hunts prices that are too big, not favourites. Crystal Palace win at 8.00 (~12% implied) vs model ~28%. If that edge holds, the price is bigger than the chance. Model 28% vs market ~12% \u2014 edge ~16%. Only tips when the odds look longer than the real chance (long draws / underdogs). Crystal Palace are not short; model still likes their chance more than the book.",
@@ -2190,9 +2190,9 @@
               "pick": "over_2.5",
               "pick_label": "Over 2.5 goals",
               "conf": 75,
-              "odds": 1.59,
+              "odds": 1.61,
               "odds_source": "market_2.5",
-              "reason": "GoalsRun \u03bc\u22483.36 (exp 1.66-2.00). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Crystal Palace L3 overall GF/GA rate 2.33/2.00. | Arsenal L3 overall GF/GA rate 2.67/1.33. | Crystal Palace home L5 rate 1.60/2.00. | Arsenal away L5 rate 1.20/0.80. | Confidence 75%. Stake: goals market only. | Market O/U 2.5 @ 1.59 (ESPN/DraftKings, same feed as 1X2).",
+              "reason": "GoalsRun \u03bc\u22483.36 (exp 1.66-2.00). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Crystal Palace L3 overall GF/GA rate 2.33/2.00. | Arsenal L3 overall GF/GA rate 2.67/1.33. | Crystal Palace home L5 rate 1.60/2.00. | Arsenal away L5 rate 1.20/0.80. | Confidence 75%. Stake: goals market only. | Market O/U 2.5 @ 1.61 (ESPN/DraftKings, same feed as 1X2).",
               "kind": "goals",
               "mu": 3.361,
               "exp_home": 1.658,
@@ -2216,38 +2216,36 @@
           "name": "Heart of Midlothian vs Hibernian",
           "kickoff": "12:00",
           "kickoff_iso": "2026-12-27T12:00Z",
-          "status": "pre",
+          "status": "post",
           "venue": "Tynecastle Park",
           "home": {
             "name": "Heart of Midlothian",
             "short": "HOM",
             "id": "262",
-            "record": "11-2-5",
-            "form": "DWWWW",
-            "score": "0",
-            "winner": false
+            "record": "12-2-5",
+            "form": "WLWWW",
+            "score": "1",
+            "winner": true
           },
           "away": {
             "name": "Hibernian",
             "short": "HIBS",
             "id": "258",
-            "record": "5-3-10",
-            "form": "DLLWL",
+            "record": "5-3-11",
+            "form": "LDLLW",
             "score": "0",
             "winner": false
           },
           "odds": {
-            "home": 1.61,
-            "draw": 4.2,
-            "away": 5.0,
+            "home": 1.54,
+            "draw": 4.4,
+            "away": 5.5,
             "_est": false,
             "_missing": false,
-            "over": 1.61,
-            "under": 2.25,
-            "over_2.5": 1.61,
-            "under_2.5": 2.25,
-            "ou_line": 2.5,
-            "over_under": 2.5
+            "over": 2.25,
+            "under": 1.61,
+            "ou_line": 3.5,
+            "over_under": 3.5
           },
           "consensus": {
             "pick": "home",
@@ -2259,7 +2257,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 1.61,
+            "odds": 1.54,
             "tippable": true
           },
           "bet_builder": {
@@ -2298,7 +2296,7 @@
             "scoreline": "2-1",
             "safer": "Heart of Midlothian to win or over 1.5 goals",
             "exp_goals": 2.56,
-            "exp_home": 1.47,
+            "exp_home": 1.48,
             "exp_away": 1.09,
             "note": "Goals/cards from recent form where available. Corners are proxies only. Not betting advice."
           },
@@ -2306,11 +2304,11 @@
             "home": {
               "name": "Heart of Midlothian",
               "side": "home",
-              "record": "11-2-5",
-              "wins": 11,
+              "record": "12-2-5",
+              "wins": 12,
               "draws": 2,
               "losses": 5,
-              "win_pct": 61.1,
+              "win_pct": 63.2,
               "overall_form_last3": "LWW",
               "overall_form_last3_record": "2-0-1",
               "venue_form_last5": "WWW",
@@ -2557,11 +2555,11 @@
             "away": {
               "name": "Hibernian",
               "side": "away",
-              "record": "5-3-10",
+              "record": "5-3-11",
               "wins": 5,
               "draws": 3,
-              "losses": 10,
-              "win_pct": 27.8,
+              "losses": 11,
+              "win_pct": 26.3,
               "overall_form_last3": "DLW",
               "overall_form_last3_record": "1-1-1",
               "venue_form_last5": "WLWDL",
@@ -2830,8 +2828,8 @@
                   "yellow_cards": 2,
                   "fouls": null,
                   "penalties": null,
-                  "opp_strength": "bottom",
-                  "opp_label": "vs weaker side"
+                  "opp_strength": "mid",
+                  "opp_label": "vs mid-table form"
                 }
               ],
               "position_band": "bottom"
@@ -2852,10 +2850,10 @@
               "outcome": "away",
               "label": "Hibernian win",
               "model_pct": 27,
-              "implied_pct": 19,
-              "odds": 5.0,
-              "edge": 0.079,
-              "note": "Hibernian win at 5.00 looks overpriced vs model 27% (market ~19%)."
+              "implied_pct": 17,
+              "odds": 5.5,
+              "edge": 0.096,
+              "note": "Hibernian win at 5.50 looks overpriced vs model 27% (market ~17%)."
             }
           ],
           "tips": [
@@ -2864,27 +2862,27 @@
               "pick": "home",
               "pick_label": "Heart of Midlothian win",
               "conf": 65,
-              "odds": 1.61,
+              "odds": 1.54,
               "probs": {
-                "home": 0.477,
-                "draw": 0.255,
+                "home": 0.479,
+                "draw": 0.254,
                 "away": 0.268
               },
-              "reason": "TIP: Heart of Midlothian win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nHeart of Midlothian last 5 overall: WWW (3-0-0 in that run, unbeaten).\n\nHibernian last 5 overall: WLWDL (2-1-2).\n\nHeart of Midlothian season record is 11-2-5 (wins-draws-losses overall), 61% wins, 1.94 pts/game.\n\nHibernian season record is 5-3-10 (W-D-L overall), 28% wins, 1.00 pts/game.\n\nRecent form edges toward Heart of Midlothian in Scottish Premiership (price about 1.61).\n\nConfidence in this selection: 65%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Heart of Midlothian win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nHeart of Midlothian last 5 overall: WWW (3-0-0 in that run, unbeaten).\n\nHibernian last 5 overall: WLWDL (2-1-2).\n\nHeart of Midlothian season record is 12-2-5 (wins-draws-losses overall), 63% wins, 2.00 pts/game.\n\nHibernian season record is 5-3-11 (W-D-L overall), 26% wins, 0.95 pts/game.\n\nRecent form edges toward Heart of Midlothian in Scottish Premiership (price about 1.54).\n\nConfidence in this selection: 65%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
             {
               "bot": "GoalsGuru",
               "pick": "away",
-              "pick_label": "Hibernian win @ 5.00 (value)",
+              "pick_label": "Hibernian win @ 5.50 (value)",
               "market": "1X2 value",
               "selection": "Hibernian win",
-              "conf": 67,
-              "odds": 5.0,
+              "conf": 71,
+              "odds": 5.5,
               "probs": {
-                "home": 0.477,
-                "draw": 0.255,
+                "home": 0.479,
+                "draw": 0.254,
                 "away": 0.268
               },
               "value_flags": [
@@ -2892,17 +2890,17 @@
                   "outcome": "away",
                   "label": "Hibernian win",
                   "model_pct": 27,
-                  "implied_pct": 19,
-                  "odds": 5.0,
-                  "edge": 0.079,
-                  "note": "Hibernian win at 5.00 looks overpriced vs model 27% (market ~19%)."
+                  "implied_pct": 17,
+                  "odds": 5.5,
+                  "edge": 0.096,
+                  "note": "Hibernian win at 5.50 looks overpriced vs model 27% (market ~17%)."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Hibernian win at 5.00 looks overpriced vs model 27% (market ~19%). Model 27% vs market ~19% \u2014 edge ~8%. Only tips when the odds look longer than the real chance (long draws / underdogs). Hibernian are priced as outsiders; model still gives them a realistic shot.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Hibernian win at 5.50 looks overpriced vs model 27% (market ~17%). Model 27% vs market ~17% \u2014 edge ~10%. Only tips when the odds look longer than the real chance (long draws / underdogs). Hibernian are priced as outsiders; model still gives them a realistic shot.",
               "kind": "value",
-              "edge": 0.079,
+              "edge": 0.096,
               "model_pct": 27,
-              "implied_pct": 19,
+              "implied_pct": 17,
               "stars": 1
             },
             {
@@ -2910,9 +2908,9 @@
               "pick": "over_2.5",
               "pick_label": "Over 2.5 goals",
               "conf": 75,
-              "odds": 1.61,
-              "odds_source": "market_2.5",
-              "reason": "GoalsRun \u03bc\u22483.35 (exp 2.14-1.26). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Heart of Midlothian L3 overall GF/GA rate 3.00/1.33. | Hibernian L3 overall GF/GA rate 1.67/1.67. | Heart of Midlothian home L5 rate 2.00/0.40. | Hibernian away L5 rate 1.40/1.20. | Confidence 75%. Stake: goals market only. | Market O/U 2.5 @ 1.61 (ESPN/DraftKings, same feed as 1X2).",
+              "odds": 1.62,
+              "odds_source": "derived_from_3.5",
+              "reason": "GoalsRun \u03bc\u22483.35 (exp 2.14-1.26). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Heart of Midlothian L3 overall GF/GA rate 3.00/1.33. | Hibernian L3 overall GF/GA rate 1.67/1.67. | Heart of Midlothian home L5 rate 2.00/0.40. | Hibernian away L5 rate 1.40/1.20. | Confidence 75%. Stake: goals market only. | O/U 2.5 @ 1.62 derived from book total line (derived_from_3.5) so ROI is not stuck on blank/fake prices. Check Sky for exact 2.5.",
               "kind": "goals",
               "mu": 3.352,
               "exp_home": 2.14,
@@ -2936,30 +2934,30 @@
           "name": "Modena vs Palermo",
           "kickoff": "11:30",
           "kickoff_iso": "2026-12-27T11:30Z",
-          "status": "pre",
+          "status": "post",
           "venue": "Alberto Braglia",
           "home": {
             "name": "Modena",
             "short": "MOD",
             "id": "2573",
-            "record": "12-3-3",
-            "form": "WWLWW",
-            "score": "0",
+            "record": "12-4-3",
+            "form": "DWWLW",
+            "score": "1",
             "winner": false
           },
           "away": {
             "name": "Palermo",
             "short": "PAL",
             "id": "2923",
-            "record": "12-5-1",
-            "form": "WLWDD",
-            "score": "0",
+            "record": "12-6-1",
+            "form": "DWLWD",
+            "score": "1",
             "winner": false
           },
           "odds": {
             "home": 2.3,
-            "draw": 3.1,
-            "away": 3.3,
+            "draw": 3.2,
+            "away": 3.2,
             "_est": false,
             "_missing": false,
             "over": 1.83,
@@ -3018,7 +3016,7 @@
             "scoreline": "2-1",
             "safer": "Modena to win or over 1.5 goals",
             "exp_goals": 2.78,
-            "exp_home": 1.57,
+            "exp_home": 1.56,
             "exp_away": 1.21,
             "note": "Goals/cards from recent form where available. Corners are proxies only. Not betting advice."
           },
@@ -3026,11 +3024,11 @@
             "home": {
               "name": "Modena",
               "side": "home",
-              "record": "12-3-3",
+              "record": "12-4-3",
               "wins": 12,
-              "draws": 3,
+              "draws": 4,
               "losses": 3,
-              "win_pct": 66.7,
+              "win_pct": 63.2,
               "overall_form_last3": "WDW",
               "overall_form_last3_record": "2-1-0",
               "venue_form_last5": "WWDWW",
@@ -3311,11 +3309,11 @@
             "away": {
               "name": "Palermo",
               "side": "away",
-              "record": "12-5-1",
+              "record": "12-6-1",
               "wins": 12,
-              "draws": 5,
+              "draws": 6,
               "losses": 1,
-              "win_pct": 66.7,
+              "win_pct": 63.2,
               "overall_form_last3": "WWL",
               "overall_form_last3_record": "2-0-1",
               "venue_form_last5": "LDDWW",
@@ -3669,11 +3667,11 @@
               "conf": 63,
               "odds": 2.3,
               "probs": {
-                "home": 0.433,
-                "draw": 0.286,
-                "away": 0.281
+                "home": 0.44,
+                "draw": 0.275,
+                "away": 0.285
               },
-              "reason": "TIP: Modena win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nModena last 5 overall: WWDWW (4-1-0 in that run, unbeaten).\n\nPalermo last 5 overall: LDDWW (2-2-1).\n\nModena season record is 12-3-3 (wins-draws-losses overall), 67% wins, 2.17 pts/game.\n\nPalermo season record is 12-5-1 (W-D-L overall), 67% wins, 2.28 pts/game.\n\nRecent form edges toward Modena in Serie B (price about 2.30).\n\nH2H last 4 (mild factor only): DDLD from Modena's view \u2014 form still leads.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Modena win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nModena last 5 overall: WWDWW (4-1-0 in that run, unbeaten).\n\nPalermo last 5 overall: LDDWW (2-2-1).\n\nModena season record is 12-4-3 (wins-draws-losses overall), 63% wins, 2.11 pts/game.\n\nPalermo season record is 12-6-1 (W-D-L overall), 63% wins, 2.21 pts/game.\n\nRecent form edges toward Modena in Serie B (price about 2.30).\n\nH2H last 4 (mild factor only): DDLD from Modena's view \u2014 form still leads.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
@@ -3698,7 +3696,7 @@
           "name": "Arezzo vs Vicenza",
           "kickoff": "14:00",
           "kickoff_iso": "2026-12-27T14:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Stadio Citt\u00e0 di Arezzo",
           "home": {
             "name": "Arezzo",
@@ -3719,15 +3717,15 @@
             "winner": false
           },
           "odds": {
-            "home": 2.25,
-            "draw": 3.1,
-            "away": 3.45,
+            "home": 2.15,
+            "draw": 3.15,
+            "away": 3.6,
             "_est": false,
             "_missing": false,
-            "over": 2.15,
-            "under": 1.65,
-            "over_2.5": 2.15,
-            "under_2.5": 1.65,
+            "over": 2.05,
+            "under": 1.71,
+            "over_2.5": 2.05,
+            "under_2.5": 1.71,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -3741,7 +3739,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 2.25,
+            "odds": 2.15,
             "tippable": true
           },
           "bet_builder": {
@@ -4369,13 +4367,13 @@
               "pick": "home",
               "pick_label": "Arezzo win",
               "conf": 63,
-              "odds": 2.25,
+              "odds": 2.15,
               "probs": {
-                "home": 0.438,
-                "draw": 0.315,
-                "away": 0.248
+                "home": 0.445,
+                "draw": 0.303,
+                "away": 0.252
               },
-              "reason": "TIP: Arezzo win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nArezzo last 5 overall: WDDLD (1-3-1 in that run).\n\nVicenza last 5 overall: DLWDL (1-2-2).\n\nArezzo season record is 6-4-8 (wins-draws-losses overall), 33% wins, 1.22 pts/game.\n\nVicenza season record is 2-6-10 (W-D-L overall), 11% wins, 0.67 pts/game.\n\nRecent form edges toward Arezzo in Serie B (price about 2.25).\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Arezzo win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nArezzo last 5 overall: WDDLD (1-3-1 in that run).\n\nVicenza last 5 overall: DLWDL (1-2-2).\n\nArezzo season record is 6-4-8 (wins-draws-losses overall), 33% wins, 1.22 pts/game.\n\nVicenza season record is 2-6-10 (W-D-L overall), 11% wins, 0.67 pts/game.\n\nRecent form edges toward Arezzo in Serie B (price about 2.15).\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
@@ -4384,9 +4382,9 @@
               "pick": "under_2.5",
               "pick_label": "Under 2.5 goals",
               "conf": 54,
-              "odds": 1.65,
+              "odds": 1.71,
               "odds_source": "market_2.5",
-              "reason": "GoalsRun \u03bc\u22482.23 (exp 1.03-1.19). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Arezzo L3 overall GF/GA rate 0.67/1.33. | Vicenza L3 overall GF/GA rate 1.00/1.33. | Arezzo home L5 rate 0.40/0.80. | Vicenza away L5 rate 1.60/1.80. | Confidence 54%. Stake: goals market only. | Market O/U 2.5 @ 1.65 (ESPN/DraftKings, same feed as 1X2).",
+              "reason": "GoalsRun \u03bc\u22482.23 (exp 1.03-1.19). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Arezzo L3 overall GF/GA rate 0.67/1.33. | Vicenza L3 overall GF/GA rate 1.00/1.33. | Arezzo home L5 rate 0.40/0.80. | Vicenza away L5 rate 1.60/1.80. | Confidence 54%. Stake: goals market only. | Market O/U 2.5 @ 1.71 (ESPN/DraftKings, same feed as 1X2).",
               "kind": "goals",
               "mu": 2.225,
               "exp_home": 1.035,
@@ -4400,7 +4398,7 @@
           "name": "Catanzaro vs Empoli",
           "kickoff": "14:00",
           "kickoff_iso": "2026-12-27T14:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Stadio Nicola Ceravolo",
           "home": {
             "name": "Catanzaro",
@@ -4421,15 +4419,15 @@
             "winner": false
           },
           "odds": {
-            "home": 1.77,
-            "draw": 3.85,
-            "away": 4.1,
+            "home": 1.69,
+            "draw": 3.95,
+            "away": 4.7,
             "_est": false,
             "_missing": false,
-            "over": 1.69,
-            "under": 2.1,
-            "over_2.5": 1.69,
-            "under_2.5": 2.1,
+            "over": 1.65,
+            "under": 2.2,
+            "over_2.5": 1.65,
+            "under_2.5": 2.2,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -4443,7 +4441,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 1.77,
+            "odds": 1.69,
             "tippable": true
           },
           "bet_builder": {
@@ -5100,13 +5098,13 @@
               "pick": "home",
               "pick_label": "Catanzaro win",
               "conf": 68,
-              "odds": 1.77,
+              "odds": 1.69,
               "probs": {
                 "home": 0.536,
                 "draw": 0.223,
                 "away": 0.241
               },
-              "reason": "TIP: Catanzaro win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nCatanzaro last 5 overall: WWDLL (2-1-2 in that run).\n\nEmpoli last 5 overall: LDLDL (0-2-3).\n\nCatanzaro season record is 5-5-8 (wins-draws-losses overall), 28% wins, 1.11 pts/game.\n\nEmpoli season record is 3-5-10 (W-D-L overall), 17% wins, 0.78 pts/game.\n\nRecent form edges toward Catanzaro in Serie B (price about 1.77).\n\nH2H last 2 (mild factor only): WL from Catanzaro's view \u2014 form still leads.\n\nConfidence in this selection: 68%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Catanzaro win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nCatanzaro last 5 overall: WWDLL (2-1-2 in that run).\n\nEmpoli last 5 overall: LDLDL (0-2-3).\n\nCatanzaro season record is 5-5-8 (wins-draws-losses overall), 28% wins, 1.11 pts/game.\n\nEmpoli season record is 3-5-10 (W-D-L overall), 17% wins, 0.78 pts/game.\n\nRecent form edges toward Catanzaro in Serie B (price about 1.69).\n\nH2H last 2 (mild factor only): WL from Catanzaro's view \u2014 form still leads.\n\nConfidence in this selection: 68%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
@@ -5115,9 +5113,9 @@
               "pick": "over_2.5",
               "pick_label": "Over 2.5 goals",
               "conf": 79,
-              "odds": 1.69,
+              "odds": 1.65,
               "odds_source": "market_2.5",
-              "reason": "GoalsRun \u03bc\u22483.48 (exp 2.44-1.18). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Catanzaro L3 overall GF/GA rate 2.67/1.00. | Empoli L3 overall GF/GA rate 0.67/2.67. | Catanzaro home L5 rate 1.60/2.40. | Empoli away L5 rate 1.00/2.40. | Confidence 79%. Stake: goals market only. | Market O/U 2.5 @ 1.69 (ESPN/DraftKings, same feed as 1X2).",
+              "reason": "GoalsRun \u03bc\u22483.48 (exp 2.44-1.18). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Catanzaro L3 overall GF/GA rate 2.67/1.00. | Empoli L3 overall GF/GA rate 0.67/2.67. | Catanzaro home L5 rate 1.60/2.40. | Empoli away L5 rate 1.00/2.40. | Confidence 79%. Stake: goals market only. | Market O/U 2.5 @ 1.65 (ESPN/DraftKings, same feed as 1X2).",
               "kind": "goals",
               "mu": 3.475,
               "exp_home": 2.443,
@@ -5131,7 +5129,7 @@
           "name": "Cremonese vs Ascoli",
           "kickoff": "14:00",
           "kickoff_iso": "2026-12-27T14:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Stadio Giovanni Zini",
           "home": {
             "name": "Cremonese",
@@ -5152,9 +5150,9 @@
             "winner": false
           },
           "odds": {
-            "home": 2.05,
-            "draw": 3.6,
-            "away": 3.45,
+            "home": 1.87,
+            "draw": 3.65,
+            "away": 4.0,
             "_est": false,
             "_missing": false,
             "over": 1.69,
@@ -5175,7 +5173,7 @@
               "MatchMind",
               "GoalsGuru"
             ],
-            "odds": 3.6,
+            "odds": 3.65,
             "tippable": true
           },
           "bet_builder": {
@@ -5806,9 +5804,9 @@
               "label": "Draw",
               "model_pct": 44,
               "implied_pct": 26,
-              "odds": 3.6,
-              "edge": 0.176,
-              "note": "Draw at 3.60 (~26% implied) but model ~44%. League draws land ~22\u201328% \u2014 this price may be long."
+              "odds": 3.65,
+              "edge": 0.18,
+              "note": "Draw at 3.65 (~26% implied) but model ~44%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
           "tips": [
@@ -5817,24 +5815,24 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 63,
-              "odds": 3.6,
+              "odds": 3.65,
               "probs": {
                 "home": 0.282,
                 "draw": 0.439,
                 "away": 0.279
               },
-              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nCremonese last 5 overall: LWLDW (2-1-2 in that run).\n\nAscoli last 5 overall: LDWDL (1-2-2).\n\nCremonese season record is 5-7-6 (wins-draws-losses overall), 28% wins, 1.22 pts/game.\n\nAscoli season record is 6-9-3 (W-D-L overall), 33% wins, 1.50 pts/game.\n\nLast-5 form is close (gap -0.01), so the draw at about 3.60 is preferred over forcing a side.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nCremonese last 5 overall: LWLDW (2-1-2 in that run).\n\nAscoli last 5 overall: LDWDL (1-2-2).\n\nCremonese season record is 5-7-6 (wins-draws-losses overall), 28% wins, 1.22 pts/game.\n\nAscoli season record is 6-9-3 (W-D-L overall), 33% wins, 1.50 pts/game.\n\nLast-5 form is close (gap -0.01), so the draw at about 3.65 is preferred over forcing a side.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
             {
               "bot": "GoalsGuru",
               "pick": "draw",
-              "pick_label": "Draw @ 3.60 (value)",
+              "pick_label": "Draw @ 3.65 (value)",
               "market": "1X2 value",
               "selection": "Draw",
-              "conf": 82,
-              "odds": 3.6,
+              "conf": 83,
+              "odds": 3.65,
               "probs": {
                 "home": 0.282,
                 "draw": 0.439,
@@ -5846,14 +5844,14 @@
                   "label": "Draw",
                   "model_pct": 44,
                   "implied_pct": 26,
-                  "odds": 3.6,
-                  "edge": 0.176,
-                  "note": "Draw at 3.60 (~26% implied) but model ~44%. League draws land ~22\u201328% \u2014 this price may be long."
+                  "odds": 3.65,
+                  "edge": 0.18,
+                  "note": "Draw at 3.65 (~26% implied) but model ~44%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.60 (~26% implied) but model ~44%. League draws land ~22\u201328% \u2014 this price may be long. Model 44% vs market ~26% \u2014 edge ~18%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.65 (~26% implied) but model ~44%. League draws land ~22\u201328% \u2014 this price may be long. Model 44% vs market ~26% \u2014 edge ~18%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
               "kind": "value",
-              "edge": 0.176,
+              "edge": 0.18,
               "model_pct": 44,
               "implied_pct": 26,
               "stars": 1
@@ -5865,7 +5863,7 @@
           "name": "Mantova vs Padova",
           "kickoff": "14:00",
           "kickoff_iso": "2026-12-27T14:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Stadio Danilo Martelli",
           "home": {
             "name": "Mantova",
@@ -5886,15 +5884,15 @@
             "winner": false
           },
           "odds": {
-            "home": 1.53,
-            "draw": 4.4,
-            "away": 5.75,
+            "home": 1.43,
+            "draw": 4.5,
+            "away": 7.0,
             "_est": false,
             "_missing": false,
-            "over": 1.65,
-            "under": 2.2,
-            "over_2.5": 1.65,
-            "under_2.5": 2.2,
+            "over": 1.67,
+            "under": 2.1,
+            "over_2.5": 1.67,
+            "under_2.5": 2.1,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -5908,7 +5906,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 1.53,
+            "odds": 1.43,
             "tippable": true
           },
           "bet_builder": {
@@ -6563,10 +6561,10 @@
               "outcome": "away",
               "label": "Padova win",
               "model_pct": 23,
-              "implied_pct": 16,
-              "odds": 5.75,
-              "edge": 0.065,
-              "note": "Padova win at 5.75 looks overpriced vs model 23% (market ~16%)."
+              "implied_pct": 13,
+              "odds": 7.0,
+              "edge": 0.096,
+              "note": "Padova win at 7.00 (~13% implied) vs model ~23%. If that edge holds, the price is bigger than the chance."
             }
           ],
           "tips": [
@@ -6575,24 +6573,24 @@
               "pick": "home",
               "pick_label": "Mantova win",
               "conf": 68,
-              "odds": 1.53,
+              "odds": 1.43,
               "probs": {
                 "home": 0.535,
                 "draw": 0.235,
                 "away": 0.23
               },
-              "reason": "TIP: Mantova win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nMantova last 5 overall: WDLLD (1-2-2 in that run).\n\nPadova last 5 overall: LDDWL (1-2-2).\n\nMantova season record is 9-6-3 (wins-draws-losses overall), 50% wins, 1.83 pts/game.\n\nPadova season record is 5-5-8 (W-D-L overall), 28% wins, 1.11 pts/game.\n\nRecent form edges toward Mantova in Serie B (price about 1.53).\n\nH2H last 2 (mild factor only): WW from Mantova's view \u2014 form still leads.\n\nConfidence in this selection: 68%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Mantova win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nMantova last 5 overall: WDLLD (1-2-2 in that run).\n\nPadova last 5 overall: LDDWL (1-2-2).\n\nMantova season record is 9-6-3 (wins-draws-losses overall), 50% wins, 1.83 pts/game.\n\nPadova season record is 5-5-8 (W-D-L overall), 28% wins, 1.11 pts/game.\n\nRecent form edges toward Mantova in Serie B (price about 1.43).\n\nH2H last 2 (mild factor only): WW from Mantova's view \u2014 form still leads.\n\nConfidence in this selection: 68%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
             {
               "bot": "GoalsGuru",
               "pick": "away",
-              "pick_label": "Padova win @ 5.75 (value)",
+              "pick_label": "Padova win @ 7.00 (value)",
               "market": "1X2 value",
               "selection": "Padova win",
-              "conf": 66,
-              "odds": 5.75,
+              "conf": 74,
+              "odds": 7.0,
               "probs": {
                 "home": 0.535,
                 "draw": 0.235,
@@ -6603,17 +6601,17 @@
                   "outcome": "away",
                   "label": "Padova win",
                   "model_pct": 23,
-                  "implied_pct": 16,
-                  "odds": 5.75,
-                  "edge": 0.065,
-                  "note": "Padova win at 5.75 looks overpriced vs model 23% (market ~16%)."
+                  "implied_pct": 13,
+                  "odds": 7.0,
+                  "edge": 0.096,
+                  "note": "Padova win at 7.00 (~13% implied) vs model ~23%. If that edge holds, the price is bigger than the chance."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Padova win at 5.75 looks overpriced vs model 23% (market ~16%). Model 23% vs market ~16% \u2014 edge ~6%. Only tips when the odds look longer than the real chance (long draws / underdogs). Padova are priced as outsiders; model still gives them a realistic shot.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Padova win at 7.00 (~13% implied) vs model ~23%. If that edge holds, the price is bigger than the chance. Model 23% vs market ~13% \u2014 edge ~10%. Only tips when the odds look longer than the real chance (long draws / underdogs). Padova are priced as outsiders; model still gives them a realistic shot.",
               "kind": "value",
-              "edge": 0.065,
+              "edge": 0.096,
               "model_pct": 23,
-              "implied_pct": 16,
+              "implied_pct": 13,
               "stars": 1
             }
           ]
@@ -6623,7 +6621,7 @@
           "name": "Sudtirol vs Carrarese",
           "kickoff": "14:00",
           "kickoff_iso": "2026-12-27T14:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Stadio Druso",
           "home": {
             "name": "Sudtirol",
@@ -6640,19 +6638,19 @@
             "id": "3988",
             "record": "8-3-7",
             "form": "DDWWW",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 2.95,
+            "home": 3.25,
             "draw": 2.85,
-            "away": 2.7,
+            "away": 2.5,
             "_est": false,
             "_missing": false,
-            "over": 2.15,
-            "under": 1.65,
-            "over_2.5": 2.15,
-            "under_2.5": 1.65,
+            "over": 2.3,
+            "under": 1.59,
+            "over_2.5": 2.3,
+            "under_2.5": 1.59,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -6666,7 +6664,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 2.7,
+            "odds": 2.5,
             "tippable": true
           },
           "bet_builder": {
@@ -7349,13 +7347,13 @@
               "pick": "away",
               "pick_label": "Carrarese win",
               "conf": 64,
-              "odds": 2.7,
+              "odds": 2.5,
               "probs": {
                 "home": 0.279,
-                "draw": 0.264,
+                "draw": 0.265,
                 "away": 0.456
               },
-              "reason": "TIP: Carrarese win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nSudtirol last 5 overall: LWDDD (1-3-1 in that run).\n\nCarrarese last 5 overall: WLLWL (2-0-3).\n\nSudtirol season record is 7-7-4 (wins-draws-losses overall), 39% wins, 1.56 pts/game.\n\nCarrarese season record is 8-3-7 (W-D-L overall), 44% wins, 1.50 pts/game.\n\nRecent form edges toward Carrarese away from home (price about 2.70).\n\nH2H last 4 (mild factor only): DDDL from Sudtirol's view \u2014 form still leads.\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Carrarese win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nSudtirol last 5 overall: LWDDD (1-3-1 in that run).\n\nCarrarese last 5 overall: WLLWL (2-0-3).\n\nSudtirol season record is 7-7-4 (wins-draws-losses overall), 39% wins, 1.56 pts/game.\n\nCarrarese season record is 8-3-7 (W-D-L overall), 44% wins, 1.50 pts/game.\n\nRecent form edges toward Carrarese away from home (price about 2.50).\n\nH2H last 4 (mild factor only): DDDL from Sudtirol's view \u2014 form still leads.\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
@@ -7364,9 +7362,9 @@
               "pick": "under_2.5",
               "pick_label": "Under 2.5 goals",
               "conf": 61,
-              "odds": 1.65,
+              "odds": 1.59,
               "odds_source": "market_2.5",
-              "reason": "GoalsRun \u03bc\u22482.01 (exp 0.70-1.36). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Sudtirol L3 overall GF/GA rate 0.67/2.00. | Carrarese L3 overall GF/GA rate 1.67/0.33. | Sudtirol home L5 rate 0.60/0.80. | Carrarese away L5 rate 0.80/1.20. | Confidence 61%. Stake: goals market only. | Market O/U 2.5 @ 1.65 (ESPN/DraftKings, same feed as 1X2).",
+              "reason": "GoalsRun \u03bc\u22482.01 (exp 0.70-1.36). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Sudtirol L3 overall GF/GA rate 0.67/2.00. | Carrarese L3 overall GF/GA rate 1.67/0.33. | Sudtirol home L5 rate 0.60/0.80. | Carrarese away L5 rate 0.80/1.20. | Confidence 61%. Stake: goals market only. | Market O/U 2.5 @ 1.59 (ESPN/DraftKings, same feed as 1X2).",
               "kind": "goals",
               "mu": 2.012,
               "exp_home": 0.703,
@@ -7380,7 +7378,7 @@
           "name": "Virtus Entella vs Benevento",
           "kickoff": "14:00",
           "kickoff_iso": "2026-12-27T14:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Comunale Aldo Gastaldi",
           "home": {
             "name": "Virtus Entella",
@@ -7388,7 +7386,7 @@
             "id": "11137",
             "record": "3-5-10",
             "form": "LLLDL",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
@@ -7401,15 +7399,15 @@
             "winner": false
           },
           "odds": {
-            "home": 3.45,
-            "draw": 3.3,
-            "away": 2.15,
+            "home": 2.9,
+            "draw": 3.05,
+            "away": 2.6,
             "_est": false,
             "_missing": false,
-            "over": 2.1,
-            "under": 1.69,
-            "over_2.5": 2.1,
-            "under_2.5": 1.69,
+            "over": 2.0,
+            "under": 1.74,
+            "over_2.5": 2.0,
+            "under_2.5": 1.74,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -7423,7 +7421,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 3.3,
+            "odds": 3.05,
             "tippable": true
           },
           "bet_builder": {
@@ -8055,13 +8053,13 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 64,
-              "odds": 3.3,
+              "odds": 3.05,
               "probs": {
-                "home": 0.291,
-                "draw": 0.451,
-                "away": 0.259
+                "home": 0.287,
+                "draw": 0.458,
+                "away": 0.255
               },
-              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nVirtus Entella last 5 overall: WLDLD (1-2-2 in that run).\n\nBenevento last 5 overall: LLLWW (2-0-3).\n\nVirtus Entella season record is 3-5-10 (wins-draws-losses overall), 17% wins, 0.78 pts/game.\n\nBenevento season record is 7-5-6 (W-D-L overall), 39% wins, 1.44 pts/game.\n\nLast-5 form is close (gap +0.03), so the draw at about 3.30 is preferred over forcing a side.\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nVirtus Entella last 5 overall: WLDLD (1-2-2 in that run).\n\nBenevento last 5 overall: LLLWW (2-0-3).\n\nVirtus Entella season record is 3-5-10 (wins-draws-losses overall), 17% wins, 0.78 pts/game.\n\nBenevento season record is 7-5-6 (W-D-L overall), 39% wins, 1.44 pts/game.\n\nLast-5 form is close (gap +0.03), so the draw at about 3.05 is preferred over forcing a side.\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             }
@@ -8094,13 +8092,13 @@
           },
           "odds": {
             "home": 3.25,
-            "draw": 3.5,
-            "away": 2.1,
+            "draw": 3.35,
+            "away": 2.2,
             "_est": false,
             "_missing": false,
-            "over": 1.71,
+            "over": 1.77,
             "under": 2.0,
-            "over_2.5": 1.71,
+            "over_2.5": 1.77,
             "under_2.5": 2.0,
             "ou_line": 2.5,
             "over_under": 2.5
@@ -8811,14 +8809,14 @@
             "winner": false
           },
           "odds": {
-            "home": 2.85,
-            "draw": 3.15,
-            "away": 2.5,
+            "home": 2.95,
+            "draw": 3.0,
+            "away": 2.6,
             "_est": false,
             "_missing": false,
-            "over": 2.0,
+            "over": 2.05,
             "under": 1.71,
-            "over_2.5": 2.0,
+            "over_2.5": 2.05,
             "under_2.5": 1.71,
             "ou_line": 2.5,
             "over_under": 2.5
@@ -8827,13 +8825,13 @@
             "pick": "home",
             "pick_label": "Sampdoria win",
             "bot_count": 1,
-            "avg_conf": 65.0,
+            "avg_conf": 64.0,
             "strength": "solid",
             "odds_est": false,
             "bots": [
               "MatchMind"
             ],
-            "odds": 2.85,
+            "odds": 2.95,
             "tippable": true
           },
           "bet_builder": {
@@ -9460,14 +9458,14 @@
               "bot": "MatchMind",
               "pick": "home",
               "pick_label": "Sampdoria win",
-              "conf": 65,
-              "odds": 2.85,
+              "conf": 64,
+              "odds": 2.95,
               "probs": {
-                "home": 0.471,
-                "draw": 0.281,
-                "away": 0.248
+                "home": 0.463,
+                "draw": 0.293,
+                "away": 0.244
               },
-              "reason": "TIP: Sampdoria win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nSampdoria last 5 overall: LWWLW (3-0-2 in that run).\n\nHellas Verona last 5 overall: DLDWL (1-2-2).\n\nSampdoria season record is 7-2-9 (wins-draws-losses overall), 39% wins, 1.28 pts/game.\n\nHellas Verona season record is 5-7-6 (W-D-L overall), 28% wins, 1.22 pts/game.\n\nRecent form edges toward Sampdoria in Serie B (price about 2.85).\n\nConfidence in this selection: 65%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Sampdoria win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nSampdoria last 5 overall: LWWLW (3-0-2 in that run).\n\nHellas Verona last 5 overall: DLDWL (1-2-2).\n\nSampdoria season record is 7-2-9 (wins-draws-losses overall), 39% wins, 1.28 pts/game.\n\nHellas Verona season record is 5-7-6 (W-D-L overall), 28% wins, 1.22 pts/game.\n\nRecent form edges toward Sampdoria in Serie B (price about 2.95).\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
@@ -9476,9 +9474,9 @@
               "pick": "over_2.5",
               "pick_label": "Over 2.5 goals",
               "conf": 67,
-              "odds": 2.0,
+              "odds": 2.05,
               "odds_source": "market_2.5",
-              "reason": "GoalsRun \u03bc\u22483.07 (exp 1.90-1.17). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Sampdoria L3 overall GF/GA rate 2.00/1.33. | Hellas Verona L3 overall GF/GA rate 1.00/2.00. | Sampdoria home L5 rate 1.80/1.20. | Hellas Verona away L5 rate 1.20/1.40. | Confidence 67%. Stake: goals market only. | Market O/U 2.5 @ 2.0 (ESPN/DraftKings, same feed as 1X2).",
+              "reason": "GoalsRun \u03bc\u22483.07 (exp 1.90-1.17). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Sampdoria L3 overall GF/GA rate 2.00/1.33. | Hellas Verona L3 overall GF/GA rate 1.00/2.00. | Sampdoria home L5 rate 1.80/1.20. | Hellas Verona away L5 rate 1.20/1.40. | Confidence 67%. Stake: goals market only. | Market O/U 2.5 @ 2.05 (ESPN/DraftKings, same feed as 1X2).",
               "kind": "goals",
               "mu": 3.075,
               "exp_home": 1.902,
@@ -9523,15 +9521,15 @@
             "winner": false
           },
           "odds": {
-            "home": 1.95,
-            "draw": 3.45,
-            "away": 3.75,
+            "home": 1.91,
+            "draw": 3.4,
+            "away": 4.2,
             "_est": false,
             "_missing": false,
-            "over": 1.95,
-            "under": 1.74,
-            "over_2.5": 1.95,
-            "under_2.5": 1.74,
+            "over": 2.05,
+            "under": 1.71,
+            "over_2.5": 2.05,
+            "under_2.5": 1.71,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -9546,7 +9544,7 @@
               "MatchMind",
               "GoalsGuru"
             ],
-            "odds": 3.45,
+            "odds": 3.4,
             "tippable": true
           },
           "bet_builder": {
@@ -10231,10 +10229,10 @@
               "outcome": "draw",
               "label": "Draw",
               "model_pct": 46,
-              "implied_pct": 27,
-              "odds": 3.45,
-              "edge": 0.185,
-              "note": "Draw at 3.45 (~27% implied) but model ~46%. League draws land ~22\u201328% \u2014 this price may be long."
+              "implied_pct": 28,
+              "odds": 3.4,
+              "edge": 0.177,
+              "note": "Draw at 3.40 (~28% implied) but model ~46%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
           "tips": [
@@ -10243,24 +10241,24 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 64,
-              "odds": 3.45,
+              "odds": 3.4,
               "probs": {
                 "home": 0.29,
                 "draw": 0.456,
                 "away": 0.254
               },
-              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nSanta Clara last 5 overall: DDLLD (0-3-2 in that run).\n\nEstrela last 5 overall: LDLLD (0-2-3).\n\nSanta Clara season record is 7-5-3 (wins-draws-losses overall), 47% wins, 1.73 pts/game.\n\nEstrela season record is 3-6-6 (W-D-L overall), 20% wins, 1.00 pts/game.\n\nLast-5 form is close (gap +0.02), so the draw at about 3.45 is preferred over forcing a side.\n\nH2H last 4 (mild factor only): LDDW from Santa Clara's view \u2014 form still leads.\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nSanta Clara last 5 overall: DDLLD (0-3-2 in that run).\n\nEstrela last 5 overall: LDLLD (0-2-3).\n\nSanta Clara season record is 7-5-3 (wins-draws-losses overall), 47% wins, 1.73 pts/game.\n\nEstrela season record is 3-6-6 (W-D-L overall), 20% wins, 1.00 pts/game.\n\nLast-5 form is close (gap +0.02), so the draw at about 3.40 is preferred over forcing a side.\n\nH2H last 4 (mild factor only): LDDW from Santa Clara's view \u2014 form still leads.\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
             {
               "bot": "GoalsGuru",
               "pick": "draw",
-              "pick_label": "Draw @ 3.45 (value)",
+              "pick_label": "Draw @ 3.40 (value)",
               "market": "1X2 value",
               "selection": "Draw",
-              "conf": 83,
-              "odds": 3.45,
+              "conf": 82,
+              "odds": 3.4,
               "probs": {
                 "home": 0.29,
                 "draw": 0.456,
@@ -10271,17 +10269,17 @@
                   "outcome": "draw",
                   "label": "Draw",
                   "model_pct": 46,
-                  "implied_pct": 27,
-                  "odds": 3.45,
-                  "edge": 0.185,
-                  "note": "Draw at 3.45 (~27% implied) but model ~46%. League draws land ~22\u201328% \u2014 this price may be long."
+                  "implied_pct": 28,
+                  "odds": 3.4,
+                  "edge": 0.177,
+                  "note": "Draw at 3.40 (~28% implied) but model ~46%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.45 (~27% implied) but model ~46%. League draws land ~22\u201328% \u2014 this price may be long. Model 46% vs market ~27% \u2014 edge ~18%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.40 (~28% implied) but model ~46%. League draws land ~22\u201328% \u2014 this price may be long. Model 46% vs market ~28% \u2014 edge ~18%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
               "kind": "value",
-              "edge": 0.185,
+              "edge": 0.177,
               "model_pct": 46,
-              "implied_pct": 27,
+              "implied_pct": 28,
               "stars": 1
             },
             {
@@ -10289,9 +10287,9 @@
               "pick": "over_2.5",
               "pick_label": "Over 2.5 goals",
               "conf": 58,
-              "odds": 1.95,
+              "odds": 2.05,
               "odds_source": "market_2.5",
-              "reason": "GoalsRun \u03bc\u22482.78 (exp 1.34-1.45). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Santa Clara L3 overall GF/GA rate 1.00/1.67. | Estrela L3 overall GF/GA rate 1.33/1.33. | Santa Clara home L5 rate 1.00/1.40. | Estrela away L5 rate 1.40/2.00. | Confidence 58%. Stake: goals market only. | Market O/U 2.5 @ 1.95 (ESPN/DraftKings, same feed as 1X2).",
+              "reason": "GoalsRun \u03bc\u22482.78 (exp 1.34-1.45). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Santa Clara L3 overall GF/GA rate 1.00/1.67. | Estrela L3 overall GF/GA rate 1.33/1.33. | Santa Clara home L5 rate 1.00/1.40. | Estrela away L5 rate 1.40/2.00. | Confidence 58%. Stake: goals market only. | Market O/U 2.5 @ 2.05 (ESPN/DraftKings, same feed as 1X2).",
               "kind": "goals",
               "mu": 2.782,
               "exp_home": 1.336,
@@ -10315,7 +10313,7 @@
           "name": "Anderlecht vs Sint-Truidense",
           "kickoff": "12:30",
           "kickoff_iso": "2026-12-27T12:30Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Lotto Park",
           "home": {
             "name": "Anderlecht",
@@ -10323,7 +10321,7 @@
             "id": "441",
             "record": "10-2-3",
             "form": "DWLWW",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "away": {
@@ -10332,16 +10330,16 @@
             "id": "936",
             "record": "4-5-6",
             "form": "DLDWD",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "odds": {
-            "home": 1.83,
-            "draw": 4.0,
-            "away": 3.75,
+            "home": 1.95,
+            "draw": 3.8,
+            "away": 3.55,
             "_est": false,
             "_missing": false,
-            "over": 2.3,
+            "over": 2.25,
             "under": 1.59,
             "ou_line": 3.5,
             "over_under": 3.5
@@ -10356,7 +10354,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 1.83,
+            "odds": 1.95,
             "tippable": true
           },
           "bet_builder": {
@@ -10740,13 +10738,13 @@
               "pick": "home",
               "pick_label": "Anderlecht win",
               "conf": 67,
-              "odds": 1.83,
+              "odds": 1.95,
               "probs": {
                 "home": 0.529,
                 "draw": 0.2,
                 "away": 0.271
               },
-              "reason": "TIP: Anderlecht win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nAnderlecht last 5 overall: WWWDW (4-1-0 in that run, unbeaten).\n\nSint-Truidense last 5 overall: DLDWD (1-3-1).\n\nAnderlecht season record is 10-2-3 (wins-draws-losses overall), 67% wins, 2.13 pts/game.\n\nSint-Truidense season record is 4-5-6 (W-D-L overall), 27% wins, 1.13 pts/game.\n\nRecent form edges toward Anderlecht in Belgian Pro League (price about 1.83).\n\nConfidence in this selection: 67%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Anderlecht win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nAnderlecht last 5 overall: WWWDW (4-1-0 in that run, unbeaten).\n\nSint-Truidense last 5 overall: DLDWD (1-3-1).\n\nAnderlecht season record is 10-2-3 (wins-draws-losses overall), 67% wins, 2.13 pts/game.\n\nSint-Truidense season record is 4-5-6 (W-D-L overall), 27% wins, 1.13 pts/game.\n\nRecent form edges toward Anderlecht in Belgian Pro League (price about 1.95).\n\nConfidence in this selection: 67%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
@@ -10755,9 +10753,9 @@
               "pick": "under_2.5",
               "pick_label": "Under 2.5 goals",
               "conf": 63,
-              "odds": 2.85,
+              "odds": 2.91,
               "odds_source": "derived_from_3.5",
-              "reason": "GoalsRun \u03bc\u22481.96 (exp 1.32-0.65). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Anderlecht L3 overall GF/GA rate 1.00/0.33. | Anderlecht home L5 rate 1.80/0.20. | Confidence 63%. Stake: goals market only. | O/U 2.5 @ 2.85 derived from book total line (derived_from_3.5) so ROI is not stuck on blank/fake prices. Check Sky for exact 2.5.",
+              "reason": "GoalsRun \u03bc\u22481.96 (exp 1.32-0.65). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Anderlecht L3 overall GF/GA rate 1.00/0.33. | Anderlecht home L5 rate 1.80/0.20. | Confidence 63%. Stake: goals market only. | O/U 2.5 @ 2.91 derived from book total line (derived_from_3.5) so ROI is not stuck on blank/fake prices. Check Sky for exact 2.5.",
               "kind": "goals",
               "mu": 1.962,
               "exp_home": 1.316,
@@ -10793,12 +10791,12 @@
           },
           "odds": {
             "home": 1.36,
-            "draw": 5.25,
-            "away": 7.0,
+            "draw": 5.5,
+            "away": 7.5,
             "_est": false,
             "_missing": false,
-            "over": 2.0,
-            "under": 1.74,
+            "over": 1.95,
+            "under": 1.8,
             "ou_line": 3.5,
             "over_under": 3.5
           },
@@ -11440,18 +11438,18 @@
               "label": "Lommel SK win",
               "model_pct": 27,
               "implied_pct": 13,
-              "odds": 7.0,
-              "edge": 0.137,
-              "note": "Lommel SK win at 7.00 (~13% implied) vs model ~27%. If that edge holds, the price is bigger than the chance."
+              "odds": 7.5,
+              "edge": 0.144,
+              "note": "Lommel SK win at 7.50 (~13% implied) vs model ~27%. If that edge holds, the price is bigger than the chance."
             },
             {
               "outcome": "draw",
               "label": "Draw",
               "model_pct": 24,
-              "implied_pct": 18,
-              "odds": 5.25,
-              "edge": 0.057,
-              "note": "Draw at 5.25 (~18% implied) but model ~24%. League draws land ~22\u201328% \u2014 this price may be long."
+              "implied_pct": 17,
+              "odds": 5.5,
+              "edge": 0.062,
+              "note": "Draw at 5.50 (~17% implied) but model ~24%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
           "tips": [
@@ -11473,11 +11471,11 @@
             {
               "bot": "GoalsGuru",
               "pick": "away",
-              "pick_label": "Lommel SK win @ 7.00 (value)",
+              "pick_label": "Lommel SK win @ 7.50 (value)",
               "market": "1X2 value",
               "selection": "Lommel SK win",
-              "conf": 82,
-              "odds": 7.0,
+              "conf": 84,
+              "odds": 7.5,
               "probs": {
                 "home": 0.494,
                 "draw": 0.235,
@@ -11489,23 +11487,23 @@
                   "label": "Lommel SK win",
                   "model_pct": 27,
                   "implied_pct": 13,
-                  "odds": 7.0,
-                  "edge": 0.137,
-                  "note": "Lommel SK win at 7.00 (~13% implied) vs model ~27%. If that edge holds, the price is bigger than the chance."
+                  "odds": 7.5,
+                  "edge": 0.144,
+                  "note": "Lommel SK win at 7.50 (~13% implied) vs model ~27%. If that edge holds, the price is bigger than the chance."
                 },
                 {
                   "outcome": "draw",
                   "label": "Draw",
                   "model_pct": 24,
-                  "implied_pct": 18,
-                  "odds": 5.25,
-                  "edge": 0.057,
-                  "note": "Draw at 5.25 (~18% implied) but model ~24%. League draws land ~22\u201328% \u2014 this price may be long."
+                  "implied_pct": 17,
+                  "odds": 5.5,
+                  "edge": 0.062,
+                  "note": "Draw at 5.50 (~17% implied) but model ~24%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Lommel SK win at 7.00 (~13% implied) vs model ~27%. If that edge holds, the price is bigger than the chance. Model 27% vs market ~13% \u2014 edge ~14%. Only tips when the odds look longer than the real chance (long draws / underdogs). Lommel SK are priced as outsiders; model still gives them a realistic shot.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Lommel SK win at 7.50 (~13% implied) vs model ~27%. If that edge holds, the price is bigger than the chance. Model 27% vs market ~13% \u2014 edge ~14%. Only tips when the odds look longer than the real chance (long draws / underdogs). Lommel SK are priced as outsiders; model still gives them a realistic shot.",
               "kind": "value",
-              "edge": 0.137,
+              "edge": 0.144,
               "model_pct": 27,
               "implied_pct": 13,
               "stars": 1
@@ -11515,9 +11513,9 @@
               "pick": "over_2.5",
               "pick_label": "Over 2.5 goals",
               "conf": 75,
-              "odds": 1.51,
+              "odds": 1.49,
               "odds_source": "derived_from_3.5",
-              "reason": "GoalsRun \u03bc\u22483.36 (exp 2.15-1.11). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Racing Genk L3 overall GF/GA rate 2.00/1.33. | Lommel SK L3 overall GF/GA rate 1.00/1.67. | Racing Genk home L5 rate 2.60/0.40. | Lommel SK away L5 rate 1.60/2.00. | Confidence 75%. Stake: goals market only. | O/U 2.5 @ 1.51 derived from book total line (derived_from_3.5) so ROI is not stuck on blank/fake prices. Check Sky for exact 2.5.",
+              "reason": "GoalsRun \u03bc\u22483.36 (exp 2.15-1.11). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Racing Genk L3 overall GF/GA rate 2.00/1.33. | Lommel SK L3 overall GF/GA rate 1.00/1.67. | Racing Genk home L5 rate 2.60/0.40. | Lommel SK away L5 rate 1.60/2.00. | Confidence 75%. Stake: goals market only. | O/U 2.5 @ 1.49 derived from book total line (derived_from_3.5) so ROI is not stuck on blank/fake prices. Check Sky for exact 2.5.",
               "kind": "goals",
               "mu": 3.358,
               "exp_home": 2.149,
@@ -11552,14 +11550,14 @@
             "winner": false
           },
           "odds": {
-            "home": 1.61,
-            "draw": 4.0,
+            "home": 1.62,
+            "draw": 4.1,
             "away": 5.0,
             "_est": false,
             "_missing": false,
-            "over": 1.67,
+            "over": 1.69,
             "under": 2.1,
-            "over_2.5": 1.67,
+            "over_2.5": 1.69,
             "under_2.5": 2.1,
             "ou_line": 2.5,
             "over_under": 2.5
@@ -11574,7 +11572,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 1.61,
+            "odds": 1.62,
             "tippable": true
           },
           "bet_builder": {
@@ -12290,7 +12288,7 @@
               "model_pct": 25,
               "implied_pct": 19,
               "odds": 5.0,
-              "edge": 0.066,
+              "edge": 0.065,
               "note": "Antwerp win at 5.00 looks overpriced vs model 25% (market ~19%)."
             }
           ],
@@ -12300,13 +12298,13 @@
               "pick": "home",
               "pick_label": "KAA Gent win",
               "conf": 65,
-              "odds": 1.61,
+              "odds": 1.62,
               "probs": {
                 "home": 0.488,
                 "draw": 0.259,
                 "away": 0.253
               },
-              "reason": "TIP: KAA Gent win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nKAA Gent last 5 overall: WWWWW (5-0-0 in that run, unbeaten).\n\nAntwerp last 5 overall: DLLLL (0-1-4).\n\nKAA Gent season record is 9-2-4 (wins-draws-losses overall), 60% wins, 1.93 pts/game.\n\nAntwerp season record is 4-4-7 (W-D-L overall), 27% wins, 1.07 pts/game.\n\nRecent form edges toward KAA Gent in Belgian Pro League (price about 1.61).\n\nH2H last 6 (mild factor only): LWLWWD from KAA Gent's view \u2014 form still leads.\n\nConfidence in this selection: 65%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: KAA Gent win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nKAA Gent last 5 overall: WWWWW (5-0-0 in that run, unbeaten).\n\nAntwerp last 5 overall: DLLLL (0-1-4).\n\nKAA Gent season record is 9-2-4 (wins-draws-losses overall), 60% wins, 1.93 pts/game.\n\nAntwerp season record is 4-4-7 (W-D-L overall), 27% wins, 1.07 pts/game.\n\nRecent form edges toward KAA Gent in Belgian Pro League (price about 1.62).\n\nH2H last 6 (mild factor only): LWLWWD from KAA Gent's view \u2014 form still leads.\n\nConfidence in this selection: 65%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
@@ -12330,13 +12328,13 @@
                   "model_pct": 25,
                   "implied_pct": 19,
                   "odds": 5.0,
-                  "edge": 0.066,
+                  "edge": 0.065,
                   "note": "Antwerp win at 5.00 looks overpriced vs model 25% (market ~19%)."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Antwerp win at 5.00 looks overpriced vs model 25% (market ~19%). Model 25% vs market ~19% \u2014 edge ~7%. Only tips when the odds look longer than the real chance (long draws / underdogs). Antwerp are priced as outsiders; model still gives them a realistic shot.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Antwerp win at 5.00 looks overpriced vs model 25% (market ~19%). Model 25% vs market ~19% \u2014 edge ~6%. Only tips when the odds look longer than the real chance (long draws / underdogs). Antwerp are priced as outsiders; model still gives them a realistic shot.",
               "kind": "value",
-              "edge": 0.066,
+              "edge": 0.065,
               "model_pct": 25,
               "implied_pct": 19,
               "stars": 1
@@ -12346,9 +12344,9 @@
               "pick": "over_2.5",
               "pick_label": "Over 2.5 goals",
               "conf": 60,
-              "odds": 1.67,
+              "odds": 1.69,
               "odds_source": "market_2.5",
-              "reason": "GoalsRun \u03bc\u22482.86 (exp 1.70-1.06). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | KAA Gent L3 overall GF/GA rate 0.67/1.33. | Antwerp L3 overall GF/GA rate 1.33/1.67. | KAA Gent home L5 rate 2.00/0.40. | Antwerp away L5 rate 1.00/2.60. | Confidence 60%. Stake: goals market only. | Market O/U 2.5 @ 1.67 (ESPN/DraftKings, same feed as 1X2).",
+              "reason": "GoalsRun \u03bc\u22482.86 (exp 1.70-1.06). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | KAA Gent L3 overall GF/GA rate 0.67/1.33. | Antwerp L3 overall GF/GA rate 1.33/1.67. | KAA Gent home L5 rate 2.00/0.40. | Antwerp away L5 rate 1.00/2.60. | Confidence 60%. Stake: goals market only. | Market O/U 2.5 @ 1.69 (ESPN/DraftKings, same feed as 1X2).",
               "kind": "goals",
               "mu": 2.863,
               "exp_home": 1.701,
@@ -12383,15 +12381,15 @@
             "winner": false
           },
           "odds": {
-            "home": 2.9,
+            "home": 3.0,
             "draw": 3.35,
             "away": 2.35,
             "_est": false,
             "_missing": false,
-            "over": 1.74,
-            "under": 1.95,
-            "over_2.5": 1.74,
-            "under_2.5": 1.95,
+            "over": 1.83,
+            "under": 1.91,
+            "over_2.5": 1.83,
+            "under_2.5": 1.91,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -12544,8 +12542,8 @@
               "odds": 2.35,
               "probs": {
                 "home": 0.269,
-                "draw": 0.247,
-                "away": 0.484
+                "draw": 0.248,
+                "away": 0.483
               },
               "reason": "TIP: Zulte-Waregem win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nKV Mechelen last 5 overall: DLLLL (0-1-4 in that run).\n\nZulte-Waregem last 5 overall: DWWDL (2-2-1).\n\nKV Mechelen season record is 3-4-8 (wins-draws-losses overall), 20% wins, 0.87 pts/game.\n\nZulte-Waregem season record is 5-4-6 (W-D-L overall), 33% wins, 1.27 pts/game.\n\nRecent form edges toward Zulte-Waregem away from home (price about 2.35).\n\nConfidence in this selection: 65%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
@@ -12567,7 +12565,7 @@
       "pick_label": "Catanzaro win",
       "bot_count": 1,
       "avg_conf": 68.0,
-      "odds": 1.77,
+      "odds": 1.69,
       "strength": "strong",
       "scoreline": "2-1"
     }
@@ -12582,7 +12580,7 @@
       "pick_label": "Catanzaro win",
       "bot_count": 1,
       "avg_conf": 68.0,
-      "odds": 1.77,
+      "odds": 1.69,
       "strength": "strong",
       "scoreline": "2-1",
       "stake_label": "\u00a31 win",
@@ -12598,7 +12596,7 @@
           "league": "Serie B",
           "kickoff": "14:00",
           "pick_label": "Catanzaro win",
-          "odds": 1.77,
+          "odds": 1.69,
           "avg_conf": 68.0,
           "bot_count": 1
         },
@@ -12607,12 +12605,12 @@
           "league": "Serie B",
           "kickoff": "14:00",
           "pick_label": "Mantova win",
-          "odds": 1.53,
+          "odds": 1.43,
           "avg_conf": 68.0,
           "bot_count": 1
         }
       ],
-      "combined_odds": 2.71,
+      "combined_odds": 2.42,
       "avg_conf": 68.0,
       "bot_agree": 1
     }
@@ -12626,7 +12624,7 @@
           "league": "Serie B",
           "kickoff": "14:00",
           "pick_label": "Catanzaro win",
-          "odds": 1.77,
+          "odds": 1.69,
           "avg_conf": 68.0,
           "bot_count": 1
         },
@@ -12635,7 +12633,7 @@
           "league": "Belgian Pro League",
           "kickoff": "12:30",
           "pick_label": "Anderlecht win",
-          "odds": 1.83,
+          "odds": 1.95,
           "avg_conf": 67.0,
           "bot_count": 1
         },
@@ -12649,7 +12647,7 @@
           "bot_count": 1
         }
       ],
-      "combined_odds": 10.53,
+      "combined_odds": 10.71,
       "avg_conf": 67.0,
       "bot_agree": 1,
       "note": "Does not use both legs from today's double"
@@ -12665,7 +12663,7 @@
       "pick_label": "Catanzaro win",
       "bot_count": 1,
       "avg_conf": 68.0,
-      "odds": 1.77,
+      "odds": 1.69,
       "strength": "strong",
       "scoreline": "2-1",
       "stake_label": "\u00a31 win",
@@ -12679,7 +12677,7 @@
           "league": "Serie B",
           "kickoff": "14:00",
           "pick_label": "Catanzaro win",
-          "odds": 1.77,
+          "odds": 1.69,
           "avg_conf": 68.0,
           "bot_count": 1
         },
@@ -12688,12 +12686,12 @@
           "league": "Serie B",
           "kickoff": "14:00",
           "pick_label": "Mantova win",
-          "odds": 1.53,
+          "odds": 1.43,
           "avg_conf": 68.0,
           "bot_count": 1
         }
       ],
-      "combined_odds": 2.71,
+      "combined_odds": 2.42,
       "avg_conf": 68.0,
       "bot_agree": 1
     },
@@ -12705,7 +12703,7 @@
           "league": "Serie B",
           "kickoff": "14:00",
           "pick_label": "Catanzaro win",
-          "odds": 1.77,
+          "odds": 1.69,
           "avg_conf": 68.0,
           "bot_count": 1
         },
@@ -12714,7 +12712,7 @@
           "league": "Belgian Pro League",
           "kickoff": "12:30",
           "pick_label": "Anderlecht win",
-          "odds": 1.83,
+          "odds": 1.95,
           "avg_conf": 67.0,
           "bot_count": 1
         },
@@ -12728,7 +12726,7 @@
           "bot_count": 1
         }
       ],
-      "combined_odds": 10.53,
+      "combined_odds": 10.71,
       "avg_conf": 67.0,
       "bot_agree": 1,
       "note": "Does not use both legs from today's double"

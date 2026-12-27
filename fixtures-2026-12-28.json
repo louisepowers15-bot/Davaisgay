@@ -1,0 +1,528 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-27T14:21:48.186239+00:00",
+  "source": "espn_scoreboard",
+  "leagues": [
+    {
+      "name": "National League",
+      "code": "eng.5",
+      "region": "UK",
+      "priority": 5,
+      "matches": [
+        {
+          "id": "401889124",
+          "league": "National League",
+          "league_code": "eng.5",
+          "region": "UK",
+          "priority": 5,
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-12-28T15:00Z",
+          "status": "pre",
+          "venue": "Mill Farm Sports Village",
+          "home": {
+            "name": "AFC Fylde",
+            "short": "FYL",
+            "id": "13884",
+            "record": "12-3-7",
+            "form": "WWLLL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Gateshead",
+            "short": "GAT",
+            "id": "3138",
+            "record": "3-2-18",
+            "form": "DLDWL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.33,
+            "draw": 5.0,
+            "away": 6.5,
+            "raw": "FYL -300",
+            "source": "espn-summary",
+            "ou_line": 3.5,
+            "over_under": 3.5,
+            "over": 1.91,
+            "under": 1.77
+          },
+          "name": "AFC Fylde vs Gateshead"
+        },
+        {
+          "id": "401889410",
+          "league": "National League",
+          "league_code": "eng.5",
+          "region": "UK",
+          "priority": 5,
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-12-28T15:00Z",
+          "status": "pre",
+          "venue": "Hornchurch Stadium",
+          "home": {
+            "name": "AFC Hornchurch",
+            "short": "HOR",
+            "id": "10167",
+            "record": "9-2-13",
+            "form": "DDLLW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Boreham Wood",
+            "short": "BOR",
+            "id": "2595",
+            "record": "17-5-1",
+            "form": "DLDWW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 4.7,
+            "draw": 4.0,
+            "away": 1.57,
+            "raw": "BOR -175",
+            "source": "espn-summary",
+            "ou_line": 2.5,
+            "over_under": 2.5,
+            "over": 1.56,
+            "over_2.5": 1.56,
+            "under": 2.25,
+            "under_2.5": 2.25
+          },
+          "name": "AFC Hornchurch vs Boreham Wood"
+        },
+        {
+          "id": "401889123",
+          "league": "National League",
+          "league_code": "eng.5",
+          "region": "UK",
+          "priority": 5,
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-12-28T15:00Z",
+          "status": "pre",
+          "venue": "J. Davidson Stadium",
+          "home": {
+            "name": "Altrincham",
+            "short": "ALT",
+            "id": "633",
+            "record": "12-3-9",
+            "form": "DWLDD",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Barrow",
+            "short": "BRW",
+            "id": "642",
+            "record": "11-5-5",
+            "form": "DWWWW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 2.45,
+            "draw": 3.45,
+            "away": 2.45,
+            "raw": "ALT +145",
+            "source": "espn-summary",
+            "ou_line": 2.5,
+            "over_under": 2.5,
+            "over": 1.62,
+            "over_2.5": 1.62,
+            "under": 2.15,
+            "under_2.5": 2.15
+          },
+          "name": "Altrincham vs Barrow"
+        },
+        {
+          "id": "401889121",
+          "league": "National League",
+          "league_code": "eng.5",
+          "region": "UK",
+          "priority": 5,
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-12-28T15:00Z",
+          "status": "pre",
+          "venue": "Brunton Park",
+          "home": {
+            "name": "Carlisle United",
+            "short": "CAR",
+            "id": "322",
+            "record": "13-5-5",
+            "form": "DWWLW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Hartlepool United",
+            "short": "HAR",
+            "id": "323",
+            "record": "9-3-12",
+            "form": "WDDWL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.37,
+            "draw": 4.7,
+            "away": 6.5,
+            "raw": "CAR -270",
+            "source": "espn-summary",
+            "ou_line": 3.5,
+            "over_under": 3.5,
+            "over": 2.3,
+            "under": 1.54
+          },
+          "name": "Carlisle United vs Hartlepool United"
+        },
+        {
+          "id": "401889120",
+          "league": "National League",
+          "league_code": "eng.5",
+          "region": "UK",
+          "priority": 5,
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-12-28T15:00Z",
+          "status": "pre",
+          "venue": "The MBi Shay Stadium",
+          "home": {
+            "name": "FC Halifax Town",
+            "short": "HAL",
+            "id": "312",
+            "record": "11-5-7",
+            "form": "WWDLW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Scunthorpe United",
+            "short": "SCU",
+            "id": "313",
+            "record": "4-3-15",
+            "form": "DDLWL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.57,
+            "draw": 4.2,
+            "away": 4.5,
+            "raw": "HAL -175",
+            "source": "espn-summary",
+            "ou_line": 3.5,
+            "over_under": 3.5,
+            "over": 2.05,
+            "under": 1.67
+          },
+          "name": "FC Halifax Town vs Scunthorpe United"
+        },
+        {
+          "id": "401889118",
+          "league": "National League",
+          "league_code": "eng.5",
+          "region": "UK",
+          "priority": 5,
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-12-28T15:00Z",
+          "status": "pre",
+          "venue": "VBS Community Stadium",
+          "home": {
+            "name": "Sutton United",
+            "short": "SUT",
+            "id": "3231",
+            "record": "8-5-10",
+            "form": "DLDLD",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Southend United",
+            "short": "SOUT",
+            "id": "310",
+            "record": "13-6-5",
+            "form": "DLWDW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 3.65,
+            "draw": 3.65,
+            "away": 1.83,
+            "raw": "SOUT -120",
+            "source": "espn-summary",
+            "ou_line": 2.5,
+            "over_under": 2.5,
+            "over": 1.65,
+            "over_2.5": 1.65,
+            "under": 2.1,
+            "under_2.5": 2.1
+          },
+          "name": "Sutton United vs Southend United"
+        },
+        {
+          "id": "401889117",
+          "league": "National League",
+          "league_code": "eng.5",
+          "region": "UK",
+          "priority": 5,
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-12-28T15:00Z",
+          "status": "pre",
+          "venue": "The Lamb Ground",
+          "home": {
+            "name": "Tamworth",
+            "short": "TAM",
+            "id": "645",
+            "record": "6-4-13",
+            "form": "DDLDL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Kidderminster Harriers",
+            "short": "KID",
+            "id": "319",
+            "record": "7-8-8",
+            "form": "DWLLW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 2.35,
+            "draw": 3.35,
+            "away": 2.65,
+            "raw": "TAM +135",
+            "source": "espn-summary",
+            "ou_line": 2.5,
+            "over_under": 2.5,
+            "over": 1.71,
+            "over_2.5": 1.71,
+            "under": 2.0,
+            "under_2.5": 2.0
+          },
+          "name": "Tamworth vs Kidderminster Harriers"
+        },
+        {
+          "id": "401889115",
+          "league": "National League",
+          "league_code": "eng.5",
+          "region": "UK",
+          "priority": 5,
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-12-28T15:00Z",
+          "status": "pre",
+          "venue": "The Laithwaite Community Stadium",
+          "home": {
+            "name": "Woking",
+            "short": "WOK",
+            "id": "290",
+            "record": "10-3-10",
+            "form": "DWWLL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Yeovil Town",
+            "short": "YEO",
+            "id": "284",
+            "record": "12-6-5",
+            "form": "DWDLW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 2.2,
+            "draw": 3.55,
+            "away": 2.75,
+            "raw": "WOK +120",
+            "source": "espn-summary",
+            "ou_line": 3.5,
+            "over_under": 3.5,
+            "over": 2.2,
+            "under": 1.59
+          },
+          "name": "Woking vs Yeovil Town"
+        },
+        {
+          "id": "401889114",
+          "league": "National League",
+          "league_code": "eng.5",
+          "region": "UK",
+          "priority": 5,
+          "kickoff": "15:00",
+          "kickoff_iso": "2026-12-28T15:00Z",
+          "status": "pre",
+          "venue": "Sussex Transport Community Stadium",
+          "home": {
+            "name": "Worthing",
+            "short": "WOR",
+            "id": "128663",
+            "record": "11-6-7",
+            "form": "DWLWD",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Aldershot Town",
+            "short": "ALD",
+            "id": "632",
+            "record": "9-3-12",
+            "form": "DLWLW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.61,
+            "draw": 4.1,
+            "away": 4.3,
+            "raw": "WOR -165",
+            "source": "espn-summary",
+            "ou_line": 3.5,
+            "over_under": 3.5,
+            "over": 1.95,
+            "under": 1.71
+          },
+          "name": "Worthing vs Aldershot Town"
+        }
+      ]
+    },
+    {
+      "name": "Primeira Liga",
+      "code": "por.1",
+      "region": "Europe",
+      "priority": 29,
+      "matches": [
+        {
+          "id": "401885354",
+          "league": "Primeira Liga",
+          "league_code": "por.1",
+          "region": "Europe",
+          "priority": 29,
+          "kickoff": "18:00",
+          "kickoff_iso": "2026-12-28T18:00Z",
+          "status": "pre",
+          "venue": "Est\u00e1dio do Mar\u00edtimo",
+          "home": {
+            "name": "Maritimo",
+            "short": "MAR",
+            "id": "552",
+            "record": "2-3-9",
+            "form": "DWLLL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Braga",
+            "short": "SCB",
+            "id": "2994",
+            "record": "7-3-5",
+            "form": "WWLLW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 5.0,
+            "draw": 3.85,
+            "away": 1.65,
+            "raw": "SCB -155",
+            "source": "espn-summary",
+            "ou_line": 2.5,
+            "over_under": 2.5,
+            "over": 1.83,
+            "over_2.5": 1.83,
+            "under": 1.87,
+            "under_2.5": 1.87
+          },
+          "name": "Maritimo vs Braga"
+        },
+        {
+          "id": "401885355",
+          "league": "Primeira Liga",
+          "league_code": "por.1",
+          "region": "Europe",
+          "priority": 29,
+          "kickoff": "18:45",
+          "kickoff_iso": "2026-12-28T18:45Z",
+          "status": "pre",
+          "venue": "Est\u00e1dio Cidade de Barcelos",
+          "home": {
+            "name": "Gil Vicente",
+            "short": "GVFC",
+            "id": "3699",
+            "record": "7-3-5",
+            "form": "WLLWW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Arouca",
+            "short": "FCA",
+            "id": "15784",
+            "record": "6-5-4",
+            "form": "DDLDL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 2.05,
+            "draw": 3.3,
+            "away": 3.6,
+            "raw": "GVFC +105",
+            "source": "espn-summary",
+            "ou_line": 2.5,
+            "over_under": 2.5,
+            "over": 2.0,
+            "over_2.5": 2.0,
+            "under": 1.71,
+            "under_2.5": 1.71
+          },
+          "name": "Gil Vicente vs Arouca"
+        },
+        {
+          "id": "401885352",
+          "league": "Primeira Liga",
+          "league_code": "por.1",
+          "region": "Europe",
+          "priority": 29,
+          "kickoff": "20:45",
+          "kickoff_iso": "2026-12-28T20:45Z",
+          "status": "pre",
+          "venue": "Est\u00e1dio do Drag\u00e3o",
+          "home": {
+            "name": "FC Porto",
+            "short": "FCP",
+            "id": "437",
+            "record": "14-1-0",
+            "form": "WWWWD",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "C.D. Nacional",
+            "short": "CDN",
+            "id": "3472",
+            "record": "5-2-8",
+            "form": "DWLWW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.1,
+            "draw": 9.5,
+            "away": 17.0,
+            "raw": "FCP -1000",
+            "source": "espn-summary",
+            "ou_line": 3.5,
+            "over_under": 3.5,
+            "over": 1.8,
+            "under": 1.87
+          },
+          "name": "FC Porto vs C.D. Nacional"
+        }
+      ]
+    }
+  ],
+  "match_count": 12
+}
