@@ -1,41 +1,41 @@
 {
-  "updated_at": "2026-12-27T02:13:16.665870+00:00",
-  "last_settled": "2026-12-26",
+  "updated_at": "2026-12-28T01:29:02.683088+00:00",
+  "last_settled": "2026-12-27",
   "reset_from": "2026-12-09",
   "stake_unit": 1.0,
   "bots": {
     "MatchMind": {
-      "tips": 380,
-      "wins": 173,
-      "stake": 380.0,
-      "returns": 395.1799999999999,
-      "odds_sum": 1083.96,
-      "win_pct": 45.5,
-      "roi": 4.0,
+      "tips": 385,
+      "wins": 174,
+      "stake": 385.0,
+      "returns": 396.7199999999999,
+      "odds_sum": 1098.04,
+      "win_pct": 45.2,
+      "roi": 3.0,
       "avg_odds": 2.85,
-      "pnl": 15.18
+      "pnl": 11.72
     },
     "GoalsGuru": {
-      "tips": 249,
+      "tips": 253,
       "wins": 46,
-      "stake": 249.0,
+      "stake": 253.0,
       "returns": 195.85,
-      "odds_sum": 1446.8000000000002,
-      "win_pct": 18.5,
-      "roi": -21.3,
-      "avg_odds": 5.81,
-      "pnl": -53.15
+      "odds_sum": 1468.0000000000002,
+      "win_pct": 18.2,
+      "roi": -22.6,
+      "avg_odds": 5.8,
+      "pnl": -57.15
     },
     "GoalsRun": {
-      "tips": 132,
-      "wins": 74,
-      "stake": 132.0,
-      "returns": 137.23000000000002,
-      "odds_sum": 248.98999999999992,
-      "win_pct": 56.1,
-      "roi": 4.0,
-      "avg_odds": 1.89,
-      "pnl": 5.23
+      "tips": 137,
+      "wins": 76,
+      "stake": 137.0,
+      "returns": 140.93,
+      "odds_sum": 257.56999999999994,
+      "win_pct": 55.5,
+      "roi": 2.9,
+      "avg_odds": 1.88,
+      "pnl": 3.93
     }
   },
   "hot_pick": {
@@ -53,6 +53,66 @@
   "best_strike": "GoalsRun",
   "history": {
     "MatchMind": [
+      {
+        "date": "2026-12-27",
+        "match": "Santa Clara vs Estrela",
+        "league": "Primeira Liga",
+        "pick": "Draw",
+        "odds": 3.4,
+        "conf": 64,
+        "outcome": "home",
+        "ft": "4-0",
+        "won": false,
+        "pnl": -1.0
+      },
+      {
+        "date": "2026-12-27",
+        "match": "Heart of Midlothian vs Hibernian",
+        "league": "Scottish Premiership",
+        "pick": "Heart of Midlothian win",
+        "odds": 1.54,
+        "conf": 65,
+        "outcome": "home",
+        "ft": "1-0",
+        "won": true,
+        "pnl": 0.54
+      },
+      {
+        "date": "2026-12-27",
+        "match": "Crystal Palace vs Arsenal",
+        "league": "Premier League",
+        "pick": "Arsenal win",
+        "odds": 1.39,
+        "conf": 64,
+        "outcome": "draw",
+        "ft": "1-1",
+        "won": false,
+        "pnl": -1.0
+      },
+      {
+        "date": "2026-12-27",
+        "match": "Manchester United vs Nottingham Forest",
+        "league": "Premier League",
+        "pick": "Nottingham Forest win",
+        "odds": 3.45,
+        "conf": 63,
+        "outcome": "home",
+        "ft": "2-0",
+        "won": false,
+        "pnl": -1.0
+      },
+      {
+        "date": "2026-12-27",
+        "match": "Coventry City vs Chelsea",
+        "league": "Premier League",
+        "pick": "Draw",
+        "odds": 4.3,
+        "conf": 63,
+        "outcome": "away",
+        "ft": "1-3",
+        "won": false,
+        "pnl": -1.0
+      },
       {
         "date": "2026-12-26",
         "match": "Partick Thistle vs Queen's Park",
@@ -472,69 +532,57 @@
         "ft": "0-2",
         "won": false,
         "pnl": -1.0
-      },
+      }
+    ],
+    "GoalsGuru": [
       {
-        "date": "2026-12-26",
-        "match": "Notts County vs Cambridge United",
-        "league": "League One",
-        "pick": "Notts County win",
-        "odds": 2.05,
-        "conf": 63,
+        "date": "2026-12-27",
+        "match": "Santa Clara vs Estrela",
+        "league": "Primeira Liga",
+        "pick": "Draw @ 3.40 (value)",
+        "odds": 3.4,
+        "conf": 82,
         "outcome": "home",
-        "ft": "2-0",
-        "won": true,
-        "pnl": 1.05
+        "ft": "4-0",
+        "won": false,
+        "pnl": -1.0
       },
       {
-        "date": "2026-12-26",
-        "match": "Milton Keynes Dons vs Leyton Orient",
-        "league": "League One",
-        "pick": "Milton Keynes Dons win",
-        "odds": 1.83,
-        "conf": 65,
+        "date": "2026-12-27",
+        "match": "Heart of Midlothian vs Hibernian",
+        "league": "Scottish Premiership",
+        "pick": "Hibernian win @ 5.50 (value)",
+        "odds": 5.5,
+        "conf": 71,
         "outcome": "home",
-        "ft": "3-1",
-        "won": true,
-        "pnl": 0.83
+        "ft": "1-0",
+        "won": false,
+        "pnl": -1.0
       },
       {
-        "date": "2026-12-26",
-        "match": "Mansfield Town vs Barnsley",
-        "league": "League One",
-        "pick": "Draw",
-        "odds": 4.0,
-        "conf": 64,
+        "date": "2026-12-27",
+        "match": "Crystal Palace vs Arsenal",
+        "league": "Premier League",
+        "pick": "Crystal Palace win @ 8.00 (value)",
+        "odds": 8.0,
+        "conf": 86,
+        "outcome": "draw",
+        "ft": "1-1",
+        "won": false,
+        "pnl": -1.0
+      },
+      {
+        "date": "2026-12-27",
+        "match": "Coventry City vs Chelsea",
+        "league": "Premier League",
+        "pick": "Draw @ 4.30 (value)",
+        "odds": 4.3,
+        "conf": 86,
         "outcome": "away",
         "ft": "1-3",
         "won": false,
         "pnl": -1.0
       },
-      {
-        "date": "2026-12-26",
-        "match": "Luton Town vs Bromley",
-        "league": "League One",
-        "pick": "Draw",
-        "odds": 6.5,
-        "conf": 63,
-        "outcome": "home",
-        "ft": "5-0",
-        "won": false,
-        "pnl": -1.0
-      },
-      {
-        "date": "2026-12-26",
-        "match": "Leicester City vs AFC Wimbledon",
-        "league": "League One",
-        "pick": "Leicester City win",
-        "odds": 1.27,
-        "conf": 67,
-        "outcome": "home",
-        "ft": "4-1",
-        "won": true,
-        "pnl": 0.27
-      }
-    ],
-    "GoalsGuru": [
       {
         "date": "2026-12-26",
         "match": "Partick Thistle vs Queen's Park",
@@ -966,57 +1014,69 @@
         "ft": "1-0",
         "won": false,
         "pnl": -1.0
-      },
+      }
+    ],
+    "GoalsRun": [
       {
-        "date": "2026-12-26",
-        "match": "Ipswich Town vs Brentford",
-        "league": "Premier League",
-        "pick": "Ipswich Town win @ 4.50 (value)",
-        "odds": 4.5,
-        "conf": 64,
-        "outcome": "draw",
-        "ft": "0-0",
-        "won": false,
-        "pnl": -1.0
-      },
-      {
-        "date": "2026-12-26",
-        "match": "Fulham vs Brighton & Hove Albion",
-        "league": "Premier League",
-        "pick": "Fulham win @ 4.90 (value)",
-        "odds": 4.9,
-        "conf": 64,
-        "outcome": "away",
-        "ft": "0-4",
-        "won": false,
-        "pnl": -1.0
-      },
-      {
-        "date": "2026-12-26",
-        "match": "Everton vs Sunderland",
-        "league": "Premier League",
-        "pick": "Sunderland win @ 4.50 (value)",
-        "odds": 4.5,
-        "conf": 86,
-        "outcome": "away",
-        "ft": "0-2",
+        "date": "2026-12-27",
+        "match": "Santa Clara vs Estrela",
+        "league": "Primeira Liga",
+        "pick": "Over 2.5 goals",
+        "odds": 2.05,
+        "conf": 58,
+        "outcome": "home",
+        "ft": "4-0",
         "won": true,
-        "pnl": 3.5
+        "pnl": 1.05
       },
       {
-        "date": "2026-12-26",
-        "match": "Aston Villa vs Leeds United",
+        "date": "2026-12-27",
+        "match": "Heart of Midlothian vs Hibernian",
+        "league": "Scottish Premiership",
+        "pick": "Over 2.5 goals",
+        "odds": 1.62,
+        "conf": 75,
+        "outcome": "home",
+        "ft": "1-0",
+        "won": false,
+        "pnl": -1.0
+      },
+      {
+        "date": "2026-12-27",
+        "match": "Crystal Palace vs Arsenal",
         "league": "Premier League",
-        "pick": "Draw @ 3.50 (value)",
-        "odds": 3.5,
-        "conf": 70,
+        "pick": "Over 2.5 goals",
+        "odds": 1.61,
+        "conf": 75,
+        "outcome": "draw",
+        "ft": "1-1",
+        "won": false,
+        "pnl": -1.0
+      },
+      {
+        "date": "2026-12-27",
+        "match": "Manchester United vs Nottingham Forest",
+        "league": "Premier League",
+        "pick": "Over 2.5 goals",
+        "odds": 1.65,
+        "conf": 60,
         "outcome": "home",
         "ft": "2-0",
         "won": false,
         "pnl": -1.0
-      }
-    ],
-    "GoalsRun": [
+      },
+      {
+        "date": "2026-12-27",
+        "match": "Coventry City vs Chelsea",
+        "league": "Premier League",
+        "pick": "Over 2.5 goals",
+        "odds": 1.65,
+        "conf": 73,
+        "outcome": "away",
+        "ft": "1-3",
+        "won": true,
+        "pnl": 0.65
+      },
       {
         "date": "2026-12-26",
         "match": "Partick Thistle vs Queen's Park",
@@ -1436,66 +1496,6 @@
         "ft": "1-1",
         "won": true,
         "pnl": 0.74
-      },
-      {
-        "date": "2026-12-26",
-        "match": "Portsmouth vs Watford",
-        "league": "Championship",
-        "pick": "Over 2.5 goals",
-        "odds": 2.05,
-        "conf": 65,
-        "outcome": "draw",
-        "ft": "4-4",
-        "won": true,
-        "pnl": 1.05
-      },
-      {
-        "date": "2026-12-26",
-        "match": "Lincoln City vs West Bromwich Albion",
-        "league": "Championship",
-        "pick": "Under 2.5 goals",
-        "odds": 1.65,
-        "conf": 59,
-        "outcome": "draw",
-        "ft": "0-0",
-        "won": true,
-        "pnl": 0.65
-      },
-      {
-        "date": "2026-12-26",
-        "match": "Charlton Athletic vs Southampton",
-        "league": "Championship",
-        "pick": "Over 2.5 goals",
-        "odds": 1.56,
-        "conf": 58,
-        "outcome": "home",
-        "ft": "2-1",
-        "won": true,
-        "pnl": 0.56
-      },
-      {
-        "date": "2026-12-26",
-        "match": "Cardiff City vs Millwall",
-        "league": "Championship",
-        "pick": "Over 2.5 goals",
-        "odds": 1.49,
-        "conf": 61,
-        "outcome": "away",
-        "ft": "0-1",
-        "won": false,
-        "pnl": -1.0
-      },
-      {
-        "date": "2026-12-26",
-        "match": "Blackburn Rovers vs Birmingham City",
-        "league": "Championship",
-        "pick": "Over 2.5 goals",
-        "odds": 1.83,
-        "conf": 58,
-        "outcome": "away",
-        "ft": "0-2",
-        "won": false,
-        "pnl": -1.0
       }
     ],
     "HotPick": [
