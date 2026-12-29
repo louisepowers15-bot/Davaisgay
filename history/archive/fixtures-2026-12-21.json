@@ -1,0 +1,294 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T20:08:22.408055+00:00",
+  "source": "espn_scoreboard",
+  "leagues": [
+    {
+      "name": "Premier League",
+      "code": "eng.1",
+      "region": "UK",
+      "priority": 1,
+      "matches": [
+        {
+          "id": "401879202",
+          "league": "Premier League",
+          "league_code": "eng.1",
+          "region": "UK",
+          "priority": 1,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-21T20:00Z",
+          "status": "in",
+          "venue": "Stamford Bridge",
+          "home": {
+            "name": "Chelsea",
+            "short": "CHE",
+            "id": "363",
+            "record": "7-2-6",
+            "form": "DWWLL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Aston Villa",
+            "short": "AVL",
+            "id": "362",
+            "record": "5-7-3",
+            "form": "WDDWD",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 2.05,
+            "draw": 3.75,
+            "away": 3.5,
+            "raw": "CHE +105",
+            "source": "espn-summary",
+            "ou_line": 2.5,
+            "over_under": 2.5,
+            "over": 1.57,
+            "over_2.5": 1.57,
+            "under": 2.4,
+            "under_2.5": 2.4
+          },
+          "name": "Chelsea vs Aston Villa"
+        }
+      ]
+    },
+    {
+      "name": "La Liga",
+      "code": "esp.1",
+      "region": "Europe",
+      "priority": 20,
+      "matches": [
+        {
+          "id": "401882765",
+          "league": "La Liga",
+          "league_code": "esp.1",
+          "region": "Europe",
+          "priority": 20,
+          "kickoff": "20:00",
+          "kickoff_iso": "2026-12-21T20:00Z",
+          "status": "in",
+          "venue": "San Mam\u00e9s",
+          "home": {
+            "name": "Athletic Club",
+            "short": "ATH",
+            "id": "93",
+            "record": "6-6-4",
+            "form": "WDWDW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Real Betis",
+            "short": "BET",
+            "id": "244",
+            "record": "9-4-3",
+            "form": "WDDWW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.87,
+            "draw": 3.9,
+            "away": null,
+            "raw": "ATH -115",
+            "source": "espn",
+            "ou_line": 3.5,
+            "over_under": 3.5,
+            "over": 2.35,
+            "under": 1.61
+          },
+          "name": "Athletic Club vs Real Betis"
+        }
+      ]
+    },
+    {
+      "name": "La Liga 2",
+      "code": "esp.2",
+      "region": "Europe",
+      "priority": 21,
+      "matches": [
+        {
+          "id": "401883300",
+          "league": "La Liga 2",
+          "league_code": "esp.2",
+          "region": "Europe",
+          "priority": 21,
+          "kickoff": "19:30",
+          "kickoff_iso": "2026-12-21T19:30Z",
+          "status": "in",
+          "venue": "Balaidos",
+          "home": {
+            "name": "RC Celta Fortuna",
+            "short": "CEL",
+            "id": "131858",
+            "record": "3-7-8",
+            "form": "DLDDL",
+            "score": "1",
+            "winner": false
+          },
+          "away": {
+            "name": "Eldense",
+            "short": "ELD",
+            "id": "7320",
+            "record": "6-3-9",
+            "form": "LDLWL",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 1.8,
+            "away": 4.33,
+            "source": "espn-summary"
+          },
+          "name": "RC Celta Fortuna vs Eldense"
+        }
+      ]
+    },
+    {
+      "name": "Primeira Liga",
+      "code": "por.1",
+      "region": "Europe",
+      "priority": 29,
+      "matches": [
+        {
+          "id": "401885360",
+          "league": "Primeira Liga",
+          "league_code": "por.1",
+          "region": "Europe",
+          "priority": 29,
+          "kickoff": "18:45",
+          "kickoff_iso": "2026-12-21T18:45Z",
+          "status": "in",
+          "venue": "Est\u00e1dio do Rio Ave",
+          "home": {
+            "name": "Rio Ave",
+            "short": "RAFC",
+            "id": "3822",
+            "record": "3-3-8",
+            "form": "WDDLL",
+            "score": "1",
+            "winner": false
+          },
+          "away": {
+            "name": "Benfica",
+            "short": "SLB",
+            "id": "1929",
+            "record": "12-1-1",
+            "form": "WWWWW",
+            "score": "3",
+            "winner": false
+          },
+          "odds": {
+            "home": 19.0,
+            "draw": 10.5,
+            "away": 1.1,
+            "raw": "SLB -1000",
+            "source": "espn-summary",
+            "ou_line": 3.5,
+            "over_under": 3.5,
+            "over": 1.65,
+            "under": 2.15
+          },
+          "name": "Rio Ave vs Benfica"
+        },
+        {
+          "id": "401885362",
+          "league": "Primeira Liga",
+          "league_code": "por.1",
+          "region": "Europe",
+          "priority": 29,
+          "kickoff": "20:45",
+          "kickoff_iso": "2026-12-21T20:45Z",
+          "status": "pre",
+          "venue": "Est\u00e1dio Municipal 22 de Junho",
+          "home": {
+            "name": "FC Famalicao",
+            "short": "FCF",
+            "id": "12698",
+            "record": "4-5-5",
+            "form": "DWLWL",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "FC Porto",
+            "short": "FCP",
+            "id": "437",
+            "record": "13-1-0",
+            "form": "WWWDW",
+            "score": "0",
+            "winner": false
+          },
+          "odds": {
+            "home": 8.0,
+            "draw": 5.25,
+            "away": 1.34,
+            "raw": "FCP -290",
+            "source": "espn-summary",
+            "ou_line": 2.5,
+            "over_under": 2.5,
+            "over": 1.65,
+            "over_2.5": 1.65,
+            "under": 2.15,
+            "under_2.5": 2.15
+          },
+          "name": "FC Famalicao vs FC Porto"
+        }
+      ]
+    },
+    {
+      "name": "Super Lig",
+      "code": "tur.1",
+      "region": "Europe",
+      "priority": 31,
+      "matches": [
+        {
+          "id": "401888220",
+          "league": "Super Lig",
+          "league_code": "tur.1",
+          "region": "Europe",
+          "priority": 31,
+          "kickoff": "17:00",
+          "kickoff_iso": "2026-12-21T17:00Z",
+          "status": "post",
+          "venue": "Papara Park",
+          "home": {
+            "name": "Trabzonspor",
+            "short": "TRAB",
+            "id": "997",
+            "record": "11-1-4",
+            "form": "LLLWW",
+            "score": "0",
+            "winner": false
+          },
+          "away": {
+            "name": "Kocaelispor",
+            "short": "KOC",
+            "id": "995",
+            "record": "9-3-4",
+            "form": "WWDWD",
+            "score": "1",
+            "winner": true
+          },
+          "odds": {
+            "home": 1.62,
+            "draw": 4.0,
+            "away": 5.25,
+            "over": 1.77,
+            "under": 2.0,
+            "over_2.5": 1.77,
+            "under_2.5": 2.0,
+            "ou_line": 2.5,
+            "over_under": 2.5,
+            "raw": "TRAB -160",
+            "source": "espn-summary"
+          },
+          "name": "Trabzonspor vs Kocaelispor"
+        }
+      ]
+    }
+  ],
+  "match_count": 6
+}
