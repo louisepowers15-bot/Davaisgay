@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T15:54:24.285281+00:00",
-  "from": "2026-12-29",
-  "to": "2027-01-18",
+  "generated_at": "2026-12-30T14:59:42.318435+00:00",
+  "from": "2026-12-30",
+  "to": "2027-01-19",
   "competitions": {
     "FA Cup": {
       "code": "eng.fa",
@@ -828,8 +828,8 @@
         {
           "id": "401941997",
           "date": "2027-01-12",
-          "kickoff": "20:00",
-          "kickoff_iso": "2027-01-12T20:00Z",
+          "kickoff": "19:00",
+          "kickoff_iso": "2027-01-12T19:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Tranmere Rovers"
@@ -1389,8 +1389,180 @@
       "name": "Champions League",
       "region": "Europe",
       "group": "UEFA",
-      "matches": [],
-      "count": 0
+      "matches": [
+        {
+          "id": "401915364",
+          "date": "2027-01-19",
+          "kickoff": "17:45",
+          "kickoff_iso": "2027-01-19T17:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Bodo/Glimt"
+          },
+          "away": {
+            "name": "Atl\u00e9tico Madrid"
+          },
+          "name": "Bodo/Glimt vs Atl\u00e9tico Madrid",
+          "venue": "Aspmyra Stadion",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915363",
+          "date": "2027-01-19",
+          "kickoff": "17:45",
+          "kickoff_iso": "2027-01-19T17:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Galatasaray"
+          },
+          "away": {
+            "name": "Feyenoord Rotterdam"
+          },
+          "name": "Galatasaray vs Feyenoord Rotterdam",
+          "venue": "RAMS Park",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915362",
+          "date": "2027-01-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "AEK Athens"
+          },
+          "away": {
+            "name": "AS Roma"
+          },
+          "name": "AEK Athens vs AS Roma",
+          "venue": "OPAP Arena",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915279",
+          "date": "2027-01-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Aston Villa"
+          },
+          "away": {
+            "name": "Borussia Dortmund"
+          },
+          "name": "Aston Villa vs Borussia Dortmund",
+          "venue": "Villa Park",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915278",
+          "date": "2027-01-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "FC Porto"
+          },
+          "away": {
+            "name": "Slavia Prague"
+          },
+          "name": "FC Porto vs Slavia Prague",
+          "venue": "Est\u00e1dio do Drag\u00e3o",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915360",
+          "date": "2027-01-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Internazionale"
+          },
+          "away": {
+            "name": "Liverpool"
+          },
+          "name": "Internazionale vs Liverpool",
+          "venue": "San Siro",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915361",
+          "date": "2027-01-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Lille"
+          },
+          "away": {
+            "name": "Slovan Bratislava"
+          },
+          "name": "Lille vs Slovan Bratislava",
+          "venue": "Decathlon Arena - Stade Pierre-Mauroy",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915280",
+          "date": "2027-01-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Real Madrid"
+          },
+          "away": {
+            "name": "LASK Linz"
+          },
+          "name": "Real Madrid vs LASK Linz",
+          "venue": "Santiago Bernab\u00e9u",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915359",
+          "date": "2027-01-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "VfB Stuttgart"
+          },
+          "away": {
+            "name": "Club Brugge"
+          },
+          "name": "VfB Stuttgart vs Club Brugge",
+          "venue": "MHPArena",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        }
+      ],
+      "count": 9
     },
     "Europa League": {
       "code": "uefa.europa",
@@ -2235,8 +2407,8 @@
         {
           "id": "401941997",
           "date": "2027-01-12",
-          "kickoff": "20:00",
-          "kickoff_iso": "2027-01-12T20:00Z",
+          "kickoff": "19:00",
+          "kickoff_iso": "2027-01-12T19:00Z",
           "status": "STATUS_SCHEDULED",
           "home": {
             "name": "Tranmere Rovers"
@@ -2798,8 +2970,180 @@
       "name": "Champions League",
       "region": "Europe",
       "group": "UEFA",
-      "matches": [],
-      "count": 0
+      "matches": [
+        {
+          "id": "401915364",
+          "date": "2027-01-19",
+          "kickoff": "17:45",
+          "kickoff_iso": "2027-01-19T17:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Bodo/Glimt"
+          },
+          "away": {
+            "name": "Atl\u00e9tico Madrid"
+          },
+          "name": "Bodo/Glimt vs Atl\u00e9tico Madrid",
+          "venue": "Aspmyra Stadion",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915363",
+          "date": "2027-01-19",
+          "kickoff": "17:45",
+          "kickoff_iso": "2027-01-19T17:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Galatasaray"
+          },
+          "away": {
+            "name": "Feyenoord Rotterdam"
+          },
+          "name": "Galatasaray vs Feyenoord Rotterdam",
+          "venue": "RAMS Park",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915362",
+          "date": "2027-01-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "AEK Athens"
+          },
+          "away": {
+            "name": "AS Roma"
+          },
+          "name": "AEK Athens vs AS Roma",
+          "venue": "OPAP Arena",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915279",
+          "date": "2027-01-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Aston Villa"
+          },
+          "away": {
+            "name": "Borussia Dortmund"
+          },
+          "name": "Aston Villa vs Borussia Dortmund",
+          "venue": "Villa Park",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915278",
+          "date": "2027-01-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "FC Porto"
+          },
+          "away": {
+            "name": "Slavia Prague"
+          },
+          "name": "FC Porto vs Slavia Prague",
+          "venue": "Est\u00e1dio do Drag\u00e3o",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915360",
+          "date": "2027-01-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Internazionale"
+          },
+          "away": {
+            "name": "Liverpool"
+          },
+          "name": "Internazionale vs Liverpool",
+          "venue": "San Siro",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915361",
+          "date": "2027-01-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Lille"
+          },
+          "away": {
+            "name": "Slovan Bratislava"
+          },
+          "name": "Lille vs Slovan Bratislava",
+          "venue": "Decathlon Arena - Stade Pierre-Mauroy",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915280",
+          "date": "2027-01-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Real Madrid"
+          },
+          "away": {
+            "name": "LASK Linz"
+          },
+          "name": "Real Madrid vs LASK Linz",
+          "venue": "Santiago Bernab\u00e9u",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915359",
+          "date": "2027-01-19",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-19T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "VfB Stuttgart"
+          },
+          "away": {
+            "name": "Club Brugge"
+          },
+          "name": "VfB Stuttgart vs Club Brugge",
+          "venue": "MHPArena",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        }
+      ],
+      "count": 9
     },
     {
       "code": "uefa.europa",
