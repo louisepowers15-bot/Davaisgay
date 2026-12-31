@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T14:59:42.318435+00:00",
-  "from": "2026-12-30",
-  "to": "2027-01-19",
+  "generated_at": "2026-12-31T15:15:34.751814+00:00",
+  "from": "2026-12-31",
+  "to": "2027-01-20",
   "competitions": {
     "FA Cup": {
       "code": "eng.fa",
@@ -807,25 +807,6 @@
           "group": "UK"
         },
         {
-          "id": "401941995",
-          "date": "2027-01-12",
-          "kickoff": "19:30",
-          "kickoff_iso": "2027-01-12T19:30Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Bradford City"
-          },
-          "away": {
-            "name": "Oldham Athletic"
-          },
-          "name": "Bradford City vs Oldham Athletic",
-          "venue": "Valley Parade",
-          "league": "EFL Trophy",
-          "league_code": "eng.trophy",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
           "id": "401941997",
           "date": "2027-01-12",
           "kickoff": "19:00",
@@ -839,6 +820,25 @@
           },
           "name": "Tranmere Rovers vs TBD Away",
           "venue": "Prenton Park",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401941995",
+          "date": "2027-01-12",
+          "kickoff": "19:30",
+          "kickoff_iso": "2027-01-12T19:30Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Bradford City"
+          },
+          "away": {
+            "name": "Oldham Athletic"
+          },
+          "name": "Bradford City vs Oldham Athletic",
+          "venue": "Valley Parade",
           "league": "EFL Trophy",
           "league_code": "eng.trophy",
           "region": "UK",
@@ -1560,9 +1560,180 @@
           "league_code": "uefa.champions",
           "region": "Europe",
           "group": "UEFA"
+        },
+        {
+          "id": "401915277",
+          "date": "2027-01-20",
+          "kickoff": "17:45",
+          "kickoff_iso": "2027-01-20T17:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Fenerbahce"
+          },
+          "away": {
+            "name": "Villarreal"
+          },
+          "name": "Fenerbahce vs Villarreal",
+          "venue": "\u015e\u00fckr\u00fc Saraco\u011flu Stadium",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915358",
+          "date": "2027-01-20",
+          "kickoff": "17:45",
+          "kickoff_iso": "2027-01-20T17:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Sabah FK"
+          },
+          "away": {
+            "name": "Napoli"
+          },
+          "name": "Sabah FK vs Napoli",
+          "venue": "Baku Olympic Stadium",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915273",
+          "date": "2027-01-20",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-20T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Como"
+          },
+          "away": {
+            "name": "Paris Saint-Germain"
+          },
+          "name": "Como vs Paris Saint-Germain",
+          "venue": "Giuseppe Sinigaglia",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915274",
+          "date": "2027-01-20",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-20T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Lens"
+          },
+          "away": {
+            "name": "Manchester City"
+          },
+          "name": "Lens vs Manchester City",
+          "venue": "Stade Bollaert-Delelis",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915357",
+          "date": "2027-01-20",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-20T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Manchester United"
+          },
+          "away": {
+            "name": "Bayern Munich"
+          },
+          "name": "Manchester United vs Bayern Munich",
+          "venue": "Old Trafford",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915276",
+          "date": "2027-01-20",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-20T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "RB Leipzig"
+          },
+          "away": {
+            "name": "Shakhtar Donetsk"
+          },
+          "name": "RB Leipzig vs Shakhtar Donetsk",
+          "venue": "Red Bull Arena",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915275",
+          "date": "2027-01-20",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-20T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Real Betis"
+          },
+          "away": {
+            "name": "Arsenal"
+          },
+          "name": "Real Betis vs Arsenal",
+          "venue": "Estadio La Cartuja",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915356",
+          "date": "2027-01-20",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-20T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Sporting CP"
+          },
+          "away": {
+            "name": "Barcelona"
+          },
+          "name": "Sporting CP vs Barcelona",
+          "venue": "Est\u00e1dio Jos\u00e9 Alvalade",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915272",
+          "date": "2027-01-20",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-20T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Viking FK"
+          },
+          "away": {
+            "name": "PSV Eindhoven"
+          },
+          "name": "Viking FK vs PSV Eindhoven",
+          "venue": "Viking Stadion",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
         }
       ],
-      "count": 9
+      "count": 18
     },
     "Europa League": {
       "code": "uefa.europa",
@@ -2386,25 +2557,6 @@
           "group": "UK"
         },
         {
-          "id": "401941995",
-          "date": "2027-01-12",
-          "kickoff": "19:30",
-          "kickoff_iso": "2027-01-12T19:30Z",
-          "status": "STATUS_SCHEDULED",
-          "home": {
-            "name": "Bradford City"
-          },
-          "away": {
-            "name": "Oldham Athletic"
-          },
-          "name": "Bradford City vs Oldham Athletic",
-          "venue": "Valley Parade",
-          "league": "EFL Trophy",
-          "league_code": "eng.trophy",
-          "region": "UK",
-          "group": "UK"
-        },
-        {
           "id": "401941997",
           "date": "2027-01-12",
           "kickoff": "19:00",
@@ -2418,6 +2570,25 @@
           },
           "name": "Tranmere Rovers vs TBD Away",
           "venue": "Prenton Park",
+          "league": "EFL Trophy",
+          "league_code": "eng.trophy",
+          "region": "UK",
+          "group": "UK"
+        },
+        {
+          "id": "401941995",
+          "date": "2027-01-12",
+          "kickoff": "19:30",
+          "kickoff_iso": "2027-01-12T19:30Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Bradford City"
+          },
+          "away": {
+            "name": "Oldham Athletic"
+          },
+          "name": "Bradford City vs Oldham Athletic",
+          "venue": "Valley Parade",
           "league": "EFL Trophy",
           "league_code": "eng.trophy",
           "region": "UK",
@@ -3141,9 +3312,180 @@
           "league_code": "uefa.champions",
           "region": "Europe",
           "group": "UEFA"
+        },
+        {
+          "id": "401915277",
+          "date": "2027-01-20",
+          "kickoff": "17:45",
+          "kickoff_iso": "2027-01-20T17:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Fenerbahce"
+          },
+          "away": {
+            "name": "Villarreal"
+          },
+          "name": "Fenerbahce vs Villarreal",
+          "venue": "\u015e\u00fckr\u00fc Saraco\u011flu Stadium",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915358",
+          "date": "2027-01-20",
+          "kickoff": "17:45",
+          "kickoff_iso": "2027-01-20T17:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Sabah FK"
+          },
+          "away": {
+            "name": "Napoli"
+          },
+          "name": "Sabah FK vs Napoli",
+          "venue": "Baku Olympic Stadium",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915273",
+          "date": "2027-01-20",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-20T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Como"
+          },
+          "away": {
+            "name": "Paris Saint-Germain"
+          },
+          "name": "Como vs Paris Saint-Germain",
+          "venue": "Giuseppe Sinigaglia",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915274",
+          "date": "2027-01-20",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-20T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Lens"
+          },
+          "away": {
+            "name": "Manchester City"
+          },
+          "name": "Lens vs Manchester City",
+          "venue": "Stade Bollaert-Delelis",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915357",
+          "date": "2027-01-20",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-20T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Manchester United"
+          },
+          "away": {
+            "name": "Bayern Munich"
+          },
+          "name": "Manchester United vs Bayern Munich",
+          "venue": "Old Trafford",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915276",
+          "date": "2027-01-20",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-20T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "RB Leipzig"
+          },
+          "away": {
+            "name": "Shakhtar Donetsk"
+          },
+          "name": "RB Leipzig vs Shakhtar Donetsk",
+          "venue": "Red Bull Arena",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915275",
+          "date": "2027-01-20",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-20T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Real Betis"
+          },
+          "away": {
+            "name": "Arsenal"
+          },
+          "name": "Real Betis vs Arsenal",
+          "venue": "Estadio La Cartuja",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915356",
+          "date": "2027-01-20",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-20T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Sporting CP"
+          },
+          "away": {
+            "name": "Barcelona"
+          },
+          "name": "Sporting CP vs Barcelona",
+          "venue": "Est\u00e1dio Jos\u00e9 Alvalade",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915272",
+          "date": "2027-01-20",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-20T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Viking FK"
+          },
+          "away": {
+            "name": "PSV Eindhoven"
+          },
+          "name": "Viking FK vs PSV Eindhoven",
+          "venue": "Viking Stadion",
+          "league": "Champions League",
+          "league_code": "uefa.champions",
+          "region": "Europe",
+          "group": "UEFA"
         }
       ],
-      "count": 9
+      "count": 18
     },
     {
       "code": "uefa.europa",
