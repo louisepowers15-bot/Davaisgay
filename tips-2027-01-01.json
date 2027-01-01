@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2026-12-31T15:15:19.717422+00:00",
+  "generated_at": "2027-01-01T15:48:19.416804+00:00",
   "frozen": true,
   "leagues": [
     {
@@ -37,14 +37,14 @@
           },
           "odds": {
             "home": 1.83,
-            "draw": 3.55,
+            "draw": 3.5,
             "away": 4.6,
             "_est": false,
             "_missing": false,
-            "over": 2.05,
-            "under": 1.74,
-            "over_2.5": 2.05,
-            "under_2.5": 1.74,
+            "over": 2.15,
+            "under": 1.69,
+            "over_2.5": 2.15,
+            "under_2.5": 1.69,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -744,35 +744,35 @@
           "name": "Millwall vs Wolverhampton Wanderers",
           "kickoff": "12:30",
           "kickoff_iso": "2027-01-01T12:30Z",
-          "status": "pre",
+          "status": "post",
           "venue": "The Den",
           "home": {
             "name": "Millwall",
             "short": "MIL",
             "id": "391",
-            "record": "8-6-10",
-            "form": "WWDDD",
-            "score": "0",
-            "winner": false
+            "record": "9-6-10",
+            "form": "WWWDD",
+            "score": "2",
+            "winner": true
           },
           "away": {
             "name": "Wolverhampton Wanderers",
             "short": "WOL",
             "id": "380",
-            "record": "12-8-4",
-            "form": "DDLDW",
+            "record": "12-8-5",
+            "form": "LDDLD",
             "score": "0",
             "winner": false
           },
           "odds": {
-            "home": 3.35,
-            "draw": 3.65,
-            "away": 2.1,
+            "home": 3.5,
+            "draw": 3.4,
+            "away": 2.15,
             "_est": false,
             "_missing": false,
-            "over": 1.8,
+            "over": 1.83,
             "under": 1.95,
-            "over_2.5": 1.8,
+            "over_2.5": 1.83,
             "under_2.5": 1.95,
             "ou_line": 2.5,
             "over_under": 2.5
@@ -787,7 +787,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 3.35,
+            "odds": 3.5,
             "tippable": true
           },
           "bet_builder": {
@@ -834,11 +834,11 @@
             "home": {
               "name": "Millwall",
               "side": "home",
-              "record": "8-6-10",
-              "wins": 8,
+              "record": "9-6-10",
+              "wins": 9,
               "draws": 6,
               "losses": 10,
-              "win_pct": 33.3,
+              "win_pct": 36.0,
               "overall_form_last3": "WWD",
               "overall_form_last3_record": "2-1-0",
               "venue_form_last5": "WDDLL",
@@ -1118,11 +1118,11 @@
             "away": {
               "name": "Wolverhampton Wanderers",
               "side": "away",
-              "record": "12-8-4",
+              "record": "12-8-5",
               "wins": 12,
               "draws": 8,
-              "losses": 4,
-              "win_pct": 50.0,
+              "losses": 5,
+              "win_pct": 48.0,
               "overall_form_last3": "DDL",
               "overall_form_last3_record": "0-2-1",
               "venue_form_last5": "DLWDD",
@@ -1432,13 +1432,13 @@
               "pick": "home",
               "pick_label": "Millwall win",
               "conf": 65,
-              "odds": 3.35,
+              "odds": 3.5,
               "probs": {
-                "home": 0.474,
-                "draw": 0.262,
+                "home": 0.476,
+                "draw": 0.26,
                 "away": 0.264
               },
-              "reason": "TIP: Millwall win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nMillwall last 5 overall: WDDLL (1-2-2 in that run).\n\nWolverhampton Wanderers last 5 overall: DLWDD (1-3-1).\n\nMillwall season record is 8-6-10 (wins-draws-losses overall), 33% wins, 1.25 pts/game.\n\nWolverhampton Wanderers season record is 12-8-4 (W-D-L overall), 50% wins, 1.83 pts/game.\n\nRecent form edges toward Millwall in Championship (price about 3.35).\n\nH2H last 1 (mild factor only): D from Millwall's view \u2014 form still leads.\n\nConfidence in this selection: 65%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Millwall win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nMillwall last 5 overall: WDDLL (1-2-2 in that run).\n\nWolverhampton Wanderers last 5 overall: DLWDD (1-3-1).\n\nMillwall season record is 9-6-10 (wins-draws-losses overall), 36% wins, 1.32 pts/game.\n\nWolverhampton Wanderers season record is 12-8-5 (W-D-L overall), 48% wins, 1.76 pts/game.\n\nRecent form edges toward Millwall in Championship (price about 3.50).\n\nH2H last 1 (mild factor only): D from Millwall's view \u2014 form still leads.\n\nConfidence in this selection: 65%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             }
@@ -1449,7 +1449,7 @@
           "name": "Birmingham City vs Portsmouth",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "St. Andrew's Stadium",
           "home": {
             "name": "Birmingham City",
@@ -1466,19 +1466,19 @@
             "id": "385",
             "record": "8-6-10",
             "form": "LDLLW",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 1.77,
-            "draw": 3.7,
-            "away": 4.6,
+            "home": 1.65,
+            "draw": 4.1,
+            "away": 5.25,
             "_est": false,
             "_missing": false,
-            "over": 2.0,
-            "under": 1.77,
-            "over_2.5": 2.0,
-            "under_2.5": 1.77,
+            "over": 1.77,
+            "under": 2.0,
+            "over_2.5": 1.77,
+            "under_2.5": 2.0,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -1493,7 +1493,7 @@
               "MatchMind",
               "GoalsGuru"
             ],
-            "odds": 3.7,
+            "odds": 4.1,
             "tippable": true
           },
           "bet_builder": {
@@ -2117,10 +2117,19 @@
               "outcome": "draw",
               "label": "Draw",
               "model_pct": 45,
-              "implied_pct": 26,
-              "odds": 3.7,
-              "edge": 0.195,
-              "note": "Draw at 3.70 (~26% implied) but model ~45%. League draws land ~22\u201328% \u2014 this price may be long."
+              "implied_pct": 23,
+              "odds": 4.1,
+              "edge": 0.218,
+              "note": "Draw at 4.10 (~23% implied) but model ~45%. League draws land ~22\u201328% \u2014 this price may be long."
+            },
+            {
+              "outcome": "away",
+              "label": "Portsmouth win",
+              "model_pct": 25,
+              "implied_pct": 18,
+              "odds": 5.25,
+              "edge": 0.07,
+              "note": "Portsmouth win at 5.25 looks overpriced vs model 25% (market ~18%)."
             }
           ],
           "tips": [
@@ -2129,24 +2138,24 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 64,
-              "odds": 3.7,
+              "odds": 4.1,
               "probs": {
                 "home": 0.295,
                 "draw": 0.452,
                 "away": 0.253
               },
-              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBirmingham City last 5 overall: LLDL (0-1-3 in that run).\n\nPortsmouth last 5 overall: LLWLD (1-1-3).\n\nBirmingham City season record is 11-6-7 (wins-draws-losses overall), 46% wins, 1.62 pts/game.\n\nPortsmouth season record is 8-6-10 (W-D-L overall), 33% wins, 1.25 pts/game.\n\nLast-5 form is close (gap +0.06), so the draw at about 3.70 is preferred over forcing a side.\n\nH2H last 1 (mild factor only): W from Birmingham City's view \u2014 form still leads.\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBirmingham City last 5 overall: LLDL (0-1-3 in that run).\n\nPortsmouth last 5 overall: LLWLD (1-1-3).\n\nBirmingham City season record is 11-6-7 (wins-draws-losses overall), 46% wins, 1.62 pts/game.\n\nPortsmouth season record is 8-6-10 (W-D-L overall), 33% wins, 1.25 pts/game.\n\nLast-5 form is close (gap +0.06), so the draw at about 4.10 is preferred over forcing a side.\n\nH2H last 1 (mild factor only): W from Birmingham City's view \u2014 form still leads.\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
             {
               "bot": "GoalsGuru",
               "pick": "draw",
-              "pick_label": "Draw @ 3.70 (value)",
+              "pick_label": "Draw @ 4.10 (value)",
               "market": "1X2 value",
               "selection": "Draw",
               "conf": 86,
-              "odds": 3.7,
+              "odds": 4.1,
               "probs": {
                 "home": 0.295,
                 "draw": 0.452,
@@ -2157,17 +2166,26 @@
                   "outcome": "draw",
                   "label": "Draw",
                   "model_pct": 45,
-                  "implied_pct": 26,
-                  "odds": 3.7,
-                  "edge": 0.195,
-                  "note": "Draw at 3.70 (~26% implied) but model ~45%. League draws land ~22\u201328% \u2014 this price may be long."
+                  "implied_pct": 23,
+                  "odds": 4.1,
+                  "edge": 0.218,
+                  "note": "Draw at 4.10 (~23% implied) but model ~45%. League draws land ~22\u201328% \u2014 this price may be long."
+                },
+                {
+                  "outcome": "away",
+                  "label": "Portsmouth win",
+                  "model_pct": 25,
+                  "implied_pct": 18,
+                  "odds": 5.25,
+                  "edge": 0.07,
+                  "note": "Portsmouth win at 5.25 looks overpriced vs model 25% (market ~18%)."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.70 (~26% implied) but model ~45%. League draws land ~22\u201328% \u2014 this price may be long. Model 45% vs market ~26% \u2014 edge ~20%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 4.10 (~23% implied) but model ~45%. League draws land ~22\u201328% \u2014 this price may be long. Model 45% vs market ~23% \u2014 edge ~22%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
               "kind": "value",
-              "edge": 0.195,
+              "edge": 0.218,
               "model_pct": 45,
-              "implied_pct": 26,
+              "implied_pct": 23,
               "stars": 1
             },
             {
@@ -2175,9 +2193,9 @@
               "pick": "over_2.5",
               "pick_label": "Over 2.5 goals",
               "conf": 84,
-              "odds": 2.0,
+              "odds": 1.77,
               "odds_source": "market_2.5",
-              "reason": "GoalsRun \u03bc\u22483.78 (exp 2.00-1.82). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Birmingham City L3 overall GF/GA rate 1.67/2.00. | Portsmouth L3 overall GF/GA rate 2.00/3.00. | Birmingham City home L5 rate 1.60/2.60. | Portsmouth away L5 rate 0.80/1.40. | Confidence 84%. Stake: goals market only. | Market O/U 2.5 @ 2.0 (ESPN/DraftKings, same feed as 1X2).",
+              "reason": "GoalsRun \u03bc\u22483.78 (exp 2.00-1.82). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Birmingham City L3 overall GF/GA rate 1.67/2.00. | Portsmouth L3 overall GF/GA rate 2.00/3.00. | Birmingham City home L5 rate 1.60/2.60. | Portsmouth away L5 rate 0.80/1.40. | Confidence 84%. Stake: goals market only. | Market O/U 2.5 @ 1.77 (ESPN/DraftKings, same feed as 1X2).",
               "kind": "goals",
               "mu": 3.778,
               "exp_home": 2.003,
@@ -2191,7 +2209,7 @@
           "name": "Bristol City vs West Ham United",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Ashton Gate",
           "home": {
             "name": "Bristol City",
@@ -2208,19 +2226,19 @@
             "id": "371",
             "record": "10-8-6",
             "form": "WDWWL",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 5.0,
-            "draw": 4.1,
-            "away": 1.67,
+            "home": 5.5,
+            "draw": 4.2,
+            "away": 1.59,
             "_est": false,
             "_missing": false,
-            "over": 1.8,
-            "under": 2.0,
-            "over_2.5": 1.8,
-            "under_2.5": 2.0,
+            "over": 1.83,
+            "under": 1.91,
+            "over_2.5": 1.83,
+            "under_2.5": 1.91,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -2234,7 +2252,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 1.67,
+            "odds": 1.59,
             "tippable": true
           },
           "bet_builder": {
@@ -2875,10 +2893,10 @@
               "outcome": "home",
               "label": "Bristol City win",
               "model_pct": 26,
-              "implied_pct": 19,
-              "odds": 5.0,
-              "edge": 0.066,
-              "note": "Bristol City win at 5.00 looks overpriced vs model 26% (market ~19%)."
+              "implied_pct": 17,
+              "odds": 5.5,
+              "edge": 0.085,
+              "note": "Bristol City win at 5.50 looks overpriced vs model 26% (market ~17%)."
             }
           ],
           "tips": [
@@ -2887,24 +2905,24 @@
               "pick": "away",
               "pick_label": "West Ham United win",
               "conf": 67,
-              "odds": 1.67,
+              "odds": 1.59,
               "probs": {
                 "home": 0.258,
                 "draw": 0.221,
                 "away": 0.521
               },
-              "reason": "TIP: West Ham United win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBristol City last 5 overall: LLLDL (0-1-4 in that run).\n\nWest Ham United last 5 overall: WWDLL (2-1-2).\n\nBristol City season record is 5-5-14 (wins-draws-losses overall), 21% wins, 0.83 pts/game.\n\nWest Ham United season record is 10-8-6 (W-D-L overall), 42% wins, 1.58 pts/game.\n\nRecent form edges toward West Ham United away from home (price about 1.67).\n\nH2H last 1 (mild factor only): L from Bristol City's view \u2014 form still leads.\n\nConfidence in this selection: 67%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: West Ham United win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBristol City last 5 overall: LLLDL (0-1-4 in that run).\n\nWest Ham United last 5 overall: WWDLL (2-1-2).\n\nBristol City season record is 5-5-14 (wins-draws-losses overall), 21% wins, 0.83 pts/game.\n\nWest Ham United season record is 10-8-6 (W-D-L overall), 42% wins, 1.58 pts/game.\n\nRecent form edges toward West Ham United away from home (price about 1.59).\n\nH2H last 1 (mild factor only): L from Bristol City's view \u2014 form still leads.\n\nConfidence in this selection: 67%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
             {
               "bot": "GoalsGuru",
               "pick": "home",
-              "pick_label": "Bristol City win @ 5.00 (value)",
+              "pick_label": "Bristol City win @ 5.50 (value)",
               "market": "1X2 value",
               "selection": "Bristol City win",
-              "conf": 65,
-              "odds": 5.0,
+              "conf": 69,
+              "odds": 5.5,
               "probs": {
                 "home": 0.258,
                 "draw": 0.221,
@@ -2915,17 +2933,17 @@
                   "outcome": "home",
                   "label": "Bristol City win",
                   "model_pct": 26,
-                  "implied_pct": 19,
-                  "odds": 5.0,
-                  "edge": 0.066,
-                  "note": "Bristol City win at 5.00 looks overpriced vs model 26% (market ~19%)."
+                  "implied_pct": 17,
+                  "odds": 5.5,
+                  "edge": 0.085,
+                  "note": "Bristol City win at 5.50 looks overpriced vs model 26% (market ~17%)."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Bristol City win at 5.00 looks overpriced vs model 26% (market ~19%). Model 26% vs market ~19% \u2014 edge ~7%. Only tips when the odds look longer than the real chance (long draws / underdogs). Bristol City are not short; model still likes their chance more than the book.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Bristol City win at 5.50 looks overpriced vs model 26% (market ~17%). Model 26% vs market ~17% \u2014 edge ~8%. Only tips when the odds look longer than the real chance (long draws / underdogs). Bristol City are not short; model still likes their chance more than the book.",
               "kind": "value",
-              "edge": 0.066,
+              "edge": 0.085,
               "model_pct": 26,
-              "implied_pct": 19,
+              "implied_pct": 17,
               "stars": 1
             },
             {
@@ -2933,9 +2951,9 @@
               "pick": "over_2.5",
               "pick_label": "Over 2.5 goals",
               "conf": 64,
-              "odds": 1.8,
+              "odds": 1.83,
               "odds_source": "market_2.5",
-              "reason": "GoalsRun \u03bc\u22482.97 (exp 0.67-2.30). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Bristol City L3 overall GF/GA rate 0.67/2.67. | West Ham United L3 overall GF/GA rate 2.00/0.33. | Bristol City home L5 rate 0.80/3.40. | West Ham United away L5 rate 1.40/0.80. | Confidence 64%. Stake: goals market only. | Market O/U 2.5 @ 1.8 (ESPN/DraftKings, same feed as 1X2).",
+              "reason": "GoalsRun \u03bc\u22482.97 (exp 0.67-2.30). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Bristol City L3 overall GF/GA rate 0.67/2.67. | West Ham United L3 overall GF/GA rate 2.00/0.33. | Bristol City home L5 rate 0.80/3.40. | West Ham United away L5 rate 1.40/0.80. | Confidence 64%. Stake: goals market only. | Market O/U 2.5 @ 1.83 (ESPN/DraftKings, same feed as 1X2).",
               "kind": "goals",
               "mu": 2.97,
               "exp_home": 0.67,
@@ -2949,7 +2967,7 @@
           "name": "Derby County vs Blackburn Rovers",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Pride Park",
           "home": {
             "name": "Derby County",
@@ -2966,19 +2984,19 @@
             "id": "365",
             "record": "9-5-10",
             "form": "DLLLD",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
             "home": 2.35,
-            "draw": 3.5,
-            "away": 2.95,
+            "draw": 3.35,
+            "away": 3.1,
             "_est": false,
             "_missing": false,
-            "over": 1.87,
-            "under": 1.91,
-            "over_2.5": 1.87,
-            "under_2.5": 1.91,
+            "over": 2.0,
+            "under": 1.77,
+            "over_2.5": 2.0,
+            "under_2.5": 1.77,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -2990,10 +3008,9 @@
             "strength": "solid",
             "odds_est": false,
             "bots": [
-              "MatchMind",
-              "GoalsGuru"
+              "MatchMind"
             ],
-            "odds": 3.5,
+            "odds": 3.35,
             "tippable": true
           },
           "bet_builder": {
@@ -3617,62 +3634,21 @@
             ]
           },
           "tippable": true,
-          "value_flags": [
-            {
-              "outcome": "draw",
-              "label": "Draw",
-              "model_pct": 44,
-              "implied_pct": 27,
-              "odds": 3.5,
-              "edge": 0.169,
-              "note": "Draw at 3.50 (~27% implied) but model ~44%. League draws land ~22\u201328% \u2014 this price may be long."
-            }
-          ],
+          "value_flags": [],
           "tips": [
             {
               "bot": "MatchMind",
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 63,
-              "odds": 3.5,
+              "odds": 3.35,
               "probs": {
                 "home": 0.291,
                 "draw": 0.441,
                 "away": 0.268
               },
-              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nDerby County last 5 overall: DDWD (1-3-0 in that run, unbeaten).\n\nBlackburn Rovers last 5 overall: WLLWD (2-1-2).\n\nDerby County season record is 4-9-11 (wins-draws-losses overall), 17% wins, 0.88 pts/game.\n\nBlackburn Rovers season record is 9-5-10 (W-D-L overall), 38% wins, 1.33 pts/game.\n\nLast-5 form is close (gap +0.02), so the draw at about 3.50 is preferred over forcing a side.\n\nH2H last 1 (mild factor only): W from Derby County's view \u2014 form still leads.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nDerby County last 5 overall: DDWD (1-3-0 in that run, unbeaten).\n\nBlackburn Rovers last 5 overall: WLLWD (2-1-2).\n\nDerby County season record is 4-9-11 (wins-draws-losses overall), 17% wins, 0.88 pts/game.\n\nBlackburn Rovers season record is 9-5-10 (W-D-L overall), 38% wins, 1.33 pts/game.\n\nLast-5 form is close (gap +0.02), so the draw at about 3.35 is preferred over forcing a side.\n\nH2H last 1 (mild factor only): W from Derby County's view \u2014 form still leads.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
-              "stars": 1
-            },
-            {
-              "bot": "GoalsGuru",
-              "pick": "draw",
-              "pick_label": "Draw @ 3.50 (value)",
-              "market": "1X2 value",
-              "selection": "Draw",
-              "conf": 80,
-              "odds": 3.5,
-              "probs": {
-                "home": 0.291,
-                "draw": 0.441,
-                "away": 0.268
-              },
-              "value_flags": [
-                {
-                  "outcome": "draw",
-                  "label": "Draw",
-                  "model_pct": 44,
-                  "implied_pct": 27,
-                  "odds": 3.5,
-                  "edge": 0.169,
-                  "note": "Draw at 3.50 (~27% implied) but model ~44%. League draws land ~22\u201328% \u2014 this price may be long."
-                }
-              ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.50 (~27% implied) but model ~44%. League draws land ~22\u201328% \u2014 this price may be long. Model 44% vs market ~27% \u2014 edge ~17%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
-              "kind": "value",
-              "edge": 0.169,
-              "model_pct": 44,
-              "implied_pct": 27,
               "stars": 1
             }
           ]
@@ -3682,7 +3658,7 @@
           "name": "Middlesbrough vs Preston North End",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Riverside Stadium",
           "home": {
             "name": "Middlesbrough",
@@ -3690,7 +3666,7 @@
             "id": "369",
             "record": "14-6-4",
             "form": "DLWWW",
-            "score": "0",
+            "score": "4",
             "winner": false
           },
           "away": {
@@ -3703,13 +3679,13 @@
             "winner": false
           },
           "odds": {
-            "home": 1.3,
-            "draw": 6.0,
-            "away": 9.0,
+            "home": 1.35,
+            "draw": 5.5,
+            "away": 8.0,
             "_est": false,
             "_missing": false,
-            "over": 2.25,
-            "under": 1.62,
+            "over": 2.2,
+            "under": 1.67,
             "ou_line": 3.5,
             "over_under": 3.5
           },
@@ -3723,7 +3699,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 1.3,
+            "odds": 1.35,
             "tippable": true
           },
           "bet_builder": {
@@ -4331,19 +4307,19 @@
               "outcome": "away",
               "label": "Preston North End win",
               "model_pct": 28,
-              "implied_pct": 11,
-              "odds": 9.0,
-              "edge": 0.176,
-              "note": "Preston North End win at 9.00 (~11% implied) vs model ~28%. If that edge holds, the price is bigger than the chance."
+              "implied_pct": 12,
+              "odds": 8.0,
+              "edge": 0.163,
+              "note": "Preston North End win at 8.00 (~12% implied) vs model ~28%. If that edge holds, the price is bigger than the chance."
             },
             {
               "outcome": "draw",
               "label": "Draw",
               "model_pct": 27,
-              "implied_pct": 16,
-              "odds": 6.0,
-              "edge": 0.11,
-              "note": "Draw at 6.00 (~16% implied) but model ~27%. League draws land ~22\u201328% \u2014 this price may be long."
+              "implied_pct": 17,
+              "odds": 5.5,
+              "edge": 0.095,
+              "note": "Draw at 5.50 (~17% implied) but model ~27%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
           "tips": [
@@ -4352,24 +4328,24 @@
               "pick": "home",
               "pick_label": "Middlesbrough win",
               "conf": 64,
-              "odds": 1.3,
+              "odds": 1.35,
               "probs": {
                 "home": 0.449,
                 "draw": 0.269,
                 "away": 0.282
               },
-              "reason": "TIP: Middlesbrough win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nMiddlesbrough last 5 overall: WWDWW (4-1-0 in that run, unbeaten).\n\nPreston North End last 5 overall: WDD (1-2-0, unbeaten).\n\nMiddlesbrough season record is 14-6-4 (wins-draws-losses overall), 58% wins, 2.00 pts/game.\n\nPreston North End season record is 4-7-13 (W-D-L overall), 17% wins, 0.79 pts/game.\n\nRecent form edges toward Middlesbrough in Championship (price about 1.30).\n\nH2H last 1 (mild factor only): W from Middlesbrough's view \u2014 form still leads.\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Middlesbrough win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nMiddlesbrough last 5 overall: WWDWW (4-1-0 in that run, unbeaten).\n\nPreston North End last 5 overall: WDD (1-2-0, unbeaten).\n\nMiddlesbrough season record is 14-6-4 (wins-draws-losses overall), 58% wins, 2.00 pts/game.\n\nPreston North End season record is 4-7-13 (W-D-L overall), 17% wins, 0.79 pts/game.\n\nRecent form edges toward Middlesbrough in Championship (price about 1.35).\n\nH2H last 1 (mild factor only): W from Middlesbrough's view \u2014 form still leads.\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
             {
               "bot": "GoalsGuru",
               "pick": "away",
-              "pick_label": "Preston North End win @ 9.00 (value)",
+              "pick_label": "Preston North End win @ 8.00 (value)",
               "market": "1X2 value",
               "selection": "Preston North End win",
               "conf": 86,
-              "odds": 9.0,
+              "odds": 8.0,
               "probs": {
                 "home": 0.449,
                 "draw": 0.269,
@@ -4380,26 +4356,26 @@
                   "outcome": "away",
                   "label": "Preston North End win",
                   "model_pct": 28,
-                  "implied_pct": 11,
-                  "odds": 9.0,
-                  "edge": 0.176,
-                  "note": "Preston North End win at 9.00 (~11% implied) vs model ~28%. If that edge holds, the price is bigger than the chance."
+                  "implied_pct": 12,
+                  "odds": 8.0,
+                  "edge": 0.163,
+                  "note": "Preston North End win at 8.00 (~12% implied) vs model ~28%. If that edge holds, the price is bigger than the chance."
                 },
                 {
                   "outcome": "draw",
                   "label": "Draw",
                   "model_pct": 27,
-                  "implied_pct": 16,
-                  "odds": 6.0,
-                  "edge": 0.11,
-                  "note": "Draw at 6.00 (~16% implied) but model ~27%. League draws land ~22\u201328% \u2014 this price may be long."
+                  "implied_pct": 17,
+                  "odds": 5.5,
+                  "edge": 0.095,
+                  "note": "Draw at 5.50 (~17% implied) but model ~27%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Preston North End win at 9.00 (~11% implied) vs model ~28%. If that edge holds, the price is bigger than the chance. Model 28% vs market ~11% \u2014 edge ~18%. Only tips when the odds look longer than the real chance (long draws / underdogs). Preston North End are priced as outsiders; model still gives them a realistic shot.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Preston North End win at 8.00 (~12% implied) vs model ~28%. If that edge holds, the price is bigger than the chance. Model 28% vs market ~12% \u2014 edge ~16%. Only tips when the odds look longer than the real chance (long draws / underdogs). Preston North End are priced as outsiders; model still gives them a realistic shot.",
               "kind": "value",
-              "edge": 0.176,
+              "edge": 0.163,
               "model_pct": 28,
-              "implied_pct": 11,
+              "implied_pct": 12,
               "stars": 1
             }
           ]
@@ -4409,7 +4385,7 @@
           "name": "Norwich City vs Lincoln City",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Carrow Road",
           "home": {
             "name": "Norwich City",
@@ -4417,7 +4393,7 @@
             "id": "381",
             "record": "10-6-8",
             "form": "DDWDD",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
@@ -4430,15 +4406,15 @@
             "winner": false
           },
           "odds": {
-            "home": 1.65,
-            "draw": 4.3,
-            "away": 4.8,
+            "home": 1.61,
+            "draw": 4.2,
+            "away": 5.5,
             "_est": false,
             "_missing": false,
-            "over": 1.74,
-            "under": 2.05,
-            "over_2.5": 1.74,
-            "under_2.5": 2.05,
+            "over": 1.77,
+            "under": 2.0,
+            "over_2.5": 1.77,
+            "under_2.5": 2.0,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -4452,7 +4428,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 1.65,
+            "odds": 1.61,
             "tippable": true
           },
           "bet_builder": {
@@ -5066,13 +5042,13 @@
               "pick": "home",
               "pick_label": "Norwich City win",
               "conf": 69,
-              "odds": 1.65,
+              "odds": 1.61,
               "probs": {
                 "home": 0.555,
                 "draw": 0.22,
                 "away": 0.225
               },
-              "reason": "TIP: Norwich City win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nNorwich City last 5 overall: WWDDW (3-2-0 in that run, unbeaten).\n\nLincoln City last 5 overall: LDL (0-1-2).\n\nNorwich City season record is 10-6-8 (wins-draws-losses overall), 42% wins, 1.50 pts/game.\n\nLincoln City season record is 5-7-12 (W-D-L overall), 21% wins, 0.92 pts/game.\n\nRecent form edges toward Norwich City in Championship (price about 1.65).\n\nH2H last 1 (mild factor only): D from Norwich City's view \u2014 form still leads.\n\nConfidence in this selection: 69%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Norwich City win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nNorwich City last 5 overall: WWDDW (3-2-0 in that run, unbeaten).\n\nLincoln City last 5 overall: LDL (0-1-2).\n\nNorwich City season record is 10-6-8 (wins-draws-losses overall), 42% wins, 1.50 pts/game.\n\nLincoln City season record is 5-7-12 (W-D-L overall), 21% wins, 0.92 pts/game.\n\nRecent form edges toward Norwich City in Championship (price about 1.61).\n\nH2H last 1 (mild factor only): D from Norwich City's view \u2014 form still leads.\n\nConfidence in this selection: 69%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
@@ -5081,9 +5057,9 @@
               "pick": "under_2.5",
               "pick_label": "Under 2.5 goals",
               "conf": 65,
-              "odds": 2.05,
+              "odds": 2.0,
               "odds_source": "market_2.5",
-              "reason": "GoalsRun \u03bc\u22481.89 (exp 1.32-0.58). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Norwich City L3 overall GF/GA rate 1.67/0.67. | Lincoln City L3 overall GF/GA rate 0.33/0.67. | Norwich City home L5 rate 1.60/0.80. | Lincoln City away L5 rate 0.60/1.00. | Confidence 65%. Stake: goals market only. | Market O/U 2.5 @ 2.05 (ESPN/DraftKings, same feed as 1X2).",
+              "reason": "GoalsRun \u03bc\u22481.89 (exp 1.32-0.58). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Norwich City L3 overall GF/GA rate 1.67/0.67. | Lincoln City L3 overall GF/GA rate 0.33/0.67. | Norwich City home L5 rate 1.60/0.80. | Lincoln City away L5 rate 0.60/1.00. | Confidence 65%. Stake: goals market only. | Market O/U 2.5 @ 2.0 (ESPN/DraftKings, same feed as 1X2).",
               "kind": "goals",
               "mu": 1.895,
               "exp_home": 1.318,
@@ -5097,7 +5073,7 @@
           "name": "Southampton vs Cardiff City",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "St. Mary's Stadium",
           "home": {
             "name": "Southampton",
@@ -5105,7 +5081,7 @@
             "id": "376",
             "record": "11-6-7",
             "form": "LLWLD",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
@@ -5118,13 +5094,13 @@
             "winner": false
           },
           "odds": {
-            "home": 1.95,
-            "draw": 4.2,
-            "away": 3.25,
+            "home": 1.83,
+            "draw": 4.3,
+            "away": 3.65,
             "_est": false,
             "_missing": false,
-            "over": 1.77,
-            "under": 2.0,
+            "over": 1.74,
+            "under": 2.05,
             "ou_line": 3.5,
             "over_under": 3.5
           },
@@ -5138,7 +5114,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 3.25,
+            "odds": 3.65,
             "tippable": true
           },
           "bet_builder": {
@@ -5755,21 +5731,62 @@
             "card_flags": []
           },
           "tippable": true,
-          "value_flags": [],
+          "value_flags": [
+            {
+              "outcome": "draw",
+              "label": "Draw",
+              "model_pct": 26,
+              "implied_pct": 22,
+              "odds": 4.3,
+              "edge": 0.043,
+              "note": "Draw at 4.30 (~22% implied) but model ~26%. League draws land ~22\u201328% \u2014 this price may be long."
+            }
+          ],
           "tips": [
             {
               "bot": "MatchMind",
               "pick": "away",
               "pick_label": "Cardiff City win",
               "conf": 63,
-              "odds": 3.25,
+              "odds": 3.65,
               "probs": {
                 "home": 0.298,
                 "draw": 0.264,
                 "away": 0.438
               },
-              "reason": "TIP: Cardiff City win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nSouthampton last 5 overall: LWDWW (3-1-1 in that run).\n\nCardiff City last 5 overall: WWDL (2-1-1).\n\nSouthampton season record is 11-6-7 (wins-draws-losses overall), 46% wins, 1.62 pts/game.\n\nCardiff City season record is 8-7-9 (W-D-L overall), 33% wins, 1.29 pts/game.\n\nRecent form edges toward Cardiff City away from home (price about 3.25).\n\nH2H last 1 (mild factor only): L from Southampton's view \u2014 form still leads.\n\nHome stronger at weekends.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Cardiff City win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nSouthampton last 5 overall: LWDWW (3-1-1 in that run).\n\nCardiff City last 5 overall: WWDL (2-1-1).\n\nSouthampton season record is 11-6-7 (wins-draws-losses overall), 46% wins, 1.62 pts/game.\n\nCardiff City season record is 8-7-9 (W-D-L overall), 33% wins, 1.29 pts/game.\n\nRecent form edges toward Cardiff City away from home (price about 3.65).\n\nH2H last 1 (mild factor only): L from Southampton's view \u2014 form still leads.\n\nHome stronger at weekends.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
+              "stars": 1
+            },
+            {
+              "bot": "GoalsGuru",
+              "pick": "draw",
+              "pick_label": "Draw @ 4.30 (value)",
+              "market": "1X2 value",
+              "selection": "Draw",
+              "conf": 59,
+              "odds": 4.3,
+              "probs": {
+                "home": 0.298,
+                "draw": 0.264,
+                "away": 0.438
+              },
+              "value_flags": [
+                {
+                  "outcome": "draw",
+                  "label": "Draw",
+                  "model_pct": 26,
+                  "implied_pct": 22,
+                  "odds": 4.3,
+                  "edge": 0.043,
+                  "note": "Draw at 4.30 (~22% implied) but model ~26%. League draws land ~22\u201328% \u2014 this price may be long."
+                }
+              ],
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 4.30 (~22% implied) but model ~26%. League draws land ~22\u201328% \u2014 this price may be long. Model 26% vs market ~22% \u2014 edge ~4%. Only tips when the odds look longer than the real chance (long draws / underdogs).",
+              "kind": "value",
+              "edge": 0.043,
+              "model_pct": 26,
+              "implied_pct": 22,
               "stars": 1
             },
             {
@@ -5777,9 +5794,9 @@
               "pick": "over_2.5",
               "pick_label": "Over 2.5 goals",
               "conf": 83,
-              "odds": 1.41,
+              "odds": 1.4,
               "odds_source": "derived_from_3.5",
-              "reason": "GoalsRun \u03bc\u22483.62 (exp 1.60-2.07). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Southampton L3 overall GF/GA rate 1.33/2.33. | Cardiff City L3 overall GF/GA rate 2.67/1.67. | Southampton home L5 rate 1.60/1.20. | Cardiff City away L5 rate 1.80/1.60. | Confidence 83%. Stake: goals market only. | O/U 2.5 @ 1.41 derived from book total line (derived_from_3.5) so ROI is not stuck on blank/fake prices. Check Sky for exact 2.5.",
+              "reason": "GoalsRun \u03bc\u22483.62 (exp 1.60-2.07). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Southampton L3 overall GF/GA rate 1.33/2.33. | Cardiff City L3 overall GF/GA rate 2.67/1.67. | Southampton home L5 rate 1.60/1.20. | Cardiff City away L5 rate 1.80/1.60. | Confidence 83%. Stake: goals market only. | O/U 2.5 @ 1.4 derived from book total line (derived_from_3.5) so ROI is not stuck on blank/fake prices. Check Sky for exact 2.5.",
               "kind": "goals",
               "mu": 3.62,
               "exp_home": 1.597,
@@ -5793,7 +5810,7 @@
           "name": "Swansea City vs Charlton Athletic",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Swansea.com Stadium",
           "home": {
             "name": "Swansea City",
@@ -5801,7 +5818,7 @@
             "id": "318",
             "record": "10-7-7",
             "form": "DDDDL",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "away": {
@@ -5814,15 +5831,15 @@
             "winner": false
           },
           "odds": {
-            "home": 1.56,
-            "draw": 4.4,
-            "away": 5.5,
+            "home": 1.67,
+            "draw": 4.0,
+            "away": 5.0,
             "_est": false,
             "_missing": false,
-            "over": 1.67,
-            "under": 2.2,
-            "over_2.5": 1.67,
-            "under_2.5": 2.2,
+            "over": 1.74,
+            "under": 2.05,
+            "over_2.5": 1.74,
+            "under_2.5": 2.05,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -5837,7 +5854,7 @@
               "MatchMind",
               "GoalsGuru"
             ],
-            "odds": 4.4,
+            "odds": 4.0,
             "tippable": true
           },
           "bet_builder": {
@@ -6464,19 +6481,19 @@
               "outcome": "draw",
               "label": "Draw",
               "model_pct": 37,
-              "implied_pct": 22,
-              "odds": 4.4,
-              "edge": 0.158,
-              "note": "Draw at 4.40 (~22% implied) but model ~37%. League draws land ~22\u201328% \u2014 this price may be long."
+              "implied_pct": 24,
+              "odds": 4.0,
+              "edge": 0.136,
+              "note": "Draw at 4.00 (~24% implied) but model ~37%. League draws land ~22\u201328% \u2014 this price may be long."
             },
             {
               "outcome": "away",
               "label": "Charlton Athletic win",
               "model_pct": 28,
-              "implied_pct": 17,
-              "odds": 5.5,
-              "edge": 0.11,
-              "note": "Charlton Athletic win at 5.50 looks overpriced vs model 28% (market ~17%)."
+              "implied_pct": 19,
+              "odds": 5.0,
+              "edge": 0.092,
+              "note": "Charlton Athletic win at 5.00 looks overpriced vs model 28% (market ~19%)."
             }
           ],
           "tips": [
@@ -6485,24 +6502,24 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 60,
-              "odds": 4.4,
+              "odds": 4.0,
               "probs": {
                 "home": 0.342,
                 "draw": 0.374,
                 "away": 0.283
               },
-              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nSwansea City last 5 overall: DDLW (1-2-1 in that run).\n\nCharlton Athletic last 5 overall: LDLLL (0-1-4).\n\nSwansea City season record is 10-7-7 (wins-draws-losses overall), 42% wins, 1.54 pts/game.\n\nCharlton Athletic season record is 7-7-10 (W-D-L overall), 29% wins, 1.17 pts/game.\n\nLast-5 form is close (gap +0.14), so the draw at about 4.40 is preferred over forcing a side.\n\nH2H last 1 (mild factor only): D from Swansea City's view \u2014 form still leads.\n\nConfidence in this selection: 60%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nSwansea City last 5 overall: DDLW (1-2-1 in that run).\n\nCharlton Athletic last 5 overall: LDLLL (0-1-4).\n\nSwansea City season record is 10-7-7 (wins-draws-losses overall), 42% wins, 1.54 pts/game.\n\nCharlton Athletic season record is 7-7-10 (W-D-L overall), 29% wins, 1.17 pts/game.\n\nLast-5 form is close (gap +0.14), so the draw at about 4.00 is preferred over forcing a side.\n\nH2H last 1 (mild factor only): D from Swansea City's view \u2014 form still leads.\n\nConfidence in this selection: 60%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
             {
               "bot": "GoalsGuru",
               "pick": "draw",
-              "pick_label": "Draw @ 4.40 (value)",
+              "pick_label": "Draw @ 4.00 (value)",
               "market": "1X2 value",
               "selection": "Draw",
-              "conf": 80,
-              "odds": 4.4,
+              "conf": 75,
+              "odds": 4.0,
               "probs": {
                 "home": 0.342,
                 "draw": 0.374,
@@ -6513,26 +6530,26 @@
                   "outcome": "draw",
                   "label": "Draw",
                   "model_pct": 37,
-                  "implied_pct": 22,
-                  "odds": 4.4,
-                  "edge": 0.158,
-                  "note": "Draw at 4.40 (~22% implied) but model ~37%. League draws land ~22\u201328% \u2014 this price may be long."
+                  "implied_pct": 24,
+                  "odds": 4.0,
+                  "edge": 0.136,
+                  "note": "Draw at 4.00 (~24% implied) but model ~37%. League draws land ~22\u201328% \u2014 this price may be long."
                 },
                 {
                   "outcome": "away",
                   "label": "Charlton Athletic win",
                   "model_pct": 28,
-                  "implied_pct": 17,
-                  "odds": 5.5,
-                  "edge": 0.11,
-                  "note": "Charlton Athletic win at 5.50 looks overpriced vs model 28% (market ~17%)."
+                  "implied_pct": 19,
+                  "odds": 5.0,
+                  "edge": 0.092,
+                  "note": "Charlton Athletic win at 5.00 looks overpriced vs model 28% (market ~19%)."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 4.40 (~22% implied) but model ~37%. League draws land ~22\u201328% \u2014 this price may be long. Model 37% vs market ~22% \u2014 edge ~16%. Only tips when the odds look longer than the real chance (long draws / underdogs).",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 4.00 (~24% implied) but model ~37%. League draws land ~22\u201328% \u2014 this price may be long. Model 37% vs market ~24% \u2014 edge ~14%. Only tips when the odds look longer than the real chance (long draws / underdogs).",
               "kind": "value",
-              "edge": 0.158,
+              "edge": 0.136,
               "model_pct": 37,
-              "implied_pct": 22,
+              "implied_pct": 24,
               "stars": 1
             }
           ]
@@ -6542,7 +6559,7 @@
           "name": "Watford vs Queens Park Rangers",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Vicarage Road",
           "home": {
             "name": "Watford",
@@ -6559,19 +6576,19 @@
             "id": "334",
             "record": "8-10-6",
             "form": "DDLWL",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 2.9,
-            "draw": 3.55,
-            "away": 2.35,
+            "home": 3.2,
+            "draw": 3.6,
+            "away": 2.2,
             "_est": false,
             "_missing": false,
-            "over": 1.8,
-            "under": 2.0,
-            "over_2.5": 1.8,
-            "under_2.5": 2.0,
+            "over": 1.77,
+            "under": 2.05,
+            "over_2.5": 1.77,
+            "under_2.5": 2.05,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -6586,7 +6603,7 @@
               "MatchMind",
               "GoalsGuru"
             ],
-            "odds": 3.55,
+            "odds": 3.6,
             "tippable": true
           },
           "bet_builder": {
@@ -7286,9 +7303,9 @@
               "label": "Draw",
               "model_pct": 41,
               "implied_pct": 27,
-              "odds": 3.55,
-              "edge": 0.145,
-              "note": "Draw at 3.55 (~27% implied) but model ~41%. League draws land ~22\u201328% \u2014 this price may be long."
+              "odds": 3.6,
+              "edge": 0.147,
+              "note": "Draw at 3.60 (~27% implied) but model ~41%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
           "tips": [
@@ -7297,24 +7314,24 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 62,
-              "odds": 3.55,
+              "odds": 3.6,
               "probs": {
                 "home": 0.311,
                 "draw": 0.413,
                 "away": 0.276
               },
-              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nWatford last 5 overall: DWLLD (1-2-2 in that run).\n\nQueens Park Rangers last 5 overall: DLLDW (1-2-2).\n\nWatford season record is 5-7-12 (wins-draws-losses overall), 21% wins, 0.92 pts/game.\n\nQueens Park Rangers season record is 8-10-6 (W-D-L overall), 33% wins, 1.42 pts/game.\n\nLast-5 form is close (gap +0.10), so the draw at about 3.55 is preferred over forcing a side.\n\nH2H last 5 (mild factor only): LLWLD from Watford's view \u2014 form still leads.\n\nAway stronger at weekends.\n\nConfidence in this selection: 62%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nWatford last 5 overall: DWLLD (1-2-2 in that run).\n\nQueens Park Rangers last 5 overall: DLLDW (1-2-2).\n\nWatford season record is 5-7-12 (wins-draws-losses overall), 21% wins, 0.92 pts/game.\n\nQueens Park Rangers season record is 8-10-6 (W-D-L overall), 33% wins, 1.42 pts/game.\n\nLast-5 form is close (gap +0.10), so the draw at about 3.60 is preferred over forcing a side.\n\nH2H last 5 (mild factor only): LLWLD from Watford's view \u2014 form still leads.\n\nAway stronger at weekends.\n\nConfidence in this selection: 62%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
             {
               "bot": "GoalsGuru",
               "pick": "draw",
-              "pick_label": "Draw @ 3.55 (value)",
+              "pick_label": "Draw @ 3.60 (value)",
               "market": "1X2 value",
               "selection": "Draw",
-              "conf": 76,
-              "odds": 3.55,
+              "conf": 77,
+              "odds": 3.6,
               "probs": {
                 "home": 0.311,
                 "draw": 0.413,
@@ -7326,14 +7343,14 @@
                   "label": "Draw",
                   "model_pct": 41,
                   "implied_pct": 27,
-                  "odds": 3.55,
-                  "edge": 0.145,
-                  "note": "Draw at 3.55 (~27% implied) but model ~41%. League draws land ~22\u201328% \u2014 this price may be long."
+                  "odds": 3.6,
+                  "edge": 0.147,
+                  "note": "Draw at 3.60 (~27% implied) but model ~41%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.55 (~27% implied) but model ~41%. League draws land ~22\u201328% \u2014 this price may be long. Model 41% vs market ~27% \u2014 edge ~14%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.60 (~27% implied) but model ~41%. League draws land ~22\u201328% \u2014 this price may be long. Model 41% vs market ~27% \u2014 edge ~15%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
               "kind": "value",
-              "edge": 0.145,
+              "edge": 0.147,
               "model_pct": 41,
               "implied_pct": 27,
               "stars": 1
@@ -7343,9 +7360,9 @@
               "pick": "over_2.5",
               "pick_label": "Over 2.5 goals",
               "conf": 62,
-              "odds": 1.8,
+              "odds": 1.77,
               "odds_source": "market_2.5",
-              "reason": "GoalsRun \u03bc\u22482.92 (exp 1.62-1.35). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Watford L3 overall GF/GA rate 2.33/2.00. | Queens Park Rangers L3 overall GF/GA rate 1.33/1.67. | Watford home L5 rate 0.80/1.00. | Queens Park Rangers away L5 rate 1.00/1.20. | Confidence 62%. Stake: goals market only. | Market O/U 2.5 @ 1.8 (ESPN/DraftKings, same feed as 1X2).",
+              "reason": "GoalsRun \u03bc\u22482.92 (exp 1.62-1.35). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Watford L3 overall GF/GA rate 2.33/2.00. | Queens Park Rangers L3 overall GF/GA rate 1.33/1.67. | Watford home L5 rate 0.80/1.00. | Queens Park Rangers away L5 rate 1.00/1.20. | Confidence 62%. Stake: goals market only. | Market O/U 2.5 @ 1.77 (ESPN/DraftKings, same feed as 1X2).",
               "kind": "goals",
               "mu": 2.92,
               "exp_home": 1.622,
@@ -7359,7 +7376,7 @@
           "name": "West Bromwich Albion vs Stoke City",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "The Hawthorns",
           "home": {
             "name": "West Bromwich Albion",
@@ -7381,14 +7398,14 @@
           },
           "odds": {
             "home": 2.25,
-            "draw": 3.4,
-            "away": 3.25,
+            "draw": 3.3,
+            "away": 3.3,
             "_est": false,
             "_missing": false,
-            "over": 2.05,
-            "under": 1.74,
-            "over_2.5": 2.05,
-            "under_2.5": 1.74,
+            "over": 2.15,
+            "under": 1.69,
+            "over_2.5": 2.15,
+            "under_2.5": 1.69,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -7400,10 +7417,9 @@
             "strength": "solid",
             "odds_est": false,
             "bots": [
-              "MatchMind",
-              "GoalsGuru"
+              "MatchMind"
             ],
-            "odds": 3.4,
+            "odds": 3.3,
             "tippable": true
           },
           "bet_builder": {
@@ -8022,62 +8038,21 @@
             ]
           },
           "tippable": true,
-          "value_flags": [
-            {
-              "outcome": "draw",
-              "label": "Draw",
-              "model_pct": 43,
-              "implied_pct": 28,
-              "odds": 3.4,
-              "edge": 0.146,
-              "note": "Draw at 3.40 (~28% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long."
-            }
-          ],
+          "value_flags": [],
           "tips": [
             {
               "bot": "MatchMind",
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 62,
-              "odds": 3.4,
+              "odds": 3.3,
               "probs": {
                 "home": 0.282,
                 "draw": 0.427,
                 "away": 0.292
               },
-              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nWest Bromwich Albion last 5 overall: LWDWW (3-1-1 in that run).\n\nStoke City last 5 overall: WDLL (1-1-2).\n\nWest Bromwich Albion season record is 12-7-5 (wins-draws-losses overall), 50% wins, 1.79 pts/game.\n\nStoke City season record is 14-3-7 (W-D-L overall), 58% wins, 1.88 pts/game.\n\nLast-5 form is close (gap -0.06), so the draw at about 3.40 is preferred over forcing a side.\n\nH2H last 1 (mild factor only): L from West Bromwich Albion's view \u2014 form still leads.\n\nConfidence in this selection: 62%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nWest Bromwich Albion last 5 overall: LWDWW (3-1-1 in that run).\n\nStoke City last 5 overall: WDLL (1-1-2).\n\nWest Bromwich Albion season record is 12-7-5 (wins-draws-losses overall), 50% wins, 1.79 pts/game.\n\nStoke City season record is 14-3-7 (W-D-L overall), 58% wins, 1.88 pts/game.\n\nLast-5 form is close (gap -0.06), so the draw at about 3.30 is preferred over forcing a side.\n\nH2H last 1 (mild factor only): L from West Bromwich Albion's view \u2014 form still leads.\n\nConfidence in this selection: 62%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
-              "stars": 1
-            },
-            {
-              "bot": "GoalsGuru",
-              "pick": "draw",
-              "pick_label": "Draw @ 3.40 (value)",
-              "market": "1X2 value",
-              "selection": "Draw",
-              "conf": 76,
-              "odds": 3.4,
-              "probs": {
-                "home": 0.282,
-                "draw": 0.427,
-                "away": 0.292
-              },
-              "value_flags": [
-                {
-                  "outcome": "draw",
-                  "label": "Draw",
-                  "model_pct": 43,
-                  "implied_pct": 28,
-                  "odds": 3.4,
-                  "edge": 0.146,
-                  "note": "Draw at 3.40 (~28% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long."
-                }
-              ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.40 (~28% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long. Model 43% vs market ~28% \u2014 edge ~15%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
-              "kind": "value",
-              "edge": 0.146,
-              "model_pct": 43,
-              "implied_pct": 28,
               "stars": 1
             },
             {
@@ -8085,9 +8060,9 @@
               "pick": "over_2.5",
               "pick_label": "Over 2.5 goals",
               "conf": 61,
-              "odds": 2.05,
+              "odds": 2.15,
               "odds_source": "market_2.5",
-              "reason": "GoalsRun \u03bc\u22482.88 (exp 1.25-1.78). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | West Bromwich Albion L3 overall GF/GA rate 0.67/2.00. | Stoke City L3 overall GF/GA rate 2.33/1.67. | West Bromwich Albion home L5 rate 1.40/1.40. | Stoke City away L5 rate 1.20/1.20. | Confidence 61%. Stake: goals market only. | Market O/U 2.5 @ 2.05 (ESPN/DraftKings, same feed as 1X2).",
+              "reason": "GoalsRun \u03bc\u22482.88 (exp 1.25-1.78). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | West Bromwich Albion L3 overall GF/GA rate 0.67/2.00. | Stoke City L3 overall GF/GA rate 2.33/1.67. | West Bromwich Albion home L5 rate 1.40/1.40. | Stoke City away L5 rate 1.20/1.20. | Confidence 61%. Stake: goals market only. | Market O/U 2.5 @ 2.15 (ESPN/DraftKings, same feed as 1X2).",
               "kind": "goals",
               "mu": 2.883,
               "exp_home": 1.252,
@@ -8101,7 +8076,7 @@
           "name": "Wrexham vs Bolton Wanderers",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "ST\u014dK Cae Ras",
           "home": {
             "name": "Wrexham",
@@ -8118,19 +8093,19 @@
             "id": "358",
             "record": "10-3-11",
             "form": "DWLWW",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 1.95,
-            "draw": 3.55,
-            "away": 3.85,
+            "home": 2.2,
+            "draw": 3.35,
+            "away": 3.45,
             "_est": false,
             "_missing": false,
-            "over": 1.95,
-            "under": 1.8,
-            "over_2.5": 1.95,
-            "under_2.5": 1.8,
+            "over": 2.1,
+            "under": 1.74,
+            "over_2.5": 2.1,
+            "under_2.5": 1.74,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -8144,7 +8119,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 1.95,
+            "odds": 2.2,
             "tippable": true
           },
           "bet_builder": {
@@ -8806,62 +8781,21 @@
             "card_flags": []
           },
           "tippable": true,
-          "value_flags": [
-            {
-              "outcome": "draw",
-              "label": "Draw",
-              "model_pct": 31,
-              "implied_pct": 27,
-              "odds": 3.55,
-              "edge": 0.041,
-              "note": "Draw at 3.55 (~27% implied) but model ~31%. League draws land ~22\u201328% \u2014 this price may be long."
-            }
-          ],
+          "value_flags": [],
           "tips": [
             {
               "bot": "MatchMind",
               "pick": "home",
               "pick_label": "Wrexham win",
               "conf": 62,
-              "odds": 1.95,
+              "odds": 2.2,
               "probs": {
                 "home": 0.426,
                 "draw": 0.308,
                 "away": 0.266
               },
-              "reason": "TIP: Wrexham win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nWrexham last 5 overall: LWWWD (3-1-1 in that run).\n\nBolton Wanderers last 5 overall: LLWWL (2-0-3).\n\nWrexham season record is 9-8-7 (wins-draws-losses overall), 38% wins, 1.46 pts/game.\n\nBolton Wanderers season record is 10-3-11 (W-D-L overall), 42% wins, 1.38 pts/game.\n\nRecent form edges toward Wrexham in Championship (price about 1.95).\n\nH2H last 3 (mild factor only): LDD from Wrexham's view \u2014 form still leads.\n\nHome stronger at weekends.\n\nAway stronger at weekends.\n\nConfidence in this selection: 62%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Wrexham win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nWrexham last 5 overall: LWWWD (3-1-1 in that run).\n\nBolton Wanderers last 5 overall: LLWWL (2-0-3).\n\nWrexham season record is 9-8-7 (wins-draws-losses overall), 38% wins, 1.46 pts/game.\n\nBolton Wanderers season record is 10-3-11 (W-D-L overall), 42% wins, 1.38 pts/game.\n\nRecent form edges toward Wrexham in Championship (price about 2.20).\n\nH2H last 3 (mild factor only): LDD from Wrexham's view \u2014 form still leads.\n\nHome stronger at weekends.\n\nAway stronger at weekends.\n\nConfidence in this selection: 62%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
-              "stars": 1
-            },
-            {
-              "bot": "GoalsGuru",
-              "pick": "draw",
-              "pick_label": "Draw @ 3.55 (value)",
-              "market": "1X2 value",
-              "selection": "Draw",
-              "conf": 57,
-              "odds": 3.55,
-              "probs": {
-                "home": 0.426,
-                "draw": 0.308,
-                "away": 0.266
-              },
-              "value_flags": [
-                {
-                  "outcome": "draw",
-                  "label": "Draw",
-                  "model_pct": 31,
-                  "implied_pct": 27,
-                  "odds": 3.55,
-                  "edge": 0.041,
-                  "note": "Draw at 3.55 (~27% implied) but model ~31%. League draws land ~22\u201328% \u2014 this price may be long."
-                }
-              ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.55 (~27% implied) but model ~31%. League draws land ~22\u201328% \u2014 this price may be long. Model 31% vs market ~27% \u2014 edge ~4%. Only tips when the odds look longer than the real chance (long draws / underdogs).",
-              "kind": "value",
-              "edge": 0.041,
-              "model_pct": 31,
-              "implied_pct": 27,
               "stars": 1
             },
             {
@@ -8869,9 +8803,9 @@
               "pick": "over_2.5",
               "pick_label": "Over 2.5 goals",
               "conf": 75,
-              "odds": 1.95,
+              "odds": 2.1,
               "odds_source": "market_2.5",
-              "reason": "GoalsRun \u03bc\u22483.35 (exp 1.83-1.52). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Wrexham L3 overall GF/GA rate 1.33/1.00. | Bolton Wanderers L3 overall GF/GA rate 2.00/2.33. | Wrexham home L5 rate 1.20/0.60. | Bolton Wanderers away L5 rate 2.20/2.40. | Confidence 75%. Stake: goals market only. | Market O/U 2.5 @ 1.95 (ESPN/DraftKings, same feed as 1X2).",
+              "reason": "GoalsRun \u03bc\u22483.35 (exp 1.83-1.52). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Wrexham L3 overall GF/GA rate 1.33/1.00. | Bolton Wanderers L3 overall GF/GA rate 2.00/2.33. | Wrexham home L5 rate 1.20/0.60. | Bolton Wanderers away L5 rate 2.20/2.40. | Confidence 75%. Stake: goals market only. | Market O/U 2.5 @ 2.1 (ESPN/DraftKings, same feed as 1X2).",
               "kind": "goals",
               "mu": 3.353,
               "exp_home": 1.834,
@@ -8906,9 +8840,9 @@
             "winner": false
           },
           "odds": {
-            "home": 3.15,
-            "draw": 3.5,
-            "away": 2.25,
+            "home": 3.0,
+            "draw": 3.35,
+            "away": 2.4,
             "_est": false,
             "_missing": false,
             "over": 1.83,
@@ -8926,10 +8860,9 @@
             "strength": "solid",
             "odds_est": false,
             "bots": [
-              "MatchMind",
-              "GoalsGuru"
+              "MatchMind"
             ],
-            "odds": 3.5,
+            "odds": 3.35,
             "tippable": true
           },
           "bet_builder": {
@@ -9596,62 +9529,21 @@
             ]
           },
           "tippable": true,
-          "value_flags": [
-            {
-              "outcome": "draw",
-              "label": "Draw",
-              "model_pct": 43,
-              "implied_pct": 27,
-              "odds": 3.5,
-              "edge": 0.16,
-              "note": "Draw at 3.50 (~27% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long."
-            }
-          ],
+          "value_flags": [],
           "tips": [
             {
               "bot": "MatchMind",
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 63,
-              "odds": 3.5,
+              "odds": 3.35,
               "probs": {
                 "home": 0.303,
                 "draw": 0.433,
                 "away": 0.264
               },
-              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBurnley last 5 overall: WDDLD (1-3-1 in that run).\n\nSheffield United last 5 overall: DLDDL (0-3-2).\n\nBurnley season record is 3-11-10 (wins-draws-losses overall), 12% wins, 0.83 pts/game.\n\nSheffield United season record is 9-9-6 (W-D-L overall), 38% wins, 1.50 pts/game.\n\nLast-5 form is close (gap +0.04), so the draw at about 3.50 is preferred over forcing a side.\n\nH2H last 3 (mild factor only): LWW from Burnley's view \u2014 form still leads.\n\nAway stronger at weekends.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBurnley last 5 overall: WDDLD (1-3-1 in that run).\n\nSheffield United last 5 overall: DLDDL (0-3-2).\n\nBurnley season record is 3-11-10 (wins-draws-losses overall), 12% wins, 0.83 pts/game.\n\nSheffield United season record is 9-9-6 (W-D-L overall), 38% wins, 1.50 pts/game.\n\nLast-5 form is close (gap +0.04), so the draw at about 3.35 is preferred over forcing a side.\n\nH2H last 3 (mild factor only): LWW from Burnley's view \u2014 form still leads.\n\nAway stronger at weekends.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
-              "stars": 1
-            },
-            {
-              "bot": "GoalsGuru",
-              "pick": "draw",
-              "pick_label": "Draw @ 3.50 (value)",
-              "market": "1X2 value",
-              "selection": "Draw",
-              "conf": 79,
-              "odds": 3.5,
-              "probs": {
-                "home": 0.303,
-                "draw": 0.433,
-                "away": 0.264
-              },
-              "value_flags": [
-                {
-                  "outcome": "draw",
-                  "label": "Draw",
-                  "model_pct": 43,
-                  "implied_pct": 27,
-                  "odds": 3.5,
-                  "edge": 0.16,
-                  "note": "Draw at 3.50 (~27% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long."
-                }
-              ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.50 (~27% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long. Model 43% vs market ~27% \u2014 edge ~16%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
-              "kind": "value",
-              "edge": 0.16,
-              "model_pct": 43,
-              "implied_pct": 27,
               "stars": 1
             },
             {
@@ -9685,7 +9577,7 @@
           "name": "AFC Wimbledon vs Peterborough United",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "The Cherry Red Records Stadium",
           "home": {
             "name": "AFC Wimbledon",
@@ -9702,19 +9594,19 @@
             "id": "342",
             "record": "5-7-10",
             "form": "WWDLD",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 2.85,
-            "draw": 3.65,
-            "away": 2.25,
+            "home": 3.2,
+            "draw": 3.7,
+            "away": 2.1,
             "_est": false,
             "_missing": false,
-            "over": 1.69,
-            "under": 2.1,
-            "over_2.5": 1.69,
-            "under_2.5": 2.1,
+            "over": 1.67,
+            "under": 2.15,
+            "over_2.5": 1.67,
+            "under_2.5": 2.15,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -9728,7 +9620,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 2.25,
+            "odds": 2.1,
             "tippable": true
           },
           "bet_builder": {
@@ -10385,13 +10277,13 @@
               "pick": "away",
               "pick_label": "Peterborough United win",
               "conf": 66,
-              "odds": 2.25,
+              "odds": 2.1,
               "probs": {
                 "home": 0.263,
                 "draw": 0.241,
                 "away": 0.496
               },
-              "reason": "TIP: Peterborough United win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nAFC Wimbledon last 5 overall: LLWWD (2-1-2 in that run).\n\nPeterborough United last 5 overall: WDLWD (2-2-1).\n\nAFC Wimbledon season record is 5-5-11 (wins-draws-losses overall), 24% wins, 0.95 pts/game.\n\nPeterborough United season record is 5-7-10 (W-D-L overall), 23% wins, 1.00 pts/game.\n\nRecent form edges toward Peterborough United away from home (price about 2.25).\n\nH2H last 2 (mild factor only): DL from AFC Wimbledon's view \u2014 form still leads.\n\nConfidence in this selection: 66%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Peterborough United win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nAFC Wimbledon last 5 overall: LLWWD (2-1-2 in that run).\n\nPeterborough United last 5 overall: WDLWD (2-2-1).\n\nAFC Wimbledon season record is 5-5-11 (wins-draws-losses overall), 24% wins, 0.95 pts/game.\n\nPeterborough United season record is 5-7-10 (W-D-L overall), 23% wins, 1.00 pts/game.\n\nRecent form edges toward Peterborough United away from home (price about 2.10).\n\nH2H last 2 (mild factor only): DL from AFC Wimbledon's view \u2014 form still leads.\n\nConfidence in this selection: 66%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             }
@@ -10402,7 +10294,7 @@
           "name": "Barnsley vs Notts County",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Oakwell",
           "home": {
             "name": "Barnsley",
@@ -10419,19 +10311,19 @@
             "id": "340",
             "record": "7-8-5",
             "form": "DWLWW",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 2.65,
+            "home": 3.3,
             "draw": 3.5,
-            "away": 2.55,
+            "away": 2.1,
             "_est": false,
             "_missing": false,
-            "over": 1.69,
-            "under": 2.1,
-            "over_2.5": 1.69,
-            "under_2.5": 2.1,
+            "over": 1.77,
+            "under": 2.0,
+            "over_2.5": 1.77,
+            "under_2.5": 2.0,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -10445,7 +10337,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 2.55,
+            "odds": 2.1,
             "tippable": true
           },
           "bet_builder": {
@@ -11078,13 +10970,13 @@
               "pick": "away",
               "pick_label": "Notts County win",
               "conf": 62,
-              "odds": 2.55,
+              "odds": 2.1,
               "probs": {
                 "home": 0.306,
                 "draw": 0.271,
                 "away": 0.423
               },
-              "reason": "TIP: Notts County win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBarnsley last 5 overall: WLDDL (1-2-2 in that run).\n\nNotts County last 5 overall: DWWDW (3-2-0, unbeaten).\n\nBarnsley season record is 4-6-12 (wins-draws-losses overall), 18% wins, 0.82 pts/game.\n\nNotts County season record is 7-8-5 (W-D-L overall), 35% wins, 1.45 pts/game.\n\nRecent form edges toward Notts County away from home (price about 2.55).\n\nAway stronger at weekends.\n\nConfidence in this selection: 62%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Notts County win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBarnsley last 5 overall: WLDDL (1-2-2 in that run).\n\nNotts County last 5 overall: DWWDW (3-2-0, unbeaten).\n\nBarnsley season record is 4-6-12 (wins-draws-losses overall), 18% wins, 0.82 pts/game.\n\nNotts County season record is 7-8-5 (W-D-L overall), 35% wins, 1.45 pts/game.\n\nRecent form edges toward Notts County away from home (price about 2.10).\n\nAway stronger at weekends.\n\nConfidence in this selection: 62%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
@@ -11093,9 +10985,9 @@
               "pick": "over_2.5",
               "pick_label": "Over 2.5 goals",
               "conf": 69,
-              "odds": 1.69,
+              "odds": 1.77,
               "odds_source": "market_2.5",
-              "reason": "GoalsRun \u03bc\u22483.13 (exp 1.78-1.70). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Barnsley L3 overall GF/GA rate 3.33/2.00. | Notts County L3 overall GF/GA rate 1.33/0.33. | Barnsley home L5 rate 2.20/2.00. | Notts County away L5 rate 1.60/0.40. | Confidence 69%. Stake: goals market only. | Market O/U 2.5 @ 1.69 (ESPN/DraftKings, same feed as 1X2).",
+              "reason": "GoalsRun \u03bc\u22483.13 (exp 1.78-1.70). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Barnsley L3 overall GF/GA rate 3.33/2.00. | Notts County L3 overall GF/GA rate 1.33/0.33. | Barnsley home L5 rate 2.20/2.00. | Notts County away L5 rate 1.60/0.40. | Confidence 69%. Stake: goals market only. | Market O/U 2.5 @ 1.77 (ESPN/DraftKings, same feed as 1X2).",
               "kind": "goals",
               "mu": 3.134,
               "exp_home": 1.785,
@@ -11109,7 +11001,7 @@
           "name": "Blackpool vs Doncaster Rovers",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Bloomfield Road",
           "home": {
             "name": "Blackpool",
@@ -11117,7 +11009,7 @@
             "id": "346",
             "record": "3-6-12",
             "form": "LDWLL",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
@@ -11130,15 +11022,15 @@
             "winner": false
           },
           "odds": {
-            "home": 2.95,
-            "draw": 3.5,
-            "away": 2.25,
+            "home": 2.9,
+            "draw": 3.45,
+            "away": 2.35,
             "_est": false,
             "_missing": false,
-            "over": 1.71,
-            "under": 2.05,
-            "over_2.5": 1.71,
-            "under_2.5": 2.05,
+            "over": 1.77,
+            "under": 2.0,
+            "over_2.5": 1.77,
+            "under_2.5": 2.0,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -11152,7 +11044,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 2.25,
+            "odds": 2.35,
             "tippable": true
           },
           "bet_builder": {
@@ -11809,13 +11701,13 @@
               "pick": "away",
               "pick_label": "Doncaster Rovers win",
               "conf": 65,
-              "odds": 2.25,
+              "odds": 2.35,
               "probs": {
                 "home": 0.271,
                 "draw": 0.247,
                 "away": 0.482
               },
-              "reason": "TIP: Doncaster Rovers win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBlackpool last 5 overall: LLLDL (0-1-4 in that run).\n\nDoncaster Rovers last 5 overall: LWWDL (2-1-2).\n\nBlackpool season record is 3-6-12 (wins-draws-losses overall), 14% wins, 0.71 pts/game.\n\nDoncaster Rovers season record is 7-5-9 (W-D-L overall), 33% wins, 1.24 pts/game.\n\nRecent form edges toward Doncaster Rovers away from home (price about 2.25).\n\nH2H last 2 (mild factor only): LW from Blackpool's view \u2014 form still leads.\n\nConfidence in this selection: 65%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Doncaster Rovers win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBlackpool last 5 overall: LLLDL (0-1-4 in that run).\n\nDoncaster Rovers last 5 overall: LWWDL (2-1-2).\n\nBlackpool season record is 3-6-12 (wins-draws-losses overall), 14% wins, 0.71 pts/game.\n\nDoncaster Rovers season record is 7-5-9 (W-D-L overall), 33% wins, 1.24 pts/game.\n\nRecent form edges toward Doncaster Rovers away from home (price about 2.35).\n\nH2H last 2 (mild factor only): LW from Blackpool's view \u2014 form still leads.\n\nConfidence in this selection: 65%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
@@ -11824,9 +11716,9 @@
               "pick": "under_2.5",
               "pick_label": "Under 2.5 goals",
               "conf": 75,
-              "odds": 2.05,
+              "odds": 2.0,
               "odds_source": "market_2.5",
-              "reason": "GoalsRun \u03bc\u22481.73 (exp 0.71-1.38). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Blackpool L3 overall GF/GA rate 0.33/1.67. | Doncaster Rovers L3 overall GF/GA rate 1.00/0.33. | Blackpool home L5 rate 0.40/1.80. | Doncaster Rovers away L5 rate 1.20/2.00. | Confidence 75%. Stake: goals market only. | Market O/U 2.5 @ 2.05 (ESPN/DraftKings, same feed as 1X2).",
+              "reason": "GoalsRun \u03bc\u22481.73 (exp 0.71-1.38). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Blackpool L3 overall GF/GA rate 0.33/1.67. | Doncaster Rovers L3 overall GF/GA rate 1.00/0.33. | Blackpool home L5 rate 0.40/1.80. | Doncaster Rovers away L5 rate 1.20/2.00. | Confidence 75%. Stake: goals market only. | Market O/U 2.5 @ 2.0 (ESPN/DraftKings, same feed as 1X2).",
               "kind": "goals",
               "mu": 1.731,
               "exp_home": 0.715,
@@ -11840,7 +11732,7 @@
           "name": "Bromley vs Stevenage",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "RELOC8 EM Community Stadium",
           "home": {
             "name": "Bromley",
@@ -11857,19 +11749,19 @@
             "id": "285",
             "record": "5-7-8",
             "form": "DLLDW",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 3.0,
-            "draw": 3.4,
-            "away": 2.3,
+            "home": 2.95,
+            "draw": 3.15,
+            "away": 2.45,
             "_est": false,
             "_missing": false,
-            "over": 2.05,
-            "under": 1.74,
-            "over_2.5": 2.05,
-            "under_2.5": 1.74,
+            "over": 2.25,
+            "under": 1.61,
+            "over_2.5": 2.25,
+            "under_2.5": 1.61,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -11883,7 +11775,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 3.0,
+            "odds": 2.95,
             "tippable": true
           },
           "bet_builder": {
@@ -12511,13 +12403,13 @@
               "pick": "home",
               "pick_label": "Bromley win",
               "conf": 64,
-              "odds": 3.0,
+              "odds": 2.95,
               "probs": {
                 "home": 0.45,
                 "draw": 0.299,
                 "away": 0.251
               },
-              "reason": "TIP: Bromley win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBromley last 5 overall: WLLDD (1-2-2 in that run).\n\nStevenage last 5 overall: LLLWD (1-1-3).\n\nBromley season record is 4-6-11 (wins-draws-losses overall), 19% wins, 0.86 pts/game.\n\nStevenage season record is 5-7-8 (W-D-L overall), 25% wins, 1.10 pts/game.\n\nRecent form edges toward Bromley in League One (price about 3.00).\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Bromley win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nBromley last 5 overall: WLLDD (1-2-2 in that run).\n\nStevenage last 5 overall: LLLWD (1-1-3).\n\nBromley season record is 4-6-11 (wins-draws-losses overall), 19% wins, 0.86 pts/game.\n\nStevenage season record is 5-7-8 (W-D-L overall), 25% wins, 1.10 pts/game.\n\nRecent form edges toward Bromley in League One (price about 2.95).\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
@@ -12526,9 +12418,9 @@
               "pick": "under_2.5",
               "pick_label": "Under 2.5 goals",
               "conf": 67,
-              "odds": 1.74,
+              "odds": 1.61,
               "odds_source": "market_2.5",
-              "reason": "GoalsRun \u03bc\u22481.97 (exp 1.44-1.01). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Bromley L3 overall GF/GA rate 0.67/2.33. | Stevenage L3 overall GF/GA rate 0.00/2.67. | Bromley home L5 rate 0.80/1.40. | Stevenage away L5 rate 0.60/1.60. | Confidence 67%. Stake: goals market only. | Market O/U 2.5 @ 1.74 (ESPN/DraftKings, same feed as 1X2).",
+              "reason": "GoalsRun \u03bc\u22481.97 (exp 1.44-1.01). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Bromley L3 overall GF/GA rate 0.67/2.33. | Stevenage L3 overall GF/GA rate 0.00/2.67. | Bromley home L5 rate 0.80/1.40. | Stevenage away L5 rate 0.60/1.60. | Confidence 67%. Stake: goals market only. | Market O/U 2.5 @ 1.61 (ESPN/DraftKings, same feed as 1X2).",
               "kind": "goals",
               "mu": 1.974,
               "exp_home": 1.439,
@@ -12542,7 +12434,7 @@
           "name": "Leyton Orient vs Oxford United",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Gaughan Group Stadium",
           "home": {
             "name": "Leyton Orient",
@@ -12563,15 +12455,15 @@
             "winner": false
           },
           "odds": {
-            "home": 2.95,
-            "draw": 3.5,
-            "away": 2.3,
+            "home": 2.8,
+            "draw": 3.4,
+            "away": 2.45,
             "_est": false,
             "_missing": false,
-            "over": 1.71,
-            "under": 2.05,
-            "over_2.5": 1.71,
-            "under_2.5": 2.05,
+            "over": 1.67,
+            "under": 2.1,
+            "over_2.5": 1.67,
+            "under_2.5": 2.1,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -12586,7 +12478,7 @@
               "MatchMind",
               "GoalsGuru"
             ],
-            "odds": 3.5,
+            "odds": 3.4,
             "tippable": true
           },
           "bet_builder": {
@@ -13213,10 +13105,10 @@
               "outcome": "draw",
               "label": "Draw",
               "model_pct": 42,
-              "implied_pct": 27,
-              "odds": 3.5,
-              "edge": 0.154,
-              "note": "Draw at 3.50 (~27% implied) but model ~42%. League draws land ~22\u201328% \u2014 this price may be long."
+              "implied_pct": 28,
+              "odds": 3.4,
+              "edge": 0.146,
+              "note": "Draw at 3.40 (~28% implied) but model ~42%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
           "tips": [
@@ -13225,24 +13117,24 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 62,
-              "odds": 3.5,
+              "odds": 3.4,
               "probs": {
                 "home": 0.309,
                 "draw": 0.424,
                 "away": 0.267
               },
-              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nLeyton Orient last 5 overall: DLWWW (3-1-1 in that run).\n\nOxford United last 5 overall: LWLDD (1-2-2).\n\nLeyton Orient season record is 8-4-9 (wins-draws-losses overall), 38% wins, 1.33 pts/game.\n\nOxford United season record is 11-7-4 (W-D-L overall), 50% wins, 1.82 pts/game.\n\nLast-5 form is close (gap +0.09), so the draw at about 3.50 is preferred over forcing a side.\n\nConfidence in this selection: 62%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nLeyton Orient last 5 overall: DLWWW (3-1-1 in that run).\n\nOxford United last 5 overall: LWLDD (1-2-2).\n\nLeyton Orient season record is 8-4-9 (wins-draws-losses overall), 38% wins, 1.33 pts/game.\n\nOxford United season record is 11-7-4 (W-D-L overall), 50% wins, 1.82 pts/game.\n\nLast-5 form is close (gap +0.09), so the draw at about 3.40 is preferred over forcing a side.\n\nConfidence in this selection: 62%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
             {
               "bot": "GoalsGuru",
               "pick": "draw",
-              "pick_label": "Draw @ 3.50 (value)",
+              "pick_label": "Draw @ 3.40 (value)",
               "market": "1X2 value",
               "selection": "Draw",
-              "conf": 78,
-              "odds": 3.5,
+              "conf": 76,
+              "odds": 3.4,
               "probs": {
                 "home": 0.309,
                 "draw": 0.424,
@@ -13253,17 +13145,17 @@
                   "outcome": "draw",
                   "label": "Draw",
                   "model_pct": 42,
-                  "implied_pct": 27,
-                  "odds": 3.5,
-                  "edge": 0.154,
-                  "note": "Draw at 3.50 (~27% implied) but model ~42%. League draws land ~22\u201328% \u2014 this price may be long."
+                  "implied_pct": 28,
+                  "odds": 3.4,
+                  "edge": 0.146,
+                  "note": "Draw at 3.40 (~28% implied) but model ~42%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.50 (~27% implied) but model ~42%. League draws land ~22\u201328% \u2014 this price may be long. Model 42% vs market ~27% \u2014 edge ~15%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.40 (~28% implied) but model ~42%. League draws land ~22\u201328% \u2014 this price may be long. Model 42% vs market ~28% \u2014 edge ~15%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
               "kind": "value",
-              "edge": 0.154,
+              "edge": 0.146,
               "model_pct": 42,
-              "implied_pct": 27,
+              "implied_pct": 28,
               "stars": 1
             }
           ]
@@ -13273,7 +13165,7 @@
           "name": "Reading vs Milton Keynes Dons",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Madejski Stadium",
           "home": {
             "name": "Reading",
@@ -13294,15 +13186,15 @@
             "winner": false
           },
           "odds": {
-            "home": 1.83,
-            "draw": 3.8,
-            "away": 3.95,
+            "home": 2.1,
+            "draw": 3.55,
+            "away": 3.4,
             "_est": false,
             "_missing": false,
-            "over": 1.67,
-            "under": 2.15,
-            "over_2.5": 1.67,
-            "under_2.5": 2.15,
+            "over": 1.74,
+            "under": 2.0,
+            "over_2.5": 1.74,
+            "under_2.5": 2.0,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -13316,7 +13208,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 3.95,
+            "odds": 3.4,
             "tippable": true
           },
           "bet_builder": {
@@ -13952,62 +13844,21 @@
             "card_flags": []
           },
           "tippable": true,
-          "value_flags": [
-            {
-              "outcome": "draw",
-              "label": "Draw",
-              "model_pct": 29,
-              "implied_pct": 25,
-              "odds": 3.8,
-              "edge": 0.046,
-              "note": "Draw at 3.80 (~25% implied) but model ~29%. League draws land ~22\u201328% \u2014 this price may be long."
-            }
-          ],
+          "value_flags": [],
           "tips": [
             {
               "bot": "MatchMind",
               "pick": "away",
               "pick_label": "Milton Keynes Dons win",
               "conf": 62,
-              "odds": 3.95,
+              "odds": 3.4,
               "probs": {
                 "home": 0.299,
                 "draw": 0.294,
                 "away": 0.407
               },
-              "reason": "TIP: Milton Keynes Dons win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nReading last 5 overall: LWLLW (2-0-3 in that run).\n\nMilton Keynes Dons last 5 overall: WLDDD (1-3-1).\n\nReading season record is 10-4-8 (wins-draws-losses overall), 45% wins, 1.55 pts/game.\n\nMilton Keynes Dons season record is 8-10-4 (W-D-L overall), 36% wins, 1.55 pts/game.\n\nRecent form edges toward Milton Keynes Dons away from home (price about 3.95).\n\nH2H last 1 (mild factor only): W from Reading's view \u2014 form still leads.\n\nHome stronger at weekends.\n\nAway stronger at weekends.\n\nConfidence in this selection: 62%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Milton Keynes Dons win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nReading last 5 overall: LWLLW (2-0-3 in that run).\n\nMilton Keynes Dons last 5 overall: WLDDD (1-3-1).\n\nReading season record is 10-4-8 (wins-draws-losses overall), 45% wins, 1.55 pts/game.\n\nMilton Keynes Dons season record is 8-10-4 (W-D-L overall), 36% wins, 1.55 pts/game.\n\nRecent form edges toward Milton Keynes Dons away from home (price about 3.40).\n\nH2H last 1 (mild factor only): W from Reading's view \u2014 form still leads.\n\nHome stronger at weekends.\n\nAway stronger at weekends.\n\nConfidence in this selection: 62%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
-              "stars": 1
-            },
-            {
-              "bot": "GoalsGuru",
-              "pick": "draw",
-              "pick_label": "Draw @ 3.80 (value)",
-              "market": "1X2 value",
-              "selection": "Draw",
-              "conf": 59,
-              "odds": 3.8,
-              "probs": {
-                "home": 0.299,
-                "draw": 0.294,
-                "away": 0.407
-              },
-              "value_flags": [
-                {
-                  "outcome": "draw",
-                  "label": "Draw",
-                  "model_pct": 29,
-                  "implied_pct": 25,
-                  "odds": 3.8,
-                  "edge": 0.046,
-                  "note": "Draw at 3.80 (~25% implied) but model ~29%. League draws land ~22\u201328% \u2014 this price may be long."
-                }
-              ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.80 (~25% implied) but model ~29%. League draws land ~22\u201328% \u2014 this price may be long. Model 29% vs market ~25% \u2014 edge ~5%. Only tips when the odds look longer than the real chance (long draws / underdogs).",
-              "kind": "value",
-              "edge": 0.046,
-              "model_pct": 29,
-              "implied_pct": 25,
               "stars": 1
             }
           ]
@@ -14017,7 +13868,7 @@
           "name": "Sheffield Wednesday vs Huddersfield Town",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Hillsborough",
           "home": {
             "name": "Sheffield Wednesday",
@@ -14038,9 +13889,9 @@
             "winner": false
           },
           "odds": {
-            "home": 3.2,
+            "home": 2.75,
             "draw": 3.6,
-            "away": 2.1,
+            "away": 2.4,
             "_est": false,
             "_missing": false,
             "over": 1.69,
@@ -14628,7 +14479,7 @@
               "model_pct": 42,
               "implied_pct": 26,
               "odds": 3.6,
-              "edge": 0.157,
+              "edge": 0.154,
               "note": "Draw at 3.60 (~26% implied) but model ~42%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
@@ -14668,13 +14519,13 @@
                   "model_pct": 42,
                   "implied_pct": 26,
                   "odds": 3.6,
-                  "edge": 0.157,
+                  "edge": 0.154,
                   "note": "Draw at 3.60 (~26% implied) but model ~42%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.60 (~26% implied) but model ~42%. League draws land ~22\u201328% \u2014 this price may be long. Model 42% vs market ~26% \u2014 edge ~16%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.60 (~26% implied) but model ~42%. League draws land ~22\u201328% \u2014 this price may be long. Model 42% vs market ~26% \u2014 edge ~15%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
               "kind": "value",
-              "edge": 0.157,
+              "edge": 0.154,
               "model_pct": 42,
               "implied_pct": 26,
               "stars": 1
@@ -14700,7 +14551,7 @@
           "name": "Wigan Athletic vs Bradford City",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "DW Stadium",
           "home": {
             "name": "Wigan Athletic",
@@ -14721,15 +14572,15 @@
             "winner": false
           },
           "odds": {
-            "home": 3.3,
-            "draw": 3.2,
+            "home": 3.2,
+            "draw": 3.35,
             "away": 2.25,
             "_est": false,
             "_missing": false,
-            "over": 2.15,
-            "under": 1.67,
-            "over_2.5": 2.15,
-            "under_2.5": 1.67,
+            "over": 2.05,
+            "under": 1.74,
+            "over_2.5": 2.05,
+            "under_2.5": 1.74,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -15353,9 +15204,9 @@
               "pick": "under_2.5",
               "pick_label": "Under 2.5 goals",
               "conf": 68,
-              "odds": 1.67,
+              "odds": 1.74,
               "odds_source": "market_2.5",
-              "reason": "GoalsRun \u03bc\u22481.80 (exp 0.72-1.19). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Wigan Athletic L3 overall GF/GA rate 0.67/1.33. | Bradford City L3 overall GF/GA rate 1.33/0.67. | Wigan Athletic home L5 rate 1.00/0.80. | Bradford City away L5 rate 1.20/0.40. | Confidence 68%. Stake: goals market only. | Market O/U 2.5 @ 1.67 (ESPN/DraftKings, same feed as 1X2).",
+              "reason": "GoalsRun \u03bc\u22481.80 (exp 0.72-1.19). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Wigan Athletic L3 overall GF/GA rate 0.67/1.33. | Bradford City L3 overall GF/GA rate 1.33/0.67. | Wigan Athletic home L5 rate 1.00/0.80. | Bradford City away L5 rate 1.20/0.40. | Confidence 68%. Stake: goals market only. | Market O/U 2.5 @ 1.74 (ESPN/DraftKings, same feed as 1X2).",
               "kind": "goals",
               "mu": 1.8,
               "exp_home": 0.723,
@@ -15369,7 +15220,7 @@
           "name": "Wycombe Wanderers vs Leicester City",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Adams Park",
           "home": {
             "name": "Wycombe Wanderers",
@@ -15386,19 +15237,19 @@
             "id": "375",
             "record": "9-6-6",
             "form": "DWWLW",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 2.9,
+            "home": 2.65,
             "draw": 3.65,
-            "away": 2.2,
+            "away": 2.45,
             "_est": false,
             "_missing": false,
-            "over": 1.59,
-            "under": 2.3,
-            "over_2.5": 1.59,
-            "under_2.5": 2.3,
+            "over": 1.54,
+            "under": 2.35,
+            "over_2.5": 1.54,
+            "under_2.5": 2.35,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -16046,7 +15897,7 @@
               "model_pct": 43,
               "implied_pct": 26,
               "odds": 3.65,
-              "edge": 0.177,
+              "edge": 0.173,
               "note": "Draw at 3.65 (~26% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
@@ -16072,7 +15923,7 @@
               "pick_label": "Draw @ 3.65 (value)",
               "market": "1X2 value",
               "selection": "Draw",
-              "conf": 82,
+              "conf": 81,
               "odds": 3.65,
               "probs": {
                 "home": 0.296,
@@ -16086,13 +15937,13 @@
                   "model_pct": 43,
                   "implied_pct": 26,
                   "odds": 3.65,
-                  "edge": 0.177,
+                  "edge": 0.173,
                   "note": "Draw at 3.65 (~26% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.65 (~26% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long. Model 43% vs market ~26% \u2014 edge ~18%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.65 (~26% implied) but model ~43%. League draws land ~22\u201328% \u2014 this price may be long. Model 43% vs market ~26% \u2014 edge ~17%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
               "kind": "value",
-              "edge": 0.177,
+              "edge": 0.173,
               "model_pct": 43,
               "implied_pct": 26,
               "stars": 1
@@ -16114,7 +15965,7 @@
           "name": "Accrington Stanley vs Shrewsbury Town",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Wham Stadium",
           "home": {
             "name": "Accrington Stanley",
@@ -16135,9 +15986,9 @@
             "winner": false
           },
           "odds": {
-            "home": 2.0,
-            "draw": 3.45,
-            "away": 3.55,
+            "home": 2.15,
+            "draw": 3.35,
+            "away": 3.3,
             "_est": false,
             "_missing": false,
             "over": 2.0,
@@ -16155,10 +16006,9 @@
             "strength": "solid",
             "odds_est": false,
             "bots": [
-              "MatchMind",
-              "GoalsGuru"
+              "MatchMind"
             ],
-            "odds": 3.45,
+            "odds": 3.35,
             "tippable": true
           },
           "bet_builder": {
@@ -16748,62 +16598,21 @@
             ]
           },
           "tippable": true,
-          "value_flags": [
-            {
-              "outcome": "draw",
-              "label": "Draw",
-              "model_pct": 44,
-              "implied_pct": 27,
-              "odds": 3.45,
-              "edge": 0.174,
-              "note": "Draw at 3.45 (~27% implied) but model ~44%. League draws land ~22\u201328% \u2014 this price may be long."
-            }
-          ],
+          "value_flags": [],
           "tips": [
             {
               "bot": "MatchMind",
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 63,
-              "odds": 3.45,
+              "odds": 3.35,
               "probs": {
                 "home": 0.29,
                 "draw": 0.445,
                 "away": 0.266
               },
-              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nAccrington Stanley last 5 overall: DWLDD (1-3-1 in that run).\n\nShrewsbury Town last 5 overall: DWL (1-1-1).\n\nAccrington Stanley season record is 6-10-6 (wins-draws-losses overall), 27% wins, 1.27 pts/game.\n\nShrewsbury Town season record is 7-4-11 (W-D-L overall), 32% wins, 1.14 pts/game.\n\nLast-5 form is close (gap +0.01), so the draw at about 3.45 is preferred over forcing a side.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nAccrington Stanley last 5 overall: DWLDD (1-3-1 in that run).\n\nShrewsbury Town last 5 overall: DWL (1-1-1).\n\nAccrington Stanley season record is 6-10-6 (wins-draws-losses overall), 27% wins, 1.27 pts/game.\n\nShrewsbury Town season record is 7-4-11 (W-D-L overall), 32% wins, 1.14 pts/game.\n\nLast-5 form is close (gap +0.01), so the draw at about 3.35 is preferred over forcing a side.\n\nConfidence in this selection: 63%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
-              "stars": 1
-            },
-            {
-              "bot": "GoalsGuru",
-              "pick": "draw",
-              "pick_label": "Draw @ 3.45 (value)",
-              "market": "1X2 value",
-              "selection": "Draw",
-              "conf": 81,
-              "odds": 3.45,
-              "probs": {
-                "home": 0.29,
-                "draw": 0.445,
-                "away": 0.266
-              },
-              "value_flags": [
-                {
-                  "outcome": "draw",
-                  "label": "Draw",
-                  "model_pct": 44,
-                  "implied_pct": 27,
-                  "odds": 3.45,
-                  "edge": 0.174,
-                  "note": "Draw at 3.45 (~27% implied) but model ~44%. League draws land ~22\u201328% \u2014 this price may be long."
-                }
-              ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.45 (~27% implied) but model ~44%. League draws land ~22\u201328% \u2014 this price may be long. Model 44% vs market ~27% \u2014 edge ~17%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
-              "kind": "value",
-              "edge": 0.174,
-              "model_pct": 44,
-              "implied_pct": 27,
               "stars": 1
             }
           ]
@@ -16813,7 +16622,7 @@
           "name": "Colchester United vs Rotherham United",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "post",
           "venue": "JobServe Community Stadium",
           "home": {
             "name": "Colchester United",
@@ -16834,17 +16643,11 @@
             "winner": false
           },
           "odds": {
-            "home": 2.45,
-            "draw": 3.2,
-            "away": 3.0,
-            "_est": false,
-            "_missing": false,
-            "over": 1.95,
-            "under": 1.8,
-            "over_2.5": 1.95,
-            "under_2.5": 1.8,
-            "ou_line": 2.5,
-            "over_under": 2.5
+            "home": null,
+            "draw": null,
+            "away": null,
+            "_est": true,
+            "_missing": true
           },
           "consensus": {
             "pick": "home",
@@ -16852,11 +16655,11 @@
             "bot_count": 1,
             "avg_conf": 66.0,
             "strength": "solid",
-            "odds_est": false,
+            "odds_est": true,
             "bots": [
               "MatchMind"
             ],
-            "odds": 2.45,
+            "odds": null,
             "tippable": true
           },
           "bet_builder": {
@@ -17435,13 +17238,13 @@
               "pick": "home",
               "pick_label": "Colchester United win",
               "conf": 66,
-              "odds": 2.45,
+              "odds": null,
               "probs": {
                 "home": 0.505,
                 "draw": 0.241,
                 "away": 0.254
               },
-              "reason": "TIP: Colchester United win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nColchester United last 5 overall: WLWW (3-0-1 in that run).\n\nRotherham United last 5 overall: DLL (0-1-2).\n\nColchester United season record is 6-6-10 (wins-draws-losses overall), 27% wins, 1.09 pts/game.\n\nRotherham United season record is 3-8-10 (W-D-L overall), 14% wins, 0.81 pts/game.\n\nRecent form edges toward Colchester United in League Two (price about 2.45).\n\nConfidence in this selection: 66%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Colchester United win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nColchester United last 5 overall: WLWW (3-0-1 in that run).\n\nRotherham United last 5 overall: DLL (0-1-2).\n\nColchester United season record is 6-6-10 (wins-draws-losses overall), 27% wins, 1.09 pts/game.\n\nRotherham United season record is 3-8-10 (W-D-L overall), 14% wins, 0.81 pts/game.\n\nRecent form edges toward Colchester United in League Two (price about 0.00).\n\nConfidence in this selection: 66%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
@@ -17450,9 +17253,9 @@
               "pick": "over_2.5",
               "pick_label": "Over 2.5 goals",
               "conf": 58,
-              "odds": 1.95,
-              "odds_source": "market_2.5",
-              "reason": "GoalsRun \u03bc\u22482.78 (exp 1.83-1.17). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Colchester United L3 overall GF/GA rate 1.00/1.00. | Rotherham United L3 overall GF/GA rate 2.00/3.00. | Colchester United home L5 rate 1.40/0.60. | Rotherham United away L5 rate 0.80/1.80. | Confidence 58%. Stake: goals market only. | Market O/U 2.5 @ 1.95 (ESPN/DraftKings, same feed as 1X2).",
+              "odds": null,
+              "odds_source": null,
+              "reason": "GoalsRun \u03bc\u22482.78 (exp 1.83-1.17). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Colchester United L3 overall GF/GA rate 1.00/1.00. | Rotherham United L3 overall GF/GA rate 2.00/3.00. | Colchester United home L5 rate 1.40/0.60. | Rotherham United away L5 rate 0.80/1.80. | Confidence 58%. Stake: goals market only. | No totals odds on feed \u2014 ROI will skip price until market appears.",
               "kind": "goals",
               "mu": 2.777,
               "exp_home": 1.826,
@@ -17466,7 +17269,7 @@
           "name": "Crewe Alexandra vs Oldham Athletic",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Mornflake Stadium",
           "home": {
             "name": "Crewe Alexandra",
@@ -17483,19 +17286,19 @@
             "id": "332",
             "record": "6-6-10",
             "form": "DWDWW",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "odds": {
-            "home": 2.7,
-            "draw": 3.5,
-            "away": 2.45,
+            "home": 2.5,
+            "draw": 3.35,
+            "away": 2.8,
             "_est": false,
             "_missing": false,
-            "over": 1.8,
-            "under": 1.95,
-            "over_2.5": 1.8,
-            "under_2.5": 1.95,
+            "over": 1.87,
+            "under": 1.87,
+            "over_2.5": 1.87,
+            "under_2.5": 1.87,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -17509,7 +17312,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 2.7,
+            "odds": 2.5,
             "tippable": true
           },
           "bet_builder": {
@@ -18166,13 +17969,13 @@
               "pick": "home",
               "pick_label": "Crewe Alexandra win",
               "conf": 64,
-              "odds": 2.7,
+              "odds": 2.5,
               "probs": {
                 "home": 0.466,
                 "draw": 0.284,
                 "away": 0.25
               },
-              "reason": "TIP: Crewe Alexandra win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nCrewe Alexandra last 5 overall: WDLDD (1-3-1 in that run).\n\nOldham Athletic last 5 overall: LDLLW (1-1-3).\n\nCrewe Alexandra season record is 7-11-4 (wins-draws-losses overall), 32% wins, 1.45 pts/game.\n\nOldham Athletic season record is 6-6-10 (W-D-L overall), 27% wins, 1.09 pts/game.\n\nRecent form edges toward Crewe Alexandra in League Two (price about 2.70).\n\nH2H last 2 (mild factor only): WD from Crewe Alexandra's view \u2014 form still leads.\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Crewe Alexandra win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nCrewe Alexandra last 5 overall: WDLDD (1-3-1 in that run).\n\nOldham Athletic last 5 overall: LDLLW (1-1-3).\n\nCrewe Alexandra season record is 7-11-4 (wins-draws-losses overall), 32% wins, 1.45 pts/game.\n\nOldham Athletic season record is 6-6-10 (W-D-L overall), 27% wins, 1.09 pts/game.\n\nRecent form edges toward Crewe Alexandra in League Two (price about 2.50).\n\nH2H last 2 (mild factor only): WD from Crewe Alexandra's view \u2014 form still leads.\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
@@ -18181,9 +17984,9 @@
               "pick": "under_2.5",
               "pick_label": "Under 2.5 goals",
               "conf": 54,
-              "odds": 1.95,
+              "odds": 1.87,
               "odds_source": "market_2.5",
-              "reason": "GoalsRun \u03bc\u22482.22 (exp 1.31-1.20). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Crewe Alexandra L3 overall GF/GA rate 1.00/0.67. | Oldham Athletic L3 overall GF/GA rate 2.00/1.00. | Crewe Alexandra home L5 rate 1.40/1.40. | Oldham Athletic away L5 rate 0.60/1.80. | Confidence 54%. Stake: goals market only. | Market O/U 2.5 @ 1.95 (ESPN/DraftKings, same feed as 1X2).",
+              "reason": "GoalsRun \u03bc\u22482.22 (exp 1.31-1.20). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Crewe Alexandra L3 overall GF/GA rate 1.00/0.67. | Oldham Athletic L3 overall GF/GA rate 2.00/1.00. | Crewe Alexandra home L5 rate 1.40/1.40. | Oldham Athletic away L5 rate 0.60/1.80. | Confidence 54%. Stake: goals market only. | Market O/U 2.5 @ 1.87 (ESPN/DraftKings, same feed as 1X2).",
               "kind": "goals",
               "mu": 2.222,
               "exp_home": 1.311,
@@ -18197,7 +18000,7 @@
           "name": "Grimsby Town vs Tranmere Rovers",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Blundell Park",
           "home": {
             "name": "Grimsby Town",
@@ -18205,7 +18008,7 @@
             "id": "386",
             "record": "9-8-5",
             "form": "DDDLW",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
@@ -18214,21 +18017,19 @@
             "id": "345",
             "record": "9-8-5",
             "form": "LWDWW",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "odds": {
-            "home": 1.74,
+            "home": 1.71,
             "draw": 4.1,
-            "away": 4.1,
+            "away": 4.3,
             "_est": false,
             "_missing": false,
-            "over": 1.54,
-            "under": 2.35,
-            "over_2.5": 1.54,
-            "under_2.5": 2.35,
-            "ou_line": 2.5,
-            "over_under": 2.5
+            "over": 2.3,
+            "under": 1.59,
+            "ou_line": 3.5,
+            "over_under": 3.5
           },
           "consensus": {
             "pick": "home",
@@ -18240,7 +18041,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 1.74,
+            "odds": 1.71,
             "tippable": true
           },
           "bet_builder": {
@@ -18835,13 +18636,13 @@
               "pick": "home",
               "pick_label": "Grimsby Town win",
               "conf": 66,
-              "odds": 1.74,
+              "odds": 1.71,
               "probs": {
                 "home": 0.499,
                 "draw": 0.237,
                 "away": 0.264
               },
-              "reason": "TIP: Grimsby Town win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nGrimsby Town last 5 overall: WDW (2-1-0 in that run, unbeaten).\n\nTranmere Rovers last 5 overall: LDWLD (1-2-2).\n\nGrimsby Town season record is 9-8-5 (wins-draws-losses overall), 41% wins, 1.59 pts/game.\n\nTranmere Rovers season record is 9-8-5 (W-D-L overall), 41% wins, 1.59 pts/game.\n\nRecent form edges toward Grimsby Town in League Two (price about 1.74).\n\nConfidence in this selection: 66%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Grimsby Town win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nGrimsby Town last 5 overall: WDW (2-1-0 in that run, unbeaten).\n\nTranmere Rovers last 5 overall: LDWLD (1-2-2).\n\nGrimsby Town season record is 9-8-5 (wins-draws-losses overall), 41% wins, 1.59 pts/game.\n\nTranmere Rovers season record is 9-8-5 (W-D-L overall), 41% wins, 1.59 pts/game.\n\nRecent form edges toward Grimsby Town in League Two (price about 1.71).\n\nConfidence in this selection: 66%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
@@ -18850,9 +18651,9 @@
               "pick": "under_2.5",
               "pick_label": "Under 2.5 goals",
               "conf": 63,
-              "odds": 2.35,
-              "odds_source": "market_2.5",
-              "reason": "GoalsRun \u03bc\u22481.95 (exp 1.06-1.02). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Grimsby Town L3 overall GF/GA rate 1.33/1.00. | Tranmere Rovers L3 overall GF/GA rate 1.33/0.67. | Grimsby Town home L5 rate 1.00/0.60. | Tranmere Rovers away L5 rate 1.00/1.00. | Confidence 63%. Stake: goals market only. | Market O/U 2.5 @ 2.35 (ESPN/DraftKings, same feed as 1X2).",
+              "odds": 2.85,
+              "odds_source": "derived_from_3.5",
+              "reason": "GoalsRun \u03bc\u22481.95 (exp 1.06-1.02). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Grimsby Town L3 overall GF/GA rate 1.33/1.00. | Tranmere Rovers L3 overall GF/GA rate 1.33/0.67. | Grimsby Town home L5 rate 1.00/0.60. | Tranmere Rovers away L5 rate 1.00/1.00. | Confidence 63%. Stake: goals market only. | O/U 2.5 @ 2.85 derived from book total line (derived_from_3.5) so ROI is not stuck on blank/fake prices. Check Sky for exact 2.5.",
               "kind": "goals",
               "mu": 1.954,
               "exp_home": 1.059,
@@ -18866,7 +18667,7 @@
           "name": "Newport County vs Barnet",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Rodney Parade",
           "home": {
             "name": "Newport County",
@@ -18887,15 +18688,15 @@
             "winner": false
           },
           "odds": {
-            "home": 2.85,
-            "draw": 3.55,
-            "away": 2.3,
+            "home": 2.75,
+            "draw": 3.4,
+            "away": 2.5,
             "_est": false,
             "_missing": false,
-            "over": 1.83,
-            "under": 1.91,
-            "over_2.5": 1.83,
-            "under_2.5": 1.91,
+            "over": 1.87,
+            "under": 1.87,
+            "over_2.5": 1.87,
+            "under_2.5": 1.87,
             "ou_line": 2.5,
             "over_under": 2.5
           },
@@ -18909,7 +18710,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 2.85,
+            "odds": 2.75,
             "tippable": true
           },
           "bet_builder": {
@@ -19572,13 +19373,13 @@
               "pick": "home",
               "pick_label": "Newport County win",
               "conf": 64,
-              "odds": 2.85,
+              "odds": 2.75,
               "probs": {
                 "home": 0.449,
                 "draw": 0.301,
                 "away": 0.249
               },
-              "reason": "TIP: Newport County win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nNewport County last 5 overall: DDDWW (2-3-0 in that run, unbeaten).\n\nBarnet last 5 overall: LDLDD (0-3-2).\n\nNewport County season record is 6-11-5 (wins-draws-losses overall), 27% wins, 1.32 pts/game.\n\nBarnet season record is 11-7-3 (W-D-L overall), 52% wins, 1.90 pts/game.\n\nRecent form edges toward Newport County in League Two (price about 2.85).\n\nH2H last 2 (mild factor only): WD from Newport County's view \u2014 form still leads.\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Newport County win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nNewport County last 5 overall: DDDWW (2-3-0 in that run, unbeaten).\n\nBarnet last 5 overall: LDLDD (0-3-2).\n\nNewport County season record is 6-11-5 (wins-draws-losses overall), 27% wins, 1.32 pts/game.\n\nBarnet season record is 11-7-3 (W-D-L overall), 52% wins, 1.90 pts/game.\n\nRecent form edges toward Newport County in League Two (price about 2.75).\n\nH2H last 2 (mild factor only): WD from Newport County's view \u2014 form still leads.\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
@@ -19587,9 +19388,9 @@
               "pick": "under_2.5",
               "pick_label": "Under 2.5 goals",
               "conf": 66,
-              "odds": 1.91,
+              "odds": 1.87,
               "odds_source": "market_2.5",
-              "reason": "GoalsRun \u03bc\u22481.86 (exp 1.26-0.72). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Newport County L3 overall GF/GA rate 0.67/0.00. | Barnet L3 overall GF/GA rate 1.33/1.33. | Newport County home L5 rate 1.60/0.60. | Barnet away L5 rate 0.80/1.40. | Confidence 66%. Stake: goals market only. | Market O/U 2.5 @ 1.91 (ESPN/DraftKings, same feed as 1X2).",
+              "reason": "GoalsRun \u03bc\u22481.86 (exp 1.26-0.72). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Newport County L3 overall GF/GA rate 0.67/0.00. | Barnet L3 overall GF/GA rate 1.33/1.33. | Newport County home L5 rate 1.60/0.60. | Barnet away L5 rate 0.80/1.40. | Confidence 66%. Stake: goals market only. | Market O/U 2.5 @ 1.87 (ESPN/DraftKings, same feed as 1X2).",
               "kind": "goals",
               "mu": 1.863,
               "exp_home": 1.26,
@@ -19603,7 +19404,7 @@
           "name": "Port Vale vs Fleetwood Town",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Vale Park",
           "home": {
             "name": "Port Vale",
@@ -19620,13 +19421,13 @@
             "id": "3891",
             "record": "8-8-6",
             "form": "DDWLW",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 2.05,
-            "draw": 3.35,
-            "away": 3.6,
+            "home": 2.1,
+            "draw": 3.4,
+            "away": 3.5,
             "_est": false,
             "_missing": false,
             "over": 2.05,
@@ -19646,7 +19447,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 2.05,
+            "odds": 2.1,
             "tippable": true
           },
           "bet_builder": {
@@ -20306,13 +20107,13 @@
               "pick": "home",
               "pick_label": "Port Vale win",
               "conf": 65,
-              "odds": 2.05,
+              "odds": 2.1,
               "probs": {
                 "home": 0.473,
                 "draw": 0.253,
                 "away": 0.273
               },
-              "reason": "TIP: Port Vale win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nPort Vale last 5 overall: WWWDW (4-1-0 in that run, unbeaten).\n\nFleetwood Town last 5 overall: DWWLL (2-1-2).\n\nPort Vale season record is 10-5-7 (wins-draws-losses overall), 45% wins, 1.59 pts/game.\n\nFleetwood Town season record is 8-8-6 (W-D-L overall), 36% wins, 1.45 pts/game.\n\nRecent form edges toward Port Vale in League Two (price about 2.05).\n\nH2H last 2 (mild factor only): DW from Port Vale's view \u2014 form still leads.\n\nConfidence in this selection: 65%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Port Vale win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nPort Vale last 5 overall: WWWDW (4-1-0 in that run, unbeaten).\n\nFleetwood Town last 5 overall: DWWLL (2-1-2).\n\nPort Vale season record is 10-5-7 (wins-draws-losses overall), 45% wins, 1.59 pts/game.\n\nFleetwood Town season record is 8-8-6 (W-D-L overall), 36% wins, 1.45 pts/game.\n\nRecent form edges toward Port Vale in League Two (price about 2.10).\n\nH2H last 2 (mild factor only): DW from Port Vale's view \u2014 form still leads.\n\nConfidence in this selection: 65%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             }
@@ -20323,7 +20124,7 @@
           "name": "Rochdale vs Chesterfield",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Crown Oil Arena",
           "home": {
             "name": "Rochdale",
@@ -20340,13 +20141,13 @@
             "id": "343",
             "record": "11-4-7",
             "form": "DWLWL",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 5.0,
-            "draw": 4.4,
-            "away": 1.57,
+            "home": 4.8,
+            "draw": 4.2,
+            "away": 1.62,
             "_est": false,
             "_missing": false,
             "over": 1.59,
@@ -20367,7 +20168,7 @@
               "MatchMind",
               "GoalsGuru"
             ],
-            "odds": 5.0,
+            "odds": 4.8,
             "tippable": true
           },
           "bet_builder": {
@@ -20994,10 +20795,10 @@
               "outcome": "home",
               "label": "Rochdale win",
               "model_pct": 48,
-              "implied_pct": 19,
-              "odds": 5.0,
-              "edge": 0.292,
-              "note": "Rochdale win at 5.00 looks overpriced vs model 48% (market ~19%)."
+              "implied_pct": 20,
+              "odds": 4.8,
+              "edge": 0.284,
+              "note": "Rochdale win at 4.80 looks overpriced vs model 48% (market ~20%)."
             }
           ],
           "tips": [
@@ -21006,24 +20807,24 @@
               "pick": "home",
               "pick_label": "Rochdale win",
               "conf": 65,
-              "odds": 5.0,
+              "odds": 4.8,
               "probs": {
                 "home": 0.48,
                 "draw": 0.253,
                 "away": 0.267
               },
-              "reason": "TIP: Rochdale win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nRochdale last 5 overall: DWWLL (2-1-2 in that run).\n\nChesterfield last 5 overall: LLWWL (2-0-3).\n\nRochdale season record is 8-4-10 (wins-draws-losses overall), 36% wins, 1.27 pts/game.\n\nChesterfield season record is 11-4-7 (W-D-L overall), 50% wins, 1.68 pts/game.\n\nRecent form edges toward Rochdale in League Two (price about 5.00).\n\nConfidence in this selection: 65%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Rochdale win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nRochdale last 5 overall: DWWLL (2-1-2 in that run).\n\nChesterfield last 5 overall: LLWWL (2-0-3).\n\nRochdale season record is 8-4-10 (wins-draws-losses overall), 36% wins, 1.27 pts/game.\n\nChesterfield season record is 11-4-7 (W-D-L overall), 50% wins, 1.68 pts/game.\n\nRecent form edges toward Rochdale in League Two (price about 4.80).\n\nConfidence in this selection: 65%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
             {
               "bot": "GoalsGuru",
               "pick": "home",
-              "pick_label": "Rochdale win @ 5.00 (value)",
+              "pick_label": "Rochdale win @ 4.80 (value)",
               "market": "1X2 value",
               "selection": "Rochdale win",
               "conf": 86,
-              "odds": 5.0,
+              "odds": 4.8,
               "probs": {
                 "home": 0.48,
                 "draw": 0.253,
@@ -21034,17 +20835,17 @@
                   "outcome": "home",
                   "label": "Rochdale win",
                   "model_pct": 48,
-                  "implied_pct": 19,
-                  "odds": 5.0,
-                  "edge": 0.292,
-                  "note": "Rochdale win at 5.00 looks overpriced vs model 48% (market ~19%)."
+                  "implied_pct": 20,
+                  "odds": 4.8,
+                  "edge": 0.284,
+                  "note": "Rochdale win at 4.80 looks overpriced vs model 48% (market ~20%)."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Rochdale win at 5.00 looks overpriced vs model 48% (market ~19%). Model 48% vs market ~19% \u2014 edge ~29%. Only tips when the odds look longer than the real chance (long draws / underdogs). Rochdale are not short; model still likes their chance more than the book.",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Rochdale win at 4.80 looks overpriced vs model 48% (market ~20%). Model 48% vs market ~20% \u2014 edge ~28%. Only tips when the odds look longer than the real chance (long draws / underdogs). Rochdale are not short; model still likes their chance more than the book.",
               "kind": "value",
-              "edge": 0.292,
+              "edge": 0.284,
               "model_pct": 48,
-              "implied_pct": 19,
+              "implied_pct": 20,
               "stars": 1
             }
           ]
@@ -21054,7 +20855,7 @@
           "name": "Swindon Town vs Crawley Town",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "post",
           "venue": "The County Ground",
           "home": {
             "name": "Swindon Town",
@@ -21075,17 +20876,11 @@
             "winner": false
           },
           "odds": {
-            "home": 1.95,
-            "draw": 3.6,
-            "away": 3.6,
-            "_est": false,
-            "_missing": false,
-            "over": 1.77,
-            "under": 2.0,
-            "over_2.5": 1.77,
-            "under_2.5": 2.0,
-            "ou_line": 2.5,
-            "over_under": 2.5
+            "home": null,
+            "draw": null,
+            "away": null,
+            "_est": true,
+            "_missing": true
           },
           "consensus": {
             "pick": "draw",
@@ -21093,12 +20888,11 @@
             "bot_count": 1,
             "avg_conf": 64.0,
             "strength": "solid",
-            "odds_est": false,
+            "odds_est": true,
             "bots": [
-              "MatchMind",
-              "GoalsGuru"
+              "MatchMind"
             ],
-            "odds": 3.6,
+            "odds": null,
             "tippable": true
           },
           "bet_builder": {
@@ -21686,62 +21480,21 @@
             ]
           },
           "tippable": true,
-          "value_flags": [
-            {
-              "outcome": "draw",
-              "label": "Draw",
-              "model_pct": 46,
-              "implied_pct": 26,
-              "odds": 3.6,
-              "edge": 0.195,
-              "note": "Draw at 3.60 (~26% implied) but model ~46%. League draws land ~22\u201328% \u2014 this price may be long."
-            }
-          ],
+          "value_flags": [],
           "tips": [
             {
               "bot": "MatchMind",
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 64,
-              "odds": 3.6,
+              "odds": null,
               "probs": {
                 "home": 0.282,
                 "draw": 0.455,
                 "away": 0.263
               },
-              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nSwindon Town last 5 overall: LDL (0-1-2 in that run).\n\nCrawley Town last 5 overall: LLWDW (2-1-2).\n\nSwindon Town season record is 6-5-11 (wins-draws-losses overall), 27% wins, 1.05 pts/game.\n\nCrawley Town season record is 4-7-10 (W-D-L overall), 19% wins, 0.90 pts/game.\n\nLast-5 form is close (gap +0.01), so the draw at about 3.60 is preferred over forcing a side.\n\nAway stronger at weekends.\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nSwindon Town last 5 overall: LDL (0-1-2 in that run).\n\nCrawley Town last 5 overall: LLWDW (2-1-2).\n\nSwindon Town season record is 6-5-11 (wins-draws-losses overall), 27% wins, 1.05 pts/game.\n\nCrawley Town season record is 4-7-10 (W-D-L overall), 19% wins, 0.90 pts/game.\n\nLast-5 form is close (gap +0.01), so the draw at about 0.00 is preferred over forcing a side.\n\nAway stronger at weekends.\n\nConfidence in this selection: 64%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
-              "stars": 1
-            },
-            {
-              "bot": "GoalsGuru",
-              "pick": "draw",
-              "pick_label": "Draw @ 3.60 (value)",
-              "market": "1X2 value",
-              "selection": "Draw",
-              "conf": 85,
-              "odds": 3.6,
-              "probs": {
-                "home": 0.282,
-                "draw": 0.455,
-                "away": 0.263
-              },
-              "value_flags": [
-                {
-                  "outcome": "draw",
-                  "label": "Draw",
-                  "model_pct": 46,
-                  "implied_pct": 26,
-                  "odds": 3.6,
-                  "edge": 0.195,
-                  "note": "Draw at 3.60 (~26% implied) but model ~46%. League draws land ~22\u201328% \u2014 this price may be long."
-                }
-              ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.60 (~26% implied) but model ~46%. League draws land ~22\u201328% \u2014 this price may be long. Model 46% vs market ~26% \u2014 edge ~20%. Only tips when the odds look longer than the real chance (long draws / underdogs). Form is tight, so a draw is a live outcome at a long price.",
-              "kind": "value",
-              "edge": 0.195,
-              "model_pct": 46,
-              "implied_pct": 26,
               "stars": 1
             },
             {
@@ -21749,9 +21502,9 @@
               "pick": "under_2.5",
               "pick_label": "Under 2.5 goals",
               "conf": 73,
-              "odds": 2.0,
-              "odds_source": "market_2.5",
-              "reason": "GoalsRun \u03bc\u22481.79 (exp 1.33-0.83). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Swindon Town L3 overall GF/GA rate 0.67/0.67. | Crawley Town L3 overall GF/GA rate 1.00/3.00. | Swindon Town home L5 rate 0.20/0.80. | Crawley Town away L5 rate 0.80/1.40. | Confidence 73%. Stake: goals market only. | Market O/U 2.5 @ 2.0 (ESPN/DraftKings, same feed as 1X2).",
+              "odds": null,
+              "odds_source": null,
+              "reason": "GoalsRun \u03bc\u22481.79 (exp 1.33-0.83). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Swindon Town L3 overall GF/GA rate 0.67/0.67. | Crawley Town L3 overall GF/GA rate 1.00/3.00. | Swindon Town home L5 rate 0.20/0.80. | Crawley Town away L5 rate 0.80/1.40. | Confidence 73%. Stake: goals market only. | No totals odds on feed \u2014 ROI will skip price until market appears.",
               "kind": "goals",
               "mu": 1.791,
               "exp_home": 1.328,
@@ -21765,7 +21518,7 @@
           "name": "Walsall vs Cheltenham Town",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Bescot Stadium",
           "home": {
             "name": "Walsall",
@@ -21782,17 +21535,17 @@
             "id": "320",
             "record": "8-4-10",
             "form": "DDLWL",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 1.53,
-            "draw": 4.6,
-            "away": 5.25,
+            "home": 1.71,
+            "draw": 4.3,
+            "away": 4.2,
             "_est": false,
             "_missing": false,
-            "over": 2.35,
-            "under": 1.56,
+            "over": 2.2,
+            "under": 1.62,
             "ou_line": 3.5,
             "over_under": 3.5
           },
@@ -21806,7 +21559,7 @@
             "bots": [
               "MatchMind"
             ],
-            "odds": 1.53,
+            "odds": 1.71,
             "tippable": true
           },
           "bet_builder": {
@@ -22394,62 +22147,21 @@
             "card_flags": []
           },
           "tippable": true,
-          "value_flags": [
-            {
-              "outcome": "away",
-              "label": "Cheltenham Town win",
-              "model_pct": 25,
-              "implied_pct": 18,
-              "odds": 5.25,
-              "edge": 0.073,
-              "note": "Cheltenham Town win at 5.25 looks overpriced vs model 25% (market ~18%)."
-            }
-          ],
+          "value_flags": [],
           "tips": [
             {
               "bot": "MatchMind",
               "pick": "home",
               "pick_label": "Walsall win",
               "conf": 67,
-              "odds": 1.53,
+              "odds": 1.71,
               "probs": {
                 "home": 0.514,
                 "draw": 0.234,
                 "away": 0.252
               },
-              "reason": "TIP: Walsall win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nWalsall last 5 overall: WLLWL (2-0-3 in that run).\n\nCheltenham Town last 5 overall: LLW (1-0-2).\n\nWalsall season record is 9-9-3 (wins-draws-losses overall), 43% wins, 1.71 pts/game.\n\nCheltenham Town season record is 8-4-10 (W-D-L overall), 36% wins, 1.27 pts/game.\n\nRecent form edges toward Walsall in League Two (price about 1.53).\n\nConfidence in this selection: 67%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Walsall win. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nWalsall last 5 overall: WLLWL (2-0-3 in that run).\n\nCheltenham Town last 5 overall: LLW (1-0-2).\n\nWalsall season record is 9-9-3 (wins-draws-losses overall), 43% wins, 1.71 pts/game.\n\nCheltenham Town season record is 8-4-10 (W-D-L overall), 36% wins, 1.27 pts/game.\n\nRecent form edges toward Walsall in League Two (price about 1.71).\n\nConfidence in this selection: 67%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
-              "stars": 1
-            },
-            {
-              "bot": "GoalsGuru",
-              "pick": "away",
-              "pick_label": "Cheltenham Town win @ 5.25 (value)",
-              "market": "1X2 value",
-              "selection": "Cheltenham Town win",
-              "conf": 67,
-              "odds": 5.25,
-              "probs": {
-                "home": 0.514,
-                "draw": 0.234,
-                "away": 0.252
-              },
-              "value_flags": [
-                {
-                  "outcome": "away",
-                  "label": "Cheltenham Town win",
-                  "model_pct": 25,
-                  "implied_pct": 18,
-                  "odds": 5.25,
-                  "edge": 0.073,
-                  "note": "Cheltenham Town win at 5.25 looks overpriced vs model 25% (market ~18%)."
-                }
-              ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Cheltenham Town win at 5.25 looks overpriced vs model 25% (market ~18%). Model 25% vs market ~18% \u2014 edge ~7%. Only tips when the odds look longer than the real chance (long draws / underdogs). Cheltenham Town are priced as outsiders; model still gives them a realistic shot.",
-              "kind": "value",
-              "edge": 0.073,
-              "model_pct": 25,
-              "implied_pct": 18,
               "stars": 1
             },
             {
@@ -22457,9 +22169,9 @@
               "pick": "under_2.5",
               "pick_label": "Under 2.5 goals",
               "conf": 57,
-              "odds": 2.79,
+              "odds": 2.99,
               "odds_source": "derived_from_3.5",
-              "reason": "GoalsRun \u03bc\u22482.13 (exp 1.32-0.94). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Walsall L3 overall GF/GA rate 1.67/1.33. | Cheltenham Town L3 overall GF/GA rate 0.33/1.00. | Walsall home L5 rate 1.60/1.80. | Cheltenham Town away L5 rate 0.60/0.60. | Confidence 57%. Stake: goals market only. | O/U 2.5 @ 2.79 derived from book total line (derived_from_3.5) so ROI is not stuck on blank/fake prices. Check Sky for exact 2.5.",
+              "reason": "GoalsRun \u03bc\u22482.13 (exp 1.32-0.94). | Current form (last 3) is weighted above venue L5; defence/attack dips and spikes move the line. | Walsall L3 overall GF/GA rate 1.67/1.33. | Cheltenham Town L3 overall GF/GA rate 0.33/1.00. | Walsall home L5 rate 1.60/1.80. | Cheltenham Town away L5 rate 0.60/0.60. | Confidence 57%. Stake: goals market only. | O/U 2.5 @ 2.99 derived from book total line (derived_from_3.5) so ROI is not stuck on blank/fake prices. Check Sky for exact 2.5.",
               "kind": "goals",
               "mu": 2.128,
               "exp_home": 1.32,
@@ -22473,7 +22185,7 @@
           "name": "York City vs Salford City",
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "LNER Community Stadium",
           "home": {
             "name": "York City",
@@ -22481,7 +22193,7 @@
             "id": "315",
             "record": "8-7-7",
             "form": "DLWLW",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
@@ -22494,9 +22206,9 @@
             "winner": false
           },
           "odds": {
-            "home": 2.15,
-            "draw": 3.85,
-            "away": 3.0,
+            "home": 2.45,
+            "draw": 3.8,
+            "away": 2.6,
             "_est": false,
             "_missing": false,
             "over": 2.35,
@@ -22515,7 +22227,7 @@
               "MatchMind",
               "GoalsGuru"
             ],
-            "odds": 3.85,
+            "odds": 3.8,
             "tippable": true
           },
           "bet_builder": {
@@ -23074,9 +22786,9 @@
               "label": "Draw",
               "model_pct": 39,
               "implied_pct": 25,
-              "odds": 3.85,
-              "edge": 0.145,
-              "note": "Draw at 3.85 (~25% implied) but model ~39%. League draws land ~22\u201328% \u2014 this price may be long."
+              "odds": 3.8,
+              "edge": 0.141,
+              "note": "Draw at 3.80 (~25% implied) but model ~39%. League draws land ~22\u201328% \u2014 this price may be long."
             }
           ],
           "tips": [
@@ -23085,24 +22797,24 @@
               "pick": "draw",
               "pick_label": "Draw",
               "conf": 61,
-              "odds": 3.85,
+              "odds": 3.8,
               "probs": {
                 "home": 0.335,
                 "draw": 0.39,
                 "away": 0.275
               },
-              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nYork City last 5 overall: DWW (2-1-0 in that run, unbeaten).\n\nSalford City last 5 overall: DDL (0-2-1).\n\nYork City season record is 8-7-7 (wins-draws-losses overall), 36% wins, 1.41 pts/game.\n\nSalford City season record is 11-6-5 (W-D-L overall), 50% wins, 1.77 pts/game.\n\nLast-5 form is close (gap +0.13), so the draw at about 3.85 is preferred over forcing a side.\n\nConfidence in this selection: 61%.\n\nStake mindset: standard win stake if the price still matches the card.",
+              "reason": "TIP: Draw. MatchMind weighs home advantage, recent form in both boxes and season quality before committing \u2014 this is the side (or draw) the numbers support today.\n\nYork City last 5 overall: DWW (2-1-0 in that run, unbeaten).\n\nSalford City last 5 overall: DDL (0-2-1).\n\nYork City season record is 8-7-7 (wins-draws-losses overall), 36% wins, 1.41 pts/game.\n\nSalford City season record is 11-6-5 (W-D-L overall), 50% wins, 1.77 pts/game.\n\nLast-5 form is close (gap +0.13), so the draw at about 3.80 is preferred over forcing a side.\n\nConfidence in this selection: 61%.\n\nStake mindset: standard win stake if the price still matches the card.",
               "kind": "1x2",
               "stars": 1
             },
             {
               "bot": "GoalsGuru",
               "pick": "draw",
-              "pick_label": "Draw @ 3.85 (value)",
+              "pick_label": "Draw @ 3.80 (value)",
               "market": "1X2 value",
               "selection": "Draw",
-              "conf": 77,
-              "odds": 3.85,
+              "conf": 76,
+              "odds": 3.8,
               "probs": {
                 "home": 0.335,
                 "draw": 0.39,
@@ -23114,14 +22826,14 @@
                   "label": "Draw",
                   "model_pct": 39,
                   "implied_pct": 25,
-                  "odds": 3.85,
-                  "edge": 0.145,
-                  "note": "Draw at 3.85 (~25% implied) but model ~39%. League draws land ~22\u201328% \u2014 this price may be long."
+                  "odds": 3.8,
+                  "edge": 0.141,
+                  "note": "Draw at 3.80 (~25% implied) but model ~39%. League draws land ~22\u201328% \u2014 this price may be long."
                 }
               ],
-              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.85 (~25% implied) but model ~39%. League draws land ~22\u201328% \u2014 this price may be long. Model 39% vs market ~25% \u2014 edge ~14%. Only tips when the odds look longer than the real chance (long draws / underdogs).",
+              "reason": "GoalsGuru hunts prices that are too big, not favourites. Draw at 3.80 (~25% implied) but model ~39%. League draws land ~22\u201328% \u2014 this price may be long. Model 39% vs market ~25% \u2014 edge ~14%. Only tips when the odds look longer than the real chance (long draws / underdogs).",
               "kind": "value",
-              "edge": 0.145,
+              "edge": 0.141,
               "model_pct": 39,
               "implied_pct": 25,
               "stars": 1
@@ -23182,12 +22894,12 @@
           "league": "Championship",
           "kickoff": "15:00",
           "pick_label": "Norwich City win",
-          "odds": 1.65,
+          "odds": 1.61,
           "avg_conf": 69.0,
           "bot_count": 1
         }
       ],
-      "combined_odds": 3.02,
+      "combined_odds": 2.95,
       "avg_conf": 69.0,
       "bot_agree": 1
     }
@@ -23210,7 +22922,7 @@
           "league": "Championship",
           "kickoff": "15:00",
           "pick_label": "West Ham United win",
-          "odds": 1.67,
+          "odds": 1.59,
           "avg_conf": 67.0,
           "bot_count": 1
         },
@@ -23219,12 +22931,12 @@
           "league": "League Two",
           "kickoff": "15:00",
           "pick_label": "Walsall win",
-          "odds": 1.53,
+          "odds": 1.71,
           "avg_conf": 67.0,
           "bot_count": 1
         }
       ],
-      "combined_odds": 4.68,
+      "combined_odds": 4.98,
       "avg_conf": 67.7,
       "bot_agree": 1,
       "note": "Does not use both legs from today's double"
@@ -23263,12 +22975,12 @@
           "league": "Championship",
           "kickoff": "15:00",
           "pick_label": "Norwich City win",
-          "odds": 1.65,
+          "odds": 1.61,
           "avg_conf": 69.0,
           "bot_count": 1
         }
       ],
-      "combined_odds": 3.02,
+      "combined_odds": 2.95,
       "avg_conf": 69.0,
       "bot_agree": 1
     },
@@ -23289,7 +23001,7 @@
           "league": "Championship",
           "kickoff": "15:00",
           "pick_label": "West Ham United win",
-          "odds": 1.67,
+          "odds": 1.59,
           "avg_conf": 67.0,
           "bot_count": 1
         },
@@ -23298,12 +23010,12 @@
           "league": "League Two",
           "kickoff": "15:00",
           "pick_label": "Walsall win",
-          "odds": 1.53,
+          "odds": 1.71,
           "avg_conf": 67.0,
           "bot_count": 1
         }
       ],
-      "combined_odds": 4.68,
+      "combined_odds": 4.98,
       "avg_conf": 67.7,
       "bot_agree": 1,
       "note": "Does not use both legs from today's double"

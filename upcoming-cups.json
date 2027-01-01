@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T15:15:34.751814+00:00",
-  "from": "2026-12-31",
-  "to": "2027-01-20",
+  "generated_at": "2027-01-01T16:01:25.093408+00:00",
+  "from": "2027-01-01",
+  "to": "2027-01-21",
   "competitions": {
     "FA Cup": {
       "code": "eng.fa",
@@ -1740,8 +1740,351 @@
       "name": "Europa League",
       "region": "Europe",
       "group": "UEFA",
-      "matches": [],
-      "count": 0
+      "matches": [
+        {
+          "id": "401915483",
+          "date": "2027-01-21",
+          "kickoff": "17:45",
+          "kickoff_iso": "2027-01-21T17:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Ararat-Armenia"
+          },
+          "away": {
+            "name": "NK Celje"
+          },
+          "name": "Ararat-Armenia vs NK Celje",
+          "venue": "Vazgen Sargsyan Republican Stadium",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915509",
+          "date": "2027-01-21",
+          "kickoff": "17:45",
+          "kickoff_iso": "2027-01-21T17:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Besiktas"
+          },
+          "away": {
+            "name": "Union St.-Gilloise"
+          },
+          "name": "Besiktas vs Union St.-Gilloise",
+          "venue": "Vodafone Park",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915484",
+          "date": "2027-01-21",
+          "kickoff": "17:45",
+          "kickoff_iso": "2027-01-21T17:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Ferencvaros"
+          },
+          "away": {
+            "name": "Juventus"
+          },
+          "name": "Ferencvaros vs Juventus",
+          "venue": "Groupama Arena",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915480",
+          "date": "2027-01-21",
+          "kickoff": "17:45",
+          "kickoff_iso": "2027-01-21T17:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Jagiellonia Bialystok"
+          },
+          "away": {
+            "name": "Lyon"
+          },
+          "name": "Jagiellonia Bialystok vs Lyon",
+          "venue": "Stadion Miejski Bialystok",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915478",
+          "date": "2027-01-21",
+          "kickoff": "17:45",
+          "kickoff_iso": "2027-01-21T17:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Lillestrom"
+          },
+          "away": {
+            "name": "AFC Bournemouth"
+          },
+          "name": "Lillestrom vs AFC Bournemouth",
+          "venue": "Arasen Stadion",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915433",
+          "date": "2027-01-21",
+          "kickoff": "17:45",
+          "kickoff_iso": "2027-01-21T17:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "NEC Nijmegen"
+          },
+          "away": {
+            "name": "Benfica"
+          },
+          "name": "NEC Nijmegen vs Benfica",
+          "venue": "Goffertstadion",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915482",
+          "date": "2027-01-21",
+          "kickoff": "17:45",
+          "kickoff_iso": "2027-01-21T17:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Olympiacos"
+          },
+          "away": {
+            "name": "TSG Hoffenheim"
+          },
+          "name": "Olympiacos vs TSG Hoffenheim",
+          "venue": "Georgios Karaiskakis Stadium",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915481",
+          "date": "2027-01-21",
+          "kickoff": "17:45",
+          "kickoff_iso": "2027-01-21T17:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Real Sociedad"
+          },
+          "away": {
+            "name": "Viktoria Plzen"
+          },
+          "name": "Real Sociedad vs Viktoria Plzen",
+          "venue": "Reale Arena",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915479",
+          "date": "2027-01-21",
+          "kickoff": "17:45",
+          "kickoff_iso": "2027-01-21T17:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "SK Sturm Graz"
+          },
+          "away": {
+            "name": "OFI Crete"
+          },
+          "name": "SK Sturm Graz vs OFI Crete",
+          "venue": "Merkur Arena",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915432",
+          "date": "2027-01-21",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-21T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Anderlecht"
+          },
+          "away": {
+            "name": "Sunderland"
+          },
+          "name": "Anderlecht vs Sunderland",
+          "venue": "Lotto Park",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915471",
+          "date": "2027-01-21",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-21T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "AZ Alkmaar"
+          },
+          "away": {
+            "name": "Dinamo Zagreb"
+          },
+          "name": "AZ Alkmaar vs Dinamo Zagreb",
+          "venue": "AFAS Stadion",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915477",
+          "date": "2027-01-21",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-21T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Bayer Leverkusen"
+          },
+          "away": {
+            "name": "RB Salzburg"
+          },
+          "name": "Bayer Leverkusen vs RB Salzburg",
+          "venue": "BayArena",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915475",
+          "date": "2027-01-21",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-21T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Celtic"
+          },
+          "away": {
+            "name": "Marseille"
+          },
+          "name": "Celtic vs Marseille",
+          "venue": "Celtic Park",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915472",
+          "date": "2027-01-21",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-21T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Crystal Palace"
+          },
+          "away": {
+            "name": "Sparta Prague"
+          },
+          "name": "Crystal Palace vs Sparta Prague",
+          "venue": "Selhurst Park",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915431",
+          "date": "2027-01-21",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-21T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Hapoel Be'er"
+          },
+          "away": {
+            "name": "Celta Vigo"
+          },
+          "name": "Hapoel Be'er vs Celta Vigo",
+          "venue": "Giulesti Stadium",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915474",
+          "date": "2027-01-21",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-21T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Lech Poznan"
+          },
+          "away": {
+            "name": "Torreense"
+          },
+          "name": "Lech Poznan vs Torreense",
+          "venue": "Municipal Stadium-Poznan",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915473",
+          "date": "2027-01-21",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-21T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Levski Sofia"
+          },
+          "away": {
+            "name": "AC Milan"
+          },
+          "name": "Levski Sofia vs AC Milan",
+          "venue": "Vasil Levski National Stadium",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915476",
+          "date": "2027-01-21",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-21T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Stade Rennais"
+          },
+          "away": {
+            "name": "Omonia Nicosia"
+          },
+          "name": "Stade Rennais vs Omonia Nicosia",
+          "venue": "Roazhon Park",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        }
+      ],
+      "count": 18
     },
     "Conference League": {
       "code": "uefa.europa.conf",
@@ -3492,8 +3835,351 @@
       "name": "Europa League",
       "region": "Europe",
       "group": "UEFA",
-      "matches": [],
-      "count": 0
+      "matches": [
+        {
+          "id": "401915483",
+          "date": "2027-01-21",
+          "kickoff": "17:45",
+          "kickoff_iso": "2027-01-21T17:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Ararat-Armenia"
+          },
+          "away": {
+            "name": "NK Celje"
+          },
+          "name": "Ararat-Armenia vs NK Celje",
+          "venue": "Vazgen Sargsyan Republican Stadium",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915509",
+          "date": "2027-01-21",
+          "kickoff": "17:45",
+          "kickoff_iso": "2027-01-21T17:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Besiktas"
+          },
+          "away": {
+            "name": "Union St.-Gilloise"
+          },
+          "name": "Besiktas vs Union St.-Gilloise",
+          "venue": "Vodafone Park",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915484",
+          "date": "2027-01-21",
+          "kickoff": "17:45",
+          "kickoff_iso": "2027-01-21T17:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Ferencvaros"
+          },
+          "away": {
+            "name": "Juventus"
+          },
+          "name": "Ferencvaros vs Juventus",
+          "venue": "Groupama Arena",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915480",
+          "date": "2027-01-21",
+          "kickoff": "17:45",
+          "kickoff_iso": "2027-01-21T17:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Jagiellonia Bialystok"
+          },
+          "away": {
+            "name": "Lyon"
+          },
+          "name": "Jagiellonia Bialystok vs Lyon",
+          "venue": "Stadion Miejski Bialystok",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915478",
+          "date": "2027-01-21",
+          "kickoff": "17:45",
+          "kickoff_iso": "2027-01-21T17:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Lillestrom"
+          },
+          "away": {
+            "name": "AFC Bournemouth"
+          },
+          "name": "Lillestrom vs AFC Bournemouth",
+          "venue": "Arasen Stadion",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915433",
+          "date": "2027-01-21",
+          "kickoff": "17:45",
+          "kickoff_iso": "2027-01-21T17:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "NEC Nijmegen"
+          },
+          "away": {
+            "name": "Benfica"
+          },
+          "name": "NEC Nijmegen vs Benfica",
+          "venue": "Goffertstadion",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915482",
+          "date": "2027-01-21",
+          "kickoff": "17:45",
+          "kickoff_iso": "2027-01-21T17:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Olympiacos"
+          },
+          "away": {
+            "name": "TSG Hoffenheim"
+          },
+          "name": "Olympiacos vs TSG Hoffenheim",
+          "venue": "Georgios Karaiskakis Stadium",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915481",
+          "date": "2027-01-21",
+          "kickoff": "17:45",
+          "kickoff_iso": "2027-01-21T17:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Real Sociedad"
+          },
+          "away": {
+            "name": "Viktoria Plzen"
+          },
+          "name": "Real Sociedad vs Viktoria Plzen",
+          "venue": "Reale Arena",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915479",
+          "date": "2027-01-21",
+          "kickoff": "17:45",
+          "kickoff_iso": "2027-01-21T17:45Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "SK Sturm Graz"
+          },
+          "away": {
+            "name": "OFI Crete"
+          },
+          "name": "SK Sturm Graz vs OFI Crete",
+          "venue": "Merkur Arena",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915432",
+          "date": "2027-01-21",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-21T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Anderlecht"
+          },
+          "away": {
+            "name": "Sunderland"
+          },
+          "name": "Anderlecht vs Sunderland",
+          "venue": "Lotto Park",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915471",
+          "date": "2027-01-21",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-21T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "AZ Alkmaar"
+          },
+          "away": {
+            "name": "Dinamo Zagreb"
+          },
+          "name": "AZ Alkmaar vs Dinamo Zagreb",
+          "venue": "AFAS Stadion",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915477",
+          "date": "2027-01-21",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-21T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Bayer Leverkusen"
+          },
+          "away": {
+            "name": "RB Salzburg"
+          },
+          "name": "Bayer Leverkusen vs RB Salzburg",
+          "venue": "BayArena",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915475",
+          "date": "2027-01-21",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-21T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Celtic"
+          },
+          "away": {
+            "name": "Marseille"
+          },
+          "name": "Celtic vs Marseille",
+          "venue": "Celtic Park",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915472",
+          "date": "2027-01-21",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-21T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Crystal Palace"
+          },
+          "away": {
+            "name": "Sparta Prague"
+          },
+          "name": "Crystal Palace vs Sparta Prague",
+          "venue": "Selhurst Park",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915431",
+          "date": "2027-01-21",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-21T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Hapoel Be'er"
+          },
+          "away": {
+            "name": "Celta Vigo"
+          },
+          "name": "Hapoel Be'er vs Celta Vigo",
+          "venue": "Giulesti Stadium",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915474",
+          "date": "2027-01-21",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-21T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Lech Poznan"
+          },
+          "away": {
+            "name": "Torreense"
+          },
+          "name": "Lech Poznan vs Torreense",
+          "venue": "Municipal Stadium-Poznan",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915473",
+          "date": "2027-01-21",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-21T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Levski Sofia"
+          },
+          "away": {
+            "name": "AC Milan"
+          },
+          "name": "Levski Sofia vs AC Milan",
+          "venue": "Vasil Levski National Stadium",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        },
+        {
+          "id": "401915476",
+          "date": "2027-01-21",
+          "kickoff": "20:00",
+          "kickoff_iso": "2027-01-21T20:00Z",
+          "status": "STATUS_SCHEDULED",
+          "home": {
+            "name": "Stade Rennais"
+          },
+          "away": {
+            "name": "Omonia Nicosia"
+          },
+          "name": "Stade Rennais vs Omonia Nicosia",
+          "venue": "Roazhon Park",
+          "league": "Europa League",
+          "league_code": "uefa.europa",
+          "region": "Europe",
+          "group": "UEFA"
+        }
+      ],
+      "count": 18
     },
     {
       "code": "uefa.europa.conf",

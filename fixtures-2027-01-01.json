@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2026-12-31T18:32:43.328187+00:00",
+  "generated_at": "2027-01-01T15:41:09.760979+00:00",
   "source": "espn_scoreboard",
   "leagues": [
     {
@@ -39,16 +39,16 @@
           },
           "odds": {
             "home": 1.83,
-            "draw": 3.55,
+            "draw": 3.5,
             "away": 4.6,
             "raw": "LEE -120",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 2.05,
-            "over_2.5": 2.05,
-            "under": 1.74,
-            "under_2.5": 1.74
+            "over": 2.15,
+            "over_2.5": 2.15,
+            "under": 1.69,
+            "under_2.5": 1.69
           },
           "name": "Leeds United vs Everton"
         }
@@ -68,38 +68,38 @@
           "priority": 2,
           "kickoff": "12:30",
           "kickoff_iso": "2027-01-01T12:30Z",
-          "status": "pre",
+          "status": "post",
           "venue": "The Den",
           "home": {
             "name": "Millwall",
             "short": "MIL",
             "id": "391",
-            "record": "8-6-10",
-            "form": "WWDDD",
-            "score": "0",
-            "winner": false
+            "record": "9-6-10",
+            "form": "WWWDD",
+            "score": "2",
+            "winner": true
           },
           "away": {
             "name": "Wolverhampton Wanderers",
             "short": "WOL",
             "id": "380",
-            "record": "12-8-4",
-            "form": "DDLDW",
+            "record": "12-8-5",
+            "form": "LDDLD",
             "score": "0",
             "winner": false
           },
           "odds": {
-            "home": 3.35,
-            "draw": 3.65,
-            "away": 2.1,
-            "raw": "WOL +110",
-            "source": "espn-summary",
+            "home": 3.5,
+            "draw": 3.4,
+            "away": 2.15,
+            "over": 1.83,
+            "under": 1.95,
+            "over_2.5": 1.83,
+            "under_2.5": 1.95,
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.83,
-            "over_2.5": 1.83,
-            "under": 1.95,
-            "under_2.5": 1.95
+            "raw": "WOL +115",
+            "source": "espn-summary"
           },
           "name": "Millwall vs Wolverhampton Wanderers"
         },
@@ -111,7 +111,7 @@
           "priority": 2,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "St. Andrew's Stadium",
           "home": {
             "name": "Birmingham City",
@@ -128,21 +128,21 @@
             "id": "385",
             "record": "8-6-10",
             "form": "LDLLW",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 1.8,
-            "draw": 3.7,
-            "away": 4.5,
-            "raw": "BIR -125",
+            "home": 1.65,
+            "draw": 4.1,
+            "away": 5.25,
+            "raw": "BIR -155",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 2.0,
-            "over_2.5": 2.0,
-            "under": 1.77,
-            "under_2.5": 1.77
+            "over": 1.77,
+            "over_2.5": 1.77,
+            "under": 2.0,
+            "under_2.5": 2.0
           },
           "name": "Birmingham City vs Portsmouth"
         },
@@ -154,7 +154,7 @@
           "priority": 2,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Ashton Gate",
           "home": {
             "name": "Bristol City",
@@ -171,21 +171,21 @@
             "id": "371",
             "record": "10-8-6",
             "form": "WDWWL",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 5.0,
-            "draw": 4.1,
-            "away": 1.67,
-            "raw": "WHU -150",
+            "home": 5.5,
+            "draw": 4.2,
+            "away": 1.59,
+            "raw": "WHU -170",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.8,
-            "over_2.5": 1.8,
-            "under": 2.0,
-            "under_2.5": 2.0
+            "over": 1.83,
+            "over_2.5": 1.83,
+            "under": 1.91,
+            "under_2.5": 1.91
           },
           "name": "Bristol City vs West Ham United"
         },
@@ -197,7 +197,7 @@
           "priority": 2,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Pride Park",
           "home": {
             "name": "Derby County",
@@ -214,21 +214,21 @@
             "id": "365",
             "record": "9-5-10",
             "form": "DLLLD",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
             "home": 2.35,
-            "draw": 3.5,
-            "away": 2.95,
+            "draw": 3.35,
+            "away": 3.1,
             "raw": "DER +135",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.87,
-            "over_2.5": 1.87,
-            "under": 1.91,
-            "under_2.5": 1.91
+            "over": 2.0,
+            "over_2.5": 2.0,
+            "under": 1.77,
+            "under_2.5": 1.77
           },
           "name": "Derby County vs Blackburn Rovers"
         },
@@ -240,7 +240,7 @@
           "priority": 2,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Riverside Stadium",
           "home": {
             "name": "Middlesbrough",
@@ -248,7 +248,7 @@
             "id": "369",
             "record": "14-6-4",
             "form": "DLWWW",
-            "score": "0",
+            "score": "4",
             "winner": false
           },
           "away": {
@@ -261,15 +261,15 @@
             "winner": false
           },
           "odds": {
-            "home": 1.31,
-            "draw": 6.0,
-            "away": 8.5,
-            "raw": "MID -320",
+            "home": 1.35,
+            "draw": 5.5,
+            "away": 8.0,
+            "raw": "MID -285",
             "source": "espn-summary",
             "ou_line": 3.5,
             "over_under": 3.5,
-            "over": 2.25,
-            "under": 1.62
+            "over": 2.2,
+            "under": 1.67
           },
           "name": "Middlesbrough vs Preston North End"
         },
@@ -281,7 +281,7 @@
           "priority": 2,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Carrow Road",
           "home": {
             "name": "Norwich City",
@@ -289,7 +289,7 @@
             "id": "381",
             "record": "10-6-8",
             "form": "DDWDD",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
@@ -302,17 +302,17 @@
             "winner": false
           },
           "odds": {
-            "home": 1.65,
-            "draw": 4.3,
-            "away": 4.9,
-            "raw": "NOR -155",
+            "home": 1.61,
+            "draw": 4.2,
+            "away": 5.5,
+            "raw": "NOR -165",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.74,
-            "over_2.5": 1.74,
-            "under": 2.05,
-            "under_2.5": 2.05
+            "over": 1.77,
+            "over_2.5": 1.77,
+            "under": 2.0,
+            "under_2.5": 2.0
           },
           "name": "Norwich City vs Lincoln City"
         },
@@ -324,7 +324,7 @@
           "priority": 2,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "St. Mary's Stadium",
           "home": {
             "name": "Southampton",
@@ -332,7 +332,7 @@
             "id": "376",
             "record": "11-6-7",
             "form": "LLWLD",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
@@ -345,15 +345,15 @@
             "winner": false
           },
           "odds": {
-            "home": 2.0,
-            "draw": 4.2,
-            "away": 3.25,
-            "raw": "SOU +100",
+            "home": 1.83,
+            "draw": 4.3,
+            "away": 3.65,
+            "raw": "SOU -120",
             "source": "espn-summary",
             "ou_line": 3.5,
             "over_under": 3.5,
-            "over": 1.77,
-            "under": 2.0
+            "over": 1.74,
+            "under": 2.05
           },
           "name": "Southampton vs Cardiff City"
         },
@@ -365,7 +365,7 @@
           "priority": 2,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Swansea.com Stadium",
           "home": {
             "name": "Swansea City",
@@ -373,7 +373,7 @@
             "id": "318",
             "record": "10-7-7",
             "form": "DDDDL",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "away": {
@@ -386,17 +386,17 @@
             "winner": false
           },
           "odds": {
-            "home": 1.56,
-            "draw": 4.4,
-            "away": 5.5,
-            "raw": "SWA -180",
+            "home": 1.67,
+            "draw": 4.0,
+            "away": 5.0,
+            "raw": "SWA -150",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.67,
-            "over_2.5": 1.67,
-            "under": 2.2,
-            "under_2.5": 2.2
+            "over": 1.74,
+            "over_2.5": 1.74,
+            "under": 2.05,
+            "under_2.5": 2.05
           },
           "name": "Swansea City vs Charlton Athletic"
         },
@@ -408,7 +408,7 @@
           "priority": 2,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Vicarage Road",
           "home": {
             "name": "Watford",
@@ -425,21 +425,21 @@
             "id": "334",
             "record": "8-10-6",
             "form": "DDLWL",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 2.85,
-            "draw": 3.55,
-            "away": 2.4,
-            "raw": "QPR +140",
+            "home": 3.2,
+            "draw": 3.6,
+            "away": 2.2,
+            "raw": "QPR +120",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.8,
-            "over_2.5": 1.8,
-            "under": 2.0,
-            "under_2.5": 2.0
+            "over": 1.77,
+            "over_2.5": 1.77,
+            "under": 2.05,
+            "under_2.5": 2.05
           },
           "name": "Watford vs Queens Park Rangers"
         },
@@ -451,7 +451,7 @@
           "priority": 2,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "The Hawthorns",
           "home": {
             "name": "West Bromwich Albion",
@@ -473,16 +473,16 @@
           },
           "odds": {
             "home": 2.25,
-            "draw": 3.4,
-            "away": 3.2,
+            "draw": 3.3,
+            "away": 3.3,
             "raw": "WBA +125",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 2.1,
-            "over_2.5": 2.1,
-            "under": 1.71,
-            "under_2.5": 1.71
+            "over": 2.15,
+            "over_2.5": 2.15,
+            "under": 1.69,
+            "under_2.5": 1.69
           },
           "name": "West Bromwich Albion vs Stoke City"
         },
@@ -494,7 +494,7 @@
           "priority": 2,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "ST\u014dK Cae Ras",
           "home": {
             "name": "Wrexham",
@@ -511,21 +511,21 @@
             "id": "358",
             "record": "10-3-11",
             "form": "DWLWW",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 1.95,
-            "draw": 3.55,
-            "away": 3.9,
-            "raw": "WXM -105",
+            "home": 2.2,
+            "draw": 3.35,
+            "away": 3.45,
+            "raw": "WXM +120",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.95,
-            "over_2.5": 1.95,
-            "under": 1.8,
-            "under_2.5": 1.8
+            "over": 2.1,
+            "over_2.5": 2.1,
+            "under": 1.74,
+            "under_2.5": 1.74
           },
           "name": "Wrexham vs Bolton Wanderers"
         },
@@ -558,17 +558,17 @@
             "winner": false
           },
           "odds": {
-            "home": 3.15,
-            "draw": 3.45,
-            "away": 2.25,
-            "raw": "SHU +125",
+            "home": 3.0,
+            "draw": 3.35,
+            "away": 2.4,
+            "raw": "SHU +140",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.87,
-            "over_2.5": 1.87,
-            "under": 1.91,
-            "under_2.5": 1.91
+            "over": 1.83,
+            "over_2.5": 1.83,
+            "under": 1.95,
+            "under_2.5": 1.95
           },
           "name": "Burnley vs Sheffield United"
         }
@@ -588,7 +588,7 @@
           "priority": 3,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "The Cherry Red Records Stadium",
           "home": {
             "name": "AFC Wimbledon",
@@ -605,14 +605,14 @@
             "id": "342",
             "record": "5-7-10",
             "form": "WWDLD",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 2.95,
-            "draw": 3.65,
-            "away": 2.25,
-            "raw": "PET +125",
+            "home": 3.2,
+            "draw": 3.7,
+            "away": 2.1,
+            "raw": "PET +110",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
@@ -631,7 +631,7 @@
           "priority": 3,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Oakwell",
           "home": {
             "name": "Barnsley",
@@ -648,21 +648,21 @@
             "id": "340",
             "record": "7-8-5",
             "form": "DWLWW",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 2.65,
+            "home": 3.3,
             "draw": 3.5,
-            "away": 2.55,
-            "raw": "NCO +155",
+            "away": 2.1,
+            "raw": "NCO +110",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.69,
-            "over_2.5": 1.69,
-            "under": 2.1,
-            "under_2.5": 2.1
+            "over": 1.77,
+            "over_2.5": 1.77,
+            "under": 2.0,
+            "under_2.5": 2.0
           },
           "name": "Barnsley vs Notts County"
         },
@@ -674,7 +674,7 @@
           "priority": 3,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Bloomfield Road",
           "home": {
             "name": "Blackpool",
@@ -682,7 +682,7 @@
             "id": "346",
             "record": "3-6-12",
             "form": "LDWLL",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
@@ -695,17 +695,17 @@
             "winner": false
           },
           "odds": {
-            "home": 2.95,
-            "draw": 3.5,
-            "away": 2.3,
-            "raw": "DON +130",
+            "home": 2.9,
+            "draw": 3.45,
+            "away": 2.35,
+            "raw": "DON +135",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.71,
-            "over_2.5": 1.71,
-            "under": 2.05,
-            "under_2.5": 2.05
+            "over": 1.77,
+            "over_2.5": 1.77,
+            "under": 2.0,
+            "under_2.5": 2.0
           },
           "name": "Blackpool vs Doncaster Rovers"
         },
@@ -717,7 +717,7 @@
           "priority": 3,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "RELOC8 EM Community Stadium",
           "home": {
             "name": "Bromley",
@@ -734,21 +734,21 @@
             "id": "285",
             "record": "5-7-8",
             "form": "DLLDW",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 3.05,
-            "draw": 3.4,
-            "away": 2.3,
-            "raw": "STE +130",
+            "home": 2.95,
+            "draw": 3.15,
+            "away": 2.45,
+            "raw": "STE +145",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 2.05,
-            "over_2.5": 2.05,
-            "under": 1.71,
-            "under_2.5": 1.71
+            "over": 2.25,
+            "over_2.5": 2.25,
+            "under": 1.61,
+            "under_2.5": 1.61
           },
           "name": "Bromley vs Stevenage"
         },
@@ -760,7 +760,7 @@
           "priority": 3,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Gaughan Group Stadium",
           "home": {
             "name": "Leyton Orient",
@@ -782,16 +782,16 @@
           },
           "odds": {
             "home": 2.8,
-            "draw": 3.55,
-            "away": 2.4,
-            "raw": "OXF +150",
+            "draw": 3.4,
+            "away": 2.45,
+            "raw": "OXF +145",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.71,
-            "over_2.5": 1.71,
-            "under": 2.05,
-            "under_2.5": 2.05
+            "over": 1.67,
+            "over_2.5": 1.67,
+            "under": 2.1,
+            "under_2.5": 2.1
           },
           "name": "Leyton Orient vs Oxford United"
         },
@@ -803,7 +803,7 @@
           "priority": 3,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Madejski Stadium",
           "home": {
             "name": "Reading",
@@ -824,17 +824,17 @@
             "winner": false
           },
           "odds": {
-            "home": 1.83,
-            "draw": 3.8,
-            "away": 3.9,
-            "raw": "REA -120",
+            "home": 2.1,
+            "draw": 3.55,
+            "away": 3.4,
+            "raw": "REA +110",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.67,
-            "over_2.5": 1.67,
-            "under": 2.15,
-            "under_2.5": 2.15
+            "over": 1.74,
+            "over_2.5": 1.74,
+            "under": 2.0,
+            "under_2.5": 2.0
           },
           "name": "Reading vs Milton Keynes Dons"
         },
@@ -846,7 +846,7 @@
           "priority": 3,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Hillsborough",
           "home": {
             "name": "Sheffield Wednesday",
@@ -867,10 +867,10 @@
             "winner": false
           },
           "odds": {
-            "home": 3.15,
+            "home": 2.75,
             "draw": 3.6,
-            "away": 2.15,
-            "raw": "HUD +115",
+            "away": 2.4,
+            "raw": "HUD +140",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
@@ -889,7 +889,7 @@
           "priority": 3,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "DW Stadium",
           "home": {
             "name": "Wigan Athletic",
@@ -910,17 +910,17 @@
             "winner": false
           },
           "odds": {
-            "home": 3.25,
-            "draw": 3.25,
-            "away": 2.3,
-            "raw": "BRA +130",
+            "home": 3.2,
+            "draw": 3.35,
+            "away": 2.25,
+            "raw": "BRA +125",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 2.15,
-            "over_2.5": 2.15,
-            "under": 1.67,
-            "under_2.5": 1.67
+            "over": 2.05,
+            "over_2.5": 2.05,
+            "under": 1.74,
+            "under_2.5": 1.74
           },
           "name": "Wigan Athletic vs Bradford City"
         },
@@ -932,7 +932,7 @@
           "priority": 3,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Adams Park",
           "home": {
             "name": "Wycombe Wanderers",
@@ -949,21 +949,21 @@
             "id": "375",
             "record": "9-6-6",
             "form": "DWWLW",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 2.95,
+            "home": 2.65,
             "draw": 3.65,
-            "away": 2.25,
-            "raw": "LEI +125",
+            "away": 2.45,
+            "raw": "LEI +145",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.57,
-            "over_2.5": 1.57,
-            "under": 2.3,
-            "under_2.5": 2.3
+            "over": 1.54,
+            "over_2.5": 1.54,
+            "under": 2.35,
+            "under_2.5": 2.35
           },
           "name": "Wycombe Wanderers vs Leicester City"
         }
@@ -983,7 +983,7 @@
           "priority": 4,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Wham Stadium",
           "home": {
             "name": "Accrington Stanley",
@@ -1004,10 +1004,10 @@
             "winner": false
           },
           "odds": {
-            "home": 2.05,
-            "draw": 3.45,
-            "away": 3.6,
-            "raw": "ACC +105",
+            "home": 2.15,
+            "draw": 3.35,
+            "away": 3.3,
+            "raw": "ACC +115",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
@@ -1026,7 +1026,7 @@
           "priority": 4,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "post",
           "venue": "JobServe Community Stadium",
           "home": {
             "name": "Colchester United",
@@ -1046,19 +1046,7 @@
             "score": "0",
             "winner": false
           },
-          "odds": {
-            "home": 2.4,
-            "draw": 3.2,
-            "away": 3.0,
-            "raw": "COL +140",
-            "source": "espn-summary",
-            "ou_line": 2.5,
-            "over_under": 2.5,
-            "over": 1.95,
-            "over_2.5": 1.95,
-            "under": 1.8,
-            "under_2.5": 1.8
-          },
+          "odds": null,
           "name": "Colchester United vs Rotherham United"
         },
         {
@@ -1069,7 +1057,7 @@
           "priority": 4,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Mornflake Stadium",
           "home": {
             "name": "Crewe Alexandra",
@@ -1086,21 +1074,21 @@
             "id": "332",
             "record": "6-6-10",
             "form": "DWDWW",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "odds": {
-            "home": 2.4,
-            "draw": 3.45,
-            "away": 2.85,
-            "raw": "CAX +140",
+            "home": 2.5,
+            "draw": 3.35,
+            "away": 2.8,
+            "raw": "CAX +150",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.77,
-            "over_2.5": 1.77,
-            "under": 1.95,
-            "under_2.5": 1.95
+            "over": 1.87,
+            "over_2.5": 1.87,
+            "under": 1.87,
+            "under_2.5": 1.87
           },
           "name": "Crewe Alexandra vs Oldham Athletic"
         },
@@ -1112,7 +1100,7 @@
           "priority": 4,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Blundell Park",
           "home": {
             "name": "Grimsby Town",
@@ -1120,7 +1108,7 @@
             "id": "386",
             "record": "9-8-5",
             "form": "DDDLW",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
@@ -1129,19 +1117,19 @@
             "id": "345",
             "record": "9-8-5",
             "form": "LWDWW",
-            "score": "0",
+            "score": "2",
             "winner": false
           },
           "odds": {
-            "home": 1.74,
+            "home": 1.71,
             "draw": 4.1,
-            "away": 4.1,
-            "raw": "GRI -135",
+            "away": 4.3,
+            "raw": "GRI -140",
             "source": "espn-summary",
             "ou_line": 3.5,
             "over_under": 3.5,
-            "over": 2.35,
-            "under": 1.56
+            "over": 2.3,
+            "under": 1.59
           },
           "name": "Grimsby Town vs Tranmere Rovers"
         },
@@ -1153,7 +1141,7 @@
           "priority": 4,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Rodney Parade",
           "home": {
             "name": "Newport County",
@@ -1174,17 +1162,17 @@
             "winner": false
           },
           "odds": {
-            "home": 2.8,
-            "draw": 3.55,
-            "away": 2.35,
-            "raw": "BAR +135",
+            "home": 2.75,
+            "draw": 3.4,
+            "away": 2.5,
+            "raw": "BAR +150",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
-            "over": 1.83,
-            "over_2.5": 1.83,
-            "under": 1.91,
-            "under_2.5": 1.91
+            "over": 1.87,
+            "over_2.5": 1.87,
+            "under": 1.87,
+            "under_2.5": 1.87
           },
           "name": "Newport County vs Barnet"
         },
@@ -1196,7 +1184,7 @@
           "priority": 4,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Vale Park",
           "home": {
             "name": "Port Vale",
@@ -1213,14 +1201,14 @@
             "id": "3891",
             "record": "8-8-6",
             "form": "DDWLW",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 2.05,
-            "draw": 3.35,
-            "away": 3.6,
-            "raw": "PTV +105",
+            "home": 2.1,
+            "draw": 3.4,
+            "away": 3.5,
+            "raw": "PTV +110",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
@@ -1239,7 +1227,7 @@
           "priority": 4,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Crown Oil Arena",
           "home": {
             "name": "Rochdale",
@@ -1256,14 +1244,14 @@
             "id": "343",
             "record": "11-4-7",
             "form": "DWLWL",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 5.0,
-            "draw": 4.4,
-            "away": 1.59,
-            "raw": "CHES -170",
+            "home": 4.8,
+            "draw": 4.2,
+            "away": 1.62,
+            "raw": "CHES -160",
             "source": "espn-summary",
             "ou_line": 2.5,
             "over_under": 2.5,
@@ -1282,7 +1270,7 @@
           "priority": 4,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "post",
           "venue": "The County Ground",
           "home": {
             "name": "Swindon Town",
@@ -1302,19 +1290,7 @@
             "score": "0",
             "winner": false
           },
-          "odds": {
-            "home": 1.95,
-            "draw": 3.6,
-            "away": 3.65,
-            "raw": "SWI -105",
-            "source": "espn-summary",
-            "ou_line": 2.5,
-            "over_under": 2.5,
-            "over": 1.77,
-            "over_2.5": 1.77,
-            "under": 2.0,
-            "under_2.5": 2.0
-          },
+          "odds": null,
           "name": "Swindon Town vs Crawley Town"
         },
         {
@@ -1325,7 +1301,7 @@
           "priority": 4,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "Bescot Stadium",
           "home": {
             "name": "Walsall",
@@ -1342,19 +1318,19 @@
             "id": "320",
             "record": "8-4-10",
             "form": "DDLWL",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "odds": {
-            "home": 1.53,
-            "draw": 4.6,
-            "away": 5.25,
-            "raw": "WAL -190",
+            "home": 1.71,
+            "draw": 4.3,
+            "away": 4.2,
+            "raw": "WAL -140",
             "source": "espn-summary",
             "ou_line": 3.5,
             "over_under": 3.5,
-            "over": 2.35,
-            "under": 1.56
+            "over": 2.2,
+            "under": 1.62
           },
           "name": "Walsall vs Cheltenham Town"
         },
@@ -1366,7 +1342,7 @@
           "priority": 4,
           "kickoff": "15:00",
           "kickoff_iso": "2027-01-01T15:00Z",
-          "status": "pre",
+          "status": "in",
           "venue": "LNER Community Stadium",
           "home": {
             "name": "York City",
@@ -1374,7 +1350,7 @@
             "id": "315",
             "record": "8-7-7",
             "form": "DLWLW",
-            "score": "0",
+            "score": "1",
             "winner": false
           },
           "away": {
@@ -1387,10 +1363,10 @@
             "winner": false
           },
           "odds": {
-            "home": 2.15,
-            "draw": 3.85,
-            "away": 3.0,
-            "raw": "YORK +115",
+            "home": 2.45,
+            "draw": 3.8,
+            "away": 2.6,
+            "raw": "YORK +145",
             "source": "espn-summary",
             "ou_line": 3.5,
             "over_under": 3.5,
