@@ -1,0 +1,64 @@
+{
+  "date": "2027-01-02",
+  "settled_at": "2027-01-02T02:07:57.156773+00:00",
+  "tips": [
+    {
+      "bot": "MatchMind",
+      "match": "AFC Hornchurch vs Hartlepool United",
+      "league": "National League",
+      "pick": "away",
+      "pick_label": "Hartlepool United win",
+      "odds": 2.45,
+      "conf": 67,
+      "outcome": "draw",
+      "ft": "0-0",
+      "won": false,
+      "return": 0.0,
+      "kind": "1x2"
+    },
+    {
+      "bot": "MatchMind",
+      "match": "Forest Green Rovers vs Barrow",
+      "league": "National League",
+      "pick": "home",
+      "pick_label": "Forest Green Rovers win",
+      "odds": 2.05,
+      "conf": 64,
+      "outcome": "draw",
+      "ft": "0-0",
+      "won": false,
+      "return": 0.0,
+      "kind": "1x2"
+    }
+  ],
+  "bots": {
+    "MatchMind": {
+      "tips": 2,
+      "wins": 0,
+      "stake": 2.0,
+      "returns": 0.0,
+      "odds_sum": 4.5
+    },
+    "GoalsGuru": {
+      "tips": 0,
+      "wins": 0,
+      "stake": 0.0,
+      "returns": 0.0,
+      "odds_sum": 0.0
+    },
+    "GoalsRun": {
+      "tips": 0,
+      "wins": 0,
+      "stake": 0.0,
+      "returns": 0.0,
+      "odds_sum": 0.0
+    }
+  },
+  "hot_pick": {
+    "tips": 0,
+    "wins": 0,
+    "stake": 0.0,
+    "returns": 0.0
+  },
+  "n_settled": 2
+}
